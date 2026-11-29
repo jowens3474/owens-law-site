@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-11-29",
+    title: "Morning Brief: Nov 29 · Library Board Votes to Close Five Branches; DA Runoff Tuesday",
+    dek: "The Jackson-Hinds Library System's trustees voted 9-1 to close five branches, and Hinds County supervisors who cut the system's budget now say they oppose the closures.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-11-29",
+    publishedAt: "2026-11-29T19:00:47.647Z",
+    views: 0,
+    body: [
+      "Library board votes to close five branches: The Jackson-Hinds Library System's Board of Trustees voted 9-1, with two abstentions, to close five branches, according to an account of the Nov. 24 meeting posted by Othor Cain: the Annie Thompson Jeffers branch in Bolton, the Lois A. Flagg branch in Edwards, the Beverly J. Brown branch in Byram, Fannie Lou Hamer and Bolden/Moore. The Clarion Ledger reported the same five. Hinds County supervisors voted Nov. 16 to formally oppose closures and authorized President Robert Graham to send a letter, WLBT reported. The system says it faces a longstanding mismatch between operating costs and funding. Director Jeanne Williams told the Clarion Ledger the system is funded at about $19 per capita against a national average of $42.",
+      "County cut the budget it now wants restored: Hinds County reduced the library system's 2026 funding by $125,395 and the Jackson City Council cut $37,630, Williams told the Columbian-Progress. Under a 1986 agreement the city and county split the cost equally, but Williams said the city now supplies 48 percent of the operating budget and the county 35 percent. Graham said supervisors trimmed the library along with every county budget because of tax collection and are looking at ways to supplement or amend the budget. The library system's own statement called a vote for open libraries \"an empty gesture unless matched by funding sufficient to operate all library branches well.\"",
+      "DA runoff decides Owens's successor Tuesday: Hinds County voters pick a district attorney Tuesday, Dec. 1, between Darla Palmer and Gwen Agho. Polls are open 7 a.m. to 7 p.m., the Clarion Ledger reported. Palmer led the Nov. 3 special election with about 27 percent to Agho's 23 percent. The winner finishes the term of Jody Owens, who resigned in June after pleading guilty to a federal conspiracy charge and was sentenced Nov. 5 to 41 months; Brad McCullouch is interim DA. Agho reported $30,111.30 in contributions and $9,821.69 cash on hand through Oct. 22 in her pre-election filing with the Secretary of State. The district adds Claiborne and Jefferson counties in January 2027.",
+      "Jackson sales tax collections up 7.5 percent: Jackson received $2,672,010 in sales tax diversions in October, up 7.5 percent from $2,485,254 a year earlier, Department of Revenue diversion reports show. Fiscal-year-to-date the city is at $10,623,298, up 4.7 percent. The suburbs are running hotter: Ridgeland is up 18.6 percent for the month and 14.9 percent fiscal-year-to-date, and Flowood is up 9.5 percent and 7.5 percent. Pearl is down 9.5 percent fiscal-year-to-date despite a 1.6 percent October gain. The report is posted at dor.ms.gov. Separately, the Jackson MSA added jobs through the fall, with nonfarm employment at 303,600 in October versus 300,500 in May, BLS data show.",
+      "City workforce RFQ closes Dec. 22: Jackson is soliciting proposals for workforce training and contractor development services under RFQ 92416-122226, published Nov. 19 with a due date of Dec. 22, according to the city's bid opportunity page. The city also reposted RFP 91313-121526 for McCluer Road bridge replacement on Nov. 23, though that posting lists no due date. Both are on jacksonms.gov under Bid Opportunities. The workforce solicitation lands as the city's own construction pipeline runs through outside contractors: the council's fall budget work shifted money between departments, and the city's FY2026 general fund was set at $113,250,961, according to the Wire's meeting record.",
+    ],
+  },
+  {
     slug: "madison-county-amazon-data-center-tax-appeal-circuit-court",
     title: "Madison County Beat Back Amazon's $1 Billion Valuation Cut. The Fight Now Moves to Circuit Court.",
     seoTitle: "Madison County: Amazon data center tax appeal heads to court",
