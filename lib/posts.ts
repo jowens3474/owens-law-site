@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "pearl-sales-tax-diversions-fall-9-5-percent-october-2026",
+    title: "Pearl's Sales Tax Check Is Down 9.5% This Year. The Rest of the Metro Is Up.",
+    seoTitle: "Pearl: sales tax diversions down 9.5% as metro cities gain",
+    dek: "October's Department of Revenue report shows Pearl collecting $4.86 million since July 1, down $510,000 from a year earlier, while Jackson, Ridgeland and Flowood all gained.",
+    category: "Economy",
+    categories: ["Business"],
+    author: "Jackson Wire Staff",
+    date: "2026-11-29",
+    publishedAt: "2026-11-29T21:31:23.423Z",
+    views: 0,
+    body: [
+      "Pearl has received $4,855,722 in sales tax diversions since the fiscal year began July 1, down 9.5% from $5,365,544 over the same four months a year earlier. That is a $509,822 shortfall in the city's single largest state-shared revenue stream, according to the October report from the Mississippi Department of Revenue (dor.ms.gov).",
+      "The October payment alone was $1,261,477, up 1.6% from $1,242,134 in October 2025. So the monthly number has stopped falling. The fiscal-year hole was dug earlier: the Wire's comparison of the department's August, September and October reports shows Pearl's monthly diversion fell 8.6% in August and 17.4% in September before flattening this month.",
+      "Pearl is the only large city in the metro running behind last year. Jackson is up 4.7% fiscal year to date at $10,623,298. Ridgeland is up 14.9% at $6,297,705. Flowood is up 7.5% at $5,607,730. Brandon is up 4.3%. Even Canton, down 0.8%, is within $10,000 of last year. Pearl's decline is roughly 50 times Canton's in dollar terms.",
+      "The gap is not a metro-wide retail slowdown. It is a Pearl problem, and the department's reports do not say what caused it. Pearl's audit for the year ended Sept. 30, 2025, filed with the Office of the State Auditor (osa.ms.gov), shows the city carried a $2,648,258 sales tax receivable and $5,809,956 in restricted cash in its governmental funds, money already committed to debt service rather than available for general operations.",
+      "That matters because Pearl has pledged sales tax to repay borrowing before. The city built its retail corridor on a state rebate program: the Jackson Free Press reported in 2013 that the state agreed to return 80% of sales taxes collected at The Outlets of Mississippi to developer Spectrum Capital, up to $24 million. The Clarion Ledger reported the same program put $24 million into the Pearl shopping center. Wikipedia's account of Trustmark Park, citing Bloomberg, says Pearl planned to repay stadium bonds from a ticket surcharge, sales tax from Bass Pro Shops and a parking fee later replaced by a sales tax on a nearby shopping district, and that Moody's downgraded the city's debt in 2015 over stadium liabilities.",
+      "The city has not been standing still on tenants. Kathy Hackshaw, director of retail at The Outlets of Mississippi, confirmed to SuperTalk Mississippi that a 4,645-square-foot Toys R Us store opened at the center on Oct. 5, 2026, per a Tippah News account of that report. A new anchor opening in October would not show up in a diversion payment until later in the fall, because the department's figures lag collections.",
+      "One number worth watching: Pearl's October payment of $1,261,477 is 26% of its fiscal-year total, a heavier share than in any of the three prior months. If the flat October reading holds through the holiday quarter, the city would still finish the fiscal year roughly $500,000 behind last year's pace unless something changes. The department's reports do not break out which retailers gained or lost, and the city's finance office has not published an explanation. Pearl City Hall can be reached at the number listed on the city's website, and the Board of Aldermen meets at 2420 Old Brandon Road.",
+      "What's next: The Department of Revenue posts its November diversion report in mid-December, and it will be the first to include a full month of holiday-season collections with the new outlet tenant in place. Watch whether Pearl's monthly figure climbs back above the $1.3 million it averaged in the first half of 2025, and whether the fiscal-year gap narrows from $509,822. The reports are posted each month at dor.ms.gov under Diversions to Cities from Sales Tax Collections, and the Wire tracks the full metro history at thejacksonwire.com/economy/sales-tax.",
+    ],
+  },
+  {
     slug: "morning-brief-2026-11-29",
     title: "Morning Brief: Nov 29 · Library Board Votes to Close Five Branches; DA Runoff Tuesday",
     dek: "The Jackson-Hinds Library System's trustees voted 9-1 to close five branches, and Hinds County supervisors who cut the system's budget now say they oppose the closures.",
