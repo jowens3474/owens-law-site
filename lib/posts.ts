@@ -85,6 +85,27 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "mississippi-state-keeps-jeff-lebby-2027-staff-overhaul",
+    title: "Mississippi State Keeps Jeff Lebby for 2027 and Starts Rebuilding His Staff",
+    dek: "Reports say the Bulldogs will bring Lebby back for a fourth season. Hours later, the head strength coach and most of his staff were out, along with safeties coach Evan Harvey.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-11-29",
+    publishedAt: "2026-11-29T21:37:46.770Z",
+    views: 0,
+    body: [
+      "Mississippi State is keeping Jeff Lebby as its football coach for 2027, according to a CBS Sports report relayed Sunday by Saturday Down South, ending a weekend of speculation that began the moment the Egg Bowl went final. Matt Zenitz reported that the school plans to stick with Lebby for a fourth season, with Kamario Taylor returning at quarterback.",
+      "The school itself has not announced the decision. Lebby said after Friday's 41-17 loss at Ole Miss that he had not discussed his future with administrators. \"That hadn't been a conversation,\" Lebby said, per the Clarion Ledger. He added that he intended to remain the Bulldogs' coach in 2027.",
+      "Within hours of that report, the offseason reshaping started. FootballScoop reported Sunday that head strength coach Shaud Williams and the majority of his staff will not return, and that safeties coach Evan Harvey is also out. FootballScoop credited Robbie Faulk of State 1878 for the moves. The Clarion Ledger and ESPN also reported staff changes Sunday.",
+      "The timing is not incidental. Lebby said at his Friday press conference that staffing decisions were already in motion and would be settled quickly. \"From a staffing standpoint obviously in the middle of going through some things and hopefully that's nailed down here the next four or five days,\" he said. He had fired offensive line coach Phil Loadholt and special teams coordinator Cliff Odom on Nov. 15, six days after saying he would wait until after the season.",
+      "Williams was one of Lebby's first hires, named head strength and conditioning coach on Dec. 4, 2023, after six seasons as Oregon's top assistant strength coach, per FootballScoop. His title was updated this year to director of sports performance. Harvey arrived in February 2024 as a special teams analyst and was promoted to safeties coach for this season.",
+      "The case for continuity rests almost entirely on September. Mississippi State opened 4-0 and reached No. 16 in the country with Taylor healthy, then lost seven straight games against FBS opponents after Taylor's season-ending foot surgery in late October. The Bulldogs finished 5-7 and 2-7 in the SEC, and Lebby is 12-25 in three seasons, including 3-22 in SEC games, per the Clarion Ledger.",
+      "The cost of changing course was real. Lebby is under contract through the 2028 season, and his buyout is 75% of his remaining salary, approximately $7.65 million, the Clarion Ledger reported. Taylor, who announced Nov. 11 that he would return, has signed a deal reportedly worth at least $7 million.",
+      "What's next: Mississippi State has no game scheduled; ESPN's schedule lists none for the Bulldogs, who are not expected to play in a bowl at 5-7. The next decisions belong to Lebby and athletic director Zac Selmon, starting with the remaining staff vacancies and the December signing period, which opens Dec. 2 for high school prospects.",
+    ],
+  },
+  {
     slug: "pearl-sales-tax-diversions-fall-9-5-percent-october-2026",
     title: "Pearl's Sales Tax Check Is Down 9.5% This Year. The Rest of the Metro Is Up.",
     seoTitle: "Pearl: sales tax diversions down 9.5% as metro cities gain",
