@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-11-30",
+    title: "Morning Brief: Nov 30 · Council Weighs 2027 Enterprise Budgets as DA Runoff Hits the Polls",
+    dek: "Jackson's council meets Tuesday with 2027 enterprise fund budgets on the table, the same day Hinds County voters pick a new district attorney and the governor's Supreme Court redistricting session opens.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-11-30",
+    publishedAt: "2026-11-30T23:53:53.207Z",
+    views: 0,
+    body: [
+      "Council takes up 2027 enterprise budgets: Jackson's City Council holds its regular meeting Tuesday at 10 a.m. in Council Chambers at City Hall, 219 S. President St., with the 2027 enterprise fund budgets on the agenda, according to the city's posted meeting notice. Enterprise funds are the city's business-type accounts, the water and sewer fund, the Madison-Ridgeland sewage fund, the transportation fund and sanitation, per the city's audited financial statements. Those accounts carry real weight: the state auditor's report on the city lists roughly $16.9 million in water and sewer revenue bond debt service due in fiscal 2027. The posted agenda page does not show the proposed enterprise totals, so the numbers themselves are not yet public.",
+      "Hinds picks a DA in Tuesday runoff: Hinds County voters choose between Darla Palmer and Gwen Agho in Tuesday's runoff for district attorney, with polls open 7 a.m. to 7 p.m., the Clarion Ledger reported. Palmer led the five-candidate Nov. 3 field with 26.8% and Agho took 22.9%, per unofficial results. The winner finishes the term of Jody Owens, who resigned in June after pleading guilty to a federal conspiracy charge and was sentenced Nov. 5 to 41 months; Brad McCullouch has served as interim. The same ballot carries House District 70, where Marcus Cheatham faces Clinton alderman James Lott III. Mississippi Today reported the two DA candidates took different paths: Palmer is a defense attorney on her third try, Agho a career prosecutor in her first campaign.",
+      "Reeves calls session on court lines: Gov. Tate Reeves set a special session for Dec. 2 to redraw Mississippi's nearly 40-year-old Supreme Court districts, WLBT reported Monday. His proposal moves Attala, Winston, Smith, Simpson, Jasper and Clarke counties into the Central District, Sunflower into the Northern District and Jefferson into the Southern District. Reeves said the Central District is about 50,000 people short and the Southern District about 50,000 over, and that his map keeps deviations within 1.5 to 2 points, inside the 5% the Constitution allows. The session opens a day after an evidentiary hearing resumes in a federal suit challenging the current lines. Reeves said he has not seen House or Senate proposals.",
+      "Library closures need two more votes: The Jackson Hinds Library System board voted 9-1 on Nov. 24 to propose closing five branches, Mississippi Free Press reported: Annie Thompson Jeffers in Bolton, Beverly J. Brown in Byram, Lois A. Flagg in Edwards, and Fannie Lou Hamer and Bolden/Moore in Jackson. The closures are not final and require approval from the Hinds County Board of Supervisors and the Jackson City Council. Chairman Peyton Smith said the system was built for 12 branches on $6.5 million and now runs on about $4.15 million, a cut near 40%. Executive Director Jeanne Williams told supervisors in August the county has not matched the city's funding since 2011, leaving a gap of about $5.46 million through the 2027 budget.",
+      "Jackson sales tax check up 7.5%: Jackson's October sales tax diversion from the Department of Revenue came to $2,672,010, up 7.5% from $2,485,254 a year earlier, and the city is running 4.7% ahead fiscal year to date at $10,623,298. Ridgeland posted the metro's biggest gain, up 18.6% for the month and 14.9% for the year, while Flowood rose 9.5% and Byram 14.2%. Madison was nearly flat at 0.6% and Clinton slipped 1.4%. The outlier remains Pearl, down 9.5% fiscal year to date, the one metro city whose collections have fallen this year. The reports are the closest thing to a monthly economic indicator each city gets.",
+    ],
+  },
+  {
     slug: "mississippi-state-keeps-jeff-lebby-2027-staff-overhaul",
     title: "Mississippi State Keeps Jeff Lebby for 2027 and Starts Rebuilding His Staff",
     dek: "Reports say the Bulldogs will bring Lebby back for a fourth season. Hours later, the head strength coach and most of his staff were out, along with safeties coach Evan Harvey.",
