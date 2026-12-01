@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "mississippi-state-brad-davis-offensive-line-hire-staff-rebuild",
+    title: "Mississippi State Hires Brad Davis to Rebuild the Offensive Line",
+    seoTitle: "Mississippi State: Brad Davis hired as offensive line coach",
+    dek: "Jeff Lebby hired the former LSU line coach Monday, filling one of four vacancies on a staff overhauled after a 5-7 season. Davis' LSU lines produced eight NFL draft picks.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-11-30",
+    publishedAt: "2026-12-01T04:32:28.721Z",
+    views: 0,
+    body: [
+      "Mississippi State hired Brad Davis as its offensive line coach on Monday, the school announced, filling the first of four vacancies on Jeff Lebby's staff after a 5-7 season. Davis spent five seasons at LSU, the last four of them coaching the offensive line, and worked this fall as an offensive line consultant for the New England Patriots.",
+      "The hire replaces Phil Loadholt, whom Lebby let go on Nov. 15, the day after a 41-9 loss to Auburn, according to SuperTalk Mississippi. Lebby also dismissed special teams coordinator Cliff Odom the same month, and safeties coach Evan Harvey and head strength and conditioning coach Shaud Williams were fired on Nov. 29, the Clarion Ledger reported. As of Monday morning, SuperTalk reported, permanent replacements had not been announced for any of the four positions.",
+      "Davis and Lebby are not strangers. SuperTalk reported the two were teammates at Oklahoma in the 2002 season, and Davis has been a nine-year SEC assistant, with stops at Florida (2017), Missouri (2018-19) and Arkansas (2020) before LSU. He was LSU's interim head coach for the Texas Bowl after the 2021 season, Saturday Down South reported.",
+      "The school's release leans hard on what Davis did with the Tigers' front. In his first four seasons at LSU, from 2021 through 2024, eight of his offensive linemen were selected in the NFL Draft, and his players have earned 20 all-conference honors. His 2023 line was one of four finalists for the Joe Moore Award, which honors the nation's top offensive line.",
+      "The protection numbers in the release are the ones that matter most for a program that has to keep Kamario Taylor upright. Mississippi State's release says Davis' lines tied for second in the SEC in fewest sacks allowed in 2023 (22) and ranked first in 2024 (15), and led the league in fewest tackles for loss allowed in both seasons, with 36 in 2023, the fewest in the nation, and 48 in 2024, ninth nationally. From 2021-24, his lines ranked second in the SEC and tied for No. 15 nationally in offensive line efficiency, according to Coaches By The Numbers.",
+      "\"We set out to find a proven SEC offensive line coach who can recruit and develop at the highest level, and Brad is exactly that,\" Lebby said in the release. \"He recruits this region as well as anybody, and his players have gone on to become All-Americans and NFL draft picks.\" Davis called the job an opportunity to build \"a group that plays with toughness, discipline and attention to detail.\"",
+      "Recruiting may be the bigger part of the job. 247Sports ranked Davis No. 9 nationally among all college football recruiters in the 2025 cycle, and the school says he signed five-star offensive linemen in three straight classes at LSU and landed the top-ranked offensive lineman in Mississippi in the 2025 class. That matters because Mississippi State's 2027 class has been shrinking: the Clarion Ledger reported on Nov. 18 that the group was down to 15 commitments after four decommits in a week, ranked No. 57 by the 247Sports Composite and last in the SEC at that point. The early signing period opens Wednesday, Dec. 2, and Taylor, who had season-ending foot surgery on Oct. 28, has announced he will return in 2027 along with running back Fluff Bothwell.",
+      "What's next: Mississippi State has no game scheduled; ESPN's schedule data lists none for the Bulldogs, whose season ended with the 41-17 Egg Bowl loss at Ole Miss on Friday, Nov. 27. The next decisions are Lebby's remaining three staff hires and the early signing period, which opens Wednesday, Dec. 2.",
+    ],
+  },
+  {
     slug: "amazon-canton-air-permit-modification-issued-mdeq-database",
     title: "MDEQ's Own Database Now Lists Amazon's Canton Air Permit Modification as Issued. No Board Agenda Shows It.",
     seoTitle: "MDEQ: Amazon Canton air permit modification issued",
