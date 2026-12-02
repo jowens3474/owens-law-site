@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-02",
+    title: "Morning Brief: Dec 2 · Council Ratifies $64M DOJ Grant; Data Center Fight Moves to the Churches",
+    dek: "Jackson's council ratified a $63,986,271 Justice Department grant Tuesday, money that arrives with strings attached, while the data center fight that the same council froze in July moved into a northwest Jackson church.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-02",
+    publishedAt: "2026-12-02T08:25:39.074Z",
+    views: 0,
+    body: [
+      "Council ratifies $63.9M DOJ grant: The Jackson City Council voted Tuesday to ratify the police department's Model Cities Initiative application and authorize Mayor John Horhn to accept $63,986,271 from the U.S. Department of Justice, according to the Dec. 1 agenda packet posted at jacksonms.gov. Item 22, sponsored by Police Chief RaShall Brackney and Horhn, also authorizes the mayor to sign \"all relevant documents, disclosures, certifications, and assurances.\" Mississippi Today reported the grant requires cooperation with Trump administration priorities including immigration enforcement and a ban on people sleeping in public. The money is a three-year award, per the Clarion-Ledger. The packet does not itemize how the city will spend it, and the certifications the mayor is authorized to sign are not attached.",
+      "Data center fight moves to the churches: Ward 2 Councilwoman Tina Clay told a Tuesday meeting at Greater Pearlie Grove Missionary Baptist Church that she opposes a proposed data center in northwest Jackson outright, WAPT reported. \"We do need money, but at the same time, don't need money if it's going to be detrimental to our health, our environment, and our roads,\" Clay said. The Valley North Association hosted the session. The council voted 2-5 on Nov. 17 against lifting the July 14 data center moratorium, so the freeze holds. WAPT counted nine Mississippi cities, including Brandon, Clinton and Vicksburg, that have or are planning data centers. The question for developers: what happens when the freeze lapses.",
+      "Entergy puts $1M into LeFleur's Bluff park: Entergy Mississippi announced a $1 million gift to the LeFleur's Bluff Conservancy on Giving Tuesday, WAPT reported, to support a planned urban park in central Jackson. A pedestrian and bicycle bridge over Lakeland Drive will carry the utility's name as a result. The conservancy is working to preserve and connect more than 104 acres of green space. The announcement came at the North Jackson Youth Baseball Field near the future bridge site. It is the second $1 million Entergy Mississippi has put into a Jackson civic project in recent years, following its gift toward the Two Mississippi Museums. The conservancy's master plan cost estimate was not disclosed in the announcement.",
+      "Two City Hall posts lose the interim tag: The council moved Tuesday to confirm Kahrna Stimley as director of Human and Cultural Services and City Attorney Drew Martin as chief administrative officer, per agenda items 13 and 14. Both had been serving as interim since Pieter Teeuwissen and Pam Junior left their posts, the Clarion-Ledger reported. Martin now holds two jobs at once, city attorney and CAO. The same packet carries a separate order adopting a new city public records policy and rescinding all prior ones (item 16), a document worth reading if you have a pending records request. The packet does not state either official's salary.",
+      "Evers renaming vote slips to Dec. 29: The council pulled a vote Tuesday on renaming part of Medgar Evers Boulevard for Kohen Wiley, a 1-year-old killed in Senatobia in June, after a notice error, WLBT reported. City rules require 15 days' notice and the hearing never made the agenda. \"Having a publication without the notice on the agenda is likely insufficient,\" said new CAO Drew Martin. The vote now lands Dec. 29, the council's third meeting of the month, not its next one on Dec. 15. Reena Evers-Everett and Hinds County Supervisor Wanda Evers opposed the change. The road has carried Medgar Evers' name for 42 years.",
+    ],
+  },
+  {
     slug: "hinds-county-da-runoff-results-agho-palmer",
     title: "Gwen Agho Wins Hinds County DA Runoff, Reversing Darla Palmer's First-Round Edge",
     seoTitle: "Hinds County DA runoff results: Agho defeats Palmer",
