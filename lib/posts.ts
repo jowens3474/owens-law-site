@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-basketball-micah-handlogten-december-beard",
+    title: "Beard Says Micah Handlogten Will Join Ole Miss in December, and the Rebels Are 7-1 Without Him",
+    seoTitle: "Ole Miss: Beard says Handlogten arrives in December",
+    dek: "Chris Beard said the 7-foot-1 Florida transfer will join the team sometime in December. Ole Miss is 7-1 and ranked No. 23 while waiting on him.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-02",
+    publishedAt: "2026-12-02T12:20:30.552Z",
+    views: 0,
+    body: [
+      "Ole Miss coach Chris Beard said Monday that 7-foot-1 center Micah Handlogten will join the Rebels sometime in December, a timetable that would put the Florida transfer on the floor for the back half of a nonconference schedule that has already produced a 7-1 start and a No. 23 ranking.",
+      "Beard gave the update at his press conference before Tuesday's 72-66 win at Virginia Tech, and he was clear that Handlogten would not play in that game. \"We're looking forward to him joining the team sometime in December,\" Beard said. He did not give a date, and the school has not announced one.",
+      "Handlogten, a fifth-year player from Lake Norman, N.C., is listed on Ole Miss's 2026-27 roster after three seasons at Florida, where he was part of a national championship team. He has not appeared in a game this season. Beard described him as a career rebounder and a poised playmaker, and said his value starts away from the court, calling him a favorite in the locker room even though he has yet to play.",
+      "\"The first day Micah walked in the building, he made our program better,\" Beard said.",
+      "The Rebels have managed without him. They are 7-1 after Tuesday's comeback in Blacksburg, where they trailed by nine in the second half and closed on a 12-2 run to take the lead for good with 7:30 left. It was Ole Miss's first road win in the SEC/ACC Challenge, and it snapped Virginia Tech's six-game home winning streak, according to the school's postgame notes.",
+      "Budd Clark, the Seton Hall transfer point guard, led the way with 22 points, seven rebounds and five assists, and he went 10-for-10 at the free-throw line. Corey Stephenson added 17 points and Ben Henshall had 11 off the bench. Ole Miss shot 47.3 percent from the field and 11-for-11 from the line as a team.",
+      "The frontcourt is where Handlogten's arrival matters most. Starting forward Roman Siulepa, a Pittsburgh transfer, was limited to 10 minutes against the Hokies after an injury at the Maui Invitational, and Santiago Trouet played 21 minutes. Beard leaned on reserves Christian Brown and Dasear Haskins to fill the gap. Handlogten's eligibility has been in litigation all fall: HottyToddy.com reported in October that he was covered by a temporary injunction in Wheeler v. NCAA in Texas, and Beard said then there was \"no timeline\" on the cases.",
+      "What's next: Ole Miss hosts William & Mary on Monday, Dec. 7 at 7 p.m. at the SJB Pavilion, with the game on SECN+ and the Ole Miss Radio Network. It is the first of four straight home dates for the Rebels before SEC play opens Jan. 2 against Georgia.",
+    ],
+  },
+  {
     slug: "jackson-model-cities-grant-63-986-271-council-ratification",
     title: "Jackson's $63,986,271 Model Cities Grant Heads to a Council Vote, and the Paper Trail Shows Three Different Numbers",
     seoTitle: "Jackson: $63.99M Model Cities grant up for council vote",
