@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "hinds-county-da-runoff-results-agho-palmer",
+    title: "Gwen Agho Leads Hinds County DA Runoff, Reversing Darla Palmer's First-Round Edge",
+    seoTitle: "Hinds County DA runoff results: Agho leads Palmer",
+    dek: "With 92% reporting, Gwen Agho, chief deputy in the Hinds County DA's office, led Darla Palmer 54.5% to 45.5%, reversing Palmer's first-round lead. The winner finishes former DA Jody Owens' term, which ends in January 2028.",
+    category: "Politics",
+    categories: ["General News"],
+    tags: [],
+    author: "Jackson Wire Staff",
+    date: "2026-12-01",
+    publishedAt: "2026-12-02T03:13:50.000Z",
+    views: 0,
+    body: [
+      "Gwen Agho, the chief deputy in the Hinds County district attorney's office, led defense attorney Darla Palmer in Tuesday's runoff for district attorney, according to unofficial results. With 92% reporting as of 9:05 p.m., Agho had 9,020 votes, or 54.5%, to Palmer's 7,522, or 45.5%, WLBT's election results page showed. That is a lead of 1,498 votes, by the Wire's math.",
+      "The count reverses the first round. Palmer led the five-candidate Nov. 3 special election with 20,073 votes to Agho's 17,087, according to certified Hinds County results reported by the Clarion Ledger.",
+      "Turnout fell sharply. About 16,500 votes had been counted in the runoff, by the Wire's math, compared with more than 73,000 cast in the race on Nov. 3, when the U.S. Senate race was also on the ballot, according to unofficial election-night totals.",
+      "Agho, 37, joined the district attorney's office in 2016 and took leave from the chief deputy job to campaign; this was her first campaign. Palmer, 59, a defense attorney and Rankin County assistant public defender, was making her third run for the office after losing to Jody Owens in 2019 and 2023. Mississippi Today reported Nov. 30 that during November some of Palmer's tentative supporters changed their minds after Palmer did not attend multiple debates and forums, and that Palmer filed what it called long-overdue campaign finance disclosure reports in recent days.",
+      "The winner finishes the term of Owens, who resigned after pleading guilty in the Jackson bribery case and was sentenced to 41 months in prison, and takes over from interim District Attorney Brad McCullouch, whom Gov. Tate Reeves appointed. The new district attorney will inherit a backlog of criminal cases that has contributed to crowding at the Hinds County Detention Center, which remains under federal oversight, Mississippi Today reported. McCullouch asked the state auditor in July to review the office's financial practices, and the district adds Claiborne and Jefferson counties in January 2027, the Wire has reported. The term ends in January 2028, so the seat is on the ballot again in November 2027.",
+      "What's next: The results are unofficial and incomplete. Voters who cast affidavit ballots because they lacked a photo ID have until 5 p.m. Dec. 8 to show one at the circuit clerk's office, according to the Secretary of State's election calendar. The Wire could not confirm Tuesday night when the winner will be sworn in. The Wire will update this story as more results come in. The Wire did not ask the candidates to comment for this article.",
+    ],
+    note: "Reporting note: Runoff results are unofficial totals from WLBT's election results page (https://www.wlbt.com/politics/election-results/), as the Wire read them at 9:05 p.m. Dec. 1. The certified first-round totals are from the Clarion Ledger, Nov. 27, by Charlie Drape, as published by Yahoo (https://www.yahoo.com/news/politics/articles/whos-ballot-hinds-countys-dec-110214456.html). The unofficial first-round total, the candidates' ages and backgrounds, the auditor review, the district's expansion, the end of the term and the affidavit deadline are from the Wire's Nov. 23 voter guide (https://www.thejacksonwire.com/article/hinds-county-district-attorney-runoff-palmer-agho-voter-guide), which cited the Clarion Ledger, the Mississippi Free Press, Mississippi Today, WAPT, SuperTalk Mississippi and the Secretary of State's office. The reporting on Palmer's missed debates and forums and her late finance reports, Agho's first campaign and the inherited backlog are from Mississippi Today, Nov. 30, by Molly Minta (https://mississippitoday.org/2026/11/30/hinds-da-candidates-different-career-paths/), and Dec. 1 (https://mississippitoday.org/2026/12/01/polls-open-new-hinds-district-attorney/), read through Mississippi Today's RSS feed; McCullouch's appointment by Reeves is from the Dec. 1 report. Owens' sentence is from the Wire's Nov. 5 report, and the U.S. Senate race's place on the Nov. 3 ballot is from the Wire's election coverage. The Wire's figures: Agho's lead is 9,020 minus 7,522, and about 16,500 is the sum of the two candidates' counted votes, 16,542. The first-round total of 73,178, including write-ins, is the unofficial election-night figure in the Wire's voter guide; certified totals were higher for the two leading candidates, and the Wire has not obtained a certified total for the race.",
+  },
+  {
     slug: "mississippi-state-brad-davis-offensive-line-hire-staff-rebuild",
     title: "Mississippi State Hires Brad Davis to Rebuild the Offensive Line",
     seoTitle: "Mississippi State: Brad Davis hired as offensive line coach",
