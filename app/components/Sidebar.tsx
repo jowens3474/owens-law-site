@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getFromTheArchive, formatDate } from "@/lib/posts";
 import { categories, site } from "@/lib/site";
 import { pro } from "@/lib/pro";
+import { GUIDES, SIDEBAR_GUIDE_COUNT } from "@/lib/guides";
 import NewsletterSignup from "./NewsletterSignup";
 
 const orderSubject = "STOKES Hat order";
@@ -23,7 +24,7 @@ export default function Sidebar() {
 
   return (
     <aside className="space-y-8">
-      <NewsletterSignup />
+      <NewsletterSignup placement="sidebar" />
 
       <section className="border border-ink bg-paper p-5">
         <p className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">
@@ -39,6 +40,30 @@ export default function Sidebar() {
           className="mt-3 inline-block bg-ink px-4 py-2 font-sans text-xs font-bold uppercase tracking-wide text-newsprint transition-colors hover:bg-crimson"
         >
           From ${pro.founding} a month →
+        </Link>
+      </section>
+
+      <section>
+        <h2 className="border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink">
+          Jackson Guides
+        </h2>
+        <ul className="mt-1 divide-y divide-rule">
+          {GUIDES.slice(0, SIDEBAR_GUIDE_COUNT).map((g) => (
+            <li key={g.href} className="py-3">
+              <Link
+                href={g.href}
+                className="font-serif font-semibold leading-snug hover:text-crimson"
+              >
+                {g.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <Link
+          href="/guides"
+          className="mt-2 inline-block font-sans text-xs font-bold uppercase tracking-widest text-crimson hover:text-crimson-bright"
+        >
+          All guides →
         </Link>
       </section>
 

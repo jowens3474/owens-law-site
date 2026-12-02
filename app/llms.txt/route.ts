@@ -5,6 +5,7 @@ import { SPORTS_SECTIONS } from "@/lib/sports";
 import { SENATE_RACE, senateBannerHeadline } from "@/lib/senate-race";
 import { site, categories } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
+import { GUIDES } from "@/lib/guides";
 
 // Refresh at most daily; deploys rebuild it sooner. Each refresh is a billed
 // cache write on Vercel.
@@ -52,6 +53,12 @@ export async function GET() {
     `Sports: ${SPORTS_SECTIONS.map((s) => `[${s.name}](${absoluteUrl(`/sports/${s.slug}`)})`).join(", ")}`,
     "",
   );
+
+  lines.push("## Jackson guides", "");
+  for (const g of GUIDES) {
+    lines.push(`- [${g.llmsTitle}](${absoluteUrl(g.href)}): ${g.llmsSummary}`);
+  }
+  lines.push("");
 
   lines.push("## Sections", "");
   for (const c of categories) {

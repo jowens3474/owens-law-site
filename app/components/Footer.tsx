@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { categories, site } from "@/lib/site";
 import { getAllRulings } from "@/lib/rulings";
+import { GUIDES, FOOTER_GUIDE_COUNT } from "@/lib/guides";
 import Wordmark from "./Wordmark";
 
 export default function Footer() {
@@ -113,6 +114,24 @@ export default function Footer() {
                   className="font-sans text-sm hover:text-crimson"
                 >
                   The Record
+                </Link>
+              </li>
+              {GUIDES.slice(0, FOOTER_GUIDE_COUNT).map((g) => (
+                <li key={g.href}>
+                  <Link
+                    href={g.href}
+                    className="font-sans text-sm hover:text-crimson"
+                  >
+                    {g.footerLabel}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link
+                  href="/guides"
+                  className="font-sans text-sm hover:text-crimson"
+                >
+                  All Jackson Guides
                 </Link>
               </li>
               <li>
