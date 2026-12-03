@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-03",
+    title: "Morning Brief: Dec 3 · Downtown Owners Face $10.6M BID Vote; Senate Takes Up Court Map",
+    dek: "Downtown Jackson property owners vote Dec. 15 on a $10.6 million business improvement district plan, the same week state senators take up a Supreme Court map that would redraw the Central District.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-03",
+    publishedAt: "2026-12-03T13:04:17.898Z",
+    views: 0,
+    body: [
+      "Downtown owners face Dec 15 BID vote: Property owners inside the Downtown Jackson Business Improvement District vote Dec. 15 on a $10.6 million plan to fund safety, beautification, marketing and economic development, the Clarion-Ledger reported Wednesday. The district is funded by an assessment of 10 cents per square foot of buildings and unimproved real estate, collected by the Hinds County tax collector alongside property taxes and passed through the city to Downtown Jackson Partners, which manages the district. Under the Business Improvement District Act, reauthorization needs 70 percent approval from property owners or the district dissolves. The council set the hearing Oct. 6; the agenda order did not list boundaries or assessment terms.",
+      "Senate takes up Supreme Court map: The Mississippi Senate is expected to debate a new Supreme Court district map Thursday, a day after the House passed House Bill 1 by 72-37 with two members voting present, Mississippi Today reported. Republican Judiciary B Chairman Kevin Horan of Grenada said he did not consider race and that the U.S. Supreme Court's Louisiana v. Callais decision compels the redraw. Democrats called it a dilution of Black voting strength; House Minority Leader Robert Johnson said, \"We're about to go to war.\" The map also shapes Transportation and Public Service Commission seats, all up in 2027, with candidate qualifying opening Jan. 4, Magnolia Tribune reported.",
+      "Jackson sales tax diversions up 7.5 percent: Jackson received $2,672,010 in sales tax diversions in October, up 7.5 percent from $2,485,254 a year earlier, Department of Revenue diversion reports show, with fiscal-year-to-date collections at $10,623,298, up 4.7 percent. Ridgeland led the metro at $1,514,334, up 18.6 percent, and Flowood rose 9.5 percent to $1,404,987. Pearl's October payment was nearly flat at $1,261,477, but its fiscal-year total of $4,855,722 is down 9.5 percent. The state's October report is the closest thing to a monthly economic reading for each city, and it lands as the council weighs a 2027 legislative wish list.",
+      "Omterra road named for Pearl plant: Pearl has named a 40-acre road under construction for Omterra, the company behind a $300 million high-voltage switchgear factory, WJTV reported. The road connects Mississippi Highway 475 to Old Whitfield Road and leads into the 550,000-square-foot plant, which Mayor Jake Windham said will employ nearly 600 workers; completion is expected in late 2027. The project traces to Siemens Energy's February announcement of a $300 million Rankin County investment, assisted by the Mississippi Flexible Tax Incentive program and infrastructure aid, with Rankin First, Entergy and AccelerateMS involved. Chris Wilson, the facility's operational excellence leader, said the company has done business in Mississippi since 1973.",
+      "Children's Place closing Ridgeland and Pearl: The Children's Place store-closing sale covers all seven remaining Mississippi locations, including Northpark Mall at 1200 East County Line in Ridgeland and the Outlets of Mississippi at 200 Bass Pro Drive in Pearl, according to court documents reviewed by the USA TODAY Network. Sales began Nov. 6 and continue through the Chapter 11 case unless a buyer emerges; bids on the company's assets are due Dec. 9, with a buyer expected to surface mid-month and the sale process targeted for year-end. The chain listed 495 stores in North America, 431 of them in the United States. Both metro leases sit in centers that anchor county-line retail tax collections.",
+    ],
+  },
+  {
     slug: "jackson-state-coaching-changes-quinn-fired-tc-taylor",
     title: "Jackson State Loses Five Assistants, Including Its Defensive Coordinator. The Spotlight Turns to T.C. Taylor.",
     seoTitle: "Jackson State loses five assistants; focus shifts to Taylor",
