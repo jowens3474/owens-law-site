@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "mississippi-state-14-signee-class-77th-nationally-last-in-sec",
+    title: "Mississippi State's 14-Man Class Ranks 77th Nationally and Last in the SEC",
+    seoTitle: "Mississippi State: 14 signees, 77th nationally, last in SEC",
+    dek: "Jeff Lebby calls the smallest class of his tenure \"by great design.\" The 247Sports Composite puts it 77th nationally, last in the SEC, and the worst of his four classes in Starkville.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-03",
+    publishedAt: "2026-12-03T16:22:34.436Z",
+    views: 0,
+    body: [
+      "Mississippi State signed 14 players on national signing day, and the class the Bulldogs put on paper is the smallest and lowest-ranked of Jeff Lebby's four in Starkville. The 247Sports Composite ranks the group 77th nationally and last in the SEC, according to the Clarion Ledger's signing day tracker. Lebby's previous classes finished 23rd (2026), 28th (2025) and 29th (2024) in the same rankings, per the Clarion Ledger.",
+      "The coach's own framing is that the size was planned. \"It's a class for us that's a lot smaller than it's been, obviously by great design,\" Lebby said in the school's signing day release. At his Wednesday press conference he said the priority was landing quality in the high school class and then being ready to attack the portal.",
+      "The 14 signees break down as eight on defense and six on offense, with seven from Mississippi, per the school's release. Three carry four-star ratings in the 247Sports Composite: quarterback Gavin Hampton of Riverdale in Murfreesboro, Tennessee (No. 248 nationally), safety Kennedy Green of Douglas County in Georgia (No. 345) and running back Christian Alexander of Rosa Fort in Tunica (No. 391). The rest of the class is rated three stars, including junior college additions in defensive lineman Jekai Lee (Butler Community College) and quarterback Noah Gillon (Northwest Mississippi Community College).",
+      "The class is thin at the positions that usually define a signing day haul. Mississippi State signed one wide receiver (Javarious Griffin Jr. of Cleveland Central) and one offensive lineman (Zyion Wesley of Edna Karr in New Orleans). It signed three safeties in Green, Ke'Vontae Pitts and Trae'kerrion Collins, plus defensive back Nash Morgan of Warren Central, a group Lebby called a point of emphasis.",
+      "Lebby was asked directly why the Bulldogs missed on several of the state's top prospects. His answer was budget allocation. He said the staff went all in financially on what will happen in the first week of January, and that this was the plan all along. He also pointed to the 105-man roster limit as a reason not to stack a large high school class behind older players.",
+      "The context is a 5-7 season. Mississippi State finished 2-7 in the SEC and lost its fourth straight Egg Bowl, 41-17 at Ole Miss on Nov. 27, per WDAM. The Bulldogs have not reached a bowl in Lebby's three seasons, and the roster he is now rebuilding around quarterback Kamario Taylor will be assembled mostly in the portal rather than from this class.",
+      "The staff is still moving. Lebby said Wednesday that he has interviewed candidates for his special teams and safety vacancies and expects to fill them soon, and that the change on the strength and conditioning staff came down to wanting a new voice in that room. Brad Davis, hired Nov. 30 to coach the offensive line, was described by Lebby as a proven developer and a proven recruiter who will matter in the portal cycle.",
+      "What's next: Mississippi State has no game scheduled; ESPN's schedule lists no remaining 2026 football games after the Egg Bowl. The next date that matters is the transfer portal window, which the Clarion Ledger reports opens Jan. 4 and closes Jan. 13, with the late signing day Feb. 3.",
+    ],
+  },
+  {
     slug: "downtown-jackson-bid-vote-dec-15-11-cents",
     title: "Downtown Jackson Property Owners Have Until Dec. 15 to Decide on 11 Cents a Square Foot",
     seoTitle: "Downtown Jackson BID: Dec. 15 vote on 11-cent assessment",
