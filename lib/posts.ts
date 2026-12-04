@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "jackson-sales-tax-diversions-october-2026-ridgeland-jackson-gap",
+    title: "Jackson's Sales Tax Check Is Up 7.5%. Ridgeland's Is Up 18.6%, and the Gap Is Widening.",
+    seoTitle: "Jackson sales tax diversions: October 2026 vs metro cities",
+    dek: "October's Department of Revenue diversions show Jackson collecting $2.67 million, a record pace for the fiscal year, while Ridgeland and Flowood grow faster and Pearl's year stays 9.5% behind.",
+    category: "Economy",
+    categories: ["Business"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-04",
+    publishedAt: "2026-12-04T21:45:32.656Z",
+    views: 0,
+    body: [
+      "Jackson's October sales tax check was $2,672,010, up 7.5% from the $2,485,254 the city received in October 2025, according to the Department of Revenue's October 2026 diversion report (dor.ms.gov). That is the strongest monthly growth rate Jackson has posted in the metro's big four cities this fiscal year, and it puts the city's fiscal-year-to-date total at $10,623,298, up 4.7% from $10,141,748 a year earlier.",
+      "The same report shows why the city cannot read that as a turnaround. Ridgeland collected $1,514,334 in October, up 18.6% from $1,277,168, and is running 14.9% ahead for the fiscal year at $6,297,705. Flowood took in $1,404,987, up 9.5%, and is 7.5% ahead year to date. Jackson's October check was 1.76 times Ridgeland's. A year ago the same ratio was 1.95.",
+      "The arithmetic matters because the diversion is a rebate, not a grant. Under state law the Department of Revenue returns a share of the 7% general sales tax collected inside each city, so the check is a direct readout of what people bought there. Jackson's 7.5% gain means more rang up at registers inside the city limits in October than a year earlier. Ridgeland's 18.6% means its tills grew more than twice as fast.",
+      "Pearl remains the outlier in the other direction. Its October check of $1,261,477 was up 1.6%, but the fiscal-year total of $4,855,722 is 9.5% below the $5,365,544 it had banked by this point last year. No other metro city of comparable size is behind by more than a rounding error: Clinton is flat at $2,008,998, Canton is down 0.8%, and Richland, Brandon, Madison and Byram are all ahead.",
+      "The small cities moved the most in percentage terms, off small bases. Raymond's October check more than doubled, from $23,628 to $48,578, and Bolton rose 22.9% to $24,229. Byram collected $337,924, up 14.2%, and is 12.1% ahead for the year. Terry fell 11.7% and Edwards 9.4%.",
+      "Read against the labor market, the numbers describe a metro where the payroll base is flat and the retail base is shifting. The Jackson metro counted 303,600 nonfarm jobs in October, up from 300,500 in May, while the number of employed metro residents fell from 274,335 to 269,503 over the same five months, according to Bureau of Labor Statistics series for the Jackson MSA. More jobs, fewer employed residents: the growth is in positions held by people who may not live in the city whose registers they ring.",
+      "That is the question the diversion report cannot answer and the city's budget office can. How much of Jackson's 7.5% October gain came from new businesses filing city sales tax returns versus existing ones selling more? The person who could say is the city's finance office, which reconciles the state's monthly payment against its own budget projections; the diversion report itself lists only totals by city, with no breakdown by business or category.",
+      "What's next: The Department of Revenue posts each month's diversion report at dor.ms.gov, and the November figures, which will capture most of the holiday shopping season's first half, are the next checkpoint. The December report is the one to watch for Pearl, which needs a strong quarter to close a 9.5% fiscal-year hole, and for Jackson, which needs to hold above 4.7% to keep its budget on the track the council set. The city's finance office presents revenue against projections in council Finance Committee meetings, noticed at jacksonms.gov, where the monthly payment is reconciled line by line.",
+    ],
+  },
+  {
     slug: "morning-brief-2026-12-04",
     title: "Morning Brief: Dec 4 · Tornado Hits Clinton; Jackson Sales Tax Up 7.5%",
     dek: "A confirmed tornado damaged roofs and brought down trees and power lines in Clinton before 7 a.m., as Jackson's October sales tax check came in 7.5% above last year and Ridgeland's ran 18.6% higher.",
