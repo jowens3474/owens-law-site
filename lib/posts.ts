@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "mississippi-state-isaac-smith-transfer-portal-kelley-jones-2027",
+    title: "Isaac Smith Leaves Mississippi State for the Portal, and the Secondary Is Now Kelley Jones's Call",
+    seoTitle: "Mississippi State: Isaac Smith to portal, Jones call looms",
+    dek: "The senior safety announced Friday he will transfer after four seasons and 227 tackles. Mississippi State's next roster question is whether All-American corner Kelley Jones stays for 2027.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-04",
+    publishedAt: "2026-12-04T21:52:09.187Z",
+    views: 0,
+    body: [
+      "Mississippi State safety Isaac Smith will enter the transfer portal, he announced Friday, ending a four-season run in Starkville that made him one of the most experienced tacklers in the SEC. SuperTalk Mississippi reported the decision and quoted Smith's social media statement.",
+      "Smith, a Fulton native, logged 227 total tackles, seven pass deflections, a sack and a forced fumble in four seasons, according to SuperTalk. He appeared in only five games in 2026, with his last snap coming in a 31-0 loss at LSU on Oct. 17, and a leg injury kept him out the rest of the regular season.",
+      "He will use the NCAA's newer five-seasons-in-five-years eligibility model at his next school, SuperTalk reported. The portal opens Jan. 4 and closes Jan. 13.",
+      "Smith framed the exit as a completed promise rather than a break. \"When I signed here, Mississippi State and I made a commitment to each other, and that diploma means we both kept our word,\" he wrote, per SuperTalk. He also wrote that life is about seasons, and that as hard as it is to say goodbye, he knows it is time.",
+      "The departure lands on a secondary that was already the roster's biggest unresolved item. The Clarion Ledger reported in November that the new eligibility model gave Smith, cornerback Kelley Jones, receiver Anthony Evans III and linebacker Zakari Tillman an extra year they could use in 2027, and that those calls could hinge on NFL draft grades.",
+      "Jones is the one that matters most. He was Mississippi State's nominee for the 2026 C Spire Conerly Trophy, the Mississippi Sports Hall of Fame announced, and SuperTalk described him as an All-American cornerback and potential first-round pick. The Clarion Ledger reported that Mississippi State could lose its top two corners, Jones and Jett Jefferson, to the draft and does not have clear replacements for them.",
+      "The Bulldogs finished 5-7 and 2-7 in the SEC, ending with a 41-17 loss at Ole Miss on Nov. 27, per ESPN's schedule. Smith's exit is the first portal loss of the offseason for a program that has already signed 14 players in its 2027 class and is counting on quarterback Kamario Taylor's return.",
+      "What's next: Mississippi State has no game scheduled; ESPN's schedule lists none for the Bulldogs, who finished 5-7 and are not expected to play in a bowl. The next decisions are Jones's stay-or-go call and the Jan. 4 opening of the transfer portal.",
+    ],
+  },
+  {
     slug: "jackson-sales-tax-diversions-october-2026-ridgeland-jackson-gap",
     title: "Jackson's Sales Tax Check Is Up 7.5%. Ridgeland's Is Up 18.6%, and the Gap Is Widening.",
     seoTitle: "Jackson sales tax diversions: October 2026 vs metro cities",
