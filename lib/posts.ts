@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-04",
+    title: "Morning Brief: Dec 4 · Tornado Hits Clinton; Jackson Sales Tax Up 7.5%",
+    dek: "A confirmed tornado damaged roofs and brought down trees and power lines in Clinton before 7 a.m., as Jackson's October sales tax check came in 7.5% above last year and Ridgeland's ran 18.6% higher.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-04",
+    publishedAt: "2026-12-04T19:35:03.752Z",
+    views: 0,
+    body: [
+      "Tornado damages Clinton roofs and lines: A confirmed tornado touched down in Clinton shortly before 7 a.m. Friday, damaging roofs and bringing down trees and power lines along Springridge Road, according to preliminary National Weather Service storm reports logged from Hinds County emergency management. The weather service's 7:23 a.m. warning said spotters had confirmed a tornado over Ridgeland moving northeast at 25 mph. WLBT reported 4,504 customers without power statewide as of 1:30 p.m., with Hinds County carrying the most, 1,760 outages, against 196 in Rankin and 124 in Madison. No official count of damaged homes or injuries had been published. The weather service rates tornadoes after a damage survey, usually in the days that follow.",
+      "Jackson sales tax receipts up 7.5 percent: Jackson received $2,672,010 in sales tax diversions in October, up 7.5% from $2,485,254 a year earlier, and is up 4.7% fiscal year to date at $10,623,298, according to Department of Revenue diversion reports. The metro split is widening: Ridgeland collected $1,514,334, up 18.6%, and Flowood $1,404,987, up 9.5%, while Pearl fell 9.5% fiscal year to date and Clinton is flat at $2,008,998 against $2,008,276. Jackson's gain is real money for a general fund the council set at $113,250,961 for this fiscal year, but it is a single month in a city whose budget debate this fall turned on whether revenue forecasts were inflated.",
+      "Entergy's Traceview plant clears air permit: MDEQ issued Entergy Mississippi a Clean Air Act prevention-of-significant-deterioration construction permit, number 1720-00100, for the Traceview Advanced Power Station on Oct. 14, and the agency's permit database lists the facility at 1972 W County Line Road in Ridgeland. The same record shows a water pretreatment application, MSP092492, sent to the facility as a draft on Oct. 15. The plant is one of two, with Vicksburg Advanced Power Station, that Entergy Mississippi financed through roughly $644.5 million in first-mortgage bonds sold in a March 6 offering, per the prospectus supplement filed with the SEC. The permit file does not state the plant's cost or capacity.",
+      "Ridgeland LEGO Store opens at Renaissance: Mississippi's first LEGO Store opened with a ribbon cutting Friday at the Renaissance at Colony Park, in the 2,884-square-foot space the Apple Store vacated when it moved to a larger bay in July, SuperTalk Mississippi reported. Fans began lining up at 4:30 a.m.; Walton Wadsworth, first in line, told SuperTalk it was \"like the best thing that's happened to Mississippi in a long time.\" Opening weekend includes a free Make and Take event on the green space next to Aplós Greek restaurant, and LEGO Insiders can enter a sweepstakes for a $1,000 gift card. The store is the metro's second recent win at that center, after the city approved Dave & Buster's.",
+      "Supreme Court map heads to Reeves: The Legislature sent Gov. Tate Reeves a new Mississippi Supreme Court district map that Mississippi Today describes as favoring Republicans, after a special session Reeves called for Dec. 2 at 11 a.m. The session was limited to Supreme Court districts; Reeves' call did not direct lawmakers to redraw legislative or congressional lines, though Lt. Gov. Delbert Hosemann said the Senate stands ready to address legislative redistricting, WLBT reported. The map also covers the transportation and public service commissioner districts. For business readers, the PSC seats that regulate Entergy and Atmos ride on those lines. Reeves has not signed; the wire has not confirmed a signing date.",
+    ],
+  },
+  {
     slug: "mississippi-state-14-signee-class-77th-nationally-last-in-sec",
     title: "Mississippi State's 14-Man Class Ranks 77th Nationally and Last in the SEC",
     seoTitle: "Mississippi State: 14 signees, 77th nationally, last in SEC",
