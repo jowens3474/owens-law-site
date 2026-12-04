@@ -66,6 +66,60 @@ export interface Law {
 
 export const LAWS: Law[] = [
   {
+    slug: "firearm-safes-added-to-second-amendment-tax-holiday",
+    bill: "HB 1793",
+    title: "Mississippi adds gun safes to its Second Amendment sales tax holiday",
+    session: "2026 Regular Session",
+    becameLaw: "signed",
+    signedOn: "2026-04-06",
+    effective: "2026-07-01",
+    effectiveNote: "The exemption itself only applies during the holiday weekend, which ran August 28 to August 30, 2026.",
+    topics: ["Taxes and budget","Business and jobs"],
+    oneSentence: "Mississippi now skips the state sales tax on gun safes bought during the last weekend in August, the same weekend firearms and hunting gear are already tax free.",
+    whatItDoes: [
+      "Mississippi already holds a Second Amendment Weekend each year. From 12:01 a.m. on the last Friday in August until midnight the following Sunday, the state charges no sales tax on firearms, ammunition and hunting supplies. HB 1793 adds firearm safes to that list.",
+      "The bill defines a firearm safe as a locking container or enclosure built to store one or more firearms. Glass-faced cabinets do not count, according to the bill text. The safe must have a padlock, key lock, combination lock or other locking device.",
+      "The exemption also covers a safe you order and pay for during the weekend if the seller accepts it for immediate shipment, even if it arrives later. That only applies if you did not cause the shipping delay, the bill says.",
+    ],
+    whyItHappened: [
+      "The holiday itself is not new. Lawmakers created the Second Amendment Weekend years ago to cut taxes on guns, ammunition and hunting gear for three days each August. Gun safes were left off the list.",
+      "The NRA's lobbying arm, the Institute for Legislative Action, called HB 1793 the only Second Amendment measure that passed in 2026 and said no gun-restriction bill became law. The Wire could not find a sponsor statement explaining why safes were added.",
+      "The Wire's read: a tax break on safes is an easy sell for lawmakers who want to look pro-gun and pro-safety at the same time, because a safe is storage equipment, not a weapon.",
+    ],
+    whatsBehindIt: [
+      "Representative Bounds, a Republican, filed the bill in the House and it went to the Ways and Means Committee, which handles tax bills. Senator Josh Harkins, a Republican who chairs the Senate Finance Committee, carried it in the Senate.",
+      "The vote was not unanimous in spirit. Both chambers adopted a conference report on Sunday, March 29, 2026. Senator Angela Turner-Ford, a Democrat, then asked the Senate to reconsider, arguing the weekend should also exempt diapers, Magnolia Tribune reported.",
+      "On March 31, Harkins asked the Senate to table that motion, which kills it, and the Senate did. The bill went to Governor Tate Reeves, who signed it April 6, 2026.",
+    ],
+    whatItCosts: [
+      "The Wire could not find a published dollar estimate of what the exemption costs the state. The bill's legislative history lists a fiscal note, but the file the Wire tried to open returned an error, so the amount is unknown here.",
+      "For a household, the saving is the state sales tax on the safe. A $1,000 safe would cost about $70 less that weekend if the 7% state rate applies. Cities may add their own local sales tax, and the bill does not address that.",
+      "The state collects less, and the money not collected is the cost. The Wire could not find a breakdown of who benefits by income, or how many safes are sold in Mississippi in a normal August.",
+    ],
+    whatChangesForYou: [
+      "If you were thinking about buying a gun safe, the cheapest weekend of the year is now the last weekend in August. In 2026 that was August 28 to August 30.",
+      "The break is narrow. It covers safes, not glass display cabinets, and it covers only those three days. Buy the same safe in September and you pay the tax.",
+      "The Department of Revenue posted the 2026 holiday dates and an official guide on its website, dor.ms.gov. The Wire did not find a phone number or deadline for questions in the pages it read.",
+    ],
+    watchFor: [
+      "The next holiday falls on the last Friday in August 2027. The Department of Revenue will publish dates and a guide, as it did on July 10, 2026 for the 2026 weekend.",
+      "The 2027 session starts in January. The NRA said it will return to Jackson, and lawmakers who wanted diapers exempted may try again.",
+      "The Wire found no lawsuit challenging the exemption. Watch whether the Department of Revenue issues written guidance on what counts as a firearm safe, since the bill excludes glass-faced containers.",
+    ],
+    sources: [
+      { name: "Mississippi Legislature, HB 1793 as sent to governor (full text)", url: "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1700-1799/HB1793SG.htm" },
+      { name: "Mississippi Legislature, HB 1793 bill history and vote links", url: "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1793.xml" },
+      { name: "Mississippi Department of Revenue, 2026 Legislation summary", url: "https://www.dor.ms.gov/forms-resources/laws-regulations/2026-legislation" },
+      { name: "Mississippi Department of Revenue, Second Amendment Sales Tax Holiday: August 28 - August 30", url: "https://www.dor.ms.gov/news/second-amendment-sales-tax-holiday-august-28-august-30" },
+      { name: "NRA-ILA, Mississippi: Legislature Adjourns 2026 Session", url: "https://www.nraila.org/articles/20260422/mississippi-legislature-adjourns-2026-session" },
+      { name: "Wolters Kluwer VitalLaw, Mississippi: Firearm Safes Included in Tax Free Weekend", url: "https://www.vitallaw.com/news/mississippi-sales-and-use-tax-firearm-safes-included-in-tax-free-weekend/std01e428f5fa6f5c44d58d5eefc98aefa412" },
+      { name: "Bloomberg Tax, Mississippi DOR Announces 2026 Second Amendment Sales Tax Holiday", url: "https://news.bloombergtax.com/daily-tax-report-state/mississippi-dor-announces-2026-second-amendment-sales-tax-holiday" },
+    ],
+    author: "Jackson Wire Staff",
+    date: "2026-12-04",
+    note: "The Wire read the enrolled bill text and the Legislature's own bill history page, which show the sponsor (Representative Bounds), the committee stops, the March 29 conference report adoptions, the March 30 motion to reconsider, the March 31 tabling, and the April 6, 2026 signature. The Department of Revenue's 2026 legislation page and its holiday announcement confirm the dates. The Wire could not open the fiscal note PDF, so no dollar cost appears here; it also could not read the Magnolia Tribune story directly, because every syndication copy it tried returned an access error, and relied on search excerpts of that story for the Turner-Ford diaper argument and the Harkins motion to table. The Wire did not open the individual vote tally PDFs, so it does not report vote counts. The Wire did not contact Representative Bounds, Senator Turner-Ford, the Department of Revenue or the NRA. The 7% figure is the general Mississippi state sales tax rate; the Wire did not find a source in this run stating the rate for safes specifically, and local taxes may apply on top.",
+  },
+  {
     slug: "sexual-battery-mandatory-minimum-sentences",
     bill: "HB 525",
     title: "Mississippi sets minimum prison terms for sexual battery",
