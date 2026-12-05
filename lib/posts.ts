@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-05",
+    title: "Morning Brief: Dec 5 · MDEQ Says Sewer Not Ready; Court Map Heads to Reeves",
+    dek: "MDEQ told a federal court Friday that JXN Water's transition plan ignores the sewer system's unfinished work and asked Judge Henry Wingate to appoint his own experts, the same day the city asked for more time to answer the plan.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-05",
+    publishedAt: "2026-12-05T19:03:40.020Z",
+    views: 0,
+    body: [
+      "MDEQ tells court sewer is not ready: The state's environmental agency told a federal court Friday that JXN Water's transition plan does not show the sewer system is fit to leave receivership, WLBT reported. MDEQ attorney Laura Gibbes wrote that \"a significant amount of work remains to be completed before the system has any hope of achieving full compliance\" and asked U.S. District Judge Henry Wingate to appoint his own subject matter experts. Through Sept. 30, just five of 13 sewer priority projects were finished, with two more expected by Oct. 31. MDEQ also said the plan \"simply ignores\" H.B. 1677, the nine-member authority lawmakers created in 2026, which Wingate has enjoined while an appeal runs. Friday was the parties' comment deadline.",
+      "City asks Wingate for 30 more days: In a Friday motion, Deputy City Attorney Terry Williamson asked Wingate to extend the city's deadline for a staffing and training plan until 30 days after the transition plan is actually filed with the court, WLBT reported. The city says the October document omits the processes to be transferred, which contractors do what, who takes over, and what training follows; its only scheduled training is for directors of a proposed new authority. Henifin's plan would convert JXN Water into a state-authorized public utility, with him staying until July 2028 and court oversight to at least December 2029. The city wants a board appointed by the mayor and council.",
+      "Supreme Court map goes to Reeves: Lawmakers finished a three-day special session and sent Gov. Tate Reeves a new map of Mississippi's three Supreme Court districts, WLBT reported Friday. The Senate passed it 32-17 on Dec. 3 after House passage Dec. 2. The lines had stood since 1987. Sunflower and Jefferson counties, both majority-Black, leave District 1; Attala, Clarke, Jasper, Simpson, Smith and Winston come in, and four of those six voted Republican in last month's U.S. Senate race. Sen. Brice Wiggins called the bill legally sound and long overdue. The Southern Poverty Law Center's Sonya Williams Barnes said it dilutes Black voting power, and civil rights attorneys plan to sue.",
+      "Rankin sheriff says DOJ closed probe: Sheriff Bryan Bailey announced Friday that the U.S. Department of Justice closed its two-year civil rights investigation of his department without further enforcement action, WAPT and Mississippi Today reported. The probe followed the 2023 warrantless raid in which deputies who called themselves the Goon Squad tortured two Black men; five pleaded guilty. The sheriff's statement said investigators interviewed deputies, supervisors, community members and lawyers and reviewed policies, records, data and video. The Justice Department confirmed the closure but said it will keep monitoring the department and warned officials of gaps in oversight and supervision of officers. The NAACP responded Friday.",
+      "Two December deadlines for local money: Two dated items sit on the calendar for readers who own property or chase city work. Downtown Jackson property owners have until Dec. 15 to decide on the business improvement district assessment of 11 cents a square foot, a $10.6 million question the Wire reported this week. Separately, the city's RFQ 92416-122226 for workforce training and contractor development services is due Dec. 22, per the bid notice posted Nov. 19 on jacksonms.gov. The city's 16th annual Doing Business with the City runs Dec. 10 from 6 to 9 p.m. at the Jackson Convention Complex, 105 E. Pascagoula St., per the Planning and Development Department.",
+    ],
+  },
+  {
     slug: "mississippi-state-isaac-smith-transfer-portal-kelley-jones-2027",
     title: "Isaac Smith Leaves Mississippi State for the Portal, and the Secondary Is Now Kelley Jones's Call",
     seoTitle: "Mississippi State: Isaac Smith to portal, Jones call looms",
