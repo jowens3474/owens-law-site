@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "gulf-south-hinds-compressor-station-secure-project-construction",
+    title: "A $261 Million Gas Pipeline Expansion Is Under Construction in Hinds County, and the Gas Is Sold to Georgia and Florida Utilities",
+    dek: "Gulf South started building its new Hinds County compressor station in August, MDEQ records show. Southern Co. and Florida Power & Light hold nearly all the added capacity.",
+    category: "Development",
+    categories: ["Economy"],
+    tags: ["pipeline","data-centers"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-05",
+    publishedAt: "2026-12-05T21:39:28.110Z",
+    views: 0,
+    body: [
+      "Gulf South Pipeline's new compressor station in Hinds County is no longer a proposal. The company's project page for the SECURE Project states that Gulf South commenced construction in August 2026, and MDEQ's enSearch database lists an air construction permit, Air Reference No. 1080-00274, issued Dec. 9, 2025 for the Hinds Compressor Station on Belknap Road in Edwards.",
+      "The station is one piece of a $261 million expansion. The Federal Energy Regulatory Commission granted Gulf South a certificate on April 16, 2026, according to Oil & Gas Journal's report on the order, and FERC's own scoping notice describes the Hinds facility as a greenfield station built around a single 27,667-horsepower Solar Titan 250 compressor unit. The project adds 280,000 dekatherms per day of firm capacity across the Gulf South system.",
+      "The customers are not in Mississippi. Southern Co. signed a 15-year firm service agreement and Florida Power & Light a 12-year agreement to take almost all of the expanded capacity, Oil & Gas Journal reported. Gulf South's own project page says the upgrades support \"growing electric natural gas demand\" and name Southern Companies and Florida Power & Light as the beneficiaries. FERC's order found the project's benefits would outweigh adverse effects on landowners and surrounding communities.",
+      "The money is private, and so is the benefit. Gulf South is a subsidiary of Boardwalk Pipelines, and no public body in Hinds County is listed as paying for the station. The county's return is the property tax on a compressor station and whatever local construction spending the build produces. The company's project page says Boardwalk has no project-specific job openings or contract opportunities associated with SECURE at this time.",
+      "The Hinds station is the largest single compressor in the package. By horsepower, the 27,667-hp unit at Edwards is roughly double the 13,290-hp addition at Gulf South's existing Jasper station and about 62 percent larger than the 16,997-hp unit at Forrest, based on the figures in FERC's notice. The three Mississippi and Louisiana upgrades together carry about 85,600 horsepower.",
+      "The timing matters for the metro's power supply. Entergy Mississippi's 754-megawatt Traceview Advanced Power Station in Ridgeland, a plant costing more than $1 billion, is scheduled for service in 2029, and the Amazon Data Services Madison Mega Site in Canton is moving through its own air permitting. MDEQ's file for that site, Agency Interest No. 86219, shows a Title V application received June 29, 2026 and a construction permit modification whose draft public comment period ended Aug. 24, 2026. More gas compression on the Gulf South system is the upstream half of that buildout.",
+      "What's next: Gulf South's published timeline puts in-service for the SECURE Project in the second quarter of 2028, with regulatory review running through the second quarter of 2027. The FERC docket is CP25-219-000, and the company's project page directs readers to FERC's eLibrary to search by that number and to sign up for eSubscription alerts. Hard copies of the application are on file at the Lois A. Flagg Library, 105 Williamson Ave. in Edwards.",
+      "Locally, the record to watch is MDEQ's enSearch file for Agency Interest No. 88944, which carries the Hinds station's permit history, and the Hinds County Board of Supervisors, which has not published a construction update on the project. The company's page lists no construction updates as of this week. FERC's public participation office can be reached at 202-502-6595.",
+    ],
+  },
+  {
     slug: "morning-brief-2026-12-05",
     title: "Morning Brief: Dec 5 · MDEQ Says Sewer Not Ready; Court Map Heads to Reeves",
     dek: "MDEQ told a federal court Friday that JXN Water's transition plan ignores the sewer system's unfinished work and asked Judge Henry Wingate to appoint his own experts, the same day the city asked for more time to answer the plan.",
