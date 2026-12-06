@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-las-vegas-bowl-usc-chambliss-final-game",
+    title: "Ole Miss Accepts Las Vegas Bowl Bid Against No. 12 USC on New Year's Eve",
+    seoTitle: "Ole Miss: Rebels to face USC in Las Vegas Bowl",
+    dek: "The No. 21 Rebels will play No. 12 USC at Allegiant Stadium on Dec. 31, a first-ever meeting and the final college game for quarterback Trinidad Chambliss.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-06",
+    publishedAt: "2026-12-06T21:40:58.305Z",
+    views: 0,
+    body: [
+      "Ole Miss accepted an invitation Sunday to play No. 12 USC in the Las Vegas Bowl on Thursday, Dec. 31, at Allegiant Stadium, the school announced. Kickoff is 2:45 p.m. Central and ESPN will televise the game, the 35th Las Vegas Bowl.",
+      "The Rebels are 8-4 overall and 5-4 in the SEC and finished No. 21 in the final College Football Playoff rankings released Sunday. USC is 9-3 and 6-3 in the Big Ten and finished No. 12, one spot outside the 12-team field. The Trojans were the first team left out, Sports Illustrated reported.",
+      "It is the first meeting between the two programs, and Ole Miss's first appearance in the Las Vegas Bowl. The schools had scheduled a home-and-home series for 2025 and 2026 before it was canceled, the Oxford Eagle reported, so the bowl delivers a matchup that was once on the books.",
+      "For Ole Miss, the game closes Pete Golding's first season as head coach and the college career of quarterback Trinidad Chambliss, a two-time Conerly Trophy winner. Chambliss has thrown for 3,090 yards and 26 touchdowns and run for eight more scores. His 34 total touchdowns are the second-most in a single season in program history, and his 206 points responsible for lead the SEC.",
+      "Chambliss will not be alone. As things stand, left tackle Terez Davis, wide receiver Deuce Alexander and other notable players have confirmed they will play against the Trojans, SuperTalk Mississippi reported. That matters in a postseason where opt-outs are common in games outside the playoff.",
+      "The bowl is also a resume game for a program that played one of the nation's hardest schedules. ESPN's Football Power Index ranks Ole Miss's slate third in strength of schedule, and the Rebels beat three ranked opponents: No. 24 Louisville, No. 7 LSU and No. 13 Missouri. The offense enters the bowl ranked ninth nationally in red zone offense (93.6%), 14th in passing (290.8 yards per game) and 19th in scoring (35.1 points per game).",
+      "Ole Miss is 28-16 all-time in bowl games and leads the SEC in bowl winning percentage at .636. The Rebels are 15-5 in their last 20 bowl appearances, and their 44 total bowl trips are tied for the 20th-most in college football history. USC has its own history in this game: the Trojans beat Texas A&M 35-31 in the 2024 Las Vegas Bowl, rallying from 17 points down, and quarterback Jayden Maiava tied the game's record with four touchdown passes, per Sports Illustrated. Maiava, a Las Vegas native, has thrown for 3,251 yards and 25 touchdowns this season.",
+      "What's next: Ole Miss plays USC in the Las Vegas Bowl on Thursday, Dec. 31, at 2:45 p.m. Central at Allegiant Stadium in Las Vegas, with ESPN televising. Ticket requests are open now, and the priority deadline to purchase through the Ole Miss ticket office is Friday, Dec. 11, at 5 p.m. Central.",
+    ],
+  },
+  {
     slug: "jackson-46-million-2027-legislative-ask-blight-six-million",
     title: "Jackson's 2027 Ask to the Legislature Is $46.25 Million. The Blight Line Grew 76% in One Meeting.",
     seoTitle: "Jackson: $46.25M 2027 legislative ask, blight up to $6M",
