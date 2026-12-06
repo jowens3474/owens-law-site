@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-06",
+    title: "Morning Brief: Dec 6 · Downtown Owners Hold a $10.6M Vote; Supreme Court Map Waits on Reeves",
+    dek: "Downtown Jackson property owners have until 5 p.m. Dec. 15 to return weighted ballots on a 10-year, 11-cents-a-square-foot assessment worth about $10.6 million, and the outcome turns on a 60% threshold.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-06",
+    publishedAt: "2026-12-06T19:02:05.542Z",
+    views: 0,
+    body: [
+      "Downtown owners hold a $10.6M vote: Ballots are due to the Municipal Clerk's Office by 5 p.m. Dec. 15 on a 10-year Downtown Jackson Business Improvement District, the Clarion Ledger reported. The assessment is 11 cents per gross square foot on non-tax-exempt land and buildings, projected at about $1.06 million a year, or roughly $10.6 million over the term. Approval needs 60% of property owners, with votes weighted by each parcel's assessment, per a notice from Municipal Clerk Angela Harris. The district would start Jan. 1, 2027. Economic development and landscaping each get about 25% of the budget, public safety and marketing 15% each, administration and contingency 10% each. Downtown Jackson Partners would manage it.",
+      "Supreme Court map sits on Reeves' desk: The Senate passed the governor's redrawn Supreme Court districts 32-17 on Dec. 3 and adjourned the special session Dec. 4, WJTV reported, sending the bill to Gov. Tate Reeves. The lines have not changed since 1987. Under the map, Clarke, Jasper, Simpson and Smith counties move from the Southern District to the Central District, Attala and Winston move from the Northern District to Central, Jefferson goes to Southern and Sunflower to Northern. Senate Minority Leader Derrick Simmons, D-District 12, raised concerns about moving two predominantly Black counties out of the Central District. Lt. Gov. Delbert Hosemann said the Senate stands ready for a special session on legislative redistricting.",
+      "JXN Water's next increase is already filed: A 10% rate increase is needed in spring 2027, JXN Water's August financial management plan states, after the roughly 12% increase a federal judge approved in February that took effect March 23. WLBT reported the plan also flags further increases in 2028 and 2029, with amounts tied to acquisition financing if a new JXN Water entity buys the system's assets from the city. Collections reached 82% in the first half of 2026, up from 60% in 2023, with $46.2 million collected of $56.4 million billed. The system needs $114 million this year for operations and about $20 million for annual debt service. The plan does not state the dollar size of the spring 2027 increase.",
+      "Two EF-1 tornadoes confirmed; 9,109 without power: The National Weather Service confirmed EF-1 tornadoes in Clinton and near the Johns community in Rankin County from Friday's storms, WLBT reported. Clinton says at least 30 homes were damaged, 20 extensively, with no injuries; the Rankin County tornado carried 105 mph winds and caused tree damage. On Sunday, poweroutage.us showed 9,109 customers out statewide as of midday, Hinds County leading with 2,315, then Rankin at 698, Holmes at 615 and Madison at 288, per WLBT. Gov. Tate Reeves said one person was injured. A tree came through a home on Forest Hills Drive in Jackson, WAPT reported.",
+      "Metro sales tax gap keeps widening: October diversions from the Department of Revenue show Jackson at $2,672,010, up 7.5% from $2,485,254 a year earlier, and $10,623,298 fiscal year to date, up 4.7%. Ridgeland collected $1,514,334, up 18.6%, and is up 14.9% for the fiscal year. Flowood rose 9.5% to $1,404,987. Pearl fell 1.6% to $1,261,477 and is down 9.5% fiscal year to date, the steepest decline among the larger metro cities. Clinton slipped 1.4% to $493,431 and is flat for the year. Raymond, the smallest city on the list, more than doubled to $48,578 from $23,628.",
+    ],
+  },
+  {
     slug: "gulf-south-hinds-compressor-station-secure-project-construction",
     title: "A $261 Million Gas Pipeline Expansion Is Under Construction in Hinds County, and the Gas Is Sold to Georgia and Florida Utilities",
     dek: "Gulf South started building its new Hinds County compressor station in August, MDEQ records show. Southern Co. and Florida Power & Light hold nearly all the added capacity.",
