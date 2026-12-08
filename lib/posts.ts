@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-08",
+    title: "Morning Brief: Dec 8 · Metrocenter Owner Dies in Dubai; Downtown BID Ballots Due Dec 15",
+    dek: "Christopher Jones, the investor who owns the 56-acre core of Metrocenter Mall, died last week in Dubai, leaving the city's biggest redevelopment site without its lead owner nine days before downtown property owners finish voting on a separate $10.6 million assessment.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-08",
+    publishedAt: "2026-12-08T22:12:03.236Z",
+    views: 0,
+    body: [
+      "Metrocenter owner dies in Dubai: Christopher Jones, the managing partner of Emerchant Capital Group who owns the 56-acre core of Metrocenter Mall, died last week in Dubai, Ward 5 Councilman Vernon Hartley told WLBT. Officials there are investigating the circumstances; WLBT reported his death involved an incident with a woman. Jones, 57, came to Jackson in 2024 with plans to renovate the mall and build a polystyrene concrete plant on the site, but WLBT reported the work stalled in January while he sought a business improvement district designation. Hartley said he is unsure where the business side stands, and that a partner told him they still plan to move the project ahead. The city has not said what happens to the property.",
+      "Downtown BID ballots due Dec 15: Downtown property owners have until 5 p.m. Dec. 15 to return ballots to the Municipal Clerk's Office on a 10-year business improvement district, the Clarion Ledger reported from Clerk Angela Harris's notice. The assessment is 11 cents per gross square foot on non-tax-exempt land and buildings, projected at about $1.06 million a year, or $10.6 million over the term. Votes are weighted by each parcel's assessment, so the largest buildings decide it, and approval takes 60%. Economic development and landscaping each get about 25% of the budget, public safety and marketing 15% each. The district would start Jan. 1, 2027.",
+      "Hotel owner guilty in absentia: Jackson Environmental Court Judge Jeffrey Reynolds found Jeff Dickinson, co-owner of the OYO Hotel on I-55 North, guilty in absentia of four city code violations and said he will issue a written order shutting the hotel and setting a deadline to repair or demolish it, WLBT reported. Code Enforcement Manager Robert Brunson testified he found inoperable vehicles, broken windows and missing doors in October and that none of it had been fixed by Monday. JXN Water Chief Revenue Officer Carla Dazet testified the owners last paid a water bill on Jan. 3, 2022, and owed nearly $228,000 when the federal takeover began. Reynolds said noncompliance means jail.",
+      "Library system short $5.4 million: Mississippi Today reported Tuesday that the Jackson/Hinds Library System is \"collapsing under its own weight,\" after its board voted last month to close five of 12 branches: Bolden/Moore and Fannie Lou Hamer in Jackson, plus Bolton, Edwards and Byram. The 1986 agreement creating the system requires Jackson and Hinds County to fund it equally, but the fiscal 2026 budget shows Jackson at $1.9 million and the county at $1.4 million. Executive Director Jeanne Williams has said the county has been below the city every year since 2011, gaps she totals at about $5.4 million. The system's repair line was $40,500 of a $4.04 million budget.",
+      "Contracting fair Thursday night: The city's 16th Annual Doing Business with the City runs Thursday, Dec. 10, from 6 to 9 p.m. at the Jackson Convention Complex, according to the Planning and Development Department's posts, which say registration is free. The event puts contractors in front of city department heads and purchasing staff, and it lands while the city has money moving: Mayor John Horhn said in October the city assembled $150 million for street and drainage work and has already selected contractors. One open solicitation is RFP 95883-122226, the purchase of city-owned Parcel 135-39, posted Dec. 3 with bids due Dec. 17. The Public Works Committee meets by teleconference Dec. 10 at 2:30 p.m.",
+    ],
+  },
+  {
     slug: "jackson-state-tc-taylor-rebuilds-staff-ryan-lewis-defensive-coordinator",
     title: "Jackson State Names Ryan Lewis Defensive Coordinator as T.C. Taylor Rebuilds a Gutted Staff",
     seoTitle: "Jackson State: Ryan Lewis hired as defensive coordinator",
