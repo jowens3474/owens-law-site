@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "jackson-state-tc-taylor-rebuilds-staff-ryan-lewis-defensive-coordinator",
+    title: "Jackson State Names Ryan Lewis Defensive Coordinator as T.C. Taylor Rebuilds a Gutted Staff",
+    seoTitle: "Jackson State: Ryan Lewis hired as defensive coordinator",
+    dek: "Taylor announced three hires Monday, including two from Alabama State, after firing his defensive coordinator and losing four more assistants. Two jobs on the 2026 staff remain unfilled.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-07",
+    publishedAt: "2026-12-08T03:25:24.157Z",
+    views: 0,
+    body: [
+      "Jackson State head coach T.C. Taylor announced three staff additions for the 2027 season on Monday, and the biggest is a new defensive coordinator: Ryan Lewis, who ran the defenses at Alabama State and Florida A&M in the SWAC. The school's release said Lewis will be joined by Milton Patterson as co-defensive coordinator and defensive line coach, and by Kendrick Wade as wide receivers coach.",
+      "The hires close part of a turnover that began the week after the regular-season finale. FootballScoop reported that Jackson State fired defensive coordinator Torenzo Quinn on Nov. 30, then parted with defensive line coach Raekwon Bethea, passing game coordinator and wide receivers coach Vincent Marshall, and safeties coach Justin Sanders on Dec. 1. FootballScoop also reported that co-offensive coordinator and quarterbacks coach Rip Kirk was no longer with the program about two weeks earlier.",
+      "Lewis arrives with a SWAC track record. According to Jackson State's release, his third Alabama State defense led the conference in scoring defense at 14.5 points per game, second in the FCS, and ranked second in total defense at 281.9 yards per game. He spent 2025 as cornerbacks coach at UAB, per the school's release, and also coordinated the defense at Florida A&M.",
+      "Patterson comes from the same Alabama State staff and, the release said, spent the 2026 spring there after working as a defensive assistant for Mike Vrabel with the New England Patriots. Before the NFL, he coached four seasons at Florida A&M, including as defensive coordinator. Wade coached wide receivers at Fort Valley State and was head coach at Mississippi Valley State for two seasons, 2023 and 2024, his alma mater.",
+      "The reshuffle follows a season that fell short of Jackson State's standard. The Tigers finished 8-3 overall and 5-3 in the SWAC, per FootballScoop, which noted they went unbeaten at home but lost at Grambling State, Bethune-Cookman and Alabama State, and their 54-40 win at Alcorn State in the Soul Bowl was not enough to catch Alabama A&M in the East. It was the first time since 2023 that Jackson State's season ended before Thanksgiving, the Clarion Ledger reported.",
+      "Taylor's record in four seasons is 36-12, per FootballScoop, a run that includes the 2024 Celebration Bowl title and a 2025 SWAC East championship. The 2026 Tigers still produced All-America recognition: BOXTOROW named tight end Jency Riley Jr. and wide receiver Nate Rembert to its first team Monday, with defensive tackle Kazarius Bowie also selected, the school announced. Rembert finished with 873 receiving yards, the release said, 39 more than the next receiver in the FCS.",
+      "Two jobs from the 2026 staff are still listed as unfilled on the school's coaching directory: the safeties position held by Sanders and the defensive line position held by Bethea, whose duties Patterson now covers as co-defensive coordinator. The directory also still lists Quinn as defensive coordinator and secondary coach, and Kirk as co-offensive coordinator and quarterbacks coach, so the posted page has not yet caught up with the changes.",
+      "What's next: Jackson State has no game on its schedule; ESPN's schedule data lists no next opponent after the Nov. 21 win at Alcorn State, and the Tigers' 2027 opener has not been announced by the school. The next decisions belong to Taylor, who must fill the remaining staff openings and hold together a roster he said would need rebuilding through recruiting and the transfer portal.",
+    ],
+  },
+  {
     slug: "i-55-widening-awarded-187-7-million-t-l-wallace-march-2027",
     title: "I-55 Widening Awarded at $187.7 Million. T.L. Wallace Starts in March, and the Reunion Ramps Ride Along.",
     seoTitle: "Madison County: I-55 widening awarded at $187.7M",
