@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-07",
+    title: "Morning Brief: Dec 7 · Entergy Storm Bond Adds $1.64 a Month; Maps Session Called for Wednesday",
+    dek: "The Mississippi Public Service Commission approved a 15-year bond to spread $230 million in Winter Storm Fern costs across every Entergy Mississippi bill, at $1.64 a month instead of $5.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-07",
+    publishedAt: "2026-12-08T00:17:35.531Z",
+    views: 0,
+    body: [
+      "Entergy storm bond adds $1.64 a month: The Mississippi Public Service Commission on Monday approved Entergy Mississippi's request to securitize $230 million in Winter Storm Fern repair costs through a 15-year bond, Magnolia Tribune reported. Assistant general counsel Alicia Hall told the three-member commission the rider cuts the household impact to $1.64 per month for a customer using 1,000 kilowatt hours, against $5 without it. \"It's for all customers, all customers will pay this,\" Hall said. Hilltop Securities' Michael Bartolotta said securing the bond takes 60 to 90 days, and the bond commission is scheduled to meet in February on the resolution. Hall said only Hurricane Katrina cost Entergy more.",
+      "Delta absorbs Spire's 18,000 gas customers: In the same December meeting, the PSC approved Delta Mississippi Gas Company's acquisition of Spire EnergySouth's system serving about 18,000 customers in Hattiesburg and the U.S. 49 corridor, Magnolia Tribune reported. Delta's Ryan King said the company has about 135,000 Mississippi customers and will fold Spire onto its cloud billing platform. He said Spire's system is roughly 58% bare steel pipe, about 86% of the state's bare steel transmission lines, and that replacement will accelerate under a larger utility. All 38 Spire employees will get offers. Spire also won a one-year extension of its asset management agreement with NextEra Energy Services Gas.",
+      "Homeward JXN nonprofit's books draw scrutiny: Federal filings show the Mississippi Housing Partnership, which Jackson hired in August to run its Homeward JXN rehousing program, ended the fiscal year in September 2025 with liabilities exceeding assets by $1.32 million, WLBT reported. The group reported $829,357 in revenue, $820,000 in expenses and a $9,162 surplus; $499,321 went to salaries and benefits and $88,938 to grants to individuals. Executive Director Tim Collins told WLBT the filing may contain a mistake and that \"we do more with less.\" The city is paying MHP $220,000 to run a tenant-based rental assistance program meant to house about 300 chronically homeless people in two years. City leaders did not respond to WLBT.",
+      "UMMC puts a $1.9 billion figure on its cancer center: A Lightcast analysis prepared for UMMC and released Monday estimates the new Cancer Center and Research Institute will produce $1.9 billion in economic impact from fiscal 2023 through fiscal 2032, counting construction, added jobs, research spending and patient visits. The Legislature has appropriated $100 million toward construction, and CCRI is raising more through its It's About Time campaign. To pursue National Cancer Institute designation, a first for the state, CCRI must secure $10 million in NIH cancer research funding. CCRI recruited 25 faculty over the past three fiscal years, 22 of them from other institutions, per the release.",
+      "Maps session set for Wednesday, and a city contracting fair Thursday: Gov. Tate Reeves called lawmakers back to Jackson for a special session on state House and Senate maps for Wednesday, Dec. 9 at 1 p.m., Mississippi Free Press and Magnolia Tribune reported. He said the call excludes congressional redistricting \"at this time.\" It follows a Dec. 2 to Dec. 4 session on Supreme Court districts, whose map he is expected to sign by a Dec. 10 deadline. Separately, Jackson Planning and Development holds its 16th annual Doing Business with the City on Thursday, Dec. 10, 6 to 9 p.m. at the Jackson Convention Complex, free with registration, per the department's posts.",
+    ],
+  },
+  {
     slug: "ole-miss-las-vegas-bowl-usc-chambliss-final-game",
     title: "Ole Miss Accepts Las Vegas Bowl Bid Against No. 12 USC on New Year's Eve",
     seoTitle: "Ole Miss: Rebels to face USC in Las Vegas Bowl",
