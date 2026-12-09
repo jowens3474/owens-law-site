@@ -66,6 +66,65 @@ export interface Law {
 
 export const LAWS: Law[] = [
   {
+    slug: "mississippi-bans-cell-cultured-dairy-products",
+    bill: "HB 1153",
+    title: "Mississippi bans lab-grown milk and tightens fake-meat labels",
+    session: "2026 Regular Session",
+    becameLaw: "without signature",
+    signedOn: "2026-03-23",
+    effective: "2026-07-01",
+    topics: ["Business and jobs","Health care"],
+    oneSentence: "Mississippi now bans making or selling milk grown from animal cells in a lab, and it tightens rules on how fake meat must be labeled.",
+    whatItDoes: [
+      "The biggest change is a ban. No person may make, sell or offer for sale a cell-cultured dairy product in Mississippi, according to the Keller and Heckman law firm's write-up. That means a product meant to copy or replace milk that is grown from animal cells outside a live animal, including mammary cells grown in a lab dish.",
+      "The law also rewrites the state's food-labeling rules. It updates definitions for meat, plant protein, insect protein and cultivated protein, and says a product is not misbranded if a clear qualifying word sits right next to the meat word on the label. The Department of Agriculture and Commerce gets stronger tools: stop-sale orders, embargo power and complaint-based enforcement, according to the bill summary.",
+      "It builds on House Bill 1006, the 2025 law that banned cell-cultured meat.",
+    ],
+    whyItHappened: [
+      "Supporters framed it as protecting real dairy in a state where the industry is small and shrinking. Agriculture Commissioner Andy Gipson said the roughly 50 dairy farms left in Mississippi needed the help, according to Protein Production Technology International. The state's own count in June 2026 put dairy production value at $13 million and about 5,500 milk cows.",
+      "Gipson tied the bill to a wider worry about fake food. \"We are living in a time where it seems everything is artificial, and you wonder what is real,\" he said at a National Ag Day event at the Capitol. \"We've seen everything from fake grass to fake meat, and now they've come up with lab-grown, or fake, milk.\"",
+      "No cell-cultured dairy product is for sale anywhere yet. The federal Food and Drug Administration has not approved one, PPTI reported, and Green Queen reported that no such product has reached a market worldwide.",
+    ],
+    whatsBehindIt: [
+      "Rep. Bill Pigott, a Republican from District 99 who is himself a beef and dairy farmer, wrote the bill, according to Magnolia Tribune. He has pushed alternative-protein labeling bills since 2019, Green Queen reported, and he also sponsored the 2025 meat ban. Gipson, who was running for governor in 2026, championed it publicly.",
+      "The votes were lopsided. The House passed the bill 107 to 5 on February 4, 2026, then agreed to Senate changes 113 to 1 on March 12, 2026, according to Capitol Lens. The lone no vote on the second roll call was Rep. Omeria Scott, a Democrat from District 80.",
+      "The Wire found no organized opposition campaign in the pages it read. The Wire could not find a Mississippi group or company quoted arguing that the state should not pick winners in the grocery aisle.",
+    ],
+    whatItCosts: [
+      "The Wire could not find a fiscal note for HB 1153, so it could not find the state's own estimate of what the law costs to enforce. The Agriculture Department's press release does not put a dollar figure on it.",
+      "The cost falls on sellers. A food processing plant, retail store or food establishment that misbrands a product or sells cell-cultured dairy faces a civil penalty of up to $500 per day, capped at $10,000, according to Magnolia Tribune. Green Queen reported that a violating business could also have its license suspended or revoked.",
+      "For a household, the direct cost is close to zero today, because the banned product is not on shelves. The Wire found no estimate of what the lost choice costs consumers.",
+    ],
+    whatChangesForYou: [
+      "Your grocery cart will look the same for now. Milk, cheese and ice cream from cows are unaffected, and so are plant milks like almond and oat, which are not made from animal cells.",
+      "One category is not covered: precision-fermented dairy, which uses yeast to make milk proteins without animal cells. Green Queen reported that those products, some already sold nationally, are not banned by this law.",
+      "If you run a store, restaurant or food plant, the labeling rules and the $500-a-day penalty now apply to you. The law took effect July 1, 2026, so the rules are already in force.",
+    ],
+    jackson: [
+      "The Wire found nothing in the pages it read that is specific to Jackson or Hinds County. The bill's public push happened at the State Capitol, where Gipson held the National Ag Day milking event with lawmakers.",
+    ],
+    watchFor: [
+      "A court fight is the obvious next step, but the Wire found no lawsuit filed against Mississippi over this ban as of December 8, 2026. A related case is moving: on March 23, 2026, the Eleventh Circuit refused to block Florida's cultivated-meat ban, holding that a federal poultry inspection law does not preempt it, according to the Brooks Institute's digest.",
+      "Watch the Agriculture Department for enforcement rules and the first stop-sale orders. The Wire found no published rules yet.",
+      "Watch the 2027 session for the next Pigott bill.",
+    ],
+    sources: [
+      { name: "Mississippi Department of Agriculture and Commerce press release, April 29, 2026", url: "https://agnet.mdac.ms.gov/agManage/uploads/3362.pdf" },
+      { name: "Summary of General Legislation, 2026 Regular Session, Senate Legislative Services Office", url: "https://www.legislature.ms.gov/media/1368/26-summary.pdf" },
+      { name: "Capitol Lens, House concurrence vote on HB 1153, March 12, 2026", url: "https://capitollens.org/mississippi/votes/2026-house-0660003-hb1153" },
+      { name: "Magnolia Tribune via Mississippi Monitor, Mississippi outlaws lab-grown dairy products", url: "https://www.themississippimonitor.com/mississippi-outlaws-lab-grown-dairy-products" },
+      { name: "Keller and Heckman, The Daily Intake, Mississippi Enacts Nation's First Ban on Cell-Cultured Dairy Products", url: "https://www.dailyintakeblog.com/2026/04/mississippi-enacts-nations-first-ban-on-cell%E2%80%91cultured-dairy-products" },
+      { name: "Protein Production Technology International, Mississippi bans cell-cultured dairy in first-of-its-kind US law", url: "https://proteinproductiontechnology.com/post/mississippi-bans-cell-cultured-dairy-in-first-of-its-kind-us-law" },
+      { name: "Green Queen, After Cultivated Meat, Mississippi Becomes First US State to Ban Cell-Cultured Dairy", url: "https://www.greenqueen.com.hk/mississippi-lab-grown-milk-cell-cultured-dairy-cultivated-meat-ban" },
+      { name: "Brooks Institute Animal Law Digest, Issue 340", url: "https://thebrooksinstitute.org/animal-law-digest/us/issue-340" },
+      { name: "WLOX, Mississippi outlaws cell-cultured dairy, farmers say pressures remain", url: "https://www.wlox.com/video/2026/04/13/mississippi-outlaws-cell-cultured-dairy-farmers-say-pressures-remain?outputType=amp" },
+      { name: "The Dairy News, Mississippi Bans Cell-Cultured Dairy Products to Protect Local Industry", url: "https://dairynews.today/global/news/mississippi-bans-cell-cultured-dairy-products-to-protect-local-industry.html" },
+    ],
+    author: "Jackson Wire Staff",
+    date: "2026-12-08",
+    note: "The Wire read the Agriculture Department's April 29, 2026 press release, the Legislature's own 2026 summary of general legislation, the Capitol Lens roll-call pages, and news and law-firm write-ups from Magnolia Tribune, Keller and Heckman, PPTI, Green Queen, WLOX and The Dairy News. Several pages could not be read: BillTrack50 and the Greenwood Commonwealth returned 403 errors, and the Wire did not get the bill text itself or a fiscal note, so it could not confirm the exact statutory language or any state cost estimate. Sources differ slightly on the governor's action date: the Brooks Institute dates enactment to March 23, 2026, while WLOX posted on March 26 that the bill had just passed and become law without a signature. The Wire used March 23. The Wire did not contact Rep. Pigott, Commissioner Gipson or any opponent of the bill, and found no lawsuit challenging the ban.",
+  },
+  {
     slug: "firearm-safes-added-to-second-amendment-tax-holiday",
     bill: "HB 1793",
     title: "Mississippi adds gun safes to its Second Amendment sales tax holiday",
