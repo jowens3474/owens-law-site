@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-defensive-coordinator-search-ron-roberts-bryan-brown",
+    title: "Ole Miss's Defensive Coordinator Search Is Still Open, and the Record Shows Why",
+    seoTitle: "Ole Miss: Defensive coordinator search still unresolved",
+    dek: "Pete Golding said he would hire a defensive play-caller. Three weeks after reports linked Ron Roberts to Oxford, Ole Miss's official staff page still lists Bryan Brown as coordinator.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-08",
+    publishedAt: "2026-12-09T00:36:53.949Z",
+    views: 0,
+    body: [
+      "Ole Miss has a Las Vegas Bowl date with No. 12 USC, three All-SEC honorees and a top-15 signing class. What the Rebels do not have, at least publicly, is a settled answer at defensive coordinator. The school's official 2026 football staff page, as of Tuesday evening, still lists Bryan Brown as assistant coach and defensive coordinator, with Marcus Woodson as co-defensive coordinator.",
+      "That is not a formality. Coach Pete Golding said after the regular season that he intends to hire a defensive play-caller for next season, according to the Clarion Ledger. Golding called the defensive plays in 2026, with one exception: Brown handled those duties in the Wofford game, the Clarion Ledger reported.",
+      "The name most often attached to the job is Ron Roberts, the Arkansas defensive coordinator. USA TODAY reported on Nov. 28, minutes after the Razorbacks' 25-10 loss to LSU, that Roberts was expected to join Golding's staff. The Clarion Ledger and WholeHogSports both carried the report, and both noted the ties: Roberts coached Golding at Delta State and later coached with him at Southeastern Louisiana.",
+      "Arkansas coach Ryan Silverfield, asked about the report after that LSU game, did not confirm it. \"That's news to me,\" Silverfield said, according to WholeHogSports. No school release from Ole Miss or Arkansas has announced a hire, and no outlet has reported one since. Roberts' Arkansas contract runs through Feb. 28, 2029, and WholeHogSports reported that Ole Miss would owe Arkansas approximately $2.7 million to buy him out.",
+      "The rest of the candidate talk has stayed in the same place. HottyToddy.com rounded up the reporting on Dec. 5 and found a wide board: On3's Pete Nakos named Tosh Lupoi, Dave Aranda and Mark Stoops as top names, while Rebels247's Neal McCready reported five names in the mix, including Roberts, Lupoi, Aranda and LSU defensive coordinator Blake Baker. HottyToddy's own conclusion was that Golding appears in no rush.",
+      "Why the delay matters: the hire is the biggest football decision of Golding's first full offseason, and it lands in the same month as the early signing period and the portal window. Ole Miss signed a consensus top-15 class on Dec. 2, per the school, and got a piece of next year's roster back Monday when starting left tackle Terez Davis told On3 he has re-signed and will return in 2027, Saturday Down South reported. Davis allowed no sacks in 11 starts and won the 2026 Kent Hull Trophy, the Mississippi Sports Hall of Fame award for the state's best offensive lineman.",
+      "The defensive numbers explain the urgency. Ole Miss allowed 24.3 points per game, 10th in the SEC, and 369.0 yards per game, 14th in the conference, according to WholeHogSports. The Rebels still finished 8-4 and 5-4 in the SEC, and the school notes the unit ranks 13th in the FBS at 6.9 tackles for loss per game and 21st nationally with 2.7 sacks per contest.",
+      "What's next: Ole Miss faces No. 12 USC in the Las Vegas Bowl on Thursday, Dec. 31, at 2:30 p.m. Central, per the school's schedule page. The next decision on the staff belongs to Golding, and nothing is official until Ole Miss announces it.",
+    ],
+  },
+  {
     slug: "jackson-ends-mississippi-housing-partnership-homeward-jxn-contract",
     title: "Jackson Cut Ties With Its Homeward JXN Manager. The Contract Had Paid About $37,000 for One Person Housed.",
     dek: "The city ended its $220,000 agreement with the Mississippi Housing Partnership four months in, after WLBT reported the nonprofit's liabilities exceeded assets by $1.32 million. The program still needs a manager.",
