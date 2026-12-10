@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-09",
+    title: "Morning Brief: Dec 9 · House Passes Map Cutting 3 Black Districts; Senate Stalls",
+    dek: "The Mississippi House passed Joint Resolution 1 by 65-40, turning three Democratic-held seats Republican-leaning and pairing two Jackson Democrats, while Senate Democrats used a procedural objection to delay the Senate map into Thursday.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-09",
+    publishedAt: "2026-12-10T01:15:40.068Z",
+    views: 0,
+    body: [
+      "House passes map cutting three Black districts: The Mississippi House passed Joint Resolution 1 on Wednesday evening, 65-40 with one member voting present, according to Mississippi Free Press. The map turns House District 45 (Rep. Keith Jackson), District 68 (Rep. Zakiya Summers) and District 91 (Rep. Bob Evans) Republican-leaning, and puts Summers and Rep. Earle Banks, both Jackson Democrats, in the same District 67. The resolution also says it avoids \"Republican incumbent pairings to the extent possible.\" Summers told map author Rep. Noah Sanford, R-Collins, \"The intended outcome is to eliminate Black legislators.\" Sanford replied, \"No, I would not agree with that statement.\" The map now goes to the Senate, where Democrats say they will use the same delay tactic.",
+      "Senate Democrats stall map, session may run to Friday: Senate Democrats objected to taking up the Senate redistricting map the same day the Rules Committee advanced it, WLBT reported Wednesday. Setting the rules aside would have required a two-thirds vote, and Minority Leader Derrick Simmons said his party has the votes to block it. Senators are expected to begin debating the Senate map Thursday. Simmons said a session that might have taken two days could stretch to four or five. Sen. Dean Kirby, who helped draw the Senate map, said it creates three additional Republican-leaning districts versus the 2022 map while making districts more compact. Sen. Chad McMahan put the delay's cost at \"$50,000 today.\"",
+      "Chicago nonstop narrows to United, American, Southwest: Jackson's airport has a $1 million federal grant and letters of support from United and American for daily nonstop service to Chicago, the Clarion Ledger reported Wednesday. The grant now covers Chicago Midway as well as O'Hare, which could bring Southwest into a race where United holds the edge: it hubs at O'Hare and already flies Jackson to Houston. American serves Jackson through Dallas-Fort Worth and Charlotte. No carrier is selected and no launch date is set; the Clarion Ledger reports service could come in 2027. Southwest, which flew Jackson to Midway until 2014, submitted no letter in the federal documents.",
+      "Library backers take a plan to city and county: Users of the Jackson/Hinds Library System met Monday at the Fannie Lou Hamer branch to add ideas to an action plan they will present to the Jackson City Council and the Hinds County Board of Supervisors, Mississippi Today reported. Hamer is one of five branches the board of trustees voted 9-1 on Nov. 24 to close next year, along with Bolden/Moore in Jackson, Lois A. Flagg in Edwards, Beverly J. Brown in Byram and Annie T. Jeffers in Bolton. Executive director Jeanne Williams blames years of county underfunding. No branch can close without resolutions from both the county board and the City Council.",
+      "City sells a surplus parcel, bids due Dec. 17: Jackson has posted RFP 95883-122226 for the purchase of city-owned property, Hinds County parcel 135-39, with bids due Dec. 17, according to the city's bid opportunities page. The same page lists a use permit application at 4355, published Dec. 10, for an after-school use in a C-1 zone. Separately, the city's Planning and Development office holds its 16th annual Doing Business with the City on Dec. 10 from 6 to 9 p.m. at the Jackson Convention Complex, billed as a free chance to meet city leaders and see contracting opportunities. The RFP posting does not state an appraised value for the parcel.",
+    ],
+  },
+  {
     slug: "ole-miss-defensive-coordinator-search-ron-roberts-bryan-brown",
     title: "Ole Miss's Defensive Coordinator Search Is Still Open, and the Record Shows Why",
     seoTitle: "Ole Miss: Defensive coordinator search still unresolved",
