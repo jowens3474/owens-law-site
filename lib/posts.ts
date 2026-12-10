@@ -85,6 +85,27 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "mississippi-state-matt-brock-west-virginia-philip-montgomery-leaves",
+    title: "Mississippi State's Matt Brock Headed to West Virginia as Philip Montgomery Also Exits",
+    dek: "West Virginia is working to hire Mississippi State co-defensive coordinator Matt Brock, and wideouts coach Philip Montgomery is set to take the East Texas A&M job, thinning a staff Jeff Lebby is rebuilding.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-09",
+    publishedAt: "2026-12-10T04:58:44.148Z",
+    views: 0,
+    body: [
+      "Mississippi State's football staff lost two more pieces in two days. West Virginia is working to hire Bulldogs co-defensive coordinator and linebackers coach Matt Brock as its next defensive coordinator, according to ESPN's Pete Thamel, and associate head coach for offense and wide receivers coach Philip Montgomery is set to become the head coach at East Texas A&M, FootballScoop reported.",
+      "The Brock move was reported Wednesday morning. The Dominion Post in Morgantown wrote that a deal is expected to come together soon, and that West Virginia fired defensive coordinator Zac Alley two days after the Mountaineers' season ended. West Virginia finished 5-7 under Rich Rodriguez, and the Dominion Post reported Alley's defense was the worst in the Big 12 and allowed the second-most yards in the FBS.",
+      "Brock, 38, just finished his first season back in Starkville alongside coordinator Zach Arnett. The Dominion Post reported Mississippi State allowed the most points per game in the SEC this season (29), ranked 107th in the FBS in that category, and finished 13th in the SEC and 77th nationally in total defense (366.67 yards per game). The run defense was better: 118.33 yards per game, eighth in the SEC. The pass defense was last in the league at 248.33.",
+      "This is not Brock's first turn as a play caller. He was Mississippi State's defensive coordinator in 2023, when the Dominion Post reported his unit ranked sixth in the SEC in total defense (350.58) and 10th in scoring (26.58) and produced SEC Defensive Player of the Year Nathaniel Watson and Jett Johnson, both over 130 tackles. He then called plays for two seasons at UConn, where the Huskies went 9-4 in 2024 and 2025, according to the Clarion Ledger.",
+      "Montgomery's exit is the second departure from Lebby's offensive staff in a week. FootballScoop reported Dec. 7 that Montgomery was set to replace Clint Dolezel at East Texas A&M, an FCS program in the Southland Conference that went 3-9 this season and announced Dolezel would not return on Nov. 23. Montgomery was hired at Mississippi State on March 4 after Bush Hamdan left for the Miami Dolphins, per the Clarion Ledger, and he coached a receivers room led by Anthony Evans III, who was named Second Team All-SEC by the league's coaches on Tuesday.",
+      "The timing matters because Lebby is already rebuilding. Mississippi State announced Brad Davis as offensive line coach on Nov. 30 and Kaz Kazadi as director of sports performance on Dec. 5, both posted on the school's football news page. The Bulldogs went 5-7 in 2026, closing with a 41-17 loss at Ole Miss on Friday, Nov. 27, per ESPN's schedule, and are not in a bowl, which leaves the staff and the roster as the whole offseason.",
+      "The roster is moving too. The Clarion Ledger's portal tracker reported that safety Isaac Smith and others had declared for the transfer portal, and the Dominion Post noted Mississippi State currently has seven defensive players in the portal, a group that could follow Brock to Morgantown. Lebby said on signing day that his plan is to build depth from players who have already played. \"I don't want to look up in 2027 and be leaning on 18-year-old true freshmen as depth pieces,\" he said, according to the Clarion Ledger.",
+      "What's next: Mississippi State's 2026 season is over at 5-7 and ESPN's schedule lists no further games, so the next decisions belong to Lebby and athletic director Zac Selmon: replacing a co-defensive coordinator who called plays with Arnett and a wide receivers coach who was also the associate head coach for offense. The transfer portal opens Jan. 4 and closes Jan. 13, per the Clarion Ledger, which is the window in which the rebuilt staff has to hold the roster together.",
+    ],
+  },
+  {
     slug: "jackson-hinds-library-budget-60k-water-kiosk-reserve-fund",
     title: "The Library System Closing Branches Budgets $60,000 From JXN Water Kiosks and $324,246 From Its Reserve",
     dek: "The FY2027 budget adopted Oct. 27 leans on $60,000 in JXN Water kiosk licenses and $324,246 of emergency reserves, while Hinds County pays $486,869 less than the system asked.",
