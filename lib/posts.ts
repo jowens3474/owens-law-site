@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "mississippi-state-matt-brock-west-virginia-corey-bell-florida-state-staff",
+    title: "Matt Brock Is Officially West Virginia's DC, and Mississippi State's Defensive Staff Is Nearly Gone",
+    seoTitle: "Mississippi State: Matt Brock to West Virginia, staff thins",
+    dek: "West Virginia named Brock its defensive coordinator Thursday, and reports have cornerbacks coach Corey Bell leaving for Florida State, leaving Zach Arnett with little of his 2026 defensive staff.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-11",
+    publishedAt: "2026-12-11T07:01:49.032Z",
+    views: 0,
+    body: [
+      "West Virginia named Mississippi State co-defensive coordinator and linebackers coach Matt Brock its defensive coordinator on Thursday, the Associated Press reported, closing a move that had been building since early in the week. Brock replaces Zac Alley, who was fired along with the entire Mountaineers defensive staff by coach Rich Rodriguez after West Virginia finished 5-7.",
+      "Rodriguez said in a statement released with the hire that Brock brings years of defensive experience as a coordinator and play-caller to the WVU program. FootballScoop reported that Rodriguez had said on his weekly radio show late in the season that an average defense probably would have meant eight wins.",
+      "The job Brock leaves behind is thinner than the one he arrived for. Mississippi State's defense ranked last in the Southeastern Conference at 29 points and 248 passing yards allowed per game, according to the AP. ESPN's schedule lists the Bulldogs at 5-7, closing with a 41-17 loss at Ole Miss on Friday, Nov. 27.",
+      "Brock's exit is the second confirmed departure from Jeff Lebby's staff in a week. Wide receivers coach and associate head coach for offense Phillip Montgomery is set to take the East Texas A&M head job, and Mississippi State has already announced Brad Davis as offensive line coach and Kaz Kazadi as director of sports performance, both posted on the school's football news page.",
+      "The defensive side may not be done moving. 247Sports reported Friday that Florida State is expected to hire Mississippi State cornerbacks coach Corey Bell for the same job on Glenn Schumann's new staff, and Yahoo Sports and Sports Illustrated carried the same report. Bell, a Miami native, was named Mississippi State's cornerbacks coach on Dec. 8, 2023, according to the school's roster page, and has coached in Florida at Miami, Florida, UCF, FIU and Florida Atlantic.",
+      "That would leave defensive coordinator Zach Arnett with a fraction of the group he brought back with him. The Clarion Ledger's staff list for 2026 shows Arnett, Brock, Bell, defensive line coach Ty Warren, defensive ends and outside linebackers coach Vincent Dancy, defensive backs and nickels coach Kevie Thompson and safeties coach Matt Barnes. Barnes already left to be Maryland's special teams coordinator, per the Clarion Ledger, and Brock and Bell are now gone or reported gone.",
+      "The timing is awkward for a program with no bowl to coach. Mississippi State's season ended at 5-7, so December is staff and roster work: the early signing class, the transfer portal and filling two coordinator-adjacent jobs. Brock's replacement will be the third defensive play-caller in three seasons in Starkville, after Arnett in 2026 and Coleman Hutzler before him.",
+      "What's next: Mississippi State's football season is over and ESPN's schedule lists no further games, so the next decision belongs to Lebby, who must replace Brock and, if the reports hold, Bell. The Bulldogs' next scheduled game is men's basketball at Marquette on Saturday, Dec. 12, at 5:30 p.m. on FS1.",
+    ],
+  },
+  {
     slug: "trustmark-hancock-whitney-s4-january-15-shareholder-vote-jackson",
     title: "Trustmark's $3.2 Billion Sale to Hancock Whitney Goes to a Shareholder Vote Jan. 15. Jackson Keeps an Advisory Board, Not a Headquarters.",
     seoTitle: "Trustmark: Hancock Whitney merger vote set for Jan. 15",
