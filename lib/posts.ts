@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-10",
+    title: "Morning Brief: Dec 10 · Senate Passes Its Map; Downtown BID Ballots Due Dec 15",
+    dek: "The Mississippi Senate passed a new Senate map Thursday and the House takes it up Friday, while downtown Jackson property owners have five days left to return ballots on a 10-year, $10.6 million assessment.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-10",
+    publishedAt: "2026-12-11T04:03:34.533Z",
+    views: 0,
+    body: [
+      "Senate passes its own map, House next: The Mississippi Senate approved a new Senate district map Thursday after a debate over whether any court required it, WLBT reported. Senate Minority Leader Derrick Simmons asked Sen. Dean Kirby to identify a court order requiring the redraw; Kirby answered, \"No, sir,\" and said the Supreme Court decision gave lawmakers an opportunity to clean up the map. Kirby said 29 of 52 districts are unchanged and that additional Republican-performing districts should approach 55% performance. Sen. Angela Turner-Ford said partisanship should not be used because it is \"a pretext for race.\" The Senate plan has not been released to the House, which must approve it; WLBT reported both chambers are expected to exchange maps Friday morning.",
+      "Downtown owners have until Dec 15 on $10.6M: Ballots in the Downtown Jackson Business Improvement District election are due at the Municipal Clerk's Office by 5 p.m. Dec. 15, the Clarion Ledger reported from Clerk Angela Harris's notice. The assessment is 11 cents per gross square foot on non-tax-exempt land and buildings, projected at about $1.06 million a year, or roughly $10.6 million over the 10-year term starting Jan. 1, 2027. Approval requires 60%, and votes are weighted by each property's assessment, not counted per owner. The budget sends about 25% each to economic development and landscaping, 15% each to public safety and marketing, and 10% each to administration and contingency, with Downtown Jackson Partners as manager.",
+      "Airport's $1M Chicago grant, three suitors: Jackson-Medgar Wiley Evers International has a $1 million federal Small Community Air Service Development grant to recruit daily nonstop Chicago service, and federal documents show both United and American submitted letters backing the application, the Clarion Ledger reported. No carrier has committed and no launch date is set; airport officials have said service could start in 2027. United already serves Jackson through Houston and hubs at O'Hare. The project scope was widened in October to include Chicago Midway, the Southwest base, though Southwest was not listed in the grant documents as a supporting carrier. Airport CEO Rosa Beckett said officials have met airline executives, without naming which.",
+      "City's business fair runs tonight at the convention complex: The 16th annual Doing Business with the City runs 6 to 9 p.m. Thursday at the Jackson Convention Complex, 105 E. Pascagoula St., the city's Planning and Development department posted. The free event is billed as a chance for vendors and entrepreneurs to meet city leaders and find contracting opportunities; sponsors listed in the posts include Wealth Hospitality, Fountain Construction, the Jackson Innovation Team, and Tray and Mani Hairston. Separately, the city has an open request for proposals, RFP 95883-122226, for purchase of city-owned property Parcel 135-39, with bids due Dec. 17, according to the bid posting on jacksonms.gov. A Public Works Committee meeting is set for 3 p.m. Dec. 16.",
+      "Metro payrolls up, but October shed 200 jobs: Jackson metro nonfarm payrolls stood at 303,600 in October, up 2.1% (about 6,300 jobs) from a year earlier, according to the Bureau of Labor Statistics area summary updated Dec. 3. The monthly direction was negative: the metro lost 200 jobs from September, when it had gained 300, USAFacts reported from the same BLS release. The metro unemployment rate was 3.3% in October, against 3.9% nationally, with Hinds County at 3.7%, Madison at 3.0%, Rankin at 2.8% and Jackson city at 3.9%. Leisure and hospitality led the year with 6.1% growth; construction fell 2.9% and information 5.9%. Average weekly wages in the area were $1,104 against $1,500 nationally.",
+    ],
+  },
+  {
     slug: "mississippi-state-matt-brock-west-virginia-philip-montgomery-leaves",
     title: "Mississippi State's Matt Brock Headed to West Virginia as Philip Montgomery Also Exits",
     dek: "West Virginia is working to hire Mississippi State co-defensive coordinator Matt Brock, and wideouts coach Philip Montgomery is set to take the East Texas A&M job, thinning a staff Jeff Lebby is rebuilding.",
