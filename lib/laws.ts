@@ -66,6 +66,62 @@ export interface Law {
 
 export const LAWS: Law[] = [
   {
+    slug: "driver-education-required-first-license",
+    bill: "SB 2695",
+    title: "Mississippi now requires driver's ed in every high school, and for every new license",
+    session: "2024 Regular Session",
+    becameLaw: "signed",
+    signedOn: "2024-05-10",
+    effective: "2026-07-01",
+    effectiveNote: "Schools must offer the course starting with the 2026-2027 school year; the course requirement for a first regular license starts July 1, 2027.",
+    topics: ["Schools","Transportation"],
+    oneSentence: "Every Mississippi high school must now offer driver's education, and starting July 1, 2027, anyone getting a first license must finish a certified course.",
+    whatItDoes: [
+      "The biggest change: every school district with grades 9 through 12 must set up and keep a driver education and training program, beginning with the 2026-2027 school year. Before this, state law said districts \"may, in its discretion\" offer one, according to the bill text. The course is not required to graduate, the Mississippi Department of Education's Brian McGairty told the Mississippi Free Press.",
+      "The second change lands a year later. Beginning July 1, 2027, the Department of Public Safety may not issue a first driver's license to anyone who has not completed a course certified by the State Board of Education or DPS, the bill says. That covers adults getting their first license, not just teenagers. Teens under 18 can still get a learner's permit.",
+      "The bill sets the class time: at least 24 hours in a classroom and at least 6 hours behind the wheel. Lessons must cover distracted driving, alcohol and drug safety, litter laws, organ donation, and how to act during a traffic stop. Students can start at age 14 and do not need a permit while an instructor supervises them.",
+    ],
+    whyItHappened: [
+      "Mississippi has been first or second in the nation for teen traffic deaths for about 30 years, Public Safety Commissioner Sean Tindell said in a video the Mississippi Free Press described. \"That's unacceptable,\" he said. Tindell told WDAM the state has been \"number one in the nation for nearly 20-30 years on teenage fatalities on our roadways.\"",
+      "The road test is the other half of the story. Mississippi suspended road tests during COVID-19 and never brought them back, the Mississippi Free Press reported. New drivers took a written test, held a permit a year, and turned in a parent's affidavit saying they had practiced 50 hours.",
+    ],
+    whatsBehindIt: [
+      "Sen. Dennis DeBar, a Republican from Leakesville who chairs the Senate Education Committee, filed the bill with Sen. Sarita Simmons and Sen. Jeff Tate. Tindell, the public safety commissioner, pushed for it, telling the Mississippi Free Press he encouraged legislators to pass it.",
+      "The Wire found no organized opposition in the pages it read. The concerns that did surface were about money and access, not the goal. McGairty told the Mississippi Free Press the law only requires a school to offer the course. He said a school could offer one class to 21 kids, a small number next to the 32,000 sophomores starting in 2026-2027.",
+      "The Wire could not find roll call vote counts for SB 2695 in the pages it read. The Legislature's own bill history shows the bill was approved by Gov. Tate Reeves on May 10, 2024.",
+    ],
+    whatItCosts: [
+      "The state has not paid for this yet. The Department of Education asked for about $30 million, mostly for driving simulators, and McGairty said those requests \"have yet to be funded.\" The bill ordered a budget and fiscal report to the Legislature by July 1, 2025; the Wire could not find that report.",
+      "Simulators cost more than $10,000 per unit, McGairty said. Districts that cannot buy them must find another way to get students behind the wheel.",
+      "For a family, the cost depends on whether a school seat is available. A Madison driving school, Road Ready w Eddie, lists $400 for an online course plus 6 hours of driving, or $149.99 for the course alone. The Wire could not find a state-set price for private courses.",
+    ],
+    whatChangesForYou: [
+      "If your teen is in high school this year, the school must offer driver's education, but it may be one class with limited seats. Ask the counselor whether your child can enroll and whether the school uses simulators to cover the behind-the-wheel hours.",
+      "If you or your child will get a first Mississippi license on or after July 1, 2027, you will need a certificate of completion from a DPS-certified or MDE-certified instructor. The Driver Service Bureau's website says the same. Keep the certificate; the school sends a copy to DPS.",
+      "Since July 1, 2026, a hardship license also requires driver's education from a certified instructor, the Driver Service Bureau says. The Wire could not confirm from DPS's own pages whether a road test is being given again; DPS pages refused the Wire's automated requests, and a third-party guide reviewed in October 2026 said the regular road test is still waived.",
+    ],
+    watchFor: [
+      "July 1, 2027 is the date the course becomes a condition of a first regular license. Families planning a license after that date should start the course early.",
+      "The Department of Education says it will roll out a revised curriculum in fall 2026, with a Highway Patrol trooper teaching the traffic-stop lesson in every course.",
+      "Money is the open question. McGairty said MDE will keep asking the Legislature for the roughly $30 million in the 2027 session. The Wire's read: whether lawmakers fund simulators and instructors will decide how many students get a school seat and how many families pay a private school instead.",
+    ],
+    sources: [
+      { name: "Mississippi Legislature, SB 2695 as sent to governor (2024)", url: "https://billstatus.ls.state.ms.us/documents/2024/html/SB/2600-2699/SB2695SG.htm" },
+      { name: "Mississippi Legislature, Sen. DeBar 2024 bill list showing SB 2695 approved by governor May 10, 2024", url: "https://billstatus.ls.state.ms.us/2024/pdf/Senate_authors/DeBar.xml" },
+      { name: "Mississippi Department of Education EdUpdate, driver education instructor workshop", url: "https://msachieves.mdek12.org/superintendents-driver-education-instructor-workshop-offered-feb-9-13" },
+      { name: "Mississippi Free Press, Driver's Ed Now Required in All Mississippi Schools", url: "https://www.mississippifreepress.org/mississippi-now-requires-drivers-education-in-all-schools-but-funding-gaps-leave-districts-scrambling" },
+      { name: "Magnolia Tribune, Driver's education to become mandatory in all Mississippi schools", url: "https://magnoliatribune.com/2026/04/13/drivers-education-to-become-mandatory-in-all-mississippi-schools/" },
+      { name: "WLBT/WDAM, 2024 bill to bring back road test, require driver education course for license", url: "https://www.wlbt.com/2026/04/13/2024-bill-bring-back-road-test-require-driver-education-course-license" },
+      { name: "WLOX, July 1: New Mississippi laws take effect today", url: "https://www.wlox.com/2026/07/01/july-1-new-mississippi-laws-take-effect-today/" },
+      { name: "RHCJC News fact check, Driver's ed law affects all first-time drivers, not just teens", url: "https://rhcjcnews.com/7949/news/drivers-ed-law-affects-all-first-time-drivers-not-just-teens" },
+      { name: "Road Ready w Eddie, Mississippi Drivers Education Law 2027 parent guide", url: "https://roadreadydriving.com/ms-drivers-ed-law-2027" },
+      { name: "SearchSystems.net, Mississippi license examinations guide (reviewed October 22, 2026)", url: "https://www.searchsystems.net/dmv/mississippi/knowledge-test-and-driving-test" },
+    ],
+    author: "Jackson Wire Staff",
+    date: "2026-12-11",
+    note: "The Wire read the bill as sent to governor, the Legislature's own list of Sen. DeBar's 2024 bills (which shows SB 2695 approved by Gov. Tate Reeves on May 10, 2024), an MDE notice to superintendents, and reporting from the Mississippi Free Press, Magnolia Tribune, WLBT/WDAM, WLOX and the RHCJC fact-check team. Several dates in this story do not line up, and readers should know it. The bill says it takes effect July 1, 2024, and orders a fiscal report by July 1, 2025, but the school mandate starts with the 2026-2027 year and the license requirement starts July 1, 2027. Some outlets, including WLOX and WLBT, describe the course requirement as starting July 1, 2026; the bill text and the Driver Service Bureau put the license requirement at July 1, 2027, with only the hardship license rule starting in 2026. The Wire could not load the Driver Service Bureau's own pages (they refused automated requests), so the road test question rests on the bill text, which does not itself reinstate a road test, and on a third-party guide. The Wire could not find roll call votes, the 2025 fiscal report, or a state-set price for private courses. The Wire did not contact the sponsor, the Department of Public Safety or the Department of Education.",
+  },
+  {
     slug: "mississippi-bans-cell-cultured-dairy-products",
     bill: "HB 1153",
     title: "Mississippi bans lab-grown milk and tightens fake-meat labels",
