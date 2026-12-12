@@ -35,12 +35,29 @@ export interface ResendContact {
   last_name?: string;
 }
 
-/** Create or update a contact in an audience. Idempotent on email. */
+/**
+ * Create or update a contact in an audience. Idempotent on email.
+ * With `createOnly`, the contact is looked up first and an existing one is
+ * never written to (returns true, no POST/PATCH): Resend's create may behave
+ * as an upsert, so a lead form must not POST over a paying member. If the
+ * lookup fails for any reason other than not-found, nothing is written and
+ * false is returned. Callers that must change state (the Stripe webhook)
+ * leave it off.
+ */
 export async function upsertContact(
   audienceId: string,
   email: string,
   fields: { unsubscribed?: boolean; first_name?: string; last_name?: string } = {},
+  opts: { createOnly?: boolean } = {},
 ): Promise<boolean> {
+  if (opts.createOnly) {
+    const found = await call(`/audiences/${audienceId}/contacts/${encodeURIComponent(email)}`);
+    if (found.ok) return true;
+    if (found.status !== 404) {
+      console.error(`[resend] upsertContact lookup HTTP ${found.status}; not writing`);
+      return false;
+    }
+  }
   const created = await call<{ message?: string }>(`/audiences/${audienceId}/contacts`, {
     method: "POST",
     body: JSON.stringify({ email, ...fields }),
@@ -48,6 +65,7 @@ export async function upsertContact(
   if (created.ok) return true;
   const msg = (created.data?.message ?? "").toLowerCase();
   if (msg.includes("already")) {
+    if (opts.createOnly) return true;
     const updated = await call(`/audiences/${audienceId}/contacts/${encodeURIComponent(email)}`, {
       method: "PATCH",
       body: JSON.stringify(fields),

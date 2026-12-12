@@ -76,7 +76,7 @@ jobs:
             echo "configured=true" >> "$GITHUB_OUTPUT"
           else
             echo "configured=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::Social posting is not configured (no Bluesky, X, or Facebook secrets). Skipping. See docs/SOCIAL-SETUP.md."
+            node -e 'import("./scripts/lib/run-outcome.mjs").then((m) => m.reportOutcome("skipped_unconfigured", { desk: "Social", reason: "no Bluesky, X, or Facebook secrets; see docs/SOCIAL-SETUP.md" }))'
           fi
 
       - name: Setup Node

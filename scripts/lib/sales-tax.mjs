@@ -62,10 +62,48 @@ export function shiftMonth(ym, n) {
  * wins; otherwise the highest numeric suffix wins; ties keep the first
  * link on the page.
  */
-export async function listReports() {
-  const res = await fetch(DOR_LISTING, { headers: { "User-Agent": UA, Accept: "text/html" } });
-  if (!res.ok) throw new Error(`DOR listing HTTP ${res.status}`);
-  return pickReports(await res.text());
+export async function listReports(opts = {}) {
+  return pickReports(await fetchListing(opts));
+}
+
+/** Response headers worth printing when the DOR site refuses a request. */
+export function interestingHeaders(headers) {
+  const out = {};
+  for (const [k, v] of headers.entries()) {
+    const key = k.toLowerCase();
+    if (key === "server" || key === "cf-ray" || key === "cf-mitigated" || key === "retry-after" || key === "via" || key.startsWith("x-")) {
+      out[key] = String(v).slice(0, 120);
+    }
+  }
+  return out;
+}
+
+/**
+ * GET the listing page. On a non-200, retry once after a backoff, then throw
+ * an error that says what the server sent (status, headers of interest, a
+ * short body excerpt) so a block can be diagnosed from the run log. The
+ * failure is never swallowed.
+ */
+export async function fetchListing({ fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), backoffMs = 5000 } = {}) {
+  let lastError;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const res = await fetchImpl(DOR_LISTING, { headers: { "User-Agent": UA, Accept: "text/html" } });
+      if (res.ok) return await res.text();
+      let body = "";
+      try {
+        body = (await res.text()).replace(/\s+/g, " ").trim().slice(0, 200);
+      } catch {
+        // unreadable body
+      }
+      const hdrs = JSON.stringify(interestingHeaders(res.headers));
+      lastError = new Error(`DOR listing HTTP ${res.status} (attempt ${attempt}/2) headers=${hdrs} body="${body}"`);
+    } catch (e) {
+      lastError = new Error(`DOR listing request failed (attempt ${attempt}/2): ${e.message}`);
+    }
+    if (attempt < 2) await sleep(backoffMs);
+  }
+  throw lastError;
 }
 
 /** Pure part of listReports, for tests. */

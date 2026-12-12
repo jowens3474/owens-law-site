@@ -6,8 +6,8 @@ import { ImageResponse } from "next/og";
 // 600px width, on a solid background, so this renders exactly 600x60.
 export const runtime = "nodejs";
 
-export const LOGO_WIDTH = 600;
-export const LOGO_HEIGHT = 60;
+const LOGO_WIDTH = 600;
+const LOGO_HEIGHT = 60;
 
 export async function GET() {
   return new ImageResponse(
