@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-both-coordinator-jobs-open-baker-baylor-las-vegas-bowl",
+    title: "Ole Miss Is Replacing Both Coordinators at Once, and the Las Vegas Bowl Comes First",
+    seoTitle: "Ole Miss: Both coordinator jobs open before Las Vegas Bowl",
+    dek: "John David Baker is headed to Baylor, leaving Pete Golding to fill both coordinator jobs in the same offseason for the first time in seven years, with USC waiting on Dec. 31.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-12",
+    publishedAt: "2026-12-12T06:59:42.435Z",
+    views: 0,
+    body: [
+      "Ole Miss is now hiring two coordinators in the same offseason. Offensive coordinator John David Baker is set to take the same job at Baylor under new head coach Jeff Traylor, CBS Sports reported Friday, and the Rebels' defensive coordinator chair has been open since Pete Golding moved up to head coach. Ole Miss On SI put the situation plainly: for the first time in seven years, Ole Miss will be in the external market for both coordinator positions.",
+      "The school has not confirmed the move. Ole Miss Athletics' football page listed no staff announcement as of early Saturday, and SuperTalk Mississippi reported Friday that the school had not commented on Baker's expected departure or on whether he would coach in the Las Vegas Bowl.",
+      "The timing is the story. Ole Miss (8-4) plays No. 12 USC in the Las Vegas Bowl on Thursday, Dec. 31, at Allegiant Stadium. The school's athletics site lists the game for 2:30 p.m. Central, and Hotty Toddy's schedule lists it on ESPN. That leaves Golding roughly three weeks to settle who calls plays for an offense built around quarterback Trinidad Chambliss, who has committed to playing in the bowl, according to the Clarion Ledger.",
+      "Baker's one season running the offense produced real numbers and real criticism. Ole Miss averaged 35.1 points per game, third in the SEC, according to Saturday Down South, and Ole Miss On SI noted the Rebels scored 53 touchdowns through 12 games. The same outlet wrote that slow starts and offensive shortcomings in critical moments marked an 8-4 regular season that ended short of the College Football Playoff.",
+      "The defensive search has been open longer and has been louder. On3's Pete Nakos reported three top names as former Cal head coach Tosh Lupoi, former Baylor head coach Dave Aranda and former Kentucky head coach Mark Stoops, who is currently a Texas special assistant, per AOL's account of the report. Hotty Toddy's roundup of the reporting added Arkansas defensive coordinator Ron Roberts, LSU defensive coordinator Blake Baker and others, and noted a USA Today report that Roberts was expected to leave Fayetteville was premature.",
+      "Golding has said he will not rush it. After the 41-17 win over Mississippi State on Nov. 27, he told reporters it was his responsibility to let the season run its course and then \"step back and not make an emotional decision and really look at the information and make sure we're making the best decision moving forward,\" according to AOL's account of his comments to OM Spirit's Ben Garrett.",
+      "The stakes are measurable. Ole Miss finished 10th in the SEC in scoring defense at 24.3 points allowed per game and 14th in total defense at 369.0 yards per game, per AOL. The Rebels also have to replace Chambliss, who is out of eligibility, which makes the offensive hire as much about 2027 as about New Year's Eve. There is a familiar name in circulation, too: Charlie Weis Jr., who called Ole Miss' offense from 2022 through 2025 before following Lane Kiffin to LSU, is now reported to be Alabama's next offensive coordinator, Ole Miss On SI reported in a Friday update. That removes the most obvious reunion option and leaves Golding shopping outside his own staff tree for both jobs.",
+      "What's next: Ole Miss plays No. 12 USC in the Las Vegas Bowl on Thursday, Dec. 31, at 2:30 p.m. Central at Allegiant Stadium, with ESPN listed as the network. Before then, Golding must decide who calls the offense in that game and name a defensive coordinator.",
+    ],
+  },
+  {
     slug: "jackson-pafford-ambulance-ems-district-funding-gap",
     title: "Pafford Won Jackson's Ambulance Bid. The District Meant to Help Pay for It Is Still Unwritten.",
     dek: "Pafford scored highest on Jackson's ambulance RFP and would start in January. The council has not created the EMS district, and the per-capita money it would capture is about a third of what the city projected.",
