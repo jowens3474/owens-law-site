@@ -10,7 +10,8 @@ export type RelatedTopic = "trash" | "schools" | "boilWater" | "homicides";
 export const RELATED_KEYWORDS: Record<RelatedTopic, string[]> = {
   trash: ["solid waste", "landfill", "garbage", "Richard"],
   schools: ["Jackson Public Schools", "JPS", "school board", "superintendent"],
-  boilWater: ["JXN Water", "boil", "water"],
+  // Not bare "water": it matched water kiosks and water permits, which are not water-service news.
+  boilWater: ["JXN Water", "boil", "boil-water", "water main", "water outage", "water pressure"],
   homicides: ["homicide", "shooting", "crime", "police", "JPD"],
 };
 
