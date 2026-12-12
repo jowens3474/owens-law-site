@@ -8,10 +8,13 @@ import {
   SCHOOL_TERMS,
   FIRST_DAY,
   LAST_DAY,
+  SCHOOL_YEAR,
   isUnderWay,
   lastDayOf,
+  scheduleLead,
   upcomingBoardMeetings,
   upcomingSchoolDates,
+  type ScheduleLead,
   type SchoolDate,
 } from "@/lib/jackson-schools";
 import { centralToday, formatDay } from "@/lib/central-time";
@@ -22,14 +25,14 @@ import MoreGuides from "@/app/components/MoreGuides";
 export const revalidate = 3600;
 
 const PATH = "/jackson-public-schools";
-const TITLE = "Jackson Public Schools: Calendar, Board, Pay and Enrollment";
+const TITLE = `JPS ${SCHOOL_YEAR} Calendar: Winter Break, Key Dates, Board and Pay`;
 const DEK =
   "Key dates on the 2026-27 school calendar, who sits on the school board and when it meets, what the district has said about its next superintendent, the salary scales and how to enroll a child. Taken from the district’s own pages and state and federal data.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description:
-    "Jackson Public Schools (JPS) 2026-27 calendar, school board members and meetings, the superintendent, teacher salary scale, enrollment steps and who to call.",
+    `Jackson Public Schools (JPS) ${SCHOOL_YEAR} calendar: winter break dates, the day classes resume and other key dates, plus school board meetings, the superintendent, teacher pay and enrollment.`,
   alternates: { canonical: PATH },
   openGraph: {
     type: "website",
@@ -70,6 +73,23 @@ function midSentence(name: string): string {
     : name.charAt(0).toLowerCase() + name.slice(1);
 }
 
+// "Winter break: Dec. 21 – Jan. 1. Students return Tuesday, Jan. 5." from the
+// date-driven lead in lib/jackson-schools.ts.
+function leadSentence(lead: ScheduleLead, today: string): string {
+  const e = lead.entry;
+  const plain = (iso: string) => formatDay(iso, { year: false, weekday: false });
+  const span = e.end ? `${plain(e.start)} – ${plain(e.end)}` : formatDay(e.start, { year: false });
+  if (lead.kind === "next-day-off") {
+    return isUnderWay(e, today) && e.end
+      ? `${e.name} is under way: ${span}.`
+      : `Next day off: ${e.name}, ${span}.`;
+  }
+  const back = lead.returns
+    ? ` Students return ${formatDay(lead.returns.start, { year: false })}.`
+    : "";
+  return `Winter break${lead.kind === "break-underway" ? " is under way" : ""}: ${span}.${back}`;
+}
+
 export default function JacksonPublicSchoolsPage() {
   const today = centralToday();
   const upcoming = upcomingSchoolDates(today);
@@ -81,6 +101,8 @@ export default function JacksonPublicSchoolsPage() {
   const programs = JPS.enrollment.specialPrograms;
   const weatherDates = SCHOOL_DATES.filter((d) => d.weatherNote);
   const boardWhere = `${JPS.board.room} at ${JPS.board.address}`;
+  const lead = scheduleLead(today);
+  const leadText = lead ? leadSentence(lead, today) : null;
 
   const facts = [
     {
@@ -136,8 +158,13 @@ export default function JacksonPublicSchoolsPage() {
           Jackson Guide · Schools
         </p>
         <h1 className="mt-3 font-serif text-5xl font-black leading-[1.02] sm:text-6xl">
-          Jackson Public Schools: Calendar, Board, Pay and Enrollment
+          Jackson Public Schools {SCHOOL_YEAR} Calendar: Winter Break, Key Dates, Board and Pay
         </h1>
+        {leadText && (
+          <p className="mt-5 max-w-3xl border-l-4 border-crimson pl-4 font-serif text-2xl font-bold leading-snug">
+            {leadText}
+          </p>
+        )}
         <p className="mt-4 max-w-3xl font-sans text-xl leading-relaxed text-muted">{DEK}</p>
       </header>
 

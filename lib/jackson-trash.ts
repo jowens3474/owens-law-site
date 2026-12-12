@@ -111,3 +111,25 @@ export function upcomingHolidays(today: string, count = 5): TrashHoliday[] {
     .filter((h) => h.date >= today)
     .slice(0, count);
 }
+
+export interface HolidayAnswer {
+  holiday: TrashHoliday;
+  daysAway: number;
+  // What the Wire has on file for this holiday, or null when nothing is.
+  note: HolidayNote | null;
+}
+
+// How far ahead the answer box looks for a holiday.
+export const HOLIDAY_WINDOW_DAYS = 14;
+
+// The first collection holiday within `window` days of `today` (yyyy-mm-dd),
+// with its note if one exists. Null when none is that close.
+export function holidayAnswer(today: string, window = HOLIDAY_WINDOW_DAYS): HolidayAnswer | null {
+  const holiday = upcomingHolidays(today, 1)[0];
+  if (!holiday) return null;
+  const daysAway = Math.round(
+    (Date.parse(`${holiday.date}T00:00:00Z`) - Date.parse(`${today}T00:00:00Z`)) / 86400000,
+  );
+  if (daysAway > window) return null;
+  return { holiday, daysAway, note: HOLIDAY_NOTES[holiday.date] ?? null };
+}

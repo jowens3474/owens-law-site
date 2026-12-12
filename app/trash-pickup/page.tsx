@@ -3,7 +3,7 @@ import Link from "next/link";
 import { getAllPosts, formatDate } from "@/lib/posts";
 import { site } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
-import { TRASH, HOLIDAY_NOTES, upcomingHolidays } from "@/lib/jackson-trash";
+import { TRASH, HOLIDAY_NOTES, holidayAnswer, upcomingHolidays } from "@/lib/jackson-trash";
 import { centralToday, formatDay } from "@/lib/central-time";
 import MoreGuides from "@/app/components/MoreGuides";
 
@@ -44,6 +44,7 @@ export default function TrashPickupPage() {
   const holidays = upcomingHolidays(today);
   const next = holidays[0];
   const note = HOLIDAY_NOTES[next.date];
+  const answer = holidayAnswer(today);
   const coverage = getAllPosts()
     .filter((p) => /landfill|garbage|trash|richard.s disposal/i.test(`${p.title} ${p.dek}`))
     .filter((p) => !p.slug.startsWith("morning-brief"))
@@ -89,6 +90,58 @@ export default function TrashPickupPage() {
         </h1>
         <p className="mt-4 max-w-3xl font-sans text-xl leading-relaxed text-muted">{DEK}</p>
       </header>
+
+      {/* Date-driven answer: a holiday inside the next 14 days, if there is one */}
+      {answer && (
+        <section className="mt-8 border-l-4 border-crimson bg-white/40 p-6" id="holiday-answer">
+          <p className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">
+            Is trash picked up? Holiday check
+          </p>
+          <h2 className="mt-2 font-serif text-2xl font-black leading-tight">
+            {answer.holiday.name}, {formatDay(answer.holiday.date, { year: false })}
+            {answer.daysAway === 0
+              ? " (today)"
+              : answer.daysAway === 1
+                ? " (tomorrow)"
+                : ` (in ${answer.daysAway} days)`}
+          </h2>
+          <div className="mt-3 space-y-3 font-sans text-base leading-relaxed">
+            {answer.note ? (
+              <>
+                {answer.note.text.map((t) => (
+                  <p key={t}>{t}</p>
+                ))}
+                <p className="text-sm text-muted">
+                  Checked {formatDay(answer.note.checked, { weekday: false })}.{" "}
+                  {answer.note.sources.length === 1 ? "Source" : "Sources"}:{" "}
+                  {answer.note.sources.map((s, i) => (
+                    <span key={s.url}>
+                      {i > 0 ? "; " : ""}
+                      <a href={s.url} className="underline hover:text-crimson">
+                        {s.label}
+                      </a>
+                    </span>
+                  ))}
+                  .
+                </p>
+              </>
+            ) : (
+              <p>
+                As of {formatDay(TRASH.checked, { weekday: false })}, the city has not
+                announced any change to trash collection for this holiday. See the{" "}
+                <a href={TRASH.sources.schedule} className="underline hover:text-crimson">
+                  city&rsquo;s collection schedule
+                </a>{" "}
+                or dial{" "}
+                <a href={TRASH.sources.city311} className="underline hover:text-crimson">
+                  311
+                </a>{" "}
+                to confirm.
+              </p>
+            )}
+          </div>
+        </section>
+      )}
 
       {/* At a glance */}
       <section className="glow-card mt-8 border border-rule p-6">

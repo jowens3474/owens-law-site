@@ -293,3 +293,46 @@ export function upcomingBoardMeetings(today: string, count = 6): string[] {
     .sort()
     .slice(0, count);
 }
+
+// The school year the calendar covers, written the way the district does:
+// "2026-27". Derived from the first and last student days.
+export const SCHOOL_YEAR = `${FIRST_DAY.slice(0, 4)}-${LAST_DAY.slice(2, 4)}`;
+
+export interface ScheduleLead {
+  // "break-upcoming" and "break-underway" are for the winter break, which is
+  // what most searchers want in December; "next-day-off" is any other closure.
+  kind: "break-upcoming" | "break-underway" | "next-day-off";
+  entry: SchoolDate;
+  // The "Students return" entry that follows the winter break.
+  returns?: SchoolDate;
+}
+
+// How many days ahead of the winter break the page leads with it.
+const BREAK_LEAD_DAYS = 21;
+
+const WINTER_BREAK = "Winter holiday break";
+
+function dayCount(from: string, to: string): number {
+  return Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / 86400000);
+}
+
+// The one-line answer at the top of the page, as data: during or within three
+// weeks of the winter break, the break and the day students return; otherwise
+// the next day off. Null when nothing on the calendar is left.
+export function scheduleLead(today: string): ScheduleLead | null {
+  const winter = SCHOOL_DATES.find((d) => d.name === WINTER_BREAK);
+  if (winter && today <= lastDayOf(winter) && dayCount(today, winter.start) <= BREAK_LEAD_DAYS) {
+    const returns = SCHOOL_DATES.filter(
+      (d) => d.name === "Students return" && d.start > lastDayOf(winter),
+    ).sort((a, b) => a.start.localeCompare(b.start))[0];
+    return {
+      kind: winter.start <= today ? "break-underway" : "break-upcoming",
+      entry: winter,
+      returns,
+    };
+  }
+  const off = upcomingSchoolDates(today, SCHOOL_DATES.length).find(
+    (d) => /closure|No school/i.test(d.detail ?? "") || /break/i.test(d.name),
+  );
+  return off ? { kind: "next-day-off", entry: off } : null;
+}
