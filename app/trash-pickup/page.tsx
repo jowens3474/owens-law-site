@@ -6,6 +6,8 @@ import { absoluteUrl } from "@/lib/markdown";
 import { TRASH, HOLIDAY_NOTES, upcomingHolidays } from "@/lib/jackson-trash";
 import { centralToday, formatDay } from "@/lib/central-time";
 import MoreGuides from "@/app/components/MoreGuides";
+import NewsletterSignup from "@/app/components/NewsletterSignup";
+import RelatedCoverage from "@/app/components/RelatedCoverage";
 
 // "Next holiday" depends on today's date, so refresh hourly; deploys rebuild
 // it sooner.
@@ -313,6 +315,17 @@ export default function TrashPickupPage() {
           </ol>
         </section>
       )}
+
+      <RelatedCoverage topic="trash" headingClassName={H2} />
+
+      <div className="mt-14">
+        <NewsletterSignup
+          variant="block"
+          placement="svc_trash"
+          heading="Get holiday schedule changes and city service news in your inbox."
+          blurb="Free. No spam. Unsubscribe in one click."
+        />
+      </div>
 
       <MoreGuides current="/trash-pickup" headingClassName={H2} />
 

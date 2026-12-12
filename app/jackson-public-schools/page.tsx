@@ -16,6 +16,8 @@ import {
 } from "@/lib/jackson-schools";
 import { centralToday, formatDay } from "@/lib/central-time";
 import MoreGuides from "@/app/components/MoreGuides";
+import NewsletterSignup from "@/app/components/NewsletterSignup";
+import RelatedCoverage from "@/app/components/RelatedCoverage";
 
 // "Next on the calendar" and "next board meeting" depend on today's date, so
 // refresh hourly; deploys rebuild it sooner.
@@ -826,6 +828,17 @@ export default function JacksonPublicSchoolsPage() {
           </ul>
         </div>
       </section>
+
+      <RelatedCoverage topic="schools" headingClassName={H2} />
+
+      <div className="mt-14">
+        <NewsletterSignup
+          variant="block"
+          placement="svc_schools"
+          heading="Get Jackson Public Schools board and budget news in your inbox."
+          blurb="Free. No spam. Unsubscribe in one click."
+        />
+      </div>
 
       <MoreGuides current="/jackson-public-schools" headingClassName={H2} />
 
