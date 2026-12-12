@@ -81,6 +81,31 @@ export const HOLIDAY_NOTES: Record<string, HolidayNote> = {
       },
     ],
   },
+  "2026-12-25": {
+    text: [
+      "The city had not announced a Christmas 2026 collection schedule when the Wire checked on Dec. 12.",
+      "The city’s standing rule: collection days do not change unless your day falls on or after one of five holidays, Christmas among them. If it does, your garbage is collected on your following collection day.",
+      "Last year’s precedent: for Christmas 2024, the city said Richard’s Disposal would not collect on Christmas Day and missed routes would be picked up that Saturday, WLBT reported. The city announced that schedule on Dec. 23.",
+      "Christmas Eve, Thursday, Dec. 24, is not one of the five holidays, and the city has said nothing about a change that day.",
+    ],
+    checked: "2026-12-12",
+    sources: [
+      { label: "City of Jackson, garbage collection schedule", url: "https://jacksonms.gov/government/city-departments/public-works-department/solid-waste-division/garbage-collection-schedule/" },
+      { label: "WLBT, Dec. 23, 2024", url: "https://www.wlbt.com/2024/12/23/jackson-releases-trash-collection-schedule-ahead-christmas-holiday/" },
+    ],
+  },
+  "2027-01-01": {
+    text: [
+      "The city had not announced a New Year’s Day 2027 collection schedule when the Wire checked on Dec. 12.",
+      "The city’s standing rule: collection days do not change unless your day falls on or after one of five holidays, New Year’s Day among them. If it does, your garbage is collected on your following collection day.",
+      "Last year’s precedent: for New Year’s Day 2025, the city said Richard’s Disposal would be closed and missed routes would be picked up that Saturday, WLBT reported.",
+    ],
+    checked: "2026-12-12",
+    sources: [
+      { label: "City of Jackson, garbage collection schedule", url: "https://jacksonms.gov/government/city-departments/public-works-department/solid-waste-division/garbage-collection-schedule/" },
+      { label: "WLBT, Dec. 23, 2024", url: "https://www.wlbt.com/2024/12/23/jackson-releases-trash-collection-schedule-ahead-christmas-holiday/" },
+    ],
+  },
 };
 
 function iso(y: number, m: number, d: number): string {
