@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "jackson-pafford-ambulance-ems-district-funding-gap",
+    title: "Pafford Won Jackson's Ambulance Bid. The District Meant to Help Pay for It Is Still Unwritten.",
+    dek: "Pafford scored highest on Jackson's ambulance RFP and would start in January. The council has not created the EMS district, and the per-capita money it would capture is about a third of what the city projected.",
+    category: "Business",
+    categories: ["Development"],
+    tags: ["pipeline"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-12",
+    publishedAt: "2026-12-12T06:51:03.827Z",
+    views: 0,
+    body: [
+      "Jackson has a winning ambulance bidder and no way yet to pay for the contract. Fire Chief ReSean Thomas confirmed Friday that Pafford scored highest among five firms that answered the city's request for proposals, WLBT reported. The proposal now goes to the City Council, which has not passed the EMS district that supporters say the contract depends on.",
+      "The money at stake is smaller than the city first told the council. Interim Chief Administrative Officer Drew Martin said in November the per-capita subsidy would bring Jackson about $75,000 a year, WLBT reported. The city's own RFP puts the state minimum at 15 cents per capita on a population of 153,701, which is $23,055.15, and Thomas told WLBT the subsidy for Jackson would be approximately $22,650. The city's projection was roughly three times the statutory floor.",
+      "That gap matters because the district is the only revenue the city has identified for the contract. The 15 cents comes from traffic tickets, fines and similar sources, Thomas said, and it currently flows to Hinds County, which holds the ambulance contract. Pafford has agreed to give the subsidy back to the city if it is hired, according to Thomas.",
+      "The district has been on the agenda and off again. A resolution establishing the Jackson Emergency Medical Services District appeared as item 27 on the council's Nov. 17 regular agenda (the agenda packet is posted on jacksonms.gov), and the council did not take it up. Members said they had seen the proposal for the first time at the Monday work session. Vice President Kevin Parkinson objected to the timing: \"I have to go back to my constituents and tell them, 'Surprise, we have an item that's been added,'\" he said, according to WLBT.",
+      "The RFP itself is the strongest document in the file. It grants an exclusive contract for four years with a four-year option, weights price at 50% of the score, and sets a service start of Feb. 28, 2027. It also requires the provider to field 15 ambulances for emergency transports and 10 more for non-emergency work, and to answer 90% of emergency calls within eight minutes, with penalties of $2,000 to $16,000 a month for missing the mark. The city's bid portal lists the solicitation as closed.",
+      "The performance standard is the point. WLBT's analysis found AMR met priority one response requirements in Jackson in 37.65% of calls from November 2023 to February 2024, against a county standard of 85% within eight minutes. Because AMR's contract runs through Hinds County, city officials say they cannot fine it. Martin told the council the city has \"virtually no recourse.\"",
+      "Pafford is not a new arrival in Mississippi. Biloxi hired it in December 2023 after forming its own EMS district, and Meridian awarded it an exclusive contract in July 2026 for about 35,000 residents, WTOK reported. Jackson would be the largest of the three. The city has not published the contract value, and the RFP does not state what the city would pay beyond the subsidy, so the cost to Jackson taxpayers is not shown in any document reviewed for this article.",
+      "What's next: The council's Public Safety and Parks Committee is expected to take up the EMS district again at a meeting on Dec. 14, WLBT reported, and the full council would then have to pass the district and approve a contract before Pafford can start. Thomas said Pafford could begin in January, ahead of the February expiration of the county's AMR extension, to avoid a gap in service. The council's regular December agendas and the district resolution are posted at jacksonms.gov, and the closed solicitation, RFP 99037-112426, is on the city's bid portal.",
+    ],
+  },
+  {
     slug: "morning-brief-2026-12-11",
     title: "Morning Brief: Dec 11 · Nissan Puts $700M in Canton; Pafford Tops Ambulance Bids",
     dek: "Nissan will spend nearly $700 million retooling its Canton plant for five body-on-frame models, including a revived Xterra targeted for summer 2029, but the company did not say how many of the roughly 1,500 new jobs land in Mississippi.",
