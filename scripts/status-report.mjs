@@ -315,6 +315,36 @@ const isActive = (run) => ACTIVE_STATUSES.has(run.status);
 const createdMs = (run) => Date.parse(run.created_at);
 const newestFirst = (a, b) => createdMs(b) - createdMs(a);
 
+// The verdict for a desk whose last green run reported RUN_OUTCOME
+// skipped_unconfigured (see scripts/lib/run-outcome.mjs).
+export const SKIPPED_VERDICT = "SKIPPED (not configured)";
+
+// The outcome a run reported, from text that may carry a `RUN_OUTCOME {json}`
+// line (a log) or the word skipped_unconfigured (an annotation's title or
+// message). Returns the outcome string, or null when there is none.
+export function outcomeFromText(text) {
+  const s = String(text ?? "");
+  const m = s.match(/RUN_OUTCOME\s+(\{.*\})/);
+  if (m) {
+    try {
+      const o = JSON.parse(m[1]).outcome;
+      if (typeof o === "string") return o;
+    } catch {
+      // not JSON; fall through to the keyword
+    }
+  }
+  return /\bskipped_unconfigured\b/.test(s) ? "skipped_unconfigured" : null;
+}
+
+// The outcome from a list of check-run annotations ({title, message}).
+export function outcomeFromAnnotations(annotations) {
+  for (const a of annotations ?? []) {
+    const o = outcomeFromText(`${a?.title ?? ""} ${a?.message ?? ""}`);
+    if (o) return o;
+  }
+  return null;
+}
+
 // Pairs each scheduled time with the run that answers it: the first run
 // created at or after that time and before the next scheduled time (any event
 // counts, so a manual dispatch or a push-triggered run covers it). A time with
@@ -371,7 +401,7 @@ export function deskWindowStart(nowMs, windowStartMs, graceMs) {
 // its file: a cancelled run that lasted that long is a timeout, which counts as
 // a failure (and toward "twice in a row"). Verdicts: FAILED, MISSING, running,
 // cancelled, waiting, ok, "not scheduled in window".
-export function summarizeDesk({ label, cronExprs, timeoutMs = null, runs, nowMs, windowStartMs, graceMs }) {
+export function summarizeDesk({ label, cronExprs, timeoutMs = null, runs, nowMs, windowStartMs, graceMs, outcome = null }) {
   const crons = cronExprs.map(parseCron);
   const startMs = deskWindowStart(nowMs, windowStartMs, graceMs);
   const history = runs.filter((r) => createdMs(r) <= nowMs).sort(newestFirst);
@@ -399,6 +429,8 @@ export function summarizeDesk({ label, cronExprs, timeoutMs = null, runs, nowMs,
   else if (!inWindow.length && !slots.length) verdict = "not scheduled in window";
   else if (!inWindow.length) verdict = "waiting";
   else verdict = "ok";
+  // A green run that did no work because its secrets are missing is not "ok".
+  if (verdict === "ok" && outcome === "skipped_unconfigured") verdict = SKIPPED_VERDICT;
 
   const lastText = last ? ` Last run ${describeRun(last, timeoutMs)}${lagNote(last, crons)}.` : "";
   let line;
@@ -417,6 +449,8 @@ export function summarizeDesk({ label, cronExprs, timeoutMs = null, runs, nowMs,
     if (waiting.length) line += ` Waiting on ${describeSlots(waiting)}.`;
   } else if (verdict === "waiting") {
     line = `${label}: waiting. No run yet for ${describeSlots(waiting)}.`;
+  } else if (verdict === SKIPPED_VERDICT) {
+    line = `${label}: ${SKIPPED_VERDICT}. The last run finished green but did no work.${lastText}`;
   } else if (verdict === "ok") {
     line = `${label}: ok.${lastText}`;
     if (waiting.length) line += ` Waiting on ${describeSlots(waiting)}.`;
@@ -740,6 +774,7 @@ export function renderDesks(results, graceMs, lookbackMs = DAY + graceMs) {
     `A desk is MISSING when a scheduled time passed more than ${formatDuration(graceMs)} ago with no run after it. GitHub often starts scheduled runs hours late. Each desk is read over the last ${formatDuration(lookbackMs)}.`,
     `Summary: ${count("ok")} ok, ${count("running")} running, ${count("waiting")} waiting, ${count("not scheduled in window")} not scheduled in window, ` +
       `${count("FAILED")} FAILED${named("FAILED")}, ${count("MISSING")} MISSING${named("MISSING")}, ${count("cancelled")} cancelled${named("cancelled")}` +
+      `${count(SKIPPED_VERDICT) ? `, ${count(SKIPPED_VERDICT)} ${SKIPPED_VERDICT}${named(SKIPPED_VERDICT)}` : ""}` +
       `${count("unknown") ? `, ${count("unknown")} could not be checked` : ""}.`,
   ];
   for (const r of results) lines.push(r.line);
@@ -1005,7 +1040,7 @@ async function checkDesk(ctx, file) {
     const query = new URLSearchParams({ branch: "main", created: `>=${since}`, per_page: String(RUNS_PER_PAGE) });
     const data = await githubGet(ctx, `/repos/${ctx.repo}/actions/workflows/${file}/runs?${query}`);
     const timeoutMinutes = readTimeoutMinutes(yaml);
-    return summarizeDesk({
+    const input = {
       label,
       cronExprs,
       timeoutMs: timeoutMinutes === null ? null : timeoutMinutes * MINUTE,
@@ -1013,10 +1048,35 @@ async function checkDesk(ctx, file) {
       nowMs: ctx.now,
       windowStartMs: ctx.windowStart,
       graceMs: ctx.graceMs,
-    });
+    };
+    const summary = summarizeDesk(input);
+    if (summary.verdict !== "ok") return summary;
+    // Only a green desk needs a second look: did the last run do any work?
+    const outcome = await lastRunOutcome(ctx, input.runs);
+    return outcome ? summarizeDesk({ ...input, outcome }) : summary;
   } catch (err) {
     return unchecked(label, reasonOf(err));
   }
+}
+
+// The RUN_OUTCOME a desk's newest finished run reported, read from the
+// annotations on its jobs (run-outcome.mjs emits one for skipped runs). Null
+// when none is found or the lookup fails: this is extra detail, and a failed
+// lookup must not turn a desk's verdict into "could not check".
+async function lastRunOutcome(ctx, runs) {
+  const run = [...runs].sort(newestFirst).find((r) => r.status === "completed" && r.conclusion === "success");
+  if (!run) return null;
+  try {
+    const jobs = await githubGet(ctx, `/repos/${ctx.repo}/actions/runs/${run.id}/jobs?per_page=10`);
+    for (const job of jobs.jobs ?? []) {
+      const annotations = await githubGet(ctx, `/repos/${ctx.repo}/check-runs/${job.id}/annotations?per_page=50`);
+      const outcome = outcomeFromAnnotations(annotations);
+      if (outcome) return outcome;
+    }
+  } catch {
+    // leave the verdict as it was
+  }
+  return null;
 }
 
 function unchecked(label, reason) {
@@ -1043,6 +1103,7 @@ async function checkDesks(ctx) {
       waiting: count("waiting"),
       notScheduled: count("not scheduled in window"),
       unknown: count("unknown"),
+      skipped: by[SKIPPED_VERDICT] ?? [],
       failed: by.FAILED ?? [],
       missing: by.MISSING ?? [],
       cancelled: by.cancelled ?? [],

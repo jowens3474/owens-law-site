@@ -62,10 +62,99 @@ export function shiftMonth(ym, n) {
  * wins; otherwise the highest numeric suffix wins; ties keep the first
  * link on the page.
  */
-export async function listReports() {
-  const res = await fetch(DOR_LISTING, { headers: { "User-Agent": UA, Accept: "text/html" } });
-  if (!res.ok) throw new Error(`DOR listing HTTP ${res.status}`);
-  return pickReports(await res.text());
+export async function listReports(opts = {}) {
+  let html;
+  try {
+    html = await fetchListing(opts);
+  } catch (e) {
+    // Only a 403 on the listing page triggers the probe fallback; anything
+    // else, or no processed month to probe from, keeps the original failure.
+    if (e.status !== 403 || !opts.processed) throw e;
+    return probeReports(opts.processed, e, opts);
+  }
+  return pickReports(html);
+}
+
+/**
+ * Fallback for a blocked (403) listing page: DOR serves the report files to
+ * automated clients even when it refuses the listing, so probe the direct
+ * file URLs for the month after the newest processed month. The processed
+ * month itself is returned as recorded, not probed. Revised files ("revised" in the name) cannot be discovered
+ * by probing; the listing stays the primary path for those. `processed` is
+ * { month, url } for the newest month already in the dataset. Any probe
+ * status other than 200 or 404 throws.
+ */
+async function probeReports(processed, blocked, { fetchImpl = fetch, log = () => {} } = {}) {
+  const next = shiftMonth(processed.month, 1);
+  log(`DOR listing blocked (${blocked.status}); probing report files directly (revised files cannot be found this way)`);
+  const found = [];
+  const url = await probeMonth(next, fetchImpl);
+  if (url) found.push({ month: next, url, revised: false });
+  else log(`listing blocked (403); next report ${monthLabel(next)} not posted yet`);
+  // The processed month is returned exactly as recorded, never probed, so a
+  // revised file's url is not replaced by the plain one.
+  found.push({ month: processed.month, url: processed.url, revised: processed.revised ?? false });
+  return found;
+}
+
+/** Highest-suffix file for a month that answers 200, or null if all are 404. */
+async function probeMonth(ym, fetchImpl) {
+  const [y, m] = ym.split("-");
+  const base = `${DOR_ORIGIN}/sites/default/files/statistics/stats_div${m}${y.slice(2)}`;
+  let hit = null;
+  for (const suffix of ["", "_0", "_1", "_2"]) {
+    const url = `${base}${suffix}.pdf`;
+    const init = { headers: { "User-Agent": UA } };
+    let res = await fetchImpl(url, { ...init, method: "HEAD" });
+    if (res.status === 405) {
+      res = await fetchImpl(url, { ...init, method: "GET" });
+      res.body?.cancel();
+    }
+    if (res.status === 200) hit = url;
+    else if (res.status !== 404) throw new Error(`DOR file probe HTTP ${res.status} for ${url}`);
+  }
+  return hit;
+}
+
+/** Response headers worth printing when the DOR site refuses a request. */
+export function interestingHeaders(headers) {
+  const out = {};
+  for (const [k, v] of headers.entries()) {
+    const key = k.toLowerCase();
+    if (key === "server" || key === "cf-ray" || key === "cf-mitigated" || key === "retry-after" || key === "via" || key.startsWith("x-")) {
+      out[key] = String(v).slice(0, 120);
+    }
+  }
+  return out;
+}
+
+/**
+ * GET the listing page. On a non-200, retry once after a backoff, then throw
+ * an error that says what the server sent (status, headers of interest, a
+ * short body excerpt) so a block can be diagnosed from the run log. The
+ * failure is never swallowed.
+ */
+export async function fetchListing({ fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), backoffMs = 5000 } = {}) {
+  let lastError;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const res = await fetchImpl(DOR_LISTING, { headers: { "User-Agent": UA, Accept: "text/html" } });
+      if (res.ok) return await res.text();
+      let body = "";
+      try {
+        body = (await res.text()).replace(/\s+/g, " ").trim().slice(0, 200);
+      } catch {
+        // unreadable body
+      }
+      const hdrs = JSON.stringify(interestingHeaders(res.headers));
+      lastError = new Error(`DOR listing HTTP ${res.status} (attempt ${attempt}/2) headers=${hdrs} body="${body}"`);
+      lastError.status = res.status;
+    } catch (e) {
+      lastError = new Error(`DOR listing request failed (attempt ${attempt}/2): ${e.message}`);
+    }
+    if (attempt < 2) await sleep(backoffMs);
+  }
+  throw lastError;
 }
 
 /** Pure part of listReports, for tests. */
@@ -198,12 +287,18 @@ export function citySeries(d, city) {
     .map((ym) => ({ month: ym, amount: d.months[ym][city].amount, fytd: d.months[ym][city].fytd ?? null }));
 }
 
+/** { processed: { month, url } } for the newest month in the dataset, or {}. */
+export function processedOpt(d) {
+  const month = Object.keys(d.reports).sort().pop();
+  return month ? { processed: { month, url: d.reports[month].url } } : {};
+}
+
 /**
  * Fetch every report the dataset is missing, newest first, up to `limit`
  * reports. Returns the months that were added.
  */
-export async function backfill(d, { limit = 14, log = () => {} } = {}) {
-  const reports = await listReports();
+export async function backfill(d, { limit = 14, log = () => {}, ...listOpts } = {}) {
+  const reports = await listReports({ ...listOpts, ...processedOpt(d), log });
   const added = [];
   for (const r of reports) {
     if (added.length >= limit) break;

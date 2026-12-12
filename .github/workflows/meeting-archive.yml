@@ -70,13 +70,40 @@ jobs:
       - name: Install dependencies
         run: |
           npm ci
-          python3 -m pip install --quiet --upgrade yt-dlp faster-whisper
+          # Why eager: a run failed on every video with "TypeError: open() got
+          # an unexpected keyword argument 'metadata_errors'" because the
+          # faster-whisper release installed expects a newer PyAV (av) than
+          # the one already on the runner, and a plain --upgrade leaves an
+          # already-satisfied dependency alone. Eager makes pip re-resolve av
+          # (and the other dependencies) to what faster-whisper's metadata
+          # allows. The exact pins are NOT verified: confirm on a runner
+          # (run the smoke test step below) and then pin faster-whisper and av
+          # to the versions that pass.
+          python3 -m pip install --quiet --upgrade --upgrade-strategy eager yt-dlp faster-whisper av
           # The hosted image does not ship ffmpeg; the audio extraction and
           # the Groq chunking both need it.
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg > /dev/null
           yt-dlp --version
           ffmpeg -version | head -1
+
+      # Fail early (before any 20-minute download) if the transcription stack
+      # is incompatible. faster_whisper/audio.py calls
+      # av.open(..., metadata_errors="ignore"); opening a missing file with
+      # that keyword raises FileNotFoundError on a compatible av and
+      # TypeError on a stale one.
+      - name: Smoke-test transcription dependencies
+        run: |
+          python3 -c "
+          import av, faster_whisper
+          print('av', av.__version__, 'faster-whisper', faster_whisper.__version__)
+          try:
+              av.open('/nonexistent.mp3', mode='r', metadata_errors='ignore')
+          except TypeError as e:
+              raise SystemExit('incompatible av/faster-whisper: %s' % e)
+          except Exception:
+              pass
+          "
 
       # faster-whisper downloads its model from Hugging Face on first use;
       # keep it between runs (about 500 MB for small.en).

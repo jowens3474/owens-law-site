@@ -56,6 +56,7 @@ import {
   DATA_DIR,
 } from "./lib/meetings.mjs";
 import { fetchUrl } from "./lib/fetch-url.mjs";
+import { decideOutcome } from "./lib/meeting-outcome.mjs";
 import { mkdirSync, rmSync } from "node:fs";
 import { join } from "node:path";
 
@@ -321,7 +322,9 @@ async function main() {
   log(`${jobs.length} video(s) to process; limit ${LIMIT}`);
 
   let changed = 0;
-  for (const job of jobs.slice(0, LIMIT)) {
+  let failed = 0;
+  const batch = jobs.slice(0, LIMIT);
+  for (const job of batch) {
     try {
       let result;
       if (job.reindex) {
@@ -351,6 +354,7 @@ async function main() {
       else index.meetings.push(entry);
       changed++;
     } catch (e) {
+      failed++;
       log(`${job.id} failed: ${e.message}`);
     }
   }
@@ -359,6 +363,12 @@ async function main() {
     log(`wrote ${changed} meeting(s); archive now holds ${index.meetings.filter((m) => m.words > 0).length} transcripts`);
   } else {
     log("nothing written");
+  }
+  const outcome = decideOutcome({ attempted: batch.length, succeeded: batch.length - failed, failed });
+  log(`outcome: ${outcome.status}. ${outcome.message}`);
+  if (outcome.exitCode) {
+    console.error(`::error::Meeting archive failed: ${outcome.message}`);
+    process.exitCode = outcome.exitCode;
   }
 }
 

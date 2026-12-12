@@ -29,11 +29,18 @@ export async function POST(req: Request) {
   }
   const audienceId = process.env.RESEND_PRO_AUDIENCE_ID as string;
   const [first, ...rest] = name.split(/\s+/);
-  const saved = await upsertContact(audienceId, email, {
-    unsubscribed: true,
-    first_name: first || undefined,
-    last_name: rest.join(" ") || (company ? `(${company})` : undefined),
-  });
+  // createOnly: an existing contact (possibly an active paying member) is
+  // left exactly as it is; only new leads are created, unsubscribed.
+  const saved = await upsertContact(
+    audienceId,
+    email,
+    {
+      unsubscribed: true,
+      first_name: first || undefined,
+      last_name: rest.join(" ") || (company ? `(${company})` : undefined),
+    },
+    { createOnly: true },
+  );
   await sendEmail({
     from: pro.from,
     to: site.email,
@@ -45,7 +52,7 @@ export async function POST(req: Request) {
       `Company: ${company || "(none)"}`,
       `Role: ${role || "(none)"}`,
       "",
-      `Contact saved in the Pro audience as unsubscribed: ${saved ? "yes" : "NO (check Resend)"}`,
+      `Contact in the Pro audience (new leads are created unsubscribed; existing contacts are left unchanged): ${saved ? "yes" : "NO (check Resend)"}`,
       "To activate: mark the contact subscribed in Resend after payment or invoice.",
     ].join("\n"),
   });
