@@ -212,6 +212,15 @@ export default function AboutPage() {
           </li>
           <li>
             <Link
+              href="/jackson-state"
+              className="font-bold text-crimson hover:text-crimson-bright"
+            >
+              Jackson State
+            </Link>{" "}
+            <span className="text-muted">·</span> Tigers football, the president&rsquo;s office and the IHL board, the budget, the campus and the stadium.
+          </li>
+          <li>
+            <Link
               href="/category/politics"
               className="font-bold text-crimson hover:text-crimson-bright"
             >
