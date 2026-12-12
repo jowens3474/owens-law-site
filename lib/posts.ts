@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-11",
+    title: "Morning Brief: Dec 11 · Nissan Puts $700M in Canton; Pafford Tops Ambulance Bids",
+    dek: "Nissan will spend nearly $700 million retooling its Canton plant for five body-on-frame models, including a revived Xterra targeted for summer 2029, but the company did not say how many of the roughly 1,500 new jobs land in Mississippi.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-11",
+    publishedAt: "2026-12-12T03:56:01.374Z",
+    views: 0,
+    body: [
+      "Nissan commits $700M to Canton retool: Nissan said Friday it will put nearly $700 million into its Canton Vehicle Assembly Plant to build five body-on-frame Nissan and Infiniti SUVs and trucks, CNBC reported. The lineup includes a revived Xterra, targeted for summer 2029, the next-generation Frontier, and two Infiniti SUVs, the first Infiniti models assembled in Canton since 2009. Nissan put the total U.S. package at $1.4 billion through 2030, split roughly evenly with Smyrna and Decherd in Tennessee, and said it expects about 1,500 new jobs across both states. The company did not say how many of those jobs land in Mississippi, where the plant employs about 3,000, and it did not disclose incentives. Xterra production slipped from late 2028.",
+      "Pafford tops city ambulance scoring: Jackson Fire Chief ReSean Thomas told WLBT that Pafford was the top-scoring firm among five that answered the city's Nov. 24 request for proposals for emergency ambulance service, and the pick now goes to the City Council. Pafford would replace AMR, which serves Jackson under a Hinds County contract that expires in February. Under the RFP, the winner must reach 90 percent of emergency calls within eight minutes, with penalties of $2,000 to $16,000 a month for misses, and must keep 15 ambulances in the city for emergencies plus 10 for non-emergency transport. The district subsidy is about $22,650 a year, which Thomas said Pafford agreed to give back.",
+      "Both maps clear, headed for final passage: The Mississippi House and Senate each passed the other chamber's redistricting resolution Friday, moving the maps into the final stage of the special session Gov. Tate Reeves called for Dec. 9, Mississippi Today and the Clarion Ledger reported. The Senate approved its map 28-18, with Sen. Don Hartness of Ellisville the only Republican joining Democrats, and the Clarion Ledger reported the plan leaves 12 majority-Democratic districts in the 52-member body. The Mississippi Free Press reported the new lines cut three majority-Black districts each from the House and Senate. Republicans said the maps are drawn without regard to race and split fewer counties and precincts. The maps shape the 2027 legislative races.",
+      "Library system says county is $5.46M short: The Jackson/Hinds Library System's board voted Nov. 24 to close five branches, including Bolden/Moore and Fannie Lou Hamer in Jackson, and the numbers behind the decision are now public. Mississippi Today reported the system's fiscal 2027 budget is $4.4 million, and that Hinds County has not matched Jackson's contribution since 2011, leaving the system about $5.46 million below what it requested over 15 years. Supervisors responded with a letter opposing the closures, and board members said they are willing to find more funding. The library said covering operating shortfalls with donations would be unrealistic and financially unsustainable.",
+      "Feds move to seize property in $69M case: Federal prosecutors this week filed a motion seeking forfeiture of property owned by Leigh James Bridges to satisfy the money judgment in her criminal case, WLBT reported. Bridges, the former head of Jackson Area Federal Credit Union, pleaded guilty in September to three counts tied to stealing about $69 million from the now-defunct institution and faces up to 70 years. She is contesting seizure of two properties, saying they were inherited. Regulators liquidated the credit union Sept. 30, with Five Star Credit Union of Dothan, Alabama, assuming share accounts. Separately, downtown property owners' ballots on a 10-year, $10.6 million assessment are due at the Municipal Clerk's Office by 5 p.m. Dec. 15.",
+    ],
+  },
+  {
     slug: "mississippi-state-matt-brock-west-virginia-corey-bell-florida-state-staff",
     title: "Matt Brock Is Officially West Virginia's DC, and Mississippi State's Defensive Staff Is Nearly Gone",
     seoTitle: "Mississippi State: Matt Brock to West Virginia, staff thins",
