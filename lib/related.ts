@@ -3,7 +3,7 @@ import type { Post } from "./posts";
 // Related-coverage picker for the service pages. Pure: give it a list of
 // posts and a topic, and it returns up to `limit` matching stories, newest
 // first, with no repeats. Matching is plain keyword search over a story's
-// headline, dek, category, tags and body.
+// headline, dek, category and tags. Body text is not searched: a passing mention deep in a story is not coverage of the topic.
 
 export type RelatedTopic = "trash" | "schools" | "boilWater" | "homicides";
 
@@ -33,7 +33,6 @@ function haystack(p: Post): string {
     p.category,
     ...(p.categories ?? []),
     ...(p.tags ?? []),
-    ...(p.body ?? []),
   ].join("\n");
 }
 
