@@ -66,6 +66,65 @@ export interface Law {
 
 export const LAWS: Law[] = [
   {
+    slug: "university-faculty-pay-raise-appropriation",
+    bill: "SB 3053",
+    title: "Mississippi's university budget sets aside $2,000 raises for professors",
+    session: "2026 Regular Session",
+    becameLaw: "signed",
+    signedOn: "2026-04-09",
+    effective: "2026-07-01",
+    effectiveNote: "The money covers the budget year that began July 1, 2026 and ends June 30, 2027.",
+    topics: ["Schools","Taxes and budget","Business and jobs"],
+    oneSentence: "Mississippi's budget for its eight public universities includes about $12 million for $2,000 raises for professors and adjunct professors.",
+    whatItDoes: [
+      "SB 3053 is the yearly budget bill for the Board of Trustees of State Institutions of Higher Learning, the board that runs Mississippi's eight public universities. It sends $379,154,701 from the state's general fund, the main pot of state tax money, to the board for the budget year that began July 1, 2026.",
+      "The change readers will notice is the raise. The bill sets aside money for a $2,000 salary increase for professors and adjunct professors, according to the Mississippi Professional Educators' summary of bills passed in 2026. Adjuncts are part-time instructors paid by the course.",
+      "The bill does not order each campus to hand out exactly $2,000. John Pearce, the board's senior associate commissioner for finance, told the board the raises are at the discretion of each university's leader and can be prorated for an adjunct teaching a single class, Magnolia Tribune reported.",
+    ],
+    whyItHappened: [
+      "Mississippi's public university faculty have fallen behind pay in nearby states. Pearce told the board that in the Southeast, four-year faculty average $26,000 more than Mississippi's, and that the board has asked for salary increases since 2019, Magnolia Tribune reported.",
+      "Sen. Dennis DeBar, a Republican from Leakesville who chairs the Senate Education Committee, made the retention case. He said stagnant professor pay pushes faculty down into K-12 teaching, according to Mississippi Today.",
+    ],
+    whatsBehindIt: [
+      "Sen. Briggs Hopson, the Senate Appropriations chairman, filed the bill with six co-sponsors: DeBar, Rita Potts Parks, Nicole Boyd, Albert Butler, Scott DeLano and Benjamin Suber. The Senate passed its version on February 19, 2026, and the Clarion Ledger reported the Senate's higher education package totaled nearly $4.8 billion.",
+      "The House was cooler on the idea. The Clarion Ledger reported in February that it was unclear whether the House, which had passed a teacher raise but not professor salaries, would go along. The two chambers settled the difference in a conference committee, a small group of lawmakers from each chamber who work out disagreements.",
+      "The conference report passed both chambers on March 29, 2026. The Senate roll call shows 49 yes votes, no no votes and two senators not voting, Derrick T. Simmons and Juan Barnett. The Wire could not find a recorded House vote count.",
+    ],
+    whatItCosts: [
+      "The raise pool is about $12 million. Magnolia Tribune reported the Legislature provided $12 million for the $2,000 raises, and Pearce described the state's $16 million share of the universities' budget growth as \"primarily for $2,000 faculty raises.\"",
+      "The state pays, through the general fund and the Education Enhancement Fund, which is fed by sales and use tax money. The bill directs $72,873,070 of Education Enhancement Funds to campus support.",
+      "For a household, the direct effect is on families with a professor: $2,000 a year before taxes, and less for an adjunct teaching one course. The Wire could not find a published per-student or per-household cost.",
+    ],
+    whatChangesForYou: [
+      "If you teach at one of the eight universities, the raise is not automatic. Your campus leader decides whether to award it and how much, so the place to ask is your department or provost's office. The Wire found no published deadline for those decisions.",
+      "If you are a student or parent, the same spring the board approved the raises it also approved tuition increases at four universities and the University of Mississippi Medical Center. Jackson State went up $198 to $9,408, Mississippi State $391 to $10,845, Ole Miss $288 to $10,278 and Southern Miss $400 to $10,684, Magnolia Tribune reported.",
+      "The board also approved a $120 capital improvement fee at Jackson State and a $300 technology fee at Mississippi University for Women. Pearce said campuses must disclose fees alongside advertised tuition.",
+    ],
+    jackson: [
+      "Jackson State University is one of the eight universities covered. The bill sends JSU $651,000 from the Ayers Endowment interest fund, money the courts set aside in the Ayers desegregation case, and $485,000 for the JSU E-Learning Center.",
+      "The University of Mississippi Medical Center in Jackson is not funded by this bill. Magnolia Tribune reported UMMC's total budget is $2.58 billion, with $224.7 million from appropriations.",
+    ],
+    watchFor: [
+      "The next budget year. Pearce told the board the system will ask for $129 million more for fiscal year 2028. Whether the $2,000 becomes permanent or stays a one-year add-on is the question to watch.",
+      "Campus decisions. Each university's leader chooses whether to award the full $2,000, so faculty pay stubs and board minutes are the record to check.",
+      "The 2027 regular session, which starts in January, when the higher education budget comes back up. The Wire found no lawsuit challenging the bill.",
+    ],
+    sources: [
+      { name: "Mississippi Legislature, SB 3053 as sent to the governor", url: "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/3000-3099/SB3053SG.pdf" },
+      { name: "Mississippi Legislature, SB 3053 as passed the Senate", url: "https://billstatus.ls.state.ms.us/documents/2026/html/SB/3000-3099/SB3053PS.htm" },
+      { name: "Mississippi Professional Educators, 2026 bill tracker (final)", url: "https://cdn.ymaws.com/www.mpe.org/resource/resmgr/pdf/2026/final.billtracker.041526.pdf" },
+      { name: "Magnolia Tribune, new laws taking effect July 1, 2026", url: "https://magnoliatribune.com/2026/06/29/from-teacher-pay-to-illegal-immigration-new-laws-set-to-take-effect-in-mississippi/" },
+      { name: "Magnolia Tribune, IHL board approves tuition and fee increases", url: "https://magnoliatribune.com/2026/04/16/ihl-board-approves-tuition-fee-room-rate-increases-at-mississippi-universities" },
+      { name: "Magnolia Tribune, university budget rises 14%", url: "https://magnoliatribune.com/2026/06/18/budget-for-mississippi-universities-increases-14-now-up-to-nearly-6-7-billion" },
+      { name: "Magnolia Tribune, K-12 education budget adopted", url: "https://magnoliatribune.com/2026/03/30/mississippi-lawmakers-adopt-increased-k-12-public-education-budget-even-as-student-totals-decline" },
+      { name: "Clarion Ledger, Senate approves higher education funding", url: "https://www.clarionledger.com/story/news/politics/2026/02/23/mississippi-senate-passes-billions-for-higher-education-funding/88736498007" },
+      { name: "Bill Sponsor, SB 3053 actions and Senate roll call", url: "https://www.billsponsor.com/bills/847633/mississippi-senate-bill-3053-session-2026" },
+    ],
+    author: "Jackson Wire Staff",
+    date: "2026-12-12",
+    note: "The Wire read the bill text as sent to the governor and as passed the Senate, the Mississippi Professional Educators' final 2026 bill tracker, and reporting from Magnolia Tribune and the Clarion Ledger. The editor's note said SB 3063 covers community college faculty; the MPE tracker confirms that, describing a separate $2,000 increase for professors and adjuncts at each community and junior college, and Magnolia Tribune's June 29 roundup pairs the two bills. The Wire could not open the Legislature's billstatus history pages, LegiScan, BillTrack50 or the MPE legislative update, all of which refused automated readers, so the vote counts and the $12 million figure come from secondary sources. A BillTrack50 summary visible only in search results cited $12,013,848 from the Education Enhancement Fund, which the Wire could not verify on a page it read. The Wire did not contact Hopson, DeBar, the Institutions of Higher Learning or any university, and found no fiscal note or lawsuit.",
+  },
+  {
     slug: "driver-education-required-first-license",
     bill: "SB 2695",
     title: "Mississippi now requires driver's ed in every high school, and for every new license",
