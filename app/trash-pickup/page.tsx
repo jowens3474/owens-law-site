@@ -108,27 +108,18 @@ export default function TrashPickupPage() {
           <div className="mt-3 space-y-3 font-sans text-base leading-relaxed">
             {answer.note ? (
               <>
-                {answer.note.text.map((t) => (
-                  <p key={t}>{t}</p>
-                ))}
+                <p>{answer.note.text[0]}</p>
                 <p className="text-sm text-muted">
                   Checked {formatDay(answer.note.checked, { weekday: false })}.{" "}
-                  {answer.note.sources.length === 1 ? "Source" : "Sources"}:{" "}
-                  {answer.note.sources.map((s, i) => (
-                    <span key={s.url}>
-                      {i > 0 ? "; " : ""}
-                      <a href={s.url} className="underline hover:text-crimson">
-                        {s.label}
-                      </a>
-                    </span>
-                  ))}
+                  <a href="#holidays" className="underline hover:text-crimson">
+                    The city&rsquo;s holiday rule, past schedules and sources
+                  </a>
                   .
                 </p>
               </>
             ) : (
               <p>
-                As of {formatDay(TRASH.checked, { weekday: false })}, the city has not
-                announced any change to trash collection for this holiday. See the{" "}
+                The Wire has not yet checked for a city announcement about this holiday. See the{" "}
                 <a href={TRASH.sources.schedule} className="underline hover:text-crimson">
                   city&rsquo;s collection schedule
                 </a>{" "}

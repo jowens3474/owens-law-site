@@ -27,7 +27,7 @@ export const revalidate = 3600;
 const PATH = "/jackson-public-schools";
 const TITLE = `JPS ${SCHOOL_YEAR} Calendar: Winter Break, Key Dates, Board and Pay`;
 const DEK =
-  "Key dates on the 2026-27 school calendar, who sits on the school board and when it meets, what the district has said about its next superintendent, the salary scales and how to enroll a child. Taken from the district’s own pages and state and federal data.";
+  `Key dates on the ${SCHOOL_YEAR} school calendar, who sits on the school board and when it meets, what the district has said about its next superintendent, the salary scales and how to enroll a child. Taken from the district’s own pages and state and federal data.`;
 
 export const metadata: Metadata = {
   title: TITLE,
