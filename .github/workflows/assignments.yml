@@ -1,0 +1,64 @@
+name: Assignments
+
+# The Chief of Staff's assignments for the news and sports desks.
+#
+# Started when the repository owner's account opens an issue titled exactly
+# "Assignments: news" or "Assignments: sports" whose body is the batch as a JSON
+# array. The publisher's Mac opens that issue after the weekly review with a
+# token that has only the Issues permission on this repository: it can open,
+# edit and close issues and comments here, and nothing else. It cannot push,
+# start, cancel or disable workflows, change settings or read secrets. No other
+# workflow in this repository runs on issue events. GitHub always runs the copy
+# of this file on main for issue events. Issues opened by anyone else are
+# ignored. The job runs no installed packages, reads the batch as data (never as
+# shell text) and commits one file: data/assignments.json or
+# data/sports-assignments.json. scripts/assignments-handoff.sh refuses to commit
+# anything else, and scripts/lib/assignment-intake.mjs rejects any batch that is
+# not plain assignment data. The issue is then closed with the result.
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: assignments-${{ github.event.issue.title }}
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: >-
+      github.event.issue.user.login == github.repository_owner &&
+      github.event.issue.author_association == 'OWNER' &&
+      (github.event.issue.title == 'Assignments: news' || github.event.issue.title == 'Assignments: sports')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: true
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Apply the assignments
+        env:
+          ASSIGNMENT_TITLE: ${{ github.event.issue.title }}
+          ASSIGNMENT_ITEMS: ${{ github.event.issue.body }}
+        run: bash scripts/assignments-handoff.sh
+
+      - name: Close the issue with the result
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+          OUTCOME: ${{ job.status }}
+        run: bash scripts/assignments-close-issue.sh
