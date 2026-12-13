@@ -4,7 +4,7 @@ import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, test } from "node:test";
-import { groqBilledSeconds, groqUsage, groqUsageLine, transcribe, transcribeWithGroq } from "./meetings.mjs";
+import { groqBilledSeconds, groqErrorSummary, groqUsage, groqUsageLine, transcribe, transcribeWithGroq } from "./meetings.mjs";
 
 // Real ffmpeg makes the test audio; skipped where ffmpeg is not installed.
 let hasFfmpeg = true;
@@ -46,7 +46,7 @@ test("usage line: estimate at the list price, labelled as separate from verifica
   assert.match(line, /Groq bill is authoritative/);
 });
 
-test("Groq path: cues offset by chunk, usage counted once per successful request, key only in the auth header", { skip: !hasFfmpeg }, async () => {
+test("Groq path, single chunk: cues kept, usage counted once, key only in the auth header", { skip: !hasFfmpeg }, async () => {
   process.env.GROQ_API_KEY = "test-key-not-real";
   const calls = [];
   globalThis.fetch = async (url, init) => {
@@ -69,7 +69,64 @@ test("Groq path: an HTTP error is raised without counting usage, and the error c
   assert.deepEqual(groqUsage, { requests: 0, billedSeconds: 0 });
 });
 
+test("Groq rate-limit error: the public message carries status and error code only, never the key, org id or usage text", async () => {
+  const body = JSON.stringify({
+    error: {
+      message: "Rate limit reached for model whisper-large-v3-turbo in organization org_01abcDEF23 on seconds of audio per hour: Limit 7200, Used 7100, Requested 1200. key test-key-not-real",
+      type: "seconds",
+      code: "rate_limit_exceeded",
+    },
+  });
+  const msg = await groqErrorSummary(new Response(body, { status: 429 }));
+  assert.equal(msg, "groq HTTP 429 (seconds/rate_limit_exceeded)");
+  assert.equal(await groqErrorSummary(new Response("<html>bad gateway org_x</html>", { status: 502 })), "groq HTTP 502");
+  assert.equal(await groqErrorSummary(new Response(JSON.stringify({ error: { type: "org_01abc", code: "a b;c" } }), { status: 400 })), "groq HTTP 400 (abc)");
+});
+
+// Long-audio cases: a 1300 s tone makes two chunks (1200 s + 100 s). Retry
+// waits are shortened so a failing chunk does not take a minute.
+function fastTimers() {
+  const real = globalThis.setTimeout;
+  globalThis.setTimeout = (fn) => real(fn, 0);
+  return () => (globalThis.setTimeout = real);
+}
+let longTone;
+const long = () => (longTone ??= tone(1300));
+
+test("Groq path, two chunks: the second chunk's cues are offset by 1200 s; usage counts both", { skip: !hasFfmpeg }, async () => {
+  process.env.GROQ_API_KEY = "test-key-not-real";
+  let n = 0;
+  globalThis.fetch = async () => {
+    n++;
+    return new Response(JSON.stringify({ segments: [{ start: 5, text: `chunk ${n}` }] }), { status: 200 });
+  };
+  const cues = await transcribeWithGroq(long());
+  assert.deepEqual(cues, [{ t: 5, text: "chunk 1" }, { t: 1205, text: "chunk 2" }]);
+  assert.equal(groqUsage.requests, 2);
+  assert.ok(groqUsage.billedSeconds >= 1290 && groqUsage.billedSeconds <= 1310, `billed ${groqUsage.billedSeconds}`);
+});
+
+test("Groq fails partway: the run rejects and usage counts only the chunk actually billed", { skip: !hasFfmpeg }, async () => {
+  process.env.GROQ_API_KEY = "test-key-not-real";
+  const restore = fastTimers();
+  let n = 0;
+  globalThis.fetch = async () => {
+    n++;
+    if (n === 1) return new Response(JSON.stringify({ segments: [{ start: 5, text: "first" }] }), { status: 200 });
+    return new Response(JSON.stringify({ error: { type: "server_error", code: "internal" } }), { status: 500 });
+  };
+  try {
+    await assert.rejects(transcribeWithGroq(long()), /groq HTTP 500 \(server_error\/internal\)/);
+  } finally {
+    restore();
+  }
+  assert.equal(n, 5, "one success, then four attempts at the second chunk");
+  assert.deepEqual(groqUsage, { requests: 1, billedSeconds: 1200 });
+});
+
 test("unreadable audio is not reported as an empty Groq transcript", async () => {
+  // A missing file makes ffprobe itself fail; the !(total > 0) guard covers
+  // ffprobe answering "N/A" or 0, which this test does not reach.
   process.env.GROQ_API_KEY = "test-key-not-real";
   globalThis.fetch = async () => assert.fail("must not call Groq");
   await assert.rejects(transcribeWithGroq(join(tmpdir(), "does-not-exist.mp3")));

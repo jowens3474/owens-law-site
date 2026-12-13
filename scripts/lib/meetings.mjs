@@ -582,6 +582,26 @@ export function groqUsageLine(u = groqUsage) {
   return `groq transcription usage: ${u.requests} request(s), ${u.billedSeconds} s of audio billed, estimated $${usd.toFixed(3)} (${GROQ_WHISPER_MODEL} at $${GROQ_WHISPER_USD_PER_HOUR}/hour; separate from editorial verification; the Groq bill is authoritative)`;
 }
 
+/**
+ * A Groq error for the public run log: the status and Groq's error type/code
+ * only. The body text itself is never logged: rate-limit messages carry the
+ * organization id and usage figures.
+ */
+export async function groqErrorSummary(res) {
+  let code = "";
+  try {
+    const err = JSON.parse(await res.text())?.error ?? {};
+    code = [err.type, err.code]
+      .filter((v) => typeof v === "string")
+      .map((v) => v.replace(/[^A-Za-z0-9_.-]/g, "").slice(0, 40))
+      .filter((v) => v && !/^org_/i.test(v))
+      .join("/");
+  } catch {
+    // not JSON: status only
+  }
+  return `groq HTTP ${res.status}${code ? ` (${code})` : ""}`;
+}
+
 export async function transcribeWithGroq(audioPath, { log = () => {} } = {}) {
   const key = process.env.GROQ_API_KEY;
   if (!key) throw new Error("GROQ_API_KEY not set");
@@ -605,7 +625,7 @@ export async function transcribeWithGroq(audioPath, { log = () => {} } = {}) {
       log(`groq ${res.status}; retrying in ${wait}s`);
       await new Promise((r) => setTimeout(r, wait * 1000));
     }
-    if (!res.ok) throw new Error(`groq HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
+    if (!res.ok) throw new Error(await groqErrorSummary(res));
     groqUsage.requests += 1;
     groqUsage.billedSeconds += groqBilledSeconds(Math.min(CHUNK, total - start));
     const data = await res.json();

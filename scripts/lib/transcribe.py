@@ -24,17 +24,20 @@ SAMPLE_RATE = 16000
 
 def load_audio(path):
     """Mono 16 kHz float32 samples, decoded by ffmpeg."""
-    out = subprocess.run(
-        ["ffmpeg", "-nostdin", "-loglevel", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(SAMPLE_RATE), "-"],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        check=True,
-    ).stdout
+    try:
+        out = subprocess.run(
+            ["ffmpeg", "-nostdin", "-loglevel", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(SAMPLE_RATE), "-"],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            check=True,
+        ).stdout
+    except subprocess.CalledProcessError as e:
+        raise SystemExit("ffmpeg could not decode the audio: " + e.stderr.decode(errors="replace")[-500:])
     return np.frombuffer(out, dtype=np.float32)
 
 
-def transcribe(model, audio):
-    segments, _info = model.transcribe(audio, language="en", beam_size=1, vad_filter=True, condition_on_previous_text=False)
+def transcribe(model, audio, vad_filter=True):
+    segments, _info = model.transcribe(audio, language="en", beam_size=1, vad_filter=vad_filter, condition_on_previous_text=False)
     cues = []
     for seg in segments:
         text = seg.text.strip()
@@ -57,7 +60,12 @@ def selftest(model_name):
         if not (1.5 * SAMPLE_RATE <= len(audio) <= 2.5 * SAMPLE_RATE):
             raise SystemExit(f"selftest: decoded {len(audio)} samples, expected about {2 * SAMPLE_RATE}")
         model = WhisperModel(model_name, device="cpu", compute_type="int8")
-        transcribe(model, audio)
+        # VAD off: voice detection would drop a pure tone and the model would
+        # never run. This forces the encoder and decoder over real samples.
+        # (The output text is not checked: Whisper may say nothing about a tone.)
+        transcribe(model, audio, vad_filter=False)
+        # And the production path, with voice detection, on the same samples.
+        transcribe(model, audio, vad_filter=True)
     print(f"local whisper selftest ok ({model_name})")
 
 
