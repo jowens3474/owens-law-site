@@ -70,13 +70,14 @@ jobs:
       - name: Install dependencies
         run: |
           npm ci
-          # Why eager: PyAV 19 removed the metadata_errors keyword from
-          # av.open(), but faster-whisper 1.2.1 still passes it and only
-          # requires av>=11, so every fresh install gets av 19.x and failed
-          # with "TypeError: open() got an unexpected keyword argument
-          # 'metadata_errors'". scripts/lib/transcribe.py shims the call, so
-          # no pin is needed. The smoke-test step below proves shim plus
-          # decode before any download.
+          # Upgrade yt-dlp, faster-whisper and av on every run; the eager
+          # strategy upgrades their dependencies too. PyAV 19 removed the
+          # metadata_errors keyword from av.open(), but faster-whisper 1.2.1
+          # still passes it and only requires av>=11, so fresh installs get
+          # av 19.x and failed with "TypeError: open() got an unexpected
+          # keyword argument 'metadata_errors'". scripts/lib/transcribe.py
+          # shims that call, so no pin is needed; the smoke-test step below
+          # proves shim plus decode before any download.
           python3 -m pip install --quiet --upgrade --upgrade-strategy eager yt-dlp faster-whisper av
           # The hosted image does not ship ffmpeg; the audio extraction and
           # the Groq chunking both need it.
@@ -92,7 +93,7 @@ jobs:
       # WhisperModel.transcribe uses). No model is downloaded.
       - name: Smoke-test transcription dependencies
         run: |
-          ffmpeg -loglevel error -f lavfi -i "sine=frequency=440:duration=2" -ac 1 -ar 16000 "$RUNNER_TEMP/smoke.mp3"
+          ffmpeg -nostdin -y -loglevel error -f lavfi -i "sine=frequency=440:duration=2" -ac 1 -ar 16000 "$RUNNER_TEMP/smoke.mp3"
           SMOKE_AUDIO="$RUNNER_TEMP/smoke.mp3" python3 -c "
           import os, sys
           sys.path.insert(0, 'scripts/lib')
