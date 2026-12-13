@@ -1,13 +1,5 @@
 [
   {
-    "bill": "",
-    "hint": "Judicial pay raise of $10,000 to $13,000 for Supreme Court, Court of Appeals, circuit and chancery judges; find the bill number (2026 session).",
-    "sources": [
-      "https://www.supertalk.fm/bill-by-bill-recap-of-the-2026-mississippi-legislative-session/"
-    ],
-    "attempts": 0
-  },
-  {
     "bill": "SB 2294",
     "hint": "Mississippi Math Act and literacy expansion: statewide math initiative (M3) with coaching, universal screening and intervention; literacy work extended to grades 4 to 8; new graduation requirements in financial literacy (J.P. Wilemon Jr. Financial Literacy Act) and computer science including AI; civics in U.S. government courses. Effective July 1, 2026.",
     "sources": [
@@ -110,5 +102,14 @@
     ],
     "attempts": 1,
     "lastError": "entry is too long (857 words; aim for 450 to 800)"
+  },
+  {
+    "bill": "",
+    "hint": "Judicial pay raise of $10,000 to $13,000 for Supreme Court, Court of Appeals, circuit and chancery judges; find the bill number (2026 session).",
+    "sources": [
+      "https://www.supertalk.fm/bill-by-bill-recap-of-the-2026-mississippi-legislative-session/"
+    ],
+    "attempts": 1,
+    "lastError": "whatsBehindIt: a paragraph has 6 sentences (limit 4); whatItCosts: a sentence runs over 40 words (\"Administrative Office of Courts director Katharine...\")"
   }
 ]
