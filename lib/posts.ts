@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-offensive-coordinator-vacancy-who-calls-plays-las-vegas-bowl",
+    title: "Ole Miss's Offensive Coordinator Job Is Open, and the Las Vegas Bowl Is 19 Days Away",
+    seoTitle: "Ole Miss: Who calls plays in the Las Vegas Bowl?",
+    dek: "John David Baker is headed to Baylor, leaving Pete Golding two coordinator vacancies. The staff directory shows who is left to run the offense against USC on Dec. 31.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-12",
+    publishedAt: "2026-12-13T05:33:24.431Z",
+    views: 0,
+    body: [
+      "Ole Miss is looking for an offensive coordinator at the least convenient moment on the calendar. John David Baker, who called the Rebels' plays for one season, is leaving for the same job at Baylor, a move first reported by CBS Sports' Matt Zenitz and 247Sports on Dec. 11 and confirmed by the Waco Tribune-Herald on Friday. Baylor has not announced any of its hires, the Tribune-Herald reported.",
+      "That leaves Pete Golding with two vacancies at once, offensive and defensive coordinator, and a game to play before either is likely filled. No. 21 Ole Miss (8-4, 5-4 SEC) meets No. 12 USC (9-3) in the Las Vegas Bowl on Thursday, Dec. 31, at Allegiant Stadium. Ole Miss lists kickoff at 2:30 p.m. Central on its football schedule; The Rebel Walk reported 2:45 p.m. Central on ESPN.",
+      "The question nobody in Oxford has answered publicly is who calls plays against the Trojans. The school's 2026 staff directory, updated after Baker's reported exit, no longer lists an offensive coordinator. It does list Joe Judge as head coach of offense and quarterbacks coach, and Cody Woodiel as assistant coach, co-offensive coordinator and tight ends coach.",
+      "Judge is the most experienced option on that side of the ball. He coached the New York Giants from 2020-21, and Golding described the split of duties in April as deliberate: Baker called plays while Judge handled the administrative side. \"Retaining Joe was really important for us for the development of the quarterback, but actually from a management standpoint too,\" Golding said April 7, according to the Clarion Ledger.",
+      "There is precedent for a bowl game with a staff in flux. Before the 2025 Fiesta Bowl, Golding worked with four assistants who had already been hired by LSU, and he was blunt about the uncertainty. \"We've got plenty of people in this building who showed up this morning. We'll be just fine,\" he said Jan. 3, per the Clarion Ledger.",
+      "What Baker leaves behind is a good offense that was not quite the 2025 version. Ole Miss averaged 35.1 points and 434.9 yards per game under him, ranking 19th nationally in scoring and 24th in total offense, per figures reported by Yahoo Sports and the Tribune-Herald. The Rebels finished second in total offense the year before under Charlie Weis Jr., and their rushing average fell from 176.3 yards per game in 2025 to 154.2 this season.",
+      "The timing matters beyond the bowl. The early signing period for football closed Dec. 2-4, so the 2027 class is largely signed, and the transfer window does not open until Jan. 4, per the NCAA calendar summaries published by recruiting services. That gives Golding room to make both hires after Dec. 31 without missing a signing date, but it also means the next coordinator inherits a quarterback room without Trinidad Chambliss, who has exhausted his eligibility.",
+      "What's next: Ole Miss plays No. 12 USC in the Las Vegas Bowl on Thursday, Dec. 31, at 2:30 p.m. Central (ESPN), the Rebels' first appearance in that bowl and the first meeting between the two programs. Golding's coordinator hires are the next decisions after that.",
+    ],
+  },
+  {
     slug: "jackson-data-center-moratorium-april-4-2027-ordinance-draft",
     title: "Jackson's Data Center Ban Runs to April 4, 2027. The Rules That Replace It Are Still a Draft.",
     seoTitle: "Jackson: data center ban runs to April 4, 2027",
