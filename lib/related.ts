@@ -3,19 +3,26 @@ import type { Post } from "./posts";
 // Related-coverage picker for the service pages. Pure: give it a list of
 // posts and a topic, and it returns up to `limit` matching stories, newest
 // first, with no repeats. Matching is plain keyword search over a story's
-// headline, dek, category and tags. Body text is not searched: a passing mention deep in a story is not coverage of the topic.
+// headline, dek, category and tags. Body text is not searched: a passing
+// mention deep in a story is not coverage of the topic. Curly apostrophes
+// are treated as straight ones.
 
 export type RelatedTopic = "trash" | "schools" | "boilWater" | "homicides";
 
 export const RELATED_KEYWORDS: Record<RelatedTopic, string[]> = {
-  trash: ["solid waste", "landfill", "garbage", "Richard"],
-  schools: ["Jackson Public Schools", "JPS", "school board", "superintendent"],
+  trash: ["solid waste", "landfill", "garbage", "Richard's Disposal", "Richards Disposal"],
+  // "school board" counts only when paired with Jackson or JPS.
+  schools: ["Jackson Public Schools", "JPS", "Jackson school board", "JPS school board"],
   // Not bare "water": it matched water kiosks and water permits, which are not water-service news.
   boilWater: ["JXN Water", "boil", "boil-water", "water main", "water outage", "water pressure"],
-  homicides: ["homicide", "shooting", "crime", "police", "JPD"],
+  homicides: ["homicide", "murder", "killed", "fatal shooting", "JPD"],
 };
 
 export const RELATED_LIMIT = 4;
+
+function straighten(text: string): string {
+  return text.replace(/[\u2018\u2019]/g, "'");
+}
 
 function escape(term: string): string {
   return term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -23,7 +30,7 @@ function escape(term: string): string {
 
 // Whole-word match that also accepts a plural or possessive ending.
 function matcher(keywords: string[]): RegExp {
-  const parts = keywords.map((k) => escape(k.trim())).filter(Boolean);
+  const parts = keywords.map((k) => escape(straighten(k.trim()))).filter(Boolean);
   return new RegExp(`\\b(?:${parts.join("|")})(?:['’]?s)?\\b`, "i");
 }
 
@@ -34,18 +41,22 @@ function haystack(p: Post): string {
     p.category,
     ...(p.categories ?? []),
     ...(p.tags ?? []),
-  ].join("\n");
+  ]
+    .map(straighten)
+    .join("\n");
 }
 
 export function selectRelated(
   posts: Post[],
   keywords: string[],
   limit: number = RELATED_LIMIT,
+  exclude: string[] = [],
 ): Post[] {
   const parts = keywords.filter((k) => k.trim());
   if (limit <= 0 || parts.length === 0) return [];
   const re = matcher(parts);
-  const seen = new Set<string>();
+  // Slugs already shown elsewhere on the page count as seen.
+  const seen = new Set<string>(exclude);
   const hits: Post[] = [];
   for (const p of posts) {
     if (seen.has(p.slug)) continue;
@@ -66,6 +77,7 @@ export function selectRelatedForTopic(
   posts: Post[],
   topic: RelatedTopic,
   limit: number = RELATED_LIMIT,
+  exclude: string[] = [],
 ): Post[] {
-  return selectRelated(posts, RELATED_KEYWORDS[topic], limit);
+  return selectRelated(posts, RELATED_KEYWORDS[topic], limit, exclude);
 }

@@ -712,7 +712,11 @@ export default function JacksonHomicidesPage() {
         </section>
       )}
 
-      <RelatedCoverage topic="homicides" headingClassName={H2} />
+      <RelatedCoverage
+        topic="homicides"
+        headingClassName={H2}
+        exclude={HOMICIDES.coverageSlugs}
+      />
 
       <div className="mt-14">
         <NewsletterSignup

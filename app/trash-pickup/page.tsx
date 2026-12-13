@@ -316,7 +316,11 @@ export default function TrashPickupPage() {
         </section>
       )}
 
-      <RelatedCoverage topic="trash" headingClassName={H2} />
+      <RelatedCoverage
+        topic="trash"
+        headingClassName={H2}
+        exclude={coverage.map((p) => p.slug)}
+      />
 
       <div className="mt-14">
         <NewsletterSignup
