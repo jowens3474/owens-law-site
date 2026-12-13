@@ -12,7 +12,7 @@ export default function RelatedCoverage({
   topic: RelatedTopic;
   headingClassName: string;
   // Slugs the page already lists in another block, so no story shows twice.
-  exclude?: string[];
+  exclude?: readonly string[];
 }) {
   const posts = selectRelatedForTopic(
     getAllPosts().filter((p) => !isBrief(p)),

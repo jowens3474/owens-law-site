@@ -51,7 +51,7 @@ export function selectRelated(
   posts: Post[],
   keywords: string[],
   limit: number = RELATED_LIMIT,
-  exclude: string[] = [],
+  exclude: readonly string[] = [],
 ): Post[] {
   const parts = keywords.filter((k) => k.trim());
   if (limit <= 0 || parts.length === 0) return [];
@@ -78,7 +78,7 @@ export function selectRelatedForTopic(
   posts: Post[],
   topic: RelatedTopic,
   limit: number = RELATED_LIMIT,
-  exclude: string[] = [],
+  exclude: readonly string[] = [],
 ): Post[] {
   return selectRelated(posts, RELATED_KEYWORDS[topic], limit, exclude);
 }
