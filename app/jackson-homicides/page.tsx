@@ -8,6 +8,7 @@ import {
   TRACKER_COUNTS,
   YEARS,
   rateRows,
+  homicidesTitle,
   type Cite,
   type Figure,
   type YearRow,
@@ -31,12 +32,12 @@ const CHECKED = day(HOMICIDES.checked);
 const CHECKED_SHORT = shortDay(HOMICIDES.checked);
 
 const PATH = "/jackson-homicides";
-const TITLE = "Jackson, MS Homicides by Year: Counts and Their Sources";
+const TITLE = homicidesTitle(Y.year, AS_OF);
 const DEK = `The number of homicides in Jackson for each year since 2015, with who reported each count, and the count so far in ${Y.year}. Police, the FBI and local newsrooms do not always agree, so each number is shown with its source.`;
 
 export const metadata: Metadata = {
   title: TITLE,
-  description: `Homicides in Jackson, Mississippi, by year since 2015, with the source of each count, the ${Y.year} count as of ${AS_OF} and the rate per 100,000 residents.`,
+  description: `Jackson, Mississippi homicides in ${Y.year}: the count as of ${AS_OF}, plus the total for each year since 2015, the source of every count and the rate per 100,000 residents.`,
   alternates: { canonical: PATH },
   openGraph: {
     type: "website",
@@ -156,7 +157,7 @@ export default function JacksonHomicidesPage() {
           Jackson Guide · Public Safety
         </p>
         <h1 className="mt-3 font-serif text-5xl font-black leading-[1.02] sm:text-6xl">
-          Jackson Homicides by Year: Counts and Their Sources
+          Jackson Homicides {Y.year}: Count as of {AS_OF}, and Every Year Since 2015
         </h1>
         <p className="mt-4 max-w-3xl font-sans text-xl leading-relaxed text-muted">{DEK}</p>
       </header>

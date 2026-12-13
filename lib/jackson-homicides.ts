@@ -391,3 +391,9 @@ export const YEARS: YearRow[] = [
     other: [],
   },
 ];
+
+// The page title, with the year of the running count and the date it is
+// current through (`asOf` already formatted, e.g. "Nov. 18").
+export function homicidesTitle(year: number, asOf: string): string {
+  return `Jackson, MS Homicides ${year}: Count as of ${asOf}, With Sources`;
+}

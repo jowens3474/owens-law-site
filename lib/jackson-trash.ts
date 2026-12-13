@@ -2,6 +2,10 @@
 // Solid Waste Division pages unless a note says otherwise. When the city
 // changes a rule, change it here and move CHECKED forward.
 
+// The .ts ending lets node --test load this file; tsconfig does not allow it.
+// @ts-expect-error TS5097
+import { daysBetween } from "./central-time.ts";
+
 export const TRASH = {
   // The day these facts were last compared with the city's pages.
   checked: "2026-11-25",
@@ -81,6 +85,28 @@ export const HOLIDAY_NOTES: Record<string, HolidayNote> = {
       },
     ],
   },
+  "2026-12-25": {
+    text: [
+      "The city had not announced a Christmas 2026 collection schedule when the Wire checked on Dec. 12.",
+      "The city’s standing rule: collection days do not change unless your day falls on or after one of five holidays, Christmas among them. If it does, your garbage is collected on your following collection day.",
+      "Precedent: for Christmas 2024, WLBT reported on Dec. 23, 2024, that Richard’s Disposal would not collect on Christmas Day, with missed routes picked up Saturday, Dec. 28.",
+    ],
+    checked: "2026-12-12",
+    sources: [
+      { label: "City of Jackson, garbage collection schedule", url: "https://jacksonms.gov/government/city-departments/public-works-department/solid-waste-division/garbage-collection-schedule/" },
+      { label: "WLBT, Dec. 23, 2024", url: "https://www.wlbt.com/2024/12/23/jackson-releases-trash-collection-schedule-ahead-christmas-holiday/" },
+    ],
+  },
+  "2027-01-01": {
+    text: [
+      "The city had not announced a New Year’s Day 2027 collection schedule when the Wire checked on Dec. 12.",
+      "The city’s standing rule: collection days do not change unless your day falls on or after one of five holidays, New Year’s Day among them. If it does, your garbage is collected on your following collection day.",
+    ],
+    checked: "2026-12-12",
+    sources: [
+      { label: "City of Jackson, garbage collection schedule", url: "https://jacksonms.gov/government/city-departments/public-works-department/solid-waste-division/garbage-collection-schedule/" },
+    ],
+  },
 };
 
 function iso(y: number, m: number, d: number): string {
@@ -110,4 +136,24 @@ export function upcomingHolidays(today: string, count = 5): TrashHoliday[] {
   return [...holidaysIn(year), ...holidaysIn(year + 1)]
     .filter((h) => h.date >= today)
     .slice(0, count);
+}
+
+export interface HolidayAnswer {
+  holiday: TrashHoliday;
+  daysAway: number;
+  // What the Wire has on file for this holiday, or null when nothing is.
+  note: HolidayNote | null;
+}
+
+// How far ahead the answer box looks for a holiday.
+export const HOLIDAY_WINDOW_DAYS = 14;
+
+// The first collection holiday within `window` days of `today` (yyyy-mm-dd),
+// with its note if one exists. Null when none is that close.
+export function holidayAnswer(today: string, window = HOLIDAY_WINDOW_DAYS): HolidayAnswer | null {
+  const holiday = upcomingHolidays(today, 1)[0];
+  if (!holiday) return null;
+  const daysAway = daysBetween(today, holiday.date);
+  if (daysAway > window) return null;
+  return { holiday, daysAway, note: HOLIDAY_NOTES[holiday.date] ?? null };
 }
