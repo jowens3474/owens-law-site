@@ -37,6 +37,10 @@ on:
         description: "Print what would be written without writing (1 = dry run)"
         required: false
         default: "0"
+      engine:
+        description: "Blank = Groq first, local fallback; 'local' = skip Groq (tests the fallback)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -70,47 +74,17 @@ jobs:
       - name: Install dependencies
         run: |
           npm ci
-          # Upgrade yt-dlp, faster-whisper and av on every run; the eager
-          # strategy upgrades their dependencies too. PyAV 19 removed the
-          # metadata_errors keyword from av.open(), but faster-whisper 1.2.1
-          # still passes it and only requires av>=11, so fresh installs get
-          # av 19.x and failed with "TypeError: open() got an unexpected
-          # keyword argument 'metadata_errors'". scripts/lib/transcribe.py
-          # shims that call, so no pin is needed; the smoke-test step below
-          # proves shim plus decode before any download.
-          python3 -m pip install --quiet --upgrade --upgrade-strategy eager yt-dlp faster-whisper av
+          # faster-whisper is the local fallback. Its own PyAV decoder broke when
+          # PyAV changed its API (TypeError: unexpected keyword argument
+          # 'metadata_errors'), so transcribe.py decodes audio with ffmpeg and
+          # never calls it. The self-test step below proves the fallback works.
+          python3 -m pip install --quiet --upgrade yt-dlp faster-whisper
           # The hosted image does not ship ffmpeg; the audio extraction and
           # the Groq chunking both need it.
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg > /dev/null
           yt-dlp --version
           ffmpeg -version | head -1
-
-      # Fail early (before any 20-minute download) if the transcription stack
-      # cannot decode audio. Generates a 2 s tone with ffmpeg, applies the
-      # av compatibility shim from scripts/lib/transcribe.py, and decodes the
-      # tone through faster_whisper.audio.decode_audio (the same path
-      # WhisperModel.transcribe uses). No model is downloaded.
-      - name: Smoke-test transcription dependencies
-        run: |
-          ffmpeg -nostdin -y -loglevel error -f lavfi -i "sine=frequency=440:duration=2" -ac 1 -ar 16000 "$RUNNER_TEMP/smoke.mp3"
-          SMOKE_AUDIO="$RUNNER_TEMP/smoke.mp3" python3 -c "
-          import os, sys
-          sys.path.insert(0, 'scripts/lib')
-          try:
-              import av, faster_whisper
-              from faster_whisper.audio import decode_audio
-              import transcribe
-              print('av', av.__version__, 'faster-whisper', faster_whisper.__version__)
-              transcribe.apply_av_compat()
-              samples = decode_audio(os.environ['SMOKE_AUDIO'], sampling_rate=16000)
-              n = len(samples)
-          except Exception as e:
-              raise SystemExit('transcription smoke test failed: %s: %s' % (type(e).__name__, e))
-          print('decoded', n, 'samples')
-          if abs(n - 32000) > 3200:
-              raise SystemExit('transcription smoke test failed: expected about 32000 samples, got %d' % n)
-          "
 
       # faster-whisper downloads its model from Hugging Face on first use;
       # keep it between runs (about 500 MB for small.en).
@@ -119,6 +93,26 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: whisper-${{ vars.WHISPER_MODEL || 'small.en' }}
+
+      # Test the local fallback every run, before any long download: decode a
+      # generated tone with ffmpeg and run the real model over it. Groq is the
+      # primary engine, so a broken fallback only warns while Groq is
+      # configured; with no Groq key (or engine=local) it fails the run.
+      - name: Self-test local transcription fallback
+        env:
+          HAS_GROQ: ${{ secrets.GROQ_API_KEY != '' }}
+          ENGINE: ${{ github.event.inputs.engine }}
+          WHISPER_MODEL: ${{ vars.WHISPER_MODEL }}
+        run: |
+          if python3 scripts/lib/transcribe.py --selftest "${WHISPER_MODEL:-small.en}"; then
+            exit 0
+          fi
+          if [ "$HAS_GROQ" = "true" ] && [ "$ENGINE" != "local" ]; then
+            echo "::warning::Local transcription fallback failed its self-test; Groq remains the primary engine. Fix the fallback before relying on it."
+          else
+            echo "::error::Local transcription fallback failed its self-test, and Groq is not in use for this run."
+            exit 1
+          fi
 
       # YouTube requires a proof-of-origin token from datacenter addresses
       # (GitHub runners), otherwise every request gets "confirm you're not a
@@ -160,6 +154,7 @@ jobs:
           BACKFILL: ${{ github.event.inputs.backfill }}
           FORCE: ${{ github.event.inputs.force }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
+          TRANSCRIBE_ENGINE: ${{ github.event.inputs.engine }}
           YTDLP_ARGS: ${{ vars.YTDLP_ARGS }}
         run: node scripts/meeting-archive.mjs
 

@@ -53,6 +53,8 @@ import {
   classifySwagitBody,
   extractAudio,
   transcribe,
+  groqUsage,
+  groqUsageLine,
   DATA_DIR,
 } from "./lib/meetings.mjs";
 import { fetchUrl } from "./lib/fetch-url.mjs";
@@ -364,6 +366,7 @@ async function main() {
   } else {
     log("nothing written");
   }
+  if (groqUsage.requests) log(groqUsageLine());
   const outcome = decideOutcome({ attempted: batch.length, succeeded: batch.length - failed, failed });
   log(`outcome: ${outcome.status}. ${outcome.message}`);
   if (outcome.exitCode) {
