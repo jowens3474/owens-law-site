@@ -70,15 +70,13 @@ jobs:
       - name: Install dependencies
         run: |
           npm ci
-          # Why eager: a run failed on every video with "TypeError: open() got
-          # an unexpected keyword argument 'metadata_errors'" because the
-          # faster-whisper release installed expects a newer PyAV (av) than
-          # the one already on the runner, and a plain --upgrade leaves an
-          # already-satisfied dependency alone. Eager makes pip re-resolve av
-          # (and the other dependencies) to what faster-whisper's metadata
-          # allows. The exact pins are NOT verified: confirm on a runner
-          # (run the smoke test step below) and then pin faster-whisper and av
-          # to the versions that pass.
+          # Why eager: PyAV 19 removed the metadata_errors keyword from
+          # av.open(), but faster-whisper 1.2.1 still passes it and only
+          # requires av>=11, so every fresh install gets av 19.x and failed
+          # with "TypeError: open() got an unexpected keyword argument
+          # 'metadata_errors'". scripts/lib/transcribe.py shims the call, so
+          # no pin is needed. The smoke-test step below proves shim plus
+          # decode before any download.
           python3 -m pip install --quiet --upgrade --upgrade-strategy eager yt-dlp faster-whisper av
           # The hosted image does not ship ffmpeg; the audio extraction and
           # the Groq chunking both need it.
@@ -88,21 +86,29 @@ jobs:
           ffmpeg -version | head -1
 
       # Fail early (before any 20-minute download) if the transcription stack
-      # is incompatible. faster_whisper/audio.py calls
-      # av.open(..., metadata_errors="ignore"); opening a missing file with
-      # that keyword raises FileNotFoundError on a compatible av and
-      # TypeError on a stale one.
+      # cannot decode audio. Generates a 2 s tone with ffmpeg, applies the
+      # av compatibility shim from scripts/lib/transcribe.py, and decodes the
+      # tone through faster_whisper.audio.decode_audio (the same path
+      # WhisperModel.transcribe uses). No model is downloaded.
       - name: Smoke-test transcription dependencies
         run: |
-          python3 -c "
-          import av, faster_whisper
-          print('av', av.__version__, 'faster-whisper', faster_whisper.__version__)
+          ffmpeg -loglevel error -f lavfi -i "sine=frequency=440:duration=2" -ac 1 -ar 16000 "$RUNNER_TEMP/smoke.mp3"
+          SMOKE_AUDIO="$RUNNER_TEMP/smoke.mp3" python3 -c "
+          import os, sys
+          sys.path.insert(0, 'scripts/lib')
           try:
-              av.open('/nonexistent.mp3', mode='r', metadata_errors='ignore')
-          except TypeError as e:
-              raise SystemExit('incompatible av/faster-whisper: %s' % e)
-          except Exception:
-              pass
+              import av, faster_whisper
+              from faster_whisper.audio import decode_audio
+              import transcribe
+              print('av', av.__version__, 'faster-whisper', faster_whisper.__version__)
+              transcribe.apply_av_compat()
+              samples = decode_audio(os.environ['SMOKE_AUDIO'], sampling_rate=16000)
+              n = len(samples)
+          except Exception as e:
+              raise SystemExit('transcription smoke test failed: %s: %s' % (type(e).__name__, e))
+          print('decoded', n, 'samples')
+          if abs(n - 32000) > 3200:
+              raise SystemExit('transcription smoke test failed: expected about 32000 samples, got %d' % n)
           "
 
       # faster-whisper downloads its model from Hugging Face on first use;
