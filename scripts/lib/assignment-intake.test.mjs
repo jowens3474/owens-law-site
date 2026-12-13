@@ -32,6 +32,9 @@ test("anything that is not plain assignment data rejects the whole batch", () =>
   bad([item({ topic: "x".repeat(201) })], /longer than 200/);
   bad([item({ topic: "ok\u001b[2Jhidden" })], /control or invisible/);
   bad([item({ angle: "a‮b" })], /control or invisible/);
+  for (const ch of ["\u{E0041}", "­", "᠎", "️", "؜", "​", ""]) {
+    bad([item({ topic: `ok${ch}x` })], /control or invisible/);
+  }
   bad([item({ type: "quota" })], /not a news desk type/);
   bad([item({ type: "Game Preview" })], /lowercase word/, "sports");
   bad([item({ sources: ["http://example.gov/x"] })], /plain https URL/);

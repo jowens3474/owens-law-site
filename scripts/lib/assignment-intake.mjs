@@ -23,8 +23,10 @@ export const NEW_ITEM_DAYS = 3;
 const LIMITS = { topic: 200, angle: 600, type: 30, source: 300, sources: 5 };
 const KEYS = new Set(["id", "topic", "angle", "type", "sources"]);
 const ID = /^cos-(\d{4})(\d{2})(\d{2})-[a-z0-9][a-z0-9-]{0,50}$/;
-// Control characters (C0, DEL, C1), bidi overrides and isolates, zero-width marks.
-const UNSAFE = /[\u0000-\u001f\u007f-\u009f​-‏‪-‮⁠-⁩﻿]/;
+// Control, format (bidi, zero-width, soft hyphen, Unicode tag characters), private-use,
+// surrogate and unassigned code points, and variation selectors: anything invisible
+// that could carry hidden text to the desk's model.
+const UNSAFE = /[\p{Cc}\p{Cf}\p{Co}\p{Cs}\p{Cn}\p{Variation_Selector}]/u;
 
 export class IntakeError extends Error {
   constructor(message) {

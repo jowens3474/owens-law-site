@@ -3,9 +3,12 @@ name: Assignments
 # The Chief of Staff's assignments for the news and sports desks.
 #
 # Started only by workflow_dispatch, from the publisher's Mac after the weekly
-# review. The token on the Mac has the Actions permission on this repository and
-# nothing else, so it cannot change files, workflows or settings; this job is the
-# only way its request reaches the repository. The job runs no installed
+# review. The token on the Mac has only the Actions permission on this
+# repository. It cannot push, edit workflow files, change settings or read
+# secrets, but it CAN start any existing dispatchable workflow with inputs of its
+# choosing, rerun, cancel or delete runs, and disable workflows; those workflows
+# then commit and publish under their own rules. This job is the route meant for
+# assignments. The job runs no installed
 # packages, reads the batch from inputs as data (never as shell text), and
 # commits one file: data/assignments.json or data/sports-assignments.json.
 # scripts/assignments-handoff.sh refuses to commit anything else, and
@@ -29,7 +32,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: assignments
+  group: assignments-${{ inputs.list }}
   cancel-in-progress: false
 
 jobs:

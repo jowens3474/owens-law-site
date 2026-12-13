@@ -44,6 +44,19 @@ function handoff(work, list, items) {
   });
 }
 
+test("the workflow: contents write only, main only, dispatch only, inputs never in shell text", () => {
+  const yml = readFileSync(join(ROOT, ".github", "workflows", "assignments.yml"), "utf8");
+  const code = yml.split("\n").filter((l) => !/^\s*#/.test(l)).join("\n");
+  assert.match(code, /^on:\n {2}workflow_dispatch:\n/m);
+  assert.doesNotMatch(code, /^\s{2}(push|pull_request\w*|schedule|workflow_run|repository_dispatch):/m);
+  assert.match(code, /^permissions:\n {2}contents: write\n\n/m);
+  assert.equal((code.match(/permissions:/g) ?? []).length, 1, "no job-level permissions");
+  assert.match(code, /if: github\.ref == 'refs\/heads\/main'/);
+  const runs = [...code.matchAll(/^\s+run: (.*)$/gm)].map((m) => m[1]);
+  assert.deepEqual(runs, ["bash scripts/assignments-handoff.sh"]);
+  assert.doesNotMatch(code, /run: \|/, "no multi-line shell");
+});
+
 const today = new Date().toISOString().slice(0, 10).replaceAll("-", "");
 
 test("a valid batch commits exactly one file to main", () => {
