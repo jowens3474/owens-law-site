@@ -139,6 +139,24 @@ test("claim attributed to a source the story does not cite => cannot_check", asy
   assert.ok(r.claims.every((c) => c.reason === "no_cited_source"));
 });
 
+test("deliberate failure: a claim pointed at a URL outside the sources list is cannot_check and is never fetched", async () => {
+  const evil = "https://evil.example/x";
+  const fetchImpl = makeFetch({ [SOURCE_URL]: { body: SOURCE_TEXT }, [evil]: { body: SOURCE_TEXT } });
+  const r = await run({ fetchImpl, allowHosts: ["city.example.gov", "evil.example"], model: makeModel({ claims: () => ({ claims: claimsFor(evil) }) }) });
+  assert.equal(r.release, false);
+  assert.notEqual(r.verdict, "approve");
+  assert.ok(r.claims.every((c) => c.verdict === "cannot_check" && c.reason === "no_cited_source"));
+  assert.ok(!fetchImpl.calls.some((u) => String(u).includes("evil.example")), "the model's URL was never fetched");
+});
+
+test("a sourceRef that wraps a listed URL in other text resolves to that listed source only", async () => {
+  const fetchImpl = makeFetch({ [SOURCE_URL]: { body: SOURCE_TEXT } });
+  const r = await run({ fetchImpl, model: makeModel({ claims: () => ({ claims: claimsFor(`see ${SOURCE_URL} and https://evil.example/y`) }) }) });
+  assert.deepEqual(fetchImpl.calls, [SOURCE_URL]);
+  assert.ok(r.claims.every((c) => c.verdict === "supported"));
+  assert.ok(r.claims.every((c) => c.source === SOURCE_URL), JSON.stringify(r.claims.map((c) => c.source)));
+});
+
 test("uncovered material sentences block approval", async () => {
   const r = await run({ model: makeModel({ claims: () => ({ claims: [claimsFor()[0]] }) }) });
   assert.equal(r.verdict, "revise");

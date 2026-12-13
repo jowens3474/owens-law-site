@@ -9,7 +9,7 @@
 
 export const GROQ_BASE_URL = "https://api.groq.com/openai/v1";
 export const DEFAULT_VERIFY_MODEL = "openai/gpt-oss-120b";
-// USD per million tokens, from Groq's models page as read on 2026-12-13.
+// USD per million tokens, from Groq's models page as read on 2026-12-12.
 export const PRICES = {
   "openai/gpt-oss-120b": { input: 0.33, output: 0.71 },
   "openai/gpt-oss-20b": { input: 0.17, output: 0.36 },

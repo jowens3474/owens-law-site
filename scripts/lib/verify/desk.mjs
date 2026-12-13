@@ -15,6 +15,7 @@
 // What reaches the public run log is limited to counts and cost, never a
 // verdict or a claim.
 import { execSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createChatModel, DEFAULT_VERIFY_MODEL } from "./chat-model.mjs";
 import { createFileStore } from "./file-store.mjs";
@@ -68,7 +69,8 @@ export async function verifyDraft({ desk, post, fetchedUrls, env = process.env, 
   const startedAt = now().toISOString();
   const files = [];
   if (mode !== "shadow" && mode !== "enforce") {
-    log(`[verify] unknown VERIFY_MODE "${mode}"; holding the draft.`);
+    // A GitHub Actions warning, so a typo that stops publication is visible on the run.
+    log(`::warning::[verify] unknown VERIFY_MODE "${slugPart(mode).slice(0, 20)}"; holding the draft.`);
     return { mode, publish: false, files };
   }
 
@@ -132,7 +134,11 @@ export async function verifyDraft({ desk, post, fetchedUrls, env = process.env, 
     estUsd,
   };
 
-  const file = `${RECORDS_DIR}/${startedAt.slice(0, 10)}-${slugPart(desk)}-${slugPart(post.slug)}.json`;
+  // The file name carries a hash of the slug, not the slug, so the public repo
+  // does not reveal the topic of a draft that was held. The slug is inside the
+  // sealed record.
+  const slugId = createHash("sha256").update(String(post.slug ?? "")).digest("hex").slice(0, 16);
+  const file = `${RECORDS_DIR}/${startedAt.slice(0, 10)}-${slugPart(desk)}-${slugId}.json`;
   try {
     const pem = (deps.readPublicKey ?? (() => readFileSync(PUBLIC_KEY_FILE, "utf8")))();
     mkdirSync(RECORDS_DIR, { recursive: true });

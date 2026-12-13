@@ -30,7 +30,8 @@ export function open(sealed, privateKeyPem) {
     { key: privateKeyPem, padding: constants.RSA_PKCS1_OAEP_PADDING, oaepHash: "sha256" },
     Buffer.from(sealed.key, "base64"),
   );
-  const decipher = createDecipheriv("aes-256-gcm", key, Buffer.from(sealed.iv, "base64"));
+  // authTagLength: refuse truncated tags, which Node otherwise accepts.
+  const decipher = createDecipheriv("aes-256-gcm", key, Buffer.from(sealed.iv, "base64"), { authTagLength: 16 });
   decipher.setAuthTag(Buffer.from(sealed.tag, "base64"));
   const text = Buffer.concat([decipher.update(Buffer.from(sealed.data, "base64")), decipher.final()]).toString("utf8");
   return JSON.parse(text);

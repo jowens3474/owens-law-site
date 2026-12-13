@@ -68,7 +68,8 @@ test("shadow: a clean draft is recorded and published; the log shows no verdict"
   const { result, lines, files, opened, sealed } = await run({ mode: "shadow" });
   assert.equal(result.publish, true);
   assert.equal(files.length, 1);
-  assert.match(files[0], /^2026-12-12-autopilot-council-road-contract\.json$/);
+  assert.match(files[0], /^2026-12-12-autopilot-[0-9a-f]{16}\.json$/);
+  assert.doesNotMatch(files[0], /council|road|contract/, "the public file name must not reveal the story");
   assert.equal(opened.record.verdict, "approve");
   assert.equal(opened.story.slug, POST.slug);
   assert.deepEqual(opened.sources, [{ url: SOURCE_URL }]);
@@ -126,8 +127,10 @@ test("enforce: a record that cannot be sealed holds", async () => {
 
 test("an unknown mode holds instead of turning checking off", async () => {
   inTempDir();
-  const r = await verifyDraft({ desk: "autopilot", post: POST, fetchedUrls: [SOURCE_URL], env: { VERIFY_MODE: "shadwo" }, deps: deps(), log: () => {} });
+  const lines = [];
+  const r = await verifyDraft({ desk: "autopilot", post: POST, fetchedUrls: [SOURCE_URL], env: { VERIFY_MODE: "shadwo" }, deps: deps(), log: (l) => lines.push(l) });
   assert.equal(r.publish, false);
+  assert.match(lines.join("\n"), /^::warning::/m, "visible as a warning on the Actions run");
 });
 
 test("shadow after enforcement began holds: no return to shadow", async () => {

@@ -20,7 +20,13 @@ test("seal and open round-trip; the sealed form hides the content", () => {
   const sealed = seal(value, publicKey);
   assert.deepEqual(open(sealed, privateKey), value);
   assert.ok(!JSON.stringify(sealed).includes("Council"));
-  assert.notEqual(seal(value, publicKey).data, sealed.data, "a fresh key and IV each time");
+  const again = seal(value, publicKey);
+  assert.notEqual(again.data, sealed.data, "a fresh key and IV each time");
+  assert.notEqual(again.iv, sealed.iv, "fresh IV");
+  assert.throws(() => open({ ...again, key: sealed.key }, privateKey), "each record has its own data key");
+  assert.equal(Buffer.from(sealed.iv, "base64").length, 12);
+  const short = { ...sealed, tag: Buffer.from(sealed.tag, "base64").subarray(0, 4).toString("base64") };
+  assert.throws(() => open(short, privateKey), "a truncated tag is refused");
 });
 
 test("tampering, a wrong key, or an unknown format fails", () => {
