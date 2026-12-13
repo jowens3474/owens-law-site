@@ -10,6 +10,8 @@ import type { BoilNotice } from "@/lib/boil-water-parse";
 import { formatDay, formatInstant } from "@/lib/central-time";
 import BoilNoticeList from "@/app/components/BoilNoticeList";
 import MoreGuides from "@/app/components/MoreGuides";
+import NewsletterSignup from "@/app/components/NewsletterSignup";
+import RelatedCoverage from "@/app/components/RelatedCoverage";
 
 // Rendered on every request: the list is read from JXN Water (or reused from
 // a read in the last five minutes, see lib/boil-water.ts), so nobody is shown
@@ -313,6 +315,17 @@ export default async function BoilWaterNoticesPage() {
           </ol>
         </section>
       )}
+
+      <RelatedCoverage topic="boilWater" headingClassName={H2} />
+
+      <div className="mt-14">
+        <NewsletterSignup
+          variant="block"
+          placement="svc_boil_water"
+          heading="Get JXN Water and boil-water updates in your inbox."
+          blurb="Free. No spam. Unsubscribe in one click."
+        />
+      </div>
 
       <MoreGuides current="/boil-water-notices" headingClassName={H2} />
 

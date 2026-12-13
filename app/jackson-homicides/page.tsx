@@ -15,6 +15,8 @@ import {
 } from "@/lib/jackson-homicides";
 import { formatDay } from "@/lib/central-time";
 import MoreGuides from "@/app/components/MoreGuides";
+import NewsletterSignup from "@/app/components/NewsletterSignup";
+import RelatedCoverage from "@/app/components/RelatedCoverage";
 
 // Every figure on this page is a dated fact from lib/jackson-homicides.ts.
 // Nothing here is fetched or computed from today's date, so the page is
@@ -710,6 +712,21 @@ export default function JacksonHomicidesPage() {
           </ol>
         </section>
       )}
+
+      <RelatedCoverage
+        topic="homicides"
+        headingClassName={H2}
+        exclude={HOMICIDES.coverageSlugs}
+      />
+
+      <div className="mt-14">
+        <NewsletterSignup
+          variant="block"
+          placement="svc_homicides"
+          heading="Get Jackson crime and public safety reporting in your inbox."
+          blurb="Free. No spam. Unsubscribe in one click."
+        />
+      </div>
 
       <MoreGuides current="/jackson-homicides" headingClassName={H2} />
 
