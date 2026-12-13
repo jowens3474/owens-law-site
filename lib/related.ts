@@ -15,7 +15,8 @@ export const RELATED_KEYWORDS: Record<RelatedTopic, string[]> = {
   schools: ["Jackson Public Schools", "JPS", "Jackson school board", "JPS school board"],
   // Not bare "water": it matched water kiosks and water permits, which are not water-service news.
   boilWater: ["JXN Water", "boil", "boil-water", "water main", "water outage", "water pressure"],
-  homicides: ["homicide", "murder", "killed", "fatal shooting", "JPD"],
+  // Not bare "killed": headlines use it for votes and bills ("the council killed a repeal bid").
+  homicides: ["homicide", "murder", "fatal shooting", "shot and killed", "JPD"],
 };
 
 export const RELATED_LIMIT = 4;
