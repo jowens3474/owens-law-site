@@ -9,6 +9,7 @@ import { getAllRulings } from "@/lib/rulings";
 import { categories } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
 import { GUIDES } from "@/lib/guides";
+import { JSU_PATH } from "@/lib/jackson-state";
 
 // Refresh at most daily; deploys rebuild it sooner. Each refresh is a billed
 // cache write on Vercel.
@@ -82,6 +83,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     {
       url: absoluteUrl("/data-centers"),
+      lastModified: latest,
+      changeFrequency: "daily",
+      priority: 0.8,
+    },
+    {
+      url: absoluteUrl(JSU_PATH),
       lastModified: latest,
       changeFrequency: "daily",
       priority: 0.8,

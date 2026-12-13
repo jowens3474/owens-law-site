@@ -48,6 +48,15 @@ export default function SportsPage() {
         <h1 className="mt-1 font-serif text-4xl font-black sm:text-5xl">Sports</h1>
         <p className="mt-2 max-w-2xl font-sans text-lg text-muted">{DEK}</p>
         <SportsTabs />
+        <p className="mt-3 font-sans text-sm text-muted">
+          Also on the Wire:{" "}
+          <Link
+            href="/jackson-state"
+            className="font-bold text-crimson hover:text-crimson-bright"
+          >
+            Jackson State University coverage
+          </Link>
+        </p>
       </header>
 
       <div className="mt-8 grid gap-12 lg:grid-cols-3">

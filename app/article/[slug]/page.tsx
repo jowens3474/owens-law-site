@@ -18,6 +18,7 @@ import { site, categoryByName } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
 import { SPORTS_SECTIONS } from "@/lib/sports";
 import { SENATE_RACE, SENATE_TAG } from "@/lib/senate-race";
+import { JSU_PATH, isJsuPost } from "@/lib/jackson-state";
 import ArticleImage from "@/app/components/ArticleImage";
 import Timeline from "@/app/components/Timeline";
 import CategoryTag from "@/app/components/CategoryTag";
@@ -355,19 +356,29 @@ export default async function ArticlePage({
             ),
           };
           const hubTag = post.tags?.find((t) => hubMap[t]);
-          if (!hubTag) return null;
-          const hub = hubMap[hubTag];
+          const hubs = hubTag ? [hubMap[hubTag]] : [];
+          // Jackson State has no tag; the same matcher the hub page uses.
+          if (isJsuPost(post)) {
+            hubs.push({
+              label: "Jackson State University: all of our coverage",
+              href: JSU_PATH,
+            });
+          }
+          if (hubs.length === 0) return null;
           return (
             <aside className="mt-10 border border-rule p-5">
               <p className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">
                 From this beat
               </p>
-              <Link
-                href={hub.href}
-                className="mt-2 inline-block font-serif text-lg font-bold hover:text-crimson"
-              >
-                {hub.label} →
-              </Link>
+              {hubs.map((hub) => (
+                <Link
+                  key={hub.href}
+                  href={hub.href}
+                  className="mt-2 block font-serif text-lg font-bold hover:text-crimson"
+                >
+                  {hub.label} →
+                </Link>
+              ))}
             </aside>
           );
         })()}

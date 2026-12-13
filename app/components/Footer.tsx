@@ -152,6 +152,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/jackson-state"
+                  className="font-sans text-sm hover:text-crimson"
+                >
+                  Jackson State
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/explainers"
                   className="font-sans text-sm hover:text-crimson"
                 >
