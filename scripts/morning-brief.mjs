@@ -15,8 +15,11 @@ import { DATA_TOOLS, DATA_TOOL_NAMES, runDataTool } from "./lib/data-tools.mjs";
 import { pingIndexNow } from "./lib/indexnow.mjs";
 import { MISSION_PROMPT } from "./lib/mission.mjs";
 import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
+import { commitHeld, verifyDraft } from "./lib/verify/desk.mjs";
 
 const POSTS_FILE = "lib/posts.ts";
+// Pages fetch_url read successfully: the source list the verification gate checks.
+const fetchedUrls = [];
 
 // The federal criminal case is looked up through scripts/lib/courtlistener.mjs.
 const courtListener = createCourtListener({ prefix: "brief" });
@@ -419,6 +422,7 @@ Process:
         console.log(`[brief] fetch_url: ${args?.url}`);
         try {
           const { contentType, text } = await fetchUrl(args.url);
+          fetchedUrls.push(args.url);
           const truncated =
             text.length > 12000 ? text.slice(0, 12000) + "\n\n[truncated]" : text;
           messages.push({
@@ -517,6 +521,21 @@ ${brief.body.map((p) => `      ${JSON.stringify(p)},`).join("\n")}
     process.exit(1);
   }
 
+  // Independent verification (scripts/lib/verify/desk.mjs): records only in
+  // shadow mode; in enforce mode a draft it does not clear is held.
+  const verification = await verifyDraft({
+    desk: "morning-brief",
+    post: { slug: brief.slug, title: brief.title, dek: brief.dek, body: brief.body },
+    fetchedUrls,
+  });
+  if (!verification.publish) {
+    execSync(`git config user.name "Jackson Wire Autopilot"`, { stdio: "inherit" });
+    execSync(`git config user.email "autopilot@thejacksonwire.com"`, { stdio: "inherit" });
+    commitHeld({ files: verification.files, label: "Morning Brief" });
+    console.log("[brief] Draft held for editorial review; nothing published.");
+    return;
+  }
+
   writeFileSync(POSTS_FILE, updated);
   console.log(`[brief] Wrote ${POSTS_FILE}.`);
 
@@ -527,7 +546,7 @@ ${brief.body.map((p) => `      ${JSON.stringify(p)},`).join("\n")}
   execSync(`git config user.email "autopilot@thejacksonwire.com"`, {
     stdio: "inherit",
   });
-  execSync(`git add ${POSTS_FILE}`, { stdio: "inherit" });
+  execSync(`git add ${[POSTS_FILE, ...verification.files].join(" ")}`, { stdio: "inherit" });
   const commitMsg = `Morning Brief: ${brief.title}`;
   // Pass the message on stdin: headlines contain $ and quotes that a shell
   // would otherwise expand or break on.
