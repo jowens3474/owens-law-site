@@ -1,8 +1,12 @@
 // Facts for /jackson-public-schools. Everything here is from the Jackson
 // Public School District's own website and files, the Mississippi Department
 // of Education or the National Center for Education Statistics. When a source
-// changes, change it here and move `checked` forward. This file has no
-// imports so its test can load it directly.
+// changes, change it here and move `checked` forward. Its one import ends in
+// .ts so its test can load it directly.
+
+// The .ts ending lets node --test load this file; tsconfig does not allow it.
+// @ts-expect-error TS5097
+import { daysBetween } from "./central-time.ts";
 
 const JPS_SITE = "https://www.jackson.k12.ms.us";
 
@@ -312,16 +316,12 @@ const BREAK_LEAD_DAYS = 21;
 
 const WINTER_BREAK = "Winter holiday break";
 
-function dayCount(from: string, to: string): number {
-  return Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / 86400000);
-}
-
 // The one-line answer at the top of the page, as data: during or within three
 // weeks of the winter break, the break and the day students return; otherwise
 // the next day off. Null when nothing on the calendar is left.
 export function scheduleLead(today: string): ScheduleLead | null {
   const winter = SCHOOL_DATES.find((d) => d.name === WINTER_BREAK);
-  if (winter && today <= lastDayOf(winter) && dayCount(today, winter.start) <= BREAK_LEAD_DAYS) {
+  if (winter && today <= lastDayOf(winter) && daysBetween(today, winter.start) <= BREAK_LEAD_DAYS) {
     const returns = SCHOOL_DATES.filter(
       (d) => d.name === "Students return" && d.start > lastDayOf(winter),
     ).sort((a, b) => a.start.localeCompare(b.start))[0];
@@ -335,4 +335,25 @@ export function scheduleLead(today: string): ScheduleLead | null {
     (d) => /closure|No school/i.test(d.detail ?? "") || /break/i.test(d.name),
   );
   return off ? { kind: "next-day-off", entry: off } : null;
+}
+
+// How the page names itself. Winter-break wording belongs only while the lead
+// is about the break (coming up or under way); otherwise the title, heading
+// and description stay neutral so they do not promise a break that has passed.
+export interface CalendarWording {
+  topics: string;
+  description: string;
+}
+
+export function calendarWording(lead: ScheduleLead | null): CalendarWording {
+  const onBreak = lead?.kind === "break-upcoming" || lead?.kind === "break-underway";
+  return onBreak
+    ? {
+        topics: "Winter Break, Key Dates, Board and Pay",
+        description: `Jackson Public Schools (JPS) ${SCHOOL_YEAR} calendar: winter break dates, the day classes resume and other key dates, plus school board meetings, the superintendent, teacher pay and enrollment.`,
+      }
+    : {
+        topics: "Key Dates, Board and Pay",
+        description: `Jackson Public Schools (JPS) ${SCHOOL_YEAR} calendar: key dates, plus school board meetings, the superintendent, teacher pay and enrollment.`,
+      };
 }

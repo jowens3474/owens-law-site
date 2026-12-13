@@ -2,6 +2,10 @@
 // Solid Waste Division pages unless a note says otherwise. When the city
 // changes a rule, change it here and move CHECKED forward.
 
+// The .ts ending lets node --test load this file; tsconfig does not allow it.
+// @ts-expect-error TS5097
+import { daysBetween } from "./central-time.ts";
+
 export const TRASH = {
   // The day these facts were last compared with the city's pages.
   checked: "2026-11-25",
@@ -97,12 +101,10 @@ export const HOLIDAY_NOTES: Record<string, HolidayNote> = {
     text: [
       "The city had not announced a New Year’s Day 2027 collection schedule when the Wire checked on Dec. 12.",
       "The city’s standing rule: collection days do not change unless your day falls on or after one of five holidays, New Year’s Day among them. If it does, your garbage is collected on your following collection day.",
-      "Precedent: for New Year’s Day 2025, WLBT reported that Richard’s Disposal would be closed, with missed routes picked up Saturday, Jan. 4.",
     ],
     checked: "2026-12-12",
     sources: [
       { label: "City of Jackson, garbage collection schedule", url: "https://jacksonms.gov/government/city-departments/public-works-department/solid-waste-division/garbage-collection-schedule/" },
-      { label: "WLBT, Dec. 23, 2024", url: "https://www.wlbt.com/2024/12/23/jackson-releases-trash-collection-schedule-ahead-christmas-holiday/" },
     ],
   },
 };
@@ -151,9 +153,7 @@ export const HOLIDAY_WINDOW_DAYS = 14;
 export function holidayAnswer(today: string, window = HOLIDAY_WINDOW_DAYS): HolidayAnswer | null {
   const holiday = upcomingHolidays(today, 1)[0];
   if (!holiday) return null;
-  const daysAway = Math.round(
-    (Date.parse(`${holiday.date}T00:00:00Z`) - Date.parse(`${today}T00:00:00Z`)) / 86400000,
-  );
+  const daysAway = daysBetween(today, holiday.date);
   if (daysAway > window) return null;
   return { holiday, daysAway, note: HOLIDAY_NOTES[holiday.date] ?? null };
 }

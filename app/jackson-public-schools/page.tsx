@@ -12,6 +12,7 @@ import {
   isUnderWay,
   lastDayOf,
   scheduleLead,
+  calendarWording,
   upcomingBoardMeetings,
   upcomingSchoolDates,
   type ScheduleLead,
@@ -25,28 +26,32 @@ import MoreGuides from "@/app/components/MoreGuides";
 export const revalidate = 3600;
 
 const PATH = "/jackson-public-schools";
-const TITLE = `JPS ${SCHOOL_YEAR} Calendar: Winter Break, Key Dates, Board and Pay`;
 const DEK =
   `Key dates on the ${SCHOOL_YEAR} school calendar, who sits on the school board and when it meets, what the district has said about its next superintendent, the salary scales and how to enroll a child. Taken from the district’s own pages and state and federal data.`;
 
-export const metadata: Metadata = {
-  title: TITLE,
-  description:
-    `Jackson Public Schools (JPS) ${SCHOOL_YEAR} calendar: winter break dates, the day classes resume and other key dates, plus school board meetings, the superintendent, teacher pay and enrollment.`,
-  alternates: { canonical: PATH },
-  openGraph: {
-    type: "website",
-    title: `${TITLE} | ${site.name}`,
-    description: DEK,
-    url: absoluteUrl(PATH),
-    siteName: site.name,
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: `${TITLE} | ${site.name}`,
-    description: DEK,
-  },
-};
+// The title, heading and description follow the schedule: winter-break wording
+// only while the lead is about the break, set by the date in Jackson.
+export function generateMetadata(): Metadata {
+  const wording = calendarWording(scheduleLead(centralToday()));
+  const title = `JPS ${SCHOOL_YEAR} Calendar: ${wording.topics}`;
+  return {
+    title,
+    description: wording.description,
+    alternates: { canonical: PATH },
+    openGraph: {
+      type: "website",
+      title: `${title} | ${site.name}`,
+      description: DEK,
+      url: absoluteUrl(PATH),
+      siteName: site.name,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} | ${site.name}`,
+      description: DEK,
+    },
+  };
+}
 
 const H2 =
   "mb-5 border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink";
@@ -103,6 +108,8 @@ export default function JacksonPublicSchoolsPage() {
   const boardWhere = `${JPS.board.room} at ${JPS.board.address}`;
   const lead = scheduleLead(today);
   const leadText = lead ? leadSentence(lead, today) : null;
+  const wording = calendarWording(lead);
+  const TITLE = `JPS ${SCHOOL_YEAR} Calendar: ${wording.topics}`;
 
   const facts = [
     {
@@ -158,7 +165,7 @@ export default function JacksonPublicSchoolsPage() {
           Jackson Guide · Schools
         </p>
         <h1 className="mt-3 font-serif text-5xl font-black leading-[1.02] sm:text-6xl">
-          Jackson Public Schools {SCHOOL_YEAR} Calendar: Winter Break, Key Dates, Board and Pay
+          Jackson Public Schools {SCHOOL_YEAR} Calendar: {wording.topics}
         </h1>
         {leadText && (
           <p className="mt-5 max-w-3xl border-l-4 border-crimson pl-4 font-serif text-2xl font-bold leading-snug">
@@ -187,7 +194,7 @@ export default function JacksonPublicSchoolsPage() {
 
       {/* Calendar */}
       <section className="mt-12" id="calendar">
-        <h2 className={H2}>The 2026-27 School Calendar</h2>
+        <h2 className={H2}>The {SCHOOL_YEAR} School Calendar</h2>
         <div className="grid gap-10 md:grid-cols-[3fr_2fr]">
           <div className="space-y-4 font-sans text-base leading-relaxed">
             {next ? (
@@ -198,7 +205,7 @@ export default function JacksonPublicSchoolsPage() {
               </h3>
             ) : (
               <p>
-                The dates on the district’s 2026-27 calendar have passed, and this page
+                The dates on the district’s {SCHOOL_YEAR} calendar have passed, and this page
                 does not yet have a later calendar. See the{" "}
                 <a href={JPS.sources.calendar} className={LINK}>
                   district’s calendar page
@@ -260,7 +267,7 @@ export default function JacksonPublicSchoolsPage() {
               </a>{" "}
               or its{" "}
               <a href={JPS.sources.calendarPdf} className={`font-bold ${LINK}`}>
-                official 2026-27 calendar (PDF)
+                official {SCHOOL_YEAR} calendar (PDF)
               </a>{" "}
               before you plan around a date.
             </p>
@@ -283,7 +290,7 @@ export default function JacksonPublicSchoolsPage() {
               </ol>
             ) : (
               <p className="mt-3 font-sans text-base leading-relaxed">
-                No later dates are on the 2026-27 calendar.
+                No later dates are on the {SCHOOL_YEAR} calendar.
               </p>
             )}
           </div>
@@ -292,7 +299,7 @@ export default function JacksonPublicSchoolsPage() {
 
       {/* All key dates */}
       <section className="mt-14" id="key-dates">
-        <h2 className={H2}>All Key Dates for 2026-27</h2>
+        <h2 className={H2}>All Key Dates for {SCHOOL_YEAR}</h2>
         <div className="grid gap-10 md:grid-cols-2">
           {years.map((y) => (
             <div key={y}>
@@ -406,7 +413,7 @@ export default function JacksonPublicSchoolsPage() {
             </ol>
           ) : (
             <p className="font-sans text-base leading-relaxed">
-              The dates on the board’s 2026-27 schedule have passed, and this page does not
+              The dates on the board’s {SCHOOL_YEAR} schedule have passed, and this page does not
               yet have a later schedule. See the{" "}
               <a href={JPS.sources.boardMeetings} className={LINK}>
                 district’s board meetings page
@@ -427,7 +434,7 @@ export default function JacksonPublicSchoolsPage() {
               </a>{" "}
               or the{" "}
               <a href={JPS.sources.boardSchedulePdf} className={LINK}>
-                2026-27 meeting schedule (PDF)
+                {SCHOOL_YEAR} meeting schedule (PDF)
               </a>{" "}
               before you go. For questions about a meeting, call the board’s office at{" "}
               <a
