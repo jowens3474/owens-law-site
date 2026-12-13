@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-12",
+    title: "Morning Brief: Dec 12 · Maps Pass Without Reeves; Downtown BID Ballots Due Tuesday",
+    dek: "Lawmakers finished new House and Senate maps Friday night, and downtown property owners have until 5 p.m. Tuesday to return ballots on a 10-year, $10.6 million assessment.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-12",
+    publishedAt: "2026-12-13T02:32:27.129Z",
+    views: 0,
+    body: [
+      "Legislative maps pass, qualifying opens Jan 4: Both chambers approved the other's map Friday night, WLBT reported, and unlike the judicial map the legislative lines do not require Gov. Tate Reeves's signature. The new districts govern all 174 seats in the 2027 elections. Sen. Brice Wiggins, a Republican on the Joint Redistricting Committee, said the timing was driven by the qualifying period, which begins Jan. 4. Senate Minority Leader Derrick Simmons said minority voting strength \"has in fact been diminished,\" and Sen. Theresa Gillespie-Isom called it voter suppression. The House had to vote twice after too few members were present for the first vote to stand. Candidates file against these lines in 23 days.",
+      "Downtown owners have until Tuesday on $10.6M: Ballots in the Downtown Jackson Business Improvement District election are due at the Municipal Clerk's Office by 5 p.m. Dec. 15, per the notice from Clerk Angela Harris reported by the Clarion Ledger. The assessment is 11 cents per gross square foot on non-tax-exempt land and buildings, projected at about $1.06 million a year, or roughly $10.6 million over the 10-year term starting Jan. 1, 2027. Approval requires 60% of property owners, with votes weighted by each parcel's assessment, so the largest buildings decide it. The money would fund public safety, beautification, marketing and economic development downtown.",
+      "Hinds letter freezes library money: Hinds County sent the Jackson/Hinds Library System a letter dated Dec. 9 stating \"this meeting must be held prior to any further disbursement of funds to the library system from Hinds County,\" WLBT reported Friday. The system's board voted last month to close five branches: Bolden/Moore and Fannie Lou Hamer in Jackson, plus branches in Bolton, Edwards and Byram. Mississippi Today reported the county has not matched Jackson's contributions since 2011, and that the system warned supervisors in August that flat funding would force closures. Supervisors meet again Dec. 21 at 9 a.m. in the Chancery Court Building board room.",
+      "City asks state for $46M, led by roads: The council adopted a 2027 legislative package totaling more than $46 million: $20 million for roads and infrastructure, $17 million for water and wastewater stabilization, $6 million for blight elimination, $2.25 million for homelessness and $1 million for animal control, according to the Jackson Association of Neighborhoods recap of the Dec. 1 meeting. These are requests to lawmakers, not awards. Separately, the council ratified a $63,986,271 Justice Department Model Cities award on a 5-2 vote, with Tina Clay and Brian Grizzell opposed, and pulled a $295,200 Public Works lease at 3880 Bullard Street to negotiate a better price.",
+      "Metro jobs grow while payroll shrinks: Jackson MSA nonfarm jobs hit 303.6 thousand in October, up from 300.5 thousand in May, but the number of residents counted as employed fell to 269,503 from 274,335 over the same five months, BLS data show. The unemployment rate rose to 3.3% from 3.2%, still below Mississippi's 3.4%. The gap points to commuters filling metro payrolls while city residents drop out of work. Meanwhile MDA Executive Director Bill Cork told a Stennis Capitol Press Forum luncheon in Jackson the state will announce another 2,000-job project within 60 days, per Magnolia Tribune. Watch whether any of it lands in Hinds.",
+    ],
+  },
+  {
     slug: "ole-miss-both-coordinator-jobs-open-baker-baylor-las-vegas-bowl",
     title: "Ole Miss Is Replacing Both Coordinators at Once, and the Las Vegas Bowl Comes First",
     seoTitle: "Ole Miss: Both coordinator jobs open before Las Vegas Bowl",
