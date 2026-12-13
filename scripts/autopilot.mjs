@@ -29,8 +29,11 @@ import {
 } from "./lib/assignments.mjs";
 import { checkSeoTitle, SEO_TITLE_MAX } from "./lib/seo-title.mjs";
 import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
+import { commitHeld, verifyDraft } from "./lib/verify/desk.mjs";
 
 const POSTS_FILE = "lib/posts.ts";
+// Pages fetch_url read successfully: the source list the verification gate checks.
+const fetchedUrls = [];
 const CATEGORIES = [
   "Business",
   "Economy",
@@ -587,6 +590,7 @@ Use date "${today}". Pick a category from: ${CATEGORIES.join(", ")}.${assignment
         console.log(`[autopilot] fetch_url: ${args?.url}`);
         try {
           const { contentType, text } = await fetchUrl(args.url);
+          fetchedUrls.push(args.url);
           const truncated =
             text.length > 18000 ? text.slice(0, 18000) + "\n\n[truncated]" : text;
           messages.push({
@@ -708,6 +712,28 @@ ${article.body.map((p) => `      ${JSON.stringify(p)},`).join("\n")}
     process.exit(1);
   }
 
+  // Independent verification (scripts/lib/verify/desk.mjs). In shadow mode it
+  // only records; in enforce mode a draft it does not clear is held, and only
+  // its sealed record is committed. The assignment list is left alone.
+  const verification = await verifyDraft({
+    desk: "autopilot",
+    post: {
+      slug: article.slug,
+      title: article.title,
+      ...(seo.ok ? { seoTitle: seo.value } : {}),
+      dek: article.dek,
+      body: article.body,
+    },
+    fetchedUrls,
+  });
+  if (!verification.publish) {
+    execSync(`git config user.name "Jackson Wire Autopilot"`, { stdio: "inherit" });
+    execSync(`git config user.email "autopilot@thejacksonwire.com"`, { stdio: "inherit" });
+    commitHeld({ files: verification.files, label: "news desk" });
+    console.log("[autopilot] Draft held for editorial review; nothing published.");
+    return;
+  }
+
   writeFileSync(POSTS_FILE, updated);
   console.log(`[autopilot] Wrote ${POSTS_FILE}.`);
 
@@ -715,7 +741,7 @@ ${article.body.map((p) => `      ${JSON.stringify(p)},`).join("\n")}
   // the back (dropping it on its second skip). The list goes into the same
   // commit as the article, so a publish stays one commit and one deploy. A run
   // that publishes nothing leaves the list alone.
-  const filesToCommit = [POSTS_FILE];
+  const filesToCommit = [POSTS_FILE, ...verification.files];
   let commitMsg = `Autopilot: ${article.title}`;
   if (assignment) {
     const result = applyOutcome(
