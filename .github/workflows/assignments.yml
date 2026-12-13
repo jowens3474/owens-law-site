@@ -2,43 +2,38 @@ name: Assignments
 
 # The Chief of Staff's assignments for the news and sports desks.
 #
-# Started only by workflow_dispatch, from the publisher's Mac after the weekly
-# review. The token on the Mac has only the Actions permission on this
-# repository. It cannot push, edit workflow files, change settings or read
-# secrets, but it CAN start any existing dispatchable workflow with inputs of its
-# choosing, rerun, cancel or delete runs, and disable workflows; those workflows
-# then commit and publish under their own rules. This job is the route meant for
-# assignments. The job runs no installed
-# packages, reads the batch from inputs as data (never as shell text), and
-# commits one file: data/assignments.json or data/sports-assignments.json.
-# scripts/assignments-handoff.sh refuses to commit anything else, and
-# scripts/lib/assignment-intake.mjs rejects any batch that is not plain
-# assignment data.
+# Started when the repository owner's account opens an issue titled exactly
+# "Assignments: news" or "Assignments: sports" whose body is the batch as a JSON
+# array. The publisher's Mac opens that issue after the weekly review with a
+# token that has only the Issues permission on this repository: it can open,
+# edit and close issues and comments here, and nothing else. It cannot push,
+# start, cancel or disable workflows, change settings or read secrets. No other
+# workflow in this repository runs on issue events. GitHub always runs the copy
+# of this file on main for issue events. Issues opened by anyone else are
+# ignored. The job runs no installed packages, reads the batch as data (never as
+# shell text) and commits one file: data/assignments.json or
+# data/sports-assignments.json. scripts/assignments-handoff.sh refuses to commit
+# anything else, and scripts/lib/assignment-intake.mjs rejects any batch that is
+# not plain assignment data. The issue is then closed with the result.
 
 on:
-  workflow_dispatch:
-    inputs:
-      list:
-        description: "Which desk list: news or sports"
-        required: true
-        type: choice
-        options: [news, sports]
-      items:
-        description: "The Chief of Staff's assignments for that desk, as a JSON array"
-        required: true
-        type: string
+  issues:
+    types: [opened]
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
-  group: assignments-${{ inputs.list }}
+  group: assignments-${{ github.event.issue.title }}
   cancel-in-progress: false
 
 jobs:
   apply:
-    # Only the reviewed copy of this workflow on main may run.
-    if: github.ref == 'refs/heads/main'
+    if: >-
+      github.event.issue.user.login == github.repository_owner &&
+      github.event.issue.author_association == 'OWNER' &&
+      (github.event.issue.title == 'Assignments: news' || github.event.issue.title == 'Assignments: sports')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -56,6 +51,14 @@ jobs:
 
       - name: Apply the assignments
         env:
-          ASSIGNMENT_LIST: ${{ inputs.list }}
-          ASSIGNMENT_ITEMS: ${{ inputs.items }}
+          ASSIGNMENT_TITLE: ${{ github.event.issue.title }}
+          ASSIGNMENT_ITEMS: ${{ github.event.issue.body }}
         run: bash scripts/assignments-handoff.sh
+
+      - name: Close the issue with the result
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+          OUTCOME: ${{ job.status }}
+        run: bash scripts/assignments-close-issue.sh

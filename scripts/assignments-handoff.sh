@@ -2,8 +2,16 @@
 # The Assignments workflow's only step. Applies the Chief of Staff's batch to one
 # desk list and pushes a commit that changes that one file and nothing else.
 # Retries from a fresh copy of main if a desk pushed in the meantime.
-#   ASSIGNMENT_LIST=news|sports ASSIGNMENT_ITEMS='[...]' bash scripts/assignments-handoff.sh
+#   ASSIGNMENT_TITLE='Assignments: news|sports' ASSIGNMENT_ITEMS='[...]' bash scripts/assignments-handoff.sh
+#   (or ASSIGNMENT_LIST=news|sports in place of the title)
 set -euo pipefail
+case "${ASSIGNMENT_TITLE:-}" in
+  "Assignments: news") ASSIGNMENT_LIST=news ;;
+  "Assignments: sports") ASSIGNMENT_LIST=sports ;;
+  "") ;;
+  *) echo "::error::unknown title"; exit 1 ;;
+esac
+export ASSIGNMENT_LIST
 case "${ASSIGNMENT_LIST:-}" in
   news) FILE=data/assignments.json ;;
   sports) FILE=data/sports-assignments.json ;;

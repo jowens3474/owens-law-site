@@ -3,7 +3,7 @@
 // commit changing the one desk list.
 import assert from "node:assert/strict";
 import { execFileSync, spawnSync } from "node:child_process";
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { test } from "node:test";
@@ -44,17 +44,46 @@ function handoff(work, list, items) {
   });
 }
 
-test("the workflow: contents write only, main only, dispatch only, inputs never in shell text", () => {
+test("the workflow: issue-opened only, owner only, exact titles, inputs never in shell text", () => {
   const yml = readFileSync(join(ROOT, ".github", "workflows", "assignments.yml"), "utf8");
   const code = yml.split("\n").filter((l) => !/^\s*#/.test(l)).join("\n");
-  assert.match(code, /^on:\n {2}workflow_dispatch:\n/m);
-  assert.doesNotMatch(code, /^\s{2}(push|pull_request\w*|schedule|workflow_run|repository_dispatch):/m);
-  assert.match(code, /^permissions:\n {2}contents: write\n\n/m);
+  assert.match(code, /^on:\n {2}issues:\n {4}types: \[opened\]\n\n/m);
+  assert.doesNotMatch(code, /^\s{2}(push|pull_request\w*|schedule|workflow_run|workflow_dispatch|repository_dispatch|issue_comment):/m);
+  assert.match(code, /^permissions:\n {2}contents: write\n {2}issues: write\n\n/m);
   assert.equal((code.match(/permissions:/g) ?? []).length, 1, "no job-level permissions");
-  assert.match(code, /if: github\.ref == 'refs\/heads\/main'/);
+  assert.match(code, /github\.event\.issue\.user\.login == github\.repository_owner &&/);
+  assert.match(code, /github\.event\.issue\.author_association == 'OWNER' &&/);
+  assert.match(code, /github\.event\.issue\.title == 'Assignments: news' \|\| github\.event\.issue\.title == 'Assignments: sports'/);
   const runs = [...code.matchAll(/^\s+run: (.*)$/gm)].map((m) => m[1]);
-  assert.deepEqual(runs, ["bash scripts/assignments-handoff.sh"]);
-  assert.doesNotMatch(code, /run: \|/, "no multi-line shell");
+  assert.deepEqual(runs, ["bash scripts/assignments-handoff.sh", "bash scripts/assignments-close-issue.sh"]);
+  assert.doesNotMatch(code, /run: [|>]/, "no multi-line shell");
+  for (const line of code.split("\n")) if (/^\s+run: /.test(line)) assert.doesNotMatch(line, /\$\{\{/);
+});
+
+test("other workflows in this repository: none runs on issue events", () => {
+  for (const f of readdirSync(join(ROOT, ".github", "workflows"))) {
+    if (f === "assignments.yml") continue;
+    const text = readFileSync(join(ROOT, ".github", "workflows", f), "utf8");
+    const on = /^(?:on|"on"|'on'|true):[^\n]*\n((?:[ \t#].*\n|\n)*)/m.exec(text);
+    assert.ok(on, `${f}: no on: block found`);
+    assert.doesNotMatch(on[0], /\b(issues|issue_comment)\b/, f);
+  }
+});
+
+test("the issue title picks the list; any other title is refused", () => {
+  const { origin, work } = setup();
+  const before = git(origin, "rev-parse", "main");
+  const run = (title) =>
+    spawnSync("bash", ["scripts/assignments-handoff.sh"], {
+      cwd: work,
+      encoding: "utf8",
+      env: { ...process.env, ASSIGNMENT_LIST: "", ASSIGNMENT_TITLE: title, ASSIGNMENT_ITEMS: "[]" },
+    });
+  assert.notEqual(run("Assignments: ../x").status, 0);
+  assert.notEqual(run("assignments: news").status, 0);
+  assert.equal(git(origin, "rev-parse", "main"), before);
+  const r = run("Assignments: sports");
+  assert.equal(r.status, 0, r.stderr);
 });
 
 const today = new Date().toISOString().slice(0, 10).replaceAll("-", "");
