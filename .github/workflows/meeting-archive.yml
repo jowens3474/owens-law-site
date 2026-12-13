@@ -37,6 +37,10 @@ on:
         description: "Print what would be written without writing (1 = dry run)"
         required: false
         default: "0"
+      engine:
+        description: "Blank = Groq first, local fallback; 'local' = skip Groq (tests the fallback)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -70,40 +74,17 @@ jobs:
       - name: Install dependencies
         run: |
           npm ci
-          # Why eager: a run failed on every video with "TypeError: open() got
-          # an unexpected keyword argument 'metadata_errors'" because the
-          # faster-whisper release installed expects a newer PyAV (av) than
-          # the one already on the runner, and a plain --upgrade leaves an
-          # already-satisfied dependency alone. Eager makes pip re-resolve av
-          # (and the other dependencies) to what faster-whisper's metadata
-          # allows. The exact pins are NOT verified: confirm on a runner
-          # (run the smoke test step below) and then pin faster-whisper and av
-          # to the versions that pass.
-          python3 -m pip install --quiet --upgrade --upgrade-strategy eager yt-dlp faster-whisper av
+          # faster-whisper is the local fallback. Its own PyAV decoder broke when
+          # PyAV changed its API (TypeError: unexpected keyword argument
+          # 'metadata_errors'), so transcribe.py decodes audio with ffmpeg and
+          # never calls it. The self-test step below proves the fallback works.
+          python3 -m pip install --quiet --upgrade yt-dlp faster-whisper
           # The hosted image does not ship ffmpeg; the audio extraction and
           # the Groq chunking both need it.
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg > /dev/null
           yt-dlp --version
           ffmpeg -version | head -1
-
-      # Fail early (before any 20-minute download) if the transcription stack
-      # is incompatible. faster_whisper/audio.py calls
-      # av.open(..., metadata_errors="ignore"); opening a missing file with
-      # that keyword raises FileNotFoundError on a compatible av and
-      # TypeError on a stale one.
-      - name: Smoke-test transcription dependencies
-        run: |
-          python3 -c "
-          import av, faster_whisper
-          print('av', av.__version__, 'faster-whisper', faster_whisper.__version__)
-          try:
-              av.open('/nonexistent.mp3', mode='r', metadata_errors='ignore')
-          except TypeError as e:
-              raise SystemExit('incompatible av/faster-whisper: %s' % e)
-          except Exception:
-              pass
-          "
 
       # faster-whisper downloads its model from Hugging Face on first use;
       # keep it between runs (about 500 MB for small.en).
@@ -112,6 +93,26 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: whisper-${{ vars.WHISPER_MODEL || 'small.en' }}
+
+      # Test the local fallback every run, before any long download: decode a
+      # generated tone with ffmpeg and run the real model over it. Groq is the
+      # primary engine, so a broken fallback only warns while Groq is
+      # configured; with no Groq key (or engine=local) it fails the run.
+      - name: Self-test local transcription fallback
+        env:
+          HAS_GROQ: ${{ secrets.GROQ_API_KEY != '' }}
+          ENGINE: ${{ github.event.inputs.engine }}
+          WHISPER_MODEL: ${{ vars.WHISPER_MODEL }}
+        run: |
+          if python3 scripts/lib/transcribe.py --selftest "${WHISPER_MODEL:-small.en}"; then
+            exit 0
+          fi
+          if [ "$HAS_GROQ" = "true" ] && [ "$ENGINE" != "local" ]; then
+            echo "::warning::Local transcription fallback failed its self-test; Groq remains the primary engine. Fix the fallback before relying on it."
+          else
+            echo "::error::Local transcription fallback failed its self-test, and Groq is not in use for this run."
+            exit 1
+          fi
 
       # YouTube requires a proof-of-origin token from datacenter addresses
       # (GitHub runners), otherwise every request gets "confirm you're not a
@@ -153,6 +154,7 @@ jobs:
           BACKFILL: ${{ github.event.inputs.backfill }}
           FORCE: ${{ github.event.inputs.force }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
+          TRANSCRIBE_ENGINE: ${{ github.event.inputs.engine }}
           YTDLP_ARGS: ${{ vars.YTDLP_ARGS }}
         run: node scripts/meeting-archive.mjs
 

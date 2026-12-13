@@ -565,10 +565,28 @@ function audioDuration(path) {
   return Math.round(Number(out.trim()) || 0);
 }
 
+// Groq bills transcription by seconds of audio, at least 10 s per request.
+// This list price is an estimate for tracking only; the Groq bill is
+// authoritative. Tracked apart from editorial verification, which keeps its
+// own estimate in its sealed records.
+export const GROQ_WHISPER_MODEL = "whisper-large-v3-turbo";
+export const GROQ_WHISPER_USD_PER_HOUR = 0.04;
+export const groqUsage = { requests: 0, billedSeconds: 0 };
+
+export function groqBilledSeconds(chunkSeconds) {
+  return Math.max(10, Math.ceil(Number(chunkSeconds) || 0));
+}
+
+export function groqUsageLine(u = groqUsage) {
+  const usd = (u.billedSeconds / 3600) * GROQ_WHISPER_USD_PER_HOUR;
+  return `groq transcription usage: ${u.requests} request(s), ${u.billedSeconds} s of audio billed, estimated $${usd.toFixed(3)} (${GROQ_WHISPER_MODEL} at $${GROQ_WHISPER_USD_PER_HOUR}/hour; separate from editorial verification; the Groq bill is authoritative)`;
+}
+
 export async function transcribeWithGroq(audioPath, { log = () => {} } = {}) {
   const key = process.env.GROQ_API_KEY;
   if (!key) throw new Error("GROQ_API_KEY not set");
   const total = audioDuration(audioPath);
+  if (!(total > 0)) throw new Error("could not read the audio's duration");
   const CHUNK = 20 * 60; // seconds; keeps each upload well under the 25 MB cap
   const cues = [];
   for (let start = 0; start < total; start += CHUNK) {
@@ -576,7 +594,7 @@ export async function transcribeWithGroq(audioPath, { log = () => {} } = {}) {
     execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", String(start), "-t", String(CHUNK), "-i", audioPath, "-c", "copy", part], { stdio: ["ignore", "ignore", "pipe"] });
     const form = new FormData();
     form.append("file", new Blob([readFileSync(part)], { type: "audio/mpeg" }), "chunk.mp3");
-    form.append("model", "whisper-large-v3-turbo");
+    form.append("model", GROQ_WHISPER_MODEL);
     form.append("response_format", "verbose_json");
     form.append("language", "en");
     let res;
@@ -588,6 +606,8 @@ export async function transcribeWithGroq(audioPath, { log = () => {} } = {}) {
       await new Promise((r) => setTimeout(r, wait * 1000));
     }
     if (!res.ok) throw new Error(`groq HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
+    groqUsage.requests += 1;
+    groqUsage.billedSeconds += groqBilledSeconds(Math.min(CHUNK, total - start));
     const data = await res.json();
     for (const s of data.segments || []) {
       const text = String(s.text || "").trim();
@@ -606,10 +626,17 @@ export function transcribeLocally(audioPath, { log = () => {} } = {}) {
   return JSON.parse(out);
 }
 
+/**
+ * Groq first; local faster-whisper if Groq is not configured or fails.
+ * TRANSCRIBE_ENGINE=local skips Groq (used to test the fallback on purpose).
+ */
 export async function transcribe(audioPath, opts = {}) {
-  if (process.env.GROQ_API_KEY) {
+  const forceLocal = process.env.TRANSCRIBE_ENGINE === "local";
+  if (forceLocal) opts.log?.("TRANSCRIBE_ENGINE=local: skipping Groq to test the local fallback");
+  else if (!process.env.GROQ_API_KEY) opts.log?.("GROQ_API_KEY not set; using local whisper");
+  if (process.env.GROQ_API_KEY && !forceLocal) {
     try {
-      return { cues: await transcribeWithGroq(audioPath, opts), engine: "groq-whisper-large-v3-turbo" };
+      return { cues: await transcribeWithGroq(audioPath, opts), engine: `groq-${GROQ_WHISPER_MODEL}` };
     } catch (e) {
       opts.log?.(`groq failed (${e.message}); falling back to local whisper`);
     }
