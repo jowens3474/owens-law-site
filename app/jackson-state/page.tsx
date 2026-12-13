@@ -32,11 +32,16 @@ export const metadata: Metadata = {
   },
 };
 
+const LATEST_LIMIT = 12;
+
 const H2 =
   "mb-5 border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink";
 
 export default function JacksonStatePage() {
   const groups = groupJsuPosts(getAllPosts());
+  // The topic sections stay complete; the latest list and the structured data
+  // show only the newest stories.
+  const latest = groups.latest.slice(0, LATEST_LIMIT);
 
   const collectionJsonLd = {
     "@context": "https://schema.org",
@@ -44,7 +49,7 @@ export default function JacksonStatePage() {
     name: "Jackson State University coverage",
     description: DEK,
     url: absoluteUrl(JSU_PATH),
-    hasPart: groups.latest.map((p) => ({
+    hasPart: latest.map((p) => ({
       "@type": "NewsArticle",
       headline: p.title,
       datePublished: publishedDateTime(p),
@@ -85,9 +90,9 @@ export default function JacksonStatePage() {
 
       <section className="mt-12">
         <h2 className={H2}>Latest JSU coverage</h2>
-        {groups.latest.length > 0 ? (
+        {latest.length > 0 ? (
           <div>
-            {groups.latest.map((p) => (
+            {latest.map((p) => (
               <ArticleCard key={p.slug} post={p} variant="row" />
             ))}
           </div>

@@ -50,12 +50,16 @@ export const JSU_SECTIONS: JsuSection[] = [
 
 // Who the story is about. Text is lowercased with hyphens and punctuation
 // folded to single spaces first, so slugs and titles read the same way.
-const IDENTITY: RegExp[] = [
-  /\bjackson state(?! street)\b/,
-  /\bjsu\b/,
-  /\bt ?c taylor\b/,
-  /\bveterans memorial stadium\b/,
-];
+// Apostrophes are stripped, so "Jackson State's" reads "jackson states".
+const STRONG: RegExp[] = [/\bjackson states?(?! street)\b/, /\bt ?c taylor\b/];
+
+// "JSU" also means Jacksonville State, and other towns have a Veterans
+// Memorial Stadium, so these count only with Jackson State context in the
+// same fields: Jackson, Tigers, SWAC, IHL, T.C. Taylor, or a slug that
+// itself says jackson-state or jsu.
+const WEAK: RegExp[] = [/\bjsu\b/, /\bveterans memorial stadium\b/];
+const WEAK_CONTEXT = /\b(jackson|tigers|swac|ihl|t ?c taylor)\b/;
+const WEAK_SLUG_CONTEXT = /\b(jackson states?|jsu)\b/;
 
 // Which section it belongs in. Checked in this order, first hit wins, so a
 // story about the stadium that also says "Tigers" files under campus.
@@ -97,7 +101,9 @@ function haystack(p: JsuPostLike): string {
 
 export function isJsuPost(p: JsuPostLike): boolean {
   const text = haystack(p);
-  return IDENTITY.some((re) => re.test(text));
+  if (STRONG.some((re) => re.test(text))) return true;
+  if (!WEAK.some((re) => re.test(text))) return false;
+  return WEAK_CONTEXT.test(text) || WEAK_SLUG_CONTEXT.test(normalize(p.slug));
 }
 
 // The one topic section a story files under, or null when it belongs only in
