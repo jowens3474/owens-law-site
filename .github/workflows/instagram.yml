@@ -63,7 +63,7 @@ jobs:
             echo "configured=true" >> "$GITHUB_OUTPUT"
           else
             echo "configured=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::Instagram posting is not configured (IG_USER_ID / IG_ACCESS_TOKEN missing). Skipping. See docs/INSTAGRAM-SETUP.md."
+            node -e 'import("./scripts/lib/run-outcome.mjs").then((m) => m.reportOutcome("skipped_unconfigured", { desk: "Instagram", reason: "IG_USER_ID / IG_ACCESS_TOKEN missing; see docs/INSTAGRAM-SETUP.md" }))'
           fi
 
       - name: Setup Node

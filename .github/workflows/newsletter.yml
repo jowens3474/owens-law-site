@@ -41,7 +41,7 @@ jobs:
             echo "configured=true" >> "$GITHUB_OUTPUT"
           else
             echo "configured=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::Newsletter is not configured (RESEND_API_KEY / RESEND_AUDIENCE_ID missing). Skipping. See docs/NEWSLETTER-SETUP.md."
+            node -e 'import("./scripts/lib/run-outcome.mjs").then((m) => m.reportOutcome("skipped_unconfigured", { desk: "Newsletter", reason: "RESEND_API_KEY / RESEND_AUDIENCE_ID missing; see docs/NEWSLETTER-SETUP.md" }))'
           fi
 
       - name: Setup Node

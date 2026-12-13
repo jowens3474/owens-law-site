@@ -15,6 +15,7 @@ import OpenAI from "openai";
 import { pingIndexNow } from "./lib/indexnow.mjs";
 import {
   listReports,
+  processedOpt,
   backfill,
   loadDataset,
   saveDataset,
@@ -41,7 +42,7 @@ function todayLocalIso() {
 async function main() {
   const d = loadDataset();
   const before = new Set(Object.keys(d.reports));
-  const reports = await listReports();
+  const reports = await listReports({ ...processedOpt(d), log });
   if (!reports.length) throw new Error("No reports found on the DOR listing page.");
   const newest = reports[0];
   log(`newest report on DOR: ${newest.month} (${newest.url})`);

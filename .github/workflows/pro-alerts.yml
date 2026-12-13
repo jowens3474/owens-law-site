@@ -46,7 +46,7 @@ jobs:
             echo "configured=true" >> "$GITHUB_OUTPUT"
           else
             echo "configured=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::Pro alerts are not configured (RESEND_API_KEY / RESEND_PRO_AUDIENCE_ID). Skipping. See docs/PRO-SETUP.md."
+            node -e 'import("./scripts/lib/run-outcome.mjs").then((m) => m.reportOutcome("skipped_unconfigured", { desk: "Pro alerts", reason: "RESEND_API_KEY / RESEND_PRO_AUDIENCE_ID missing; see docs/PRO-SETUP.md" }))'
           fi
 
       - name: Setup Node
