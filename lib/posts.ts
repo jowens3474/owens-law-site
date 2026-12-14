@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "mississippi-state-women-76-62-texas-tech-tenth-win",
+    title: "Mississippi State Women Beat Texas Tech 76-62 for Tenth Win",
+    seoTitle: "Mississippi State: Women beat Texas Tech 76-62",
+    dek: "Favour Nwaedozi posted her eighth double-double and Reese Beaty scored 18 as the Bulldogs never trailed in the first meeting between the programs in Starkville.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-13",
+    publishedAt: "2026-12-14T04:54:45.412Z",
+    views: 0,
+    body: [
+      "Mississippi State's women's basketball team never trailed Sunday, beating Texas Tech 76-62 at Humphrey Coliseum to reach 10-1. It was the first time the Lady Raiders had played in Starkville; Texas Tech's athletics site noted before tipoff that both previous meetings in the series came in Lubbock.",
+      "The Bulldogs held Texas Tech to seven points in the opening quarter and led by 10. The Lady Raiders outscored State 26-17 in the second to bring the game within a single point, and the Bulldogs answered by outscoring them 13-3 before the first media timeout of the third quarter, per the school's recap.",
+      "Reese Beaty led the Bulldogs with 18 points and eight assists, making 9 of 10 free throws, and Favour Nwaedozi recorded her eighth double-double of the season with 15 points and 17 rebounds, 11 of them in the first quarter. Madison Francis added 14 points, seven rebounds, three steals and two blocks, and Melissa Guillet scored 13 on three 3-pointers.",
+      "The official box score shows Mississippi State outrebounding Texas Tech 50 to 36 and shooting .818 from the free-throw line to the Lady Raiders' .579. Texas Tech, which entered 8-2, dropped to 8-3.",
+      "The result reverses the most recent meeting. Texas Tech won 69-62 in Lubbock last season, a game the Lady Raiders' site lists among their two all-time wins over State, and the Bulldogs' coach brought it up unprompted after Sunday's win.",
+      "\"For us to lose last year at Texas Tech, um, and just weren't tough,\" Sam Purcell said at his postgame press conference. \"They were the tougher team. We we we weren't tough.\" Purcell said the difference this season starts with his point guards, and Beaty described a roster still learning itself. \"We're all kind of new, but everybody has welcomed me with open arms,\" Beaty said. \"And so that makes my job as a point guard directing super easy.\"",
+      "Purcell also used the postgame to press the home crowd, noting the announced attendance of 42 hundred with students away for the holidays. \"I put myself out there and I asked our fan base, guys, help me,\" he said. \"You all asked me to put bigger games on the map.\"",
+      "What's next: Mississippi State hosts Samford on Wednesday, Dec. 16, at 6:30 p.m. on SECN+, per ESPN's schedule. It is the Bulldogs' final home game before a Dec. 20 trip to Davidson and a Dec. 28 visit from Jackson State.",
+    ],
+  },
+  {
     slug: "entergy-storm-bond-february-bond-commission-1-64-rider",
     title: "Entergy's $230 Million Storm Bond Adds $1.64 a Month. The Bond Commission Meets in February.",
     seoTitle: "Entergy storm bond: $1.64 rider, February bond vote",
