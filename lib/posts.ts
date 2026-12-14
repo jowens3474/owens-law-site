@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-13",
+    title: "Morning Brief: Dec 13 · MDOT Breach Lands as MDES Keeps Jobless System Offline",
+    dek: "MDOT confirmed a cybersecurity incident and a potential data breach Sunday, the same week a coordinated attack forced the state's unemployment system offline, and downtown property owners have until 5 p.m. Tuesday to decide on a $10.6 million assessment.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-13",
+    publishedAt: "2026-12-14T02:19:35.979Z",
+    views: 0,
+    body: [
+      "MDOT confirms breach as state systems take hits: The Mississippi Department of Transportation said Sunday it is investigating a cybersecurity incident that affected agency systems and may have breached data, WLBT reported. Executive Director Brad White said all MDOT systems remain operational and that the agency is working with Mississippi ITS, the Office of Homeland Security and the FBI. \"We've seen other large organizations across the state experience similar incidents, and now MDOT is facing that challenge,\" White said in the statement. The agency did not say what data may have been exposed or how many people could be affected. MDOT's headquarters sits downtown on Woodrow Wilson, and the agency has not published a notification page for affected members of the public.",
+      "Jobless system stays dark after MDES attack: The Mississippi Department of Employment Security shut down its unemployment insurance system after identifying a coordinated cyberattack, DeSoto County News reported Sunday, and has not said when claimants or employers can use it again. MDES said a review is underway to determine whether attackers reached any data and that it is not currently aware of a breach. The U.S. Department of Labor's Office of Inspector General is leading a federal criminal investigation into attacks that officials say hit at least 17 states, with a surge in claims filed in the names of deceased people and unusual changes to claimants' banking information. Jackson MSA unemployment was 3.3% in October, per BLS.",
+      "Downtown owners have until Tuesday on $10.6M: Ballots in the Downtown Jackson Business Improvement District election are due at the Municipal Clerk's Office by 5 p.m. Dec. 15, per the notice from Clerk Angela Harris that the Clarion Ledger reported. The assessment is 11 cents per gross square foot on non-tax-exempt land and buildings, projected at about $1.06 million a year, or roughly $10.6 million over the 10-year term starting Jan. 1, 2027. Votes are weighted by assessment, and 60% must say yes. The money would fund public safety, beautification, marketing and economic development. Owners who have not returned a ballot have two business days.",
+      "Six majority-Black districts cut in new maps: Gov. Tate Reeves signed the redrawn Supreme Court map into law Dec. 11, and the House and Senate passed legislative maps that eliminate three majority-Black districts in each chamber, the Mississippi Free Press reported. The affected Senate seats are 22, 34 and 38; the House seats are 45, 68 and 91. Each resolution's text states the districts were redrawn to favor Republican performance. Sen. Rod Hickman, D-Macon, said the Senate had 17 majority-Black districts under the 2025 maps and the new plan eliminates or substantially reconfigures five held by Black senators. Just 13 of 122 House districts are unchanged, so 89% could shift.",
+      "City parcel bids close Thursday: Jackson's RFP 95883-122226 for the purchase of city-owned property, Parcel 135-39, closes Dec. 17, according to the bid posting on jacksonms.gov. The notice was published Dec. 3 and the bid document is linked from the city's Bid Opportunities page. The posting does not list an appraised value, minimum bid or the parcel's address, so a buyer would have to open the document to see the terms. Separately, the City Council's Public Works Committee meets by teleconference at 3 p.m. Dec. 16, per the city's meeting notice, and the Planning and Economic Development Committee last met Dec. 9.",
+    ],
+  },
+  {
     slug: "ole-miss-offensive-coordinator-vacancy-who-calls-plays-las-vegas-bowl",
     title: "Ole Miss's Offensive Coordinator Job Is Open, and the Las Vegas Bowl Is 19 Days Away",
     seoTitle: "Ole Miss: Who calls plays in the Las Vegas Bowl?",
