@@ -1,6 +1,512 @@
 {
- "updated": "2026-09-29T17:18:21.672Z",
+ "updated": "2026-12-14T01:34:56.180Z",
  "meetings": [
+  {
+   "id": "sw412040",
+   "source": "swagit",
+   "body": "Jackson City Council Planning & Economic Development Committee",
+   "title": "Planning & Economic Development",
+   "date": "2026-12-09",
+   "duration": 3415,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/412040",
+   "agenda": "https://jacksonms.new.swagit.com/videos/412040/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-14T01:32:20.070Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 9633,
+   "indexed": true,
+   "summary": "The Planning and Economic Development Committee reviewed the Bloomberg-funded Adopt-a-Block microgrants program, which has awarded 22 of 37 planned grants totaling $12,750 out of a $22,000 pool, with all wards represented. Dr. Francine Sutton said 64% of funded projects address properties reported as blight in 311 data, and the innovation team's grant was extended to February 2028. Planning Director Angela Brown reported blight enforcement wins, including cleanup at 988 Savannah and favorable rulings against Hotel Oyo and Grand Chateau. Cindy Ayers-Elliot of Footprint Farms proposed urban agriculture, access points, and homesteading on cleared lots, and Benjamin Parker of the Jackson Growth Project urged zoning changes to increase density and a catalog of pre-approved housing plans. No votes were taken; the meeting was discussion only.",
+   "topics": [
+    {
+     "title": "Call to order and attendance",
+     "start": 0,
+     "note": "Chair Ashby Foote convened the committee with Hartley and Parkinson (remote) present and introduced guests from Planning, the Bloomberg program, and Footprint Farms."
+    },
+    {
+     "title": "Blight team and code enforcement update",
+     "start": 130,
+     "note": "Angela Brown described an in-house blight team starting with grass cutting using Public Works equipment, with demo equipment expected in the first quarter of next year."
+    },
+    {
+     "title": "Code enforcement wins: Savannah and Hotel Oyo",
+     "start": 215,
+     "note": "Brown cited cleanup at 988 Savannah and a ruling against Hotel Oyo on Highway 55 allowing eviction and demolition."
+    },
+    {
+     "title": "Grand Chateau and Blossom Apartments status",
+     "start": 276,
+     "note": "Owners at Grand Chateau began cutting weeds, boarding up, and pursuing a renovation permit; Blossom Apartments remains in court."
+    },
+    {
+     "title": "Map of state tax-forfeited properties",
+     "start": 358,
+     "note": "Foote displayed a map of state-owned tax-forfeited properties, calling blight an industrial-scale problem needing industrial-scale solutions."
+    },
+    {
+     "title": "Bloomberg innovation team background",
+     "start": 463,
+     "note": "Dr. Francine Sutton, a Jackson native and Bloomberg fellow via Johns Hopkins, said the team's role was extended until February 2028."
+    },
+    {
+     "title": "Adopt-a-Block microgrant design",
+     "start": 628,
+     "note": "Grants range from $250 to $1,000 for beautification and up to $750 for community cleanups, aimed at resident-led projects."
+    },
+    {
+     "title": "Awards issued to date",
+     "start": 675,
+     "note": "22 awards totaling $12,750 were issued at the October 24 block party, with 15 of 37 awards remaining and all wards represented."
+    },
+    {
+     "title": "Supplies and reporting requirements",
+     "start": 762,
+     "note": "Recipients buy items like weed eaters, mowers, and litter grabbers and must submit before-and-after photos within a year."
+    },
+    {
+     "title": "Program funding and future funding",
+     "start": 876,
+     "note": "The $22,000 pool comes from a Bloomberg grant; the city missed a Love Your Block grant but may pursue matching philanthropic funds."
+    },
+    {
+     "title": "Applicant outreach and application formats",
+     "start": 958,
+     "note": "A November 19 webinar walked applicants through the process, and paper and Google Form versions were tested for usability."
+    },
+    {
+     "title": "Proposal to pair land with grants",
+     "start": 1027,
+     "note": "Foote suggested overlaying city or state-owned cleared lots as in-kind land for community gardens alongside the microgrants."
+    },
+    {
+     "title": "311 data on funded projects",
+     "start": 1140,
+     "note": "Dr. Smith said 64% of funded projects, 14 of 22, address properties reported as blight in 311 data."
+    },
+    {
+     "title": "Recommendations: Neighbors First and vacant property rules",
+     "start": 1276,
+     "note": "Sutton recommended using the Neighbors First Ordinance, revamping the vacant property registry with its $50 first-property fee, and easing accessory dwelling unit rules."
+    },
+    {
+     "title": "CAO comments on ordinances and state partnership",
+     "start": 1416,
+     "note": "Drew Martin supported ordinance changes and said the state may join the city in seeking legislature funding for forfeited properties."
+    },
+    {
+     "title": "Land bank legislation discussion",
+     "start": 1549,
+     "note": "Martin said land bank bills have stalled in the Mississippi legislature and cited Birmingham, Alabama's ordinance as a model."
+    },
+    {
+     "title": "Cindy Ayers-Elliot on urban agriculture",
+     "start": 1689,
+     "note": "Footprint Farms' CEO described farming 68 acres in Ward 4 and USDA-backed urban ag work across 11 states."
+    },
+    {
+     "title": "Footprint Farms funding and training",
+     "start": 1910,
+     "note": "Ayers-Elliot said about $300,000 went to small farmers in Jackson and free training is offered at a 10,000-square-foot facility at the Jackson Medical Mall."
+    },
+    {
+     "title": "Access points and homesteading proposal",
+     "start": 2109,
+     "note": "Ayers-Elliot proposed small bodega-style fresh food access points in each ward and homesteading on assembled lots to restore the tax roll."
+    },
+    {
+     "title": "Urban growing methods and water access",
+     "start": 2368,
+     "note": "She said urban growers should use raised imported soil or hydroponics rather than digging, and cited existing water infrastructure on blighted lots."
+    },
+    {
+     "title": "Benjamin Parker on blight remediation roles",
+     "start": 3092,
+     "note": "Parker said Planning and Development handles pre- and post-remediation while Public Works handles teardowns, and urged coordination across departments."
+    },
+    {
+     "title": "Zoning density and pre-approved housing plans",
+     "start": 3195,
+     "note": "Parker proposed zoning changes for density, noting about 65% of housing stock is single-family, and a catalog of pre-approved plans with local architects."
+    },
+    {
+     "title": "Starter zone recommendation",
+     "start": 3312,
+     "note": "Parker recommended a multi-ward starter zone covering West Jackson, Jackson State, downtown, and the Woodrow Wilson health care corridor."
+    },
+    {
+     "title": "Adjournment",
+     "start": 3415,
+     "note": "Foote thanked presenters and adjourned the meeting with no votes taken."
+    }
+   ],
+   "people": [
+    "Ashby Foote",
+    "Vernon Hartley",
+    "Kevin Parkinson",
+    "Brian Grizzell",
+    "Montyne Clay",
+    "Lashia Brown-Thomas",
+    "Benjamin Parker",
+    "Josh McManus",
+    "Angela Brown",
+    "Francine Sutton",
+    "Cindy Ayers-Elliot",
+    "Paris-Smith",
+    "Brian Smith",
+    "Samantha Gray",
+    "Graves",
+    "Drew Martin",
+    "John Horhn",
+    "Lott",
+    "Chaney"
+   ],
+   "money": [
+    "$250 to $1,000 microgrants for neighborhood beautification",
+    "Up to $750 microgrants for community cleanup events",
+    "$12,750 awarded in 22 microgrants at the October 24 block party",
+    "$22,000 total Bloomberg microgrant pool for 37 awards",
+    "$50 fee for the first property under the vacant property registry",
+    "About $300,000 in small farmer funding in Jackson from Kellogg's-related program",
+    "$8,000 minimum microgrant cited by Footprint Farms",
+    "$150,000 example home value used in Parker's density illustration"
+   ],
+   "votes": []
+  },
+  {
+   "id": "sw411064",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-12-01",
+   "duration": 9327,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/411064",
+   "agenda": "https://jacksonms.new.swagit.com/videos/411064/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-14T01:33:04.261Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 19979,
+   "indexed": true,
+   "summary": "The Council confirmed Kahrna Stimley as Director of Human and Cultural Services and Drew Martin as Chief Administrative Officer (6-1). It ratified a JPD application for a DOJ Model Cities Initiative grant anticipated at $63,986,271 (5-2) and approved $4,718,625.61 in claims. An honorary renaming of Medgar Evers Boulevard was pulled because required public hearing notice was not on the agenda; it moves to the December 29 meeting. A lease amendment for 3880 Bullard Street at $8,200 monthly was tabled for further negotiation, and Dr. Scott Crawford pressed the city on ADA sidewalk compliance.",
+   "topics": [
+    {
+     "title": "Call to order and invocation",
+     "start": 0,
+     "note": "Rabbi Ben Russell of Beth Israel Congregation gave the invocation and Councilman Foote led the Pledge; the meeting opened in memory of Dr. John A. Peoples Jr. and Willie Fred Funchess."
+    },
+    {
+     "title": "Public comments: traffic signal timing",
+     "start": 406,
+     "note": "A rideshare driver asked the city to review long fixed-cycle signals at West/Woodrow Wilson, State/Woodrow Wilson, Lakeland/Old Canton and Silas Brown; CAO Martin said Public Works would review."
+    },
+    {
+     "title": "Public comments: St. Andrews resurfacing savings",
+     "start": 548,
+     "note": "Virgil Payne of Ward 1 urged support for agenda item 24, saying donated engineering and Hinds County funds save the city about $114,000."
+    },
+    {
+     "title": "Public comments: Evers family opposes renaming",
+     "start": 610,
+     "note": "Rena Evers-Everett, Carolyn Evers-Cockrell, Wanda Evers and Sandra McCall asked the Council to vote no on the Medgar Evers Boulevard honorary renaming."
+    },
+    {
+     "title": "Public comments: kratom ordinance",
+     "start": 957,
+     "note": "Laura Romney of the International Plant and Herbal Alliance asked the Council to distinguish natural botanical kratom from synthetic products in the proposed ordinance."
+    },
+    {
+     "title": "Consent agenda",
+     "start": 1228,
+     "note": "The consent agenda, including the 21-19-11 blight resolution and printer/copier rental orders, passed 5-0."
+    },
+    {
+     "title": "Sergeant-at-Arms ordinance introduced",
+     "start": 1262,
+     "note": "Ordinance amending Sections 2-62 and 2-71 on Sergeant-at-Arms authority was introduced; vote expected at the next meeting."
+    },
+    {
+     "title": "Nashville Street honorary naming introduced",
+     "start": 1317,
+     "note": "Ordinance honoring Willie Wright Sr. and Annie Bell Rucker Wright with a Nashville Street naming was introduced; Councilman Stokes noted Mrs. Wright recently died."
+    },
+    {
+     "title": "Synthetic cocaine and kratom ordinance introduced",
+     "start": 1374,
+     "note": "Ordinance amending Chapter 86 to prohibit synthetic cocaine, other synthetic products and kratom was introduced; Stokes cited ICE, wet, spice and fentanyl harms and referred it to public safety committee."
+    },
+    {
+     "title": "Medgar Evers Boulevard renaming delayed",
+     "start": 1557,
+     "note": "The honorary renaming from Freedom Corner to Kolen Wiley Street was pulled because the public hearing was not on the agenda; CAO Martin said publication alone was likely insufficient, so it moves to December 29."
+    },
+    {
+     "title": "Resolution honoring Melvin Johnson",
+     "start": 1781,
+     "note": "The Council honored Melvin Johnson for nearly 40 years at the Mississippi Museum of Art, where he has been chief preparator since 2024; he retires December 31, 2026."
+    },
+    {
+     "title": "Resolution honoring Cpl. Dexter Johnson",
+     "start": 2258,
+     "note": "The Council honored Cpl. Dexter Johnson on retirement after more than 30 years with JPD and service in the Army National Guard."
+    },
+    {
+     "title": "Claims and payroll",
+     "start": 2793,
+     "note": "Claims of $4,718,625.61 passed 6-0-1, including $1,330,960.72 to AJ Construction for Beasley Road and $649,283 to Hinds County for juvenile detention; payroll also approved."
+    },
+    {
+     "title": "Kahrna Stimley confirmed as Human and Cultural Services director",
+     "start": 2928,
+     "note": "Stimley, interim director for about four months, was confirmed 7-0 after presenting her vision for arts, culture, seniors and parks."
+    },
+    {
+     "title": "Drew Martin confirmed as CAO",
+     "start": 3829,
+     "note": "Martin, formerly city attorney and interim CAO, was confirmed 6-1 after pledging responsiveness to the Council and an inventory of city assets."
+    },
+    {
+     "title": "Fairgrounds agreement amended for Christmas parade",
+     "start": 4620,
+     "note": "The no-cost fairgrounds use agreement with the Mississippi Department of Agriculture and Commerce was amended to add school bus and large vehicle parking; passed 7-0."
+    },
+    {
+     "title": "Public records policy adopted",
+     "start": 4708,
+     "note": "The city's new public records policy was adopted, rescinding all prior policies; passed 6-1."
+    },
+    {
+     "title": "Senior transportation contract with Jackson Medical Mall Foundation",
+     "start": 4780,
+     "note": "Contract for transportation for seniors 60 and older from October 1, 2026 to September 30, 2027 passed 7-0; Stokes urged more city support for the medical mall."
+    },
+    {
+     "title": "Zoo software, convention complex event, surplus parcel",
+     "start": 5008,
+     "note": "Species360 zoo software renewal, the December 10 'Doing Business with the City' event license, and declaring parcel 310-34 at 0 Reserve Drive surplus for appraisal each passed 7-0."
+    },
+    {
+     "title": "DOJ Model Cities Initiative grant ratified",
+     "start": 5175,
+     "note": "JPD's application for an anticipated $63,986,271 DOJ grant was ratified 5-2; Chief Brackney described a forensic lab, retention pay, vehicles, RTCC upgrades and a public dashboard."
+    },
+    {
+     "title": "Bullard Street lease amendment tabled",
+     "start": 5880,
+     "note": "The 36-month Hawkban LLC lease at 3880 Bullard Street, $8,200 monthly totaling $295,200, was pulled for further negotiation after work session discussion."
+    },
+    {
+     "title": "St. Andrews reimbursement and Joe McGee bid",
+     "start": 5958,
+     "note": "Reimbursing Hinds County for resurfacing St. Andrews Drive, St. Andrews Place, Polo Drive and Wimbledon Drive passed 5-1-1; the Joe McGee Construction bid for COJ-RS-05 passed 6-0-1."
+    },
+    {
+     "title": "Hanukkah resolution and 2027 legislative priorities",
+     "start": 6000,
+     "note": "The Hanukkah 2026 resolution passed 7-0; the 2027 legislative priorities resolution passed 7-0 with requests including $20 million for roads and $6 million for blight."
+    },
+    {
+     "title": "2027 council meeting schedule",
+     "start": 6416,
+     "note": "The 2027 regular meeting schedule passed 6-0-1; Parkinson noted June 29 conflicts with MML and November 2 with Election Day."
+    },
+    {
+     "title": "Discussion: Hawkins Field crash",
+     "start": 6468,
+     "note": "Stokes raised the fatal crash near Hawkins Field and asked for airport authority briefing at a Thursday community meeting; the mayor said FAA and NTSB investigations continue."
+    },
+    {
+     "title": "Discussion: Keep Jackson Beautiful and volunteer awards",
+     "start": 6735,
+     "note": "Stokes asked for review of Keep Jackson Beautiful's performance; the mayor said a report is coming and gave citizenship awards, with Locke Ward receiving a key to the city."
+    },
+    {
+     "title": "Discussion: ADA compliance on streets and sidewalks",
+     "start": 7530,
+     "note": "Dr. Scott Crawford said resurfacing projects add curb ramps without fixing sidewalks and that Jackson ranks 13th most dangerous for pedestrians; Public Works cited cost constraints and a possible in-house sidewalk crew."
+    },
+    {
+     "title": "Executive session and stop-loss insurance renewal",
+     "start": 8670,
+     "note": "The Council went into closed session on litigation with no action taken, then approved the Reunion/Pennsylvania Manufacturers excess risk insurance renewal 5-1 for about 1,300 covered members."
+    }
+   ],
+   "people": [
+    "Rabbi Ben Russell",
+    "Councilman Foote",
+    "Dr. John A. Peoples Jr.",
+    "Dr. Denise Gregory",
+    "Willie Fred Funchess",
+    "Jara Anderson",
+    "Okola Rasheed",
+    "Shilaris Smiley",
+    "David Farr",
+    "Luke Service",
+    "Virgil Payne",
+    "Rena Evers-Everett",
+    "Carolyn Evers-Cockrell",
+    "Wanda Evers",
+    "Sandra McCall",
+    "Brittany Septon",
+    "Laura Romney",
+    "Natalie Reynolds",
+    "Councilman Stokes",
+    "Councilman McClay",
+    "Councilwoman Clay",
+    "Drew Martin",
+    "Shanique",
+    "Melvin Johnson",
+    "Betsy Bradley",
+    "Jason Bolden",
+    "Corporal Dexter Johnson",
+    "Councilwoman Brown-Thomas",
+    "Councilman Parkinson",
+    "Jillian Caldwell",
+    "Kahrna Stimley",
+    "Mayor Horhn",
+    "Melvin Priester",
+    "Charlene Priester",
+    "Christian Washington",
+    "Sandra Moncure",
+    "Jason Neighbors",
+    "Chandra Guyton",
+    "Mac Pouillard",
+    "Greta Martin",
+    "Dave Martin",
+    "Diane Martin",
+    "Turner Martin",
+    "Janelle Minor",
+    "Cassie Tolliver",
+    "Vic Sexton",
+    "Chief Brackney",
+    "Lorenzo Anderson",
+    "Dr. Scott Crawford",
+    "Albert Adams",
+    "Deborah Whitehead",
+    "Councilman Grizzell",
+    "Locke Ward",
+    "Casey Bridges",
+    "Sean Shoemaker",
+    "Roger Parks",
+    "Mike Bell",
+    "Timothy White",
+    "George Harris"
+   ],
+   "money": [
+    "$114,000 estimated city savings on St. Andrews area resurfacing from donated engineering and Hinds County funds",
+    "$4,718,625.61 total municipal claims docket",
+    "$1,330,960.72 to AJ Construction for Beasley Road pay application No. 1",
+    "$649,283 to Hinds County Board of Supervisors for juvenile detention facility interlocal agreement",
+    "$496,681.45 to Key Risk Insurance for October and November 2026 workers' comp premiums",
+    "$301,718.47 to Metro Jackson Convention and Visitors Bureau for November 2026 transfer taxes",
+    "$63,986,271 anticipated DOJ FY 2026 Model Cities Initiative grant to JPD",
+    "$8,200 monthly rent for 3880 Bullard Street lease with Hawkban LLC",
+    "$295,200 total 36-month Bullard Street lease",
+    "$106,000 cited by Councilwoman Clay for grass cutting consultants",
+    "$6 million legislative request for blight elimination",
+    "$2.25 million legislative request for unhoused and homelessness services",
+    "$20 million legislative request for road infrastructure",
+    "$17 million legislative request for water and wastewater stabilization",
+    "$1 million legislative request for animal shelter reopening and animal control",
+    "close to $300,000 raised through GoFundMe for volunteer city cleanup"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda",
+     "outcome": "passed",
+     "start": 1228
+    },
+    {
+     "item": "Claims docket of $4,718,625.61",
+     "outcome": "passed",
+     "start": 2793
+    },
+    {
+     "item": "Payroll",
+     "outcome": "passed",
+     "start": 2908
+    },
+    {
+     "item": "Confirmation of Kahrna Stimley as Director of Human and Cultural Services",
+     "outcome": "passed",
+     "start": 2928
+    },
+    {
+     "item": "Confirmation of Drew Martin as Chief Administrative Officer",
+     "outcome": "passed",
+     "start": 3829
+    },
+    {
+     "item": "Fairgrounds use agreement amendment for Christmas parade bus parking",
+     "outcome": "passed",
+     "start": 4620
+    },
+    {
+     "item": "Public records policy adoption",
+     "outcome": "passed",
+     "start": 4708
+    },
+    {
+     "item": "Jackson Medical Mall Foundation senior transportation contract",
+     "outcome": "passed",
+     "start": 4780
+    },
+    {
+     "item": "Species360 zoo software renewal",
+     "outcome": "passed",
+     "start": 5008
+    },
+    {
+     "item": "Jackson Convention Complex event license agreement",
+     "outcome": "passed",
+     "start": 5040
+    },
+    {
+     "item": "Declaring parcel 310-34 at 0 Reserve Drive surplus and authorizing appraisal",
+     "outcome": "passed",
+     "start": 5085
+    },
+    {
+     "item": "Ratifying JPD DOJ Model Cities Initiative grant application of $63,986,271",
+     "outcome": "passed",
+     "start": 5175
+    },
+    {
+     "item": "Hawkban LLC lease amendment for 3880 Bullard Street",
+     "outcome": "tabled",
+     "start": 5880
+    },
+    {
+     "item": "Reimbursing Hinds County for St. Andrews area resurfacing",
+     "outcome": "passed",
+     "start": 5958
+    },
+    {
+     "item": "Accepting Joe McGee Construction bid for COJ-RS-05",
+     "outcome": "passed",
+     "start": 5985
+    },
+    {
+     "item": "Hanukkah 2026 resolution",
+     "outcome": "passed",
+     "start": 6000
+    },
+    {
+     "item": "2027 Mississippi Legislative Session funding and policy priorities resolution",
+     "outcome": "passed",
+     "start": 6065
+    },
+    {
+     "item": "2027 regular council meeting schedule",
+     "outcome": "passed",
+     "start": 6416
+    },
+    {
+     "item": "Reunion/Pennsylvania Manufacturers excess risk insurance renewal",
+     "outcome": "passed",
+     "start": 8670
+    }
+   ]
+  },
   {
    "id": "sw402246",
    "source": "swagit",
