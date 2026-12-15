@@ -1,6 +1,191 @@
 {
- "updated": "2026-12-14T01:34:56.180Z",
+ "updated": "2026-12-15T07:18:24.914Z",
  "meetings": [
+  {
+   "id": "sw412480",
+   "source": "swagit",
+   "body": "Jackson City Council Public Safety & Parks Committee",
+   "title": "Public Safety & Parks Committee Meeting",
+   "date": "2026-12-14",
+   "duration": 3759,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/412480",
+   "agenda": "https://jacksonms.new.swagit.com/videos/412480/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-15T07:16:40.929Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 9737,
+   "indexed": true,
+   "summary": "The Public Safety & Parks Committee heard Chief Brackney on copper theft, JPD staffing and homicides, and Fire Chief Thomas on the proposed Lexan blight ordinance and JFD staffing. The committee voted 3-2 to send the vacant-property Lexan ordinance back to the full council, with the fire chief opposing it over firefighter egress concerns. JPD reported 214-216 officers against a budgeted 220, and JFD reported 10-12 vacancies and a request for 14 new positions costing about $845,000. The committee then went into closed session on litigation and adjourned with no action taken.",
+   "topics": [
+    {
+     "title": "Call to order and copper theft discussion",
+     "start": 0,
+     "note": "Chair opened the meeting and turned to Chief Brackney on copper and regulated metals theft prevention."
+    },
+    {
+     "title": "Copper theft prevention strategies",
+     "start": 59,
+     "note": "Chief Brackney said most copper is taken from abandoned and blighted buildings and proposed better relationships with pawn shops and recyclers."
+    },
+    {
+     "title": "Absentee owners and prosecution barriers",
+     "start": 204,
+     "note": "Foote and Brackney discussed Virginia College and Briarwood One, where copper stripping drove property values negative and owners walked away."
+    },
+    {
+     "title": "State metal theft law compliance",
+     "start": 334,
+     "note": "Hartley asked whether JPD enforces state precious-metals reporting and photo requirements; Brackney said she would check with property crimes and recyclers."
+    },
+    {
+     "title": "Leads Online and pawn shop reporting",
+     "start": 709,
+     "note": "Brackney confirmed JPD subscribes to Leads Online and receives pawn reports, and said she would verify inspections of recycling facilities."
+    },
+    {
+     "title": "JPD personnel and recruitment",
+     "start": 788,
+     "note": "Brackney reported 214 officers, a budget cut of about $4 million supporting 220 positions, and a Model Cities grant to budget 35 more toward a 255 minimum."
+    },
+    {
+     "title": "Ordinance reading and fraud statute",
+     "start": 925,
+     "note": "Clerk read Mississippi Code 97-7-10 on fraudulent statements, with a fine up to $10,000 or five years imprisonment."
+    },
+    {
+     "title": "Patrol staffing numbers requested",
+     "start": 1012,
+     "note": "Council members asked for patrol officer counts by precinct; Brackney said she would provide the breakdown."
+    },
+    {
+     "title": "Homicide trends and year-to-date count",
+     "start": 1144,
+     "note": "Brackney said two December homicides were solved and reported 79 JPD-investigated homicides year to date, with about 11 by Capitol Police."
+    },
+    {
+     "title": "Vacant property Lexan blight ordinance",
+     "start": 1376,
+     "note": "Grizzell presented the ordinance requiring half-inch polycarbonate securing of vacant buildings and prohibiting plywood; it was moved and seconded."
+    },
+    {
+     "title": "Benefits cited from other cities",
+     "start": 1693,
+     "note": "Grizzell cited Louisville figures including a 63% reduction in vacant property fires and $93,000 in savings, and said rotary drills cost $30 to $80 each."
+    },
+    {
+     "title": "Enforcement and cost mechanics",
+     "start": 1835,
+     "note": "Foote asked who installs and pays for polycarbonate; Grizzell said property owners pay and courts mandate, with city costs a budgetary decision."
+    },
+    {
+     "title": "Title amendment",
+     "start": 2030,
+     "note": "The committee moved and seconded an amendment to the ordinance title to reflect legal changes."
+    },
+    {
+     "title": "Fire chief opposition to Lexan",
+     "start": 2090,
+     "note": "Chief Thomas said polycarbonate blocks firefighter egress and ventilation and that JFD performs interior attacks; he said he is against the ordinance."
+    },
+    {
+     "title": "Debate on rotary saws and egress",
+     "start": 2280,
+     "note": "Thomas said rotary saws are hard to use in thick smoke and that plexiglass softens into rubber; Grizzell argued other cities have proven the approach."
+    },
+    {
+     "title": "Parkinson urges referral with evidence",
+     "start": 2539,
+     "note": "Parkinson said the vote only refers the ordinance to the full council and urged the chief to submit written testimony or studies."
+    },
+    {
+     "title": "Compliance concerns in blighted wards",
+     "start": 2715,
+     "note": "Thomas said only 25 to 30 percent of vacant properties are boarded up; a council member raised poor compliance in the poorest ward."
+    },
+    {
+     "title": "Vote to place ordinance on agenda",
+     "start": 2888,
+     "note": "The committee voted 3-2 to place the Lexan ordinance on the agenda; Clay was absent."
+    },
+    {
+     "title": "JFD personnel status",
+     "start": 2888,
+     "note": "Chief Thomas reported 10 vacancies, over 20 firefighter-one candidates, about seven laterals, and several retirees seeking to return."
+    },
+    {
+     "title": "Fire station staffing levels",
+     "start": 2934,
+     "note": "Thomas said the city has 21 stations with three shifts, an average of three per shift, sometimes two, and an optimum of five per piece of equipment."
+    },
+    {
+     "title": "Station partnerships with schools",
+     "start": 3006,
+     "note": "Thomas said Station 17 partners with Jackson Academy and JFD works with every JPS high school; Foote encouraged middle school outreach."
+    },
+    {
+     "title": "Request for 14 firefighters and cost",
+     "start": 3224,
+     "note": "Thomas said JFD is short 14 firefighters this year and 25 next October, with the 14 positions costing $845,000; council members questioned the per-person math."
+    },
+    {
+     "title": "Payroll delay in filling vacancies",
+     "start": 3293,
+     "note": "Director Martin said retiring employees hold position control numbers for 30 to 45 days pending final pay and vacation payout, delaying new hires."
+    },
+    {
+     "title": "Vacation payout complaints",
+     "start": 3570,
+     "note": "A council member said some separated employees waited months for checks; Martin said the process is improving and should not take months."
+    },
+    {
+     "title": "Closed session and adjournment",
+     "start": 3696,
+     "note": "The committee voted to enter closed session for litigation discussion and adjourned with no action taken."
+    }
+   ],
+   "people": [
+    "Lashia Brown-Thomas",
+    "RaShall Brackney",
+    "Ashby Foote",
+    "Montyne Clay",
+    "Vernon Hartley",
+    "Brian Grizzell",
+    "Kevin Parkinson",
+    "Resean Thomas",
+    "Toya Martin",
+    "Michael Pugh",
+    "Shanekia Jordan",
+    "Jillian Caldwell"
+   ],
+   "money": [
+    "$4 million budget cut supporting 220 JPD positions",
+    "$10,000 maximum fine under Mississippi Code 97-7-10",
+    "$30 to $80 per rotary drill for fire trucks",
+    "$93,000 savings cited from Louisville vacant property program",
+    "$275 event cost cited in the Kid's Corner homicide",
+    "$845,000 for 14 additional JFD firefighter positions",
+    "$975,000 figure raised by a council member for the 14 positions",
+    "about $65,000 per firefighter position"
+   ],
+   "votes": [
+    {
+     "item": "Amendment to the Lexan ordinance title to reflect legal changes",
+     "outcome": "passed",
+     "start": 2030
+    },
+    {
+     "item": "Place the vacant property Lexan blight ordinance on the agenda",
+     "outcome": "passed",
+     "start": 2888
+    },
+    {
+     "item": "Motion to enter closed session for litigation discussion",
+     "outcome": "passed",
+     "start": 3696
+    }
+   ]
+  },
   {
    "id": "sw412040",
    "source": "swagit",
@@ -504,6 +689,141 @@
      "item": "Reunion/Pennsylvania Manufacturers excess risk insurance renewal",
      "outcome": "passed",
      "start": 8670
+    }
+   ]
+  },
+  {
+   "id": "sw410837",
+   "source": "swagit",
+   "body": "Jackson City Council Public Works Committee",
+   "title": "Public Works",
+   "date": "2026-11-24",
+   "duration": 3773,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/410837",
+   "agenda": "https://jacksonms.new.swagit.com/videos/410837/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-15T07:17:33.613Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 9689,
+   "indexed": true,
+   "summary": "The Public Works Committee reviewed personnel, landfill, equipment, street resurfacing, and the JXN Water transition plan. Public Works corrected its vacancy count from 24 to 16 funded vacancies, with 11 or 12 remaining after restructuring, and said the landfill should be fully operational by the first of the year pending dozer delivery and MDEQ compliance. The committee discussed VAC truck options, street sweeping, blight cleanup costs, and upcoming paving, including Terry Road and Elton Road. The city plans to file comments on Jackson Water's proposed transition plan by December 4 and will seek 60 to 90 days to develop its own plan, opposing a sale of city infrastructure and supporting a municipal utility authority.",
+   "topics": [
+    {
+     "title": "Personnel status and vacancy count",
+     "start": 0,
+     "note": "Public Works and HR said the verified vacancy count is 16 funded positions, not 24, and restructuring may reduce it to 11 or 12."
+    },
+    {
+     "title": "Deputy director vacancy",
+     "start": 660,
+     "note": "Ms. Martin said the deputy position is unoccupied and Mr. Anderson is about to begin interviews."
+    },
+    {
+     "title": "Landfill status and dozer delivery",
+     "start": 840,
+     "note": "Lakeisha Weathers said the dozer is scheduled for early December delivery and the landfill should be fully operational by the first of the year."
+    },
+    {
+     "title": "Landfill staffing and MDEQ compliance",
+     "start": 960,
+     "note": "Weathers said the landfill has 17 employees against 20 budgeted and that MDEQ inspected the site; additional heavy equipment operators and a scale house clerk were requested."
+    },
+    {
+     "title": "Landfill revenue projection",
+     "start": 1006,
+     "note": "Weathers said she provided a revenue projection to finance but declined to share the number on record."
+    },
+    {
+     "title": "Richards invoices and CPI",
+     "start": 1091,
+     "note": "Staff said three invoices from Richards were received last week and will be entered before month's end; the CPI still needs confirmation."
+    },
+    {
+     "title": "Hazardous waste and Environmental Service Center",
+     "start": 1166,
+     "note": "Staff said hazardous waste collection continues by appointment and the city is considering combining three buildings into bays at a city-owned property."
+    },
+    {
+     "title": "Equipment status and VAC trucks",
+     "start": 1784,
+     "note": "The committee discussed leasing, renting, repairing, or selling three VAC trucks; one is working at about 25% capacity and the lease option was estimated at $75,000 to $90,000 a year."
+    },
+    {
+     "title": "Excavator and swing arm cutters",
+     "start": 2084,
+     "note": "James Caldwell said specs for a 310 excavator are being finalized for bid and swing arm cutter quotes are being corrected."
+    },
+    {
+     "title": "Street sweepers",
+     "start": 2160,
+     "note": "Staff said one sweeper is running part-time and two repairable sweepers are at McAvalon; a full-time operator is needed."
+    },
+    {
+     "title": "Blight management and cost data",
+     "start": 2288,
+     "note": "Caldwell said blight work is in week three with seven November sites and that per-site invoices and photos will be provided for a legislative cost estimate."
+    },
+    {
+     "title": "Street resurfacing update",
+     "start": 2522,
+     "note": "Staff said paving continues on Bailey, Hanging Moss, and Beasley, with St. Andrews and the Joe McGee contract expected before the council on December 1."
+    },
+    {
+     "title": "Terry Road and Elton Road projects",
+     "start": 2640,
+     "note": "Staff said Terry Road paving is planned from McClure Road to the city limits and Elton Road plans are under review with advertising expected in January and work likely in spring 2027."
+    },
+    {
+     "title": "JXN Water transition plan",
+     "start": 2967,
+     "note": "Mr. Martin said the city will submit comments by December 4 and will seek 60 to 90 days to develop its own plan; the city opposes selling infrastructure and supports a municipal utility authority."
+    },
+    {
+     "title": "Jackson Water contracts and audit",
+     "start": 3438,
+     "note": "Officials said Jackson Water was not bound by state procurement laws and that the city wants competitive bidding and a full audit by a national firm."
+    }
+   ],
+   "people": [
+    "Ms. Brown-Thomas",
+    "Mr. Anderson",
+    "Ms. Martin",
+    "Toya",
+    "Mr. Jackson",
+    "Cynthia",
+    "Councilman Parkinson",
+    "Lorenzo",
+    "Councilwoman Clay",
+    "Lakeisha Weathers",
+    "Ms. Stephanie",
+    "Councilman Harley",
+    "Councilman Foote",
+    "James Caldwell",
+    "Timothy White",
+    "Locke Ward",
+    "Dr. Sutton",
+    "Mr. Williamson",
+    "Mr. Martin",
+    "Judge Wingate",
+    "Mr. Hennepin",
+    "Councilman Grizzell"
+   ],
+   "money": [
+    "$19 million Public Works budget",
+    "$45,000 average salary used in vacancy calculation",
+    "$8 to $8.5 million Public Works payroll",
+    "$11 an hour custodial worker pay",
+    "$400,000 dozer for the landfill",
+    "$75,000 to $90,000 a year VAC truck lease option",
+    "$10,000 to $30,000 potential VAC truck repair cost",
+    "$100 million hypothetical city funding reference"
+   ],
+   "votes": [
+    {
+     "item": "Motion to add street resurfacing to the agenda",
+     "outcome": "passed",
+     "start": 2522
     }
    ]
   },
