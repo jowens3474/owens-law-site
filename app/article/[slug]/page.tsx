@@ -90,6 +90,8 @@ export async function generateMetadata({
       description: post.dek,
       images,
     },
+    // Morning Briefs stay on the site but out of search results.
+    ...(isBrief(post) ? { robots: { index: false, follow: true } } : {}),
   };
 }
 
