@@ -14,15 +14,16 @@ import RelatedCoverage from "@/app/components/RelatedCoverage";
 export const revalidate = 3600;
 
 const PATH = "/trash-pickup";
-// Searchers often look for the city's hauler by name, so the title and
-// description name it (from TRASH.hauler, so a new contract changes both).
-const TITLE = `Jackson Trash Pickup: ${TRASH.hauler.name} Schedule, Holidays`;
+// The title and description do not name the hauler; its name stays in the page
+// text, which draws it from TRASH.hauler.
+const TITLE = "Jackson, MS Garbage Pickup: Holiday Schedule and Pickup Rules";
 const DEK =
   "When Jackson collects garbage, what changes around the holidays, what can go to the curb and who to call when a pickup is missed. Taken from the city’s Solid Waste Division.";
 
 export const metadata: Metadata = {
   title: TITLE,
-  description: `${TRASH.hauler.name} garbage pickup in Jackson, Mississippi: the twice-a-week schedule, holiday changes, bulk item rules and who to call about a missed pickup.`,
+  description:
+    "When garbage is picked up in Jackson, Mississippi: the twice-a-week collection rules, holiday changes announced by the city, bulk-item rules and who to call about a missed pickup.",
   alternates: { canonical: PATH },
   openGraph: {
     type: "website",
