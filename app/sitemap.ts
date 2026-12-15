@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { MEETINGS } from "@/lib/meetings";
-import { getAllPosts, modifiedDateTime } from "@/lib/posts";
+import { getAllPosts, isBrief, modifiedDateTime } from "@/lib/posts";
 import { getAllLaws } from "@/lib/laws";
 import { NIL_GUIDE } from "@/lib/nil";
 import { SPORTS_SECTIONS } from "@/lib/sports";
@@ -196,7 +196,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  const articlePages: MetadataRoute.Sitemap = posts.map((p) => ({
+  // Morning Briefs digest other outlets' reporting; keep them out of the index.
+  const indexable = posts.filter((p) => !isBrief(p));
+  const articlePages: MetadataRoute.Sitemap = indexable.map((p) => ({
     url: absoluteUrl(`/article/${p.slug}`),
     lastModified: modifiedDateTime(p),
     changeFrequency: "monthly",

@@ -1,5 +1,6 @@
 import { getAllPosts, isBrief, publishedDateTime } from "@/lib/posts";
 import { site } from "@/lib/site";
+import { inNewsWindow } from "@/lib/news-window";
 import { absoluteUrl } from "@/lib/markdown";
 
 // Google News sitemap: per Google's spec, only articles published in the last
@@ -14,14 +15,12 @@ function esc(s: string): string {
     .replace(/'/g, "&apos;");
 }
 
-const TWO_DAYS_MS = 2 * 24 * 60 * 60 * 1000;
-
 export async function GET() {
-  const cutoff = Date.now() - TWO_DAYS_MS;
+  const now = Date.now();
   // Original reporting only: Morning Briefs (digests of other outlets) are
   // excluded so the News feed is not diluted by aggregation.
   const recent = getAllPosts().filter(
-    (p) => !isBrief(p) && new Date(p.date).getTime() >= cutoff,
+    (p) => !isBrief(p) && inNewsWindow(publishedDateTime(p), now),
   );
 
   const urls = recent

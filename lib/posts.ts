@@ -7702,8 +7702,9 @@ export function isScheduledSlug(slug: string): boolean {
 }
 
 // Morning Briefs are daily digests of other outlets' reporting. They stay on
-// the site but are kept out of the Google News sitemap and labeled as a
-// briefing section so the news feed reflects only original reporting.
+// the site but are kept out of the Google News sitemap and the main sitemap,
+// noindexed, and labeled as a briefing section so search and the news feed
+// reflect only original reporting.
 export function isBrief(p: Post): boolean {
   return (p.tags ?? []).includes("morning-brief");
 }
