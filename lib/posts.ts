@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-15",
+    title: "Morning Brief: Dec 15 · Downtown BID Ballots Due at 5 p.m.; Council Takes Up HUD Hiring",
+    dek: "Downtown Jackson property owners' ballots on a 10-year, $10.6 million assessment are due at the Municipal Clerk's office by 5 p.m. today, the same evening the City Council takes up four new housing positions meant to stop HUD money from going back.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-15",
+    publishedAt: "2026-12-15T08:11:44.536Z",
+    views: 0,
+    body: [
+      "Downtown BID ballots close at 5 p.m. today: Ballots in the Downtown Jackson Business Improvement District election are due at the Municipal Clerk's Office by 5 p.m. today, the Clarion Ledger reported from Clerk Angela Harris's notice. The assessment is 11 cents per gross square foot on non-tax-exempt land and buildings, projected to raise about $1.06 million a year and $10.6 million over ten years, for public safety, beautification, marketing and economic development. Votes are weighted by each owner's assessment, and 60% must say yes. If it passes, the district takes effect Jan. 1, 2027. Downtown Jackson Partners President Liz Brister told the Clarion Ledger that every ten years owners get to affirm the work, and that the next decade will not look like the last.",
+      "Council weighs four HUD positions tonight: An ordinance creating four jobs in the Office of Housing and Community Development is expected at tonight's 6 p.m. City Council meeting at Jackson City Hall, WLBT reported. The posts are a chief housing officer, deputy chief housing officer, HUD grant administrator and housing program coordinator, with salary ranges from $52,620 to $63,633 at the bottom and $79,320.59 to $96,299.18 at the top. Mayor John Horhn said the city has sent millions back to HUD over missed deadlines and other problems. Chief Financial Officer Jillian Caldwell said the city received between $4 million and $5 million last year and that administrative costs would come from those funds. Ward 4 Councilman Brian Grizzell asked whether the city can pay for ongoing positions.",
+      "Fire chief puts a price on 14 hires: Jackson Fire Chief RaSean Thomas asked the Public Safety and Parks Committee Monday for 14 additional firefighters, citing retirements, WAPT reported. Finance officials put the cost at roughly $65,000 per firefighter including benefits, which council members calculated at about $910,000. Thomas said most stations run a minimum of three firefighters per truck, though shortages sometimes leave a station with two. The request lands as the city nears the end of the first quarter of its fiscal year. Council members also pressed staff on former employees who waited months for final paychecks and vacation payouts. The department is recruiting at Jackson Public Schools high schools and through a partnership with Jackson Academy supporting Station 17.",
+      "Vacant-building rule heads back to council: A proposed ordinance requiring vacant buildings to be secured with transparent polycarbonate instead of plywood was referred back to the full City Council Monday without a committee vote, WAPT reported. Ward 4 Councilman Brian Grizzell, the sponsor, cited Louisville figures: a 63% reduction in vacant-property fires, 66% in fire-related costs, 36% in 911 calls and 40% in EMS runs. Fire Chief RaSean Thomas opposed it, saying polycarbonate is harder to breach, melts under heat and blocks ventilation, and that Detroit uses it only on buildings the city is trying to sell. Council members asked who pays when owners cannot be found. Grizzell said owners would be responsible, enforced through the courts.",
+      "Library weekend hours survive a funding fight: The Jackson Hinds Library System will not furlough staff or close branches on weekends next month after Hinds County released its $120,000 December payment, the Clarion Ledger reported. County board attorney Tony Gaylor had written that a meeting must be held prior to any further disbursement of funds, and the system said the county was punishing it for voting to close five of twelve branches. County board President Robert Graham said the county wants to know what it would cost to restore the system. The county allots $1.4 million a year in monthly installments; Jackson gives $1.9 million. The system says it is missing $5.4 million since 2011 and has $324,000 in arrears.",
+    ],
+  },
+  {
     slug: "mississippi-state-women-76-62-texas-tech-tenth-win",
     title: "Mississippi State Women Beat Texas Tech 76-62 for Tenth Win",
     seoTitle: "Mississippi State: Women beat Texas Tech 76-62",
