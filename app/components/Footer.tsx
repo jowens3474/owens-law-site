@@ -196,7 +196,7 @@ export default function Footer() {
 
         <div className="mt-10 border-t border-rule pt-5 font-sans text-xs text-muted">
           <p>
-            © {new Date().getFullYear()} {site.name}. {site.city}. Independent
+            © {new Date().getFullYear()} {site.owner}. {site.city}. Independent
             and reader-supported.
           </p>
           <p className="mt-2">
