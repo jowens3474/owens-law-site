@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:05:34.921Z",
+ "updated": "2026-12-16T19:48:16.104Z",
  "meetings": [
   {
    "id": "sw412766",
@@ -1429,6 +1429,456 @@
     "$12.5 million budgeted JTRAN other services and charges"
    ],
    "votes": []
+  },
+  {
+   "id": "sw409180",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-11-17",
+   "duration": 5377,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/409180",
+   "agenda": "https://jacksonms.new.swagit.com/videos/409180/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-16T19:46:49.154Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 11624,
+   "indexed": true,
+   "summary": "The council voted 5-2 to rescind the July 2026 moratorium on data center development, with Councilman Stokes arguing the city should hear proposals. It adopted a resolution censuring Councilman Kenneth Stokes for his conduct at the November 3 meeting, 5-1-1, after several residents described him mocking Muslim women's head coverings. The council approved a $9.49 million purchase of five pumpers and two aerial towers for the Fire Department and a $4 million MOU for federal highway matching funds, with the mayor pledging $4 million in use tax funds for McDowell Road. It also approved MOUs totaling $1.42 million for the Westside Community Center, Hanging Moss Road paving, northwest Jackson infrastructure, and park tree removal, and discussed a public meeting on city finances and the delayed audit.",
+   "topics": [
+    {
+     "title": "Invocation and pledge",
+     "start": 0,
+     "note": "Dr. Jesse Kelly of St. Hill and St. Paul Church of God in Christ gave the invocation; the pledge followed."
+    },
+    {
+     "title": "Public comments: Belhaven Beach and data center moratorium",
+     "start": 215,
+     "note": "Carissa Boley of the Pearl River Action Network urged the council to keep the data center moratorium and not sell Belhaven Beach."
+    },
+    {
+     "title": "Public comments: Medgar Evers Boulevard naming",
+     "start": 463,
+     "note": "Anthony Moore, community liaison for Georgetown Community Neighborhood Association, opposed any change to the Medgar Evers Boulevard name."
+    },
+    {
+     "title": "Public comments: censure of Councilman Stokes",
+     "start": 665,
+     "note": "Imad El-Turk, Amina Scott, Jackie Warren Tatum, Candace Abdul-Tawwab, Yolanda Daniels, Norma Michael and Wanda Evers described Stokes' remarks about Muslim women and demanded censure and apology."
+    },
+    {
+     "title": "Consent agenda",
+     "start": 2167,
+     "note": "The consent agenda, including blight resolutions, landscape contracts, Verizon antenna amendments, RingCentral change order and minutes, passed 6-0."
+    },
+    {
+     "title": "Ordinance: city attorney job classifications",
+     "start": 2207,
+     "note": "Ordinance adding investigator and public records administrator positions for the city attorney's office passed 5-1-1 after Drew Martin explained the roles."
+    },
+    {
+     "title": "Ordinance: rescinding data center moratorium",
+     "start": 2293,
+     "note": "Ordinance repealing the July 14, 2026 data center moratorium passed 5-2 after Stokes argued the city should hear proposals."
+    },
+    {
+     "title": "Claims",
+     "start": 2576,
+     "note": "Claims of $1,440,535.66 passed 6-1; CFO Jillian Caldwell cited Entergy streetlights at $401,282.28 and other large claims."
+    },
+    {
+     "title": "Payroll",
+     "start": 2659,
+     "note": "Gross payroll appropriation passed 7-0."
+    },
+    {
+     "title": "Westside Community Center MOU",
+     "start": 2707,
+     "note": "MOU for $400,000 in state funds for the Westside Community Center passed 7-0; members thanked Senator Sollie Norwood."
+    },
+    {
+     "title": "OpenGov software ratification",
+     "start": 2788,
+     "note": "Order ratifying OpenGov permitting and AI software services through September 30, 2027 passed 6-1."
+    },
+    {
+     "title": "Comcast termination",
+     "start": 2848,
+     "note": "Order terminating the Comcast Business ethernet services agreement passed 5-2."
+    },
+    {
+     "title": "FHWA matching funds MOU",
+     "start": 2890,
+     "note": "MOU for $4 million in federal highway matching funds passed 7-0; the mayor committed $4 million in use tax funds for McDowell Road from Suncrest to I-55."
+    },
+    {
+     "title": "Hanging Moss Road paving MOU",
+     "start": 3036,
+     "note": "MOU for $200,000 to pave Hanging Moss Road passed 7-0; Public Works Director Lorenzo Anderson said paving is underway."
+    },
+    {
+     "title": "Northwest Jackson infrastructure MOU",
+     "start": 3122,
+     "note": "MOU for $750,000 in road and infrastructure improvements in northwest Jackson passed 7-0."
+    },
+    {
+     "title": "Leavell Woods and Sykes parks tree removal",
+     "start": 3176,
+     "note": "MOU for $70,000 for tree removal at Leavell Woods and Sykes parks passed 7-0."
+    },
+    {
+     "title": "Delta Technical College workforce MOU",
+     "start": 3217,
+     "note": "MOU with Delta Technical College for workforce training and facilities partnership through JPD and Public Works passed 7-0."
+    },
+    {
+     "title": "JPD Training Academy catering",
+     "start": 3257,
+     "note": "Order ratifying an exigent quote with Chef Phillip's Creative Foods for academy catering passed 4-1-2 after Chief Brackney said 15 vendors were invited."
+    },
+    {
+     "title": "Fire apparatus purchase",
+     "start": 3378,
+     "note": "Order to buy five Pierce Enforcer pumpers and two aerial towers from Ten-8 Fire & Safety for up to $9,486,138.15 passed 6-1."
+    },
+    {
+     "title": "Censure of Councilman Kenneth Stokes",
+     "start": 3497,
+     "note": "Resolution formally censuring Councilman Kenneth I. Stokes for conduct during council meetings passed 5-1-1."
+    },
+    {
+     "title": "Ward 2 school board representation",
+     "start": 3521,
+     "note": "Councilwoman Clay asked the mayor to reappoint Burbett Taylor to the Ward 2 school board seat; the mayor said a nomination is coming and noted Dr. Green's retirement effective June 30, 2027."
+    },
+    {
+     "title": "Five Star Credit Union discussion",
+     "start": 3779,
+     "note": "Stokes asked for an update on the Jackson Area Federal Credit Union and for Five Star Credit Union to address the council."
+    },
+    {
+     "title": "Walter Dutch Welch Drive viaduct update",
+     "start": 3835,
+     "note": "Stokes asked the legal department for the status of the closed viaduct and any lawsuit."
+    },
+    {
+     "title": "Savanna Street and Pampas Circle code enforcement",
+     "start": 3944,
+     "note": "Parkinson and Brown-Thomas described junk blocking the Pampas Circle cul-de-sac; the administration pledged resolution by the next meeting."
+    },
+    {
+     "title": "Public meeting on city finances",
+     "start": 4136,
+     "note": "Hartley asked the finance chair and CFO to prepare a plain-language financial snapshot and 5- and 10-year outlook for public meetings; Clay and Parkinson debated the audit and spending."
+    },
+    {
+     "title": "Monthly financial reports and audit update",
+     "start": 4900,
+     "note": "CFO Caldwell said the auditor committed to a draft by the end of the month; members noted the 2024 audit is still outstanding."
+    },
+    {
+     "title": "Announcements and Scott Cullum resolution",
+     "start": 4920,
+     "note": "Members announced community events; the council presented a resolution congratulating Senator-elect Scott Cullum on his historic election."
+    }
+   ],
+   "people": [
+    "Dr. Jesse Kelly",
+    "Carissa Boley",
+    "Kevin Parkinson",
+    "Anthony Moore",
+    "Imad El-Turk",
+    "Kenneth Stokes",
+    "Candace Abdul-Tawwab",
+    "Amina Scott",
+    "Jackie Warren Tatum",
+    "Yolanda Daniels",
+    "Norma Michael",
+    "Wanda Evers",
+    "Drew Martin",
+    "Jillian Caldwell",
+    "Lorenzo Anderson",
+    "Chief Brackney",
+    "Chief Thomas",
+    "Burbett Taylor",
+    "Dr. Green",
+    "Scott Cullum",
+    "John Horne",
+    "Tate Reeves",
+    "Sollie Norwood",
+    "Floyd Smith",
+    "John Palmer",
+    "Heather Cox Richardson"
+   ],
+   "money": [
+    "$2,500.00 Evans Landscape contract for 600 W Capitol St blight remediation",
+    "$1,640.00 Jones Landscape contract for 2615 Queensroad Avenue",
+    "$12,894.86 per month RingCentral phone services change order through November 1, 2029",
+    "$400,000 Westside Community Center MOU",
+    "$4,000,000 FHWA infrastructure and road matching funds MOU",
+    "$4,000,000 modernization use tax commitment for McDowell Road from Suncrest to I-55",
+    "$2,700,000 FHWA funds for McDowell Road from Raymond Road to Suncrest",
+    "$900,000 city match for McDowell Road from Suncrest to Raymond Road",
+    "$200,000 Hanging Moss Road paving MOU",
+    "$750,000 northwest Jackson road and infrastructure MOU",
+    "$70,000 Leavell Woods and Sykes parks tree removal",
+    "$9,486,138.15 fire apparatus purchase from Ten-8 Fire & Safety",
+    "$1,440,535.66 municipal claims docket",
+    "$401,282.28 Entergy October 2026 streetlights claim",
+    "$87,000 MV Contract Transportation claim",
+    "$71,412.76 Corpay September 2026 fuel claim",
+    "$65,156.59 Azteca Systems 311 annual renewal claim",
+    "$106,000 grass cutting contract cited by Councilwoman Clay",
+    "$35 parade entry fee for the city holiday parade"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda",
+     "outcome": "passed",
+     "start": 2167
+    },
+    {
+     "item": "Ordinance adding investigator and public records administrator classifications",
+     "outcome": "passed",
+     "start": 2253
+    },
+    {
+     "item": "Ordinance rescinding the data center moratorium",
+     "outcome": "passed",
+     "start": 2512
+    },
+    {
+     "item": "Claims docket of $1,440,535.66",
+     "outcome": "passed",
+     "start": 2659
+    },
+    {
+     "item": "Gross payroll appropriation",
+     "outcome": "passed",
+     "start": 2707
+    },
+    {
+     "item": "Westside Community Center $400,000 MOU",
+     "outcome": "passed",
+     "start": 2788
+    },
+    {
+     "item": "OpenGov software ratification",
+     "outcome": "passed",
+     "start": 2848
+    },
+    {
+     "item": "Comcast Business agreement termination",
+     "outcome": "passed",
+     "start": 2890
+    },
+    {
+     "item": "FHWA $4 million matching funds MOU",
+     "outcome": "passed",
+     "start": 3036
+    },
+    {
+     "item": "Hanging Moss Road $200,000 paving MOU",
+     "outcome": "passed",
+     "start": 3122
+    },
+    {
+     "item": "Northwest Jackson $750,000 infrastructure MOU",
+     "outcome": "passed",
+     "start": 3176
+    },
+    {
+     "item": "Leavell Woods and Sykes parks $70,000 tree removal MOU",
+     "outcome": "passed",
+     "start": 3217
+    },
+    {
+     "item": "Delta Technical College workforce MOU",
+     "outcome": "passed",
+     "start": 3257
+    },
+    {
+     "item": "JPD Training Academy catering agreement",
+     "outcome": "passed",
+     "start": 3378
+    },
+    {
+     "item": "Fire apparatus purchase up to $9,486,138.15",
+     "outcome": "passed",
+     "start": 3497
+    },
+    {
+     "item": "Resolution censuring Councilman Kenneth I. Stokes",
+     "outcome": "passed",
+     "start": 3521
+    }
+   ]
+  },
+  {
+   "id": "sw408708",
+   "source": "swagit",
+   "body": "Jackson City Council zoning meeting",
+   "title": "Zoning Meeting",
+   "date": "2026-11-16",
+   "duration": 1578,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/408708",
+   "agenda": "https://jacksonms.new.swagit.com/videos/408708/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-16T19:47:56.697Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 3593,
+   "indexed": true,
+   "summary": "The Council approved a rezoning of 5356 N. State St. from C-2 and R-1A to R-2A for single-family affordable housing, with one abstention. It granted use permits for a tattoo studio and art museum at 2763 Old Canton Rd. and an adult day care center at 5260 Manhattan Rd., both 6-0. The Council also extended seven special exceptions and use permits for one year and noted two cancelled permits requiring no action.",
+   "topics": [
+    {
+     "title": "Call to order and announcements",
+     "start": 0,
+     "note": "Council President Vernon Hartley called the zoning meeting to order and asked for announcements."
+    },
+    {
+     "title": "Case 4342: 5356 N. State St. rezoning presentation",
+     "start": 0,
+     "note": "Eric Lewis presented the request to rezone from C-2 and R-1A to R-2A for affordable single-family homes; staff recommended approval."
+    },
+    {
+     "title": "Case 4342: Planning Board and public input",
+     "start": 132,
+     "note": "Planning Board recommended approval 8-4; applicant Tera Sheriff spoke in support and Deloris Suel spoke in opposition."
+    },
+    {
+     "title": "Case 4342: motion and applicant presentation",
+     "start": 183,
+     "note": "The ordinance was moved and seconded; the applicant's representative argued R-2A fits the split-zoned parcel better than the prior PUD."
+    },
+    {
+     "title": "Case 4342: council questions",
+     "start": 482,
+     "note": "Council members questioned whether the site would remain residential rather than retail; the applicant confirmed the request is for single-family housing."
+    },
+    {
+     "title": "Case 4342: vote",
+     "start": 590,
+     "note": "The rezoning passed with Councilman Grizzell abstaining; Ward 2 Councilwoman Clay supported it for single-family housing."
+    },
+    {
+     "title": "Case 4343: 2763 Old Canton Rd. use permit presentation",
+     "start": 600,
+     "note": "Staff presented a use permit for a tattoo studio and art museum in the UTC district, recommending approval with annual renewal conditions."
+    },
+    {
+     "title": "Case 4343: Planning Board and public input",
+     "start": 838,
+     "note": "Planning Board recommended approval 12-0; Hugh J. Thomas, Matthew Benton, Doug Boone and Josh Gilmer spoke in support, with no opposition."
+    },
+    {
+     "title": "Case 4343: motion and supporter comments",
+     "start": 876,
+     "note": "The order was moved and seconded; Doug Boone of the Fondren Business Improvement District spoke in support of Electric Dagger."
+    },
+    {
+     "title": "Case 4343: council discussion",
+     "start": 967,
+     "note": "Councilman Parkinson supported the permit and noted he is a customer; Councilman Foote asked about the art museum component, which has no admission charge."
+    },
+    {
+     "title": "Case 4343: vote",
+     "start": 1139,
+     "note": "The use permit passed 6-0."
+    },
+    {
+     "title": "Case 4344: 5260 Manhattan Rd. use permit presentation",
+     "start": 1139,
+     "note": "Staff presented a use permit for an adult day care center in an R-4 district, recommending approval with annual renewal conditions."
+    },
+    {
+     "title": "Case 4344: Planning Board and public input",
+     "start": 1352,
+     "note": "Planning Board recommended approval 11-1; Eddie Lee Jr. and his wife Loretta Lee spoke in support, with no opposition."
+    },
+    {
+     "title": "Case 4344: motion and applicant comments",
+     "start": 1372,
+     "note": "The order was moved and seconded; the applicant said the facility would give elderly residents structure and recreation."
+    },
+    {
+     "title": "Case 4344: council questions",
+     "start": 1452,
+     "note": "Eric Lewis clarified that adult day care clients do not live on site and are dropped off and picked up during the day."
+    },
+    {
+     "title": "Case 4344: vote",
+     "start": 1499,
+     "note": "The use permit passed 6-0."
+    },
+    {
+     "title": "Cancelled special exceptions and use permits",
+     "start": 1499,
+     "note": "Two cancelled permits were noted with no action required: SE 1636 for Lillie Robinson and C-UP 4305 for RC Hendrix, both cancelled for non-response and non-payment."
+    },
+    {
+     "title": "Renewal of special exceptions and use permits",
+     "start": 1499,
+     "note": "The Council approved one-year extensions for seven permits, including Mary L. Clay, Marvin Cornelius, Midtown Christian Academy, Harvey Williams Sr., Ronnie Crudup Jr., Charles R. Lindsay III and MS Museum of Art."
+    },
+    {
+     "title": "Adjournment",
+     "start": 1553,
+     "note": "With no further zoning items, the meeting was adjourned."
+    }
+   ],
+   "people": [
+    "Vernon Hartley",
+    "Eric Lewis",
+    "Tera Sheriff",
+    "Ebony Batchelor",
+    "Marquise Hall",
+    "Deloris Suel",
+    "Joseph Sewell",
+    "Albert Wilson",
+    "Kenneth Parkinson",
+    "Montyne Clay",
+    "Brian Grizzell",
+    "Ashby Foote",
+    "Hugh Jason Thomas",
+    "Matthew Benton",
+    "Doug Boone",
+    "Josh Gilmer",
+    "Sheila Faraday",
+    "Eddie Lee Jr.",
+    "Loretta Lee",
+    "Lillie Robinson",
+    "RC Hendrix",
+    "Mary L. Clay",
+    "Marvin Cornelius",
+    "Harvey Williams Sr.",
+    "Ronnie Crudup Jr.",
+    "Charles R. Lindsay III"
+   ],
+   "money": [],
+   "votes": [
+    {
+     "item": "Case 4342: rezoning 5356 N. State St. from C-2 and R-1A to R-2A",
+     "outcome": "passed",
+     "start": 590
+    },
+    {
+     "item": "Case 4343: use permit for tattoo studio and art museum at 2763 Old Canton Rd.",
+     "outcome": "passed",
+     "start": 1139
+    },
+    {
+     "item": "Case 4344: use permit for adult day care center at 5260 Manhattan Rd.",
+     "outcome": "passed",
+     "start": 1499
+    },
+    {
+     "item": "Order granting extension of special exceptions and use permits for one year",
+     "outcome": "passed",
+     "start": 1553
+    }
+   ]
   },
   {
    "id": "sw402246",
