@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-golding-timeline-coordinators-portal-las-vegas-bowl",
+    title: "Golding Wants Both Coordinators Hired Before Ole Miss Leaves for Las Vegas",
+    seoTitle: "Ole Miss: Golding sets coordinator timeline",
+    dek: "Ole Miss has its defensive coordinator in Tosh Lupoi. Pete Golding says the offensive job should be filled before the Rebels leave for the Las Vegas Bowl, and before the portal opens.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-16",
+    publishedAt: "2026-12-16T06:57:32.585Z",
+    views: 0,
+    body: [
+      "Ole Miss has one coordinator in place and a deadline for the other. Head coach Pete Golding said Monday that he wants his open offensive coordinator job filled before the team leaves for the Las Vegas Bowl, and that he is working against the transfer portal rather than the calendar.",
+      "The defensive side is settled. Ole Miss announced Tuesday that Tosh Lupoi is the Rebels' new defensive coordinator, bringing a former Cal head coach and Oregon defensive coordinator to Oxford. Golding coached alongside Lupoi on Alabama's defensive staff in 2018, and the school's release said Golding called him \"an outstanding defensive mind.\"",
+      "The offensive job came open when John David Baker agreed to become Baylor's offensive coordinator. Golding said at his Monday press conference that Baker will still call the Las Vegas Bowl against No. 12 USC on Dec. 31, and that Baker was firm about finishing the season with the players.",
+      "\"JDB is calling the bowl game,\" Golding said. \"He was one that was very adamant on finishing what he started the right way for our players. Our players were very adamant that they wanted him to do that.\"",
+      "Golding's stated timetable is about roster math, not the bowl. He said the hire should be done \"pre-portal,\" because the coordinator's system shapes which players Ole Miss pursues, and because a recruit on an official visit wants to know who is calling plays. He called it \"ideal\" to have the hire made by the time the team leaves for Las Vegas, while adding that he will not rush a decision he does not believe in.",
+      "The portal opens Jan. 4, four days after the bowl. Ole Miss already has two players headed there: running back Makhi Frazier, who posted his intention on Dec. 9, and reserve linebacker JaMichael Garrett. Frazier ran for 379 yards on 74 carries this season, the second-most carries among Rebel running backs behind Kewan Lacy, who has been out since re-injuring a shoulder on Oct. 24.",
+      "Golding said retention has gone well. He said he could not recall a player the staff wanted back who had said no, and that the staff started retention conversations earlier than ever this year. He also said the tight end room and several offensive linemen are back, which he wants the next coordinator's scheme to use.",
+      "What's next: Ole Miss plays No. 12 USC in the Las Vegas Bowl on Thursday, Dec. 31, at 2:45 p.m. Central at Allegiant Stadium. ESPN lists the game on ESPN.",
+    ],
+  },
+  {
     slug: "jackson-convention-center-hotel-rfp-2027-opportunity-zone",
     title: "Jackson Will Try a Fifth Time for a Convention Center Hotel. The Tax Break It Is Selling Is Already Half Spent.",
     dek: "Mayor John Horhn says the city will issue a hotel RFP in early 2027 and pitch an Opportunity Zone fund. The downtown tracts keep their designation through 2028, and the new map runs to 2036.",
