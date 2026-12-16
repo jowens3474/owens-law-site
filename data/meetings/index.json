@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:18:24.914Z",
+ "updated": "2026-12-16T04:40:49.763Z",
  "meetings": [
   {
    "id": "sw412480",
@@ -826,6 +826,370 @@
      "start": 2522
     }
    ]
+  },
+  {
+   "id": "sw410674",
+   "source": "swagit",
+   "body": "Jackson City Council Legislative Committee",
+   "title": "Legislative",
+   "date": "2026-11-23",
+   "duration": 3537,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/410674",
+   "agenda": "https://jacksonms.new.swagit.com/videos/410674/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-16T04:39:17.450Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 8480,
+   "indexed": true,
+   "summary": "The Legislative Committee discussed a draft resolution on funding requests and policy priorities for the 2027 Mississippi legislative session, with no quorum present and no formal votes taken. Members agreed to raise the blight elimination request from $3.4 million to $6 million and to tie it to the Jackson Blight Management and Neighborhood Recovery Master Plan, which estimates a $110 million need. The $17 million water and wastewater stabilization request was kept despite concerns about federal control and whether funds would reach the city, pending clarification from the interim CAO and city attorney. Members also discussed homelessness drop-offs, copper theft legislation, and plans to brief the Jackson delegation at the Blight War Room before the session.",
+   "topics": [
+    {
+     "title": "Opening and Hawkins Field tragedy",
+     "start": 0,
+     "note": "Chair opened the meeting and members observed a moment for lives lost at Hawkins Field the previous day."
+    },
+    {
+     "title": "Discussion of 2027 legislative priorities resolution",
+     "start": 53,
+     "note": "Chair noted no quorum was present and no decisions would be made; members reviewed the draft resolution of funding requests and policy priorities."
+    },
+    {
+     "title": "Councilman Parkinson's submitted priorities",
+     "start": 139,
+     "note": "Chair noted the draft reflects priorities submitted by Councilman Parkinson by email."
+    },
+    {
+     "title": "Councilman Foote requests document",
+     "start": 180,
+     "note": "Councilman Foote asked the clerk to email him the resolution so he could review it."
+    },
+    {
+     "title": "General support for five funding priority areas",
+     "start": 279,
+     "note": "A member praised the resolution for covering five funding priorities and two non-funding legislative adjustments without overreaching."
+    },
+    {
+     "title": "Blight elimination funding amount questioned",
+     "start": 372,
+     "note": "Councilman Hartley questioned how the blight elimination figure was derived and suggested asking the Secretary of State for estate property cleanup funding."
+    },
+    {
+     "title": "Homelessness drop-offs from state entities",
+     "start": 472,
+     "note": "Councilman Hartley asked for language addressing state agency drop-offs of homeless people in Jackson and called for statewide procedures."
+    },
+    {
+     "title": "Unhoused program improvements specificity",
+     "start": 565,
+     "note": "Councilman Foote asked how the $2.25 million for unhoused program improvements would be spent and referenced a CLUTCH program."
+    },
+    {
+     "title": "Surplus properties program omission",
+     "start": 680,
+     "note": "Councilman Foote noted the surplus properties program discussed a month earlier was absent from the resolution and asked for the administration's position."
+    },
+    {
+     "title": "Origin of dollar figures",
+     "start": 867,
+     "note": "Clerk of Council Shanekia Jordan said she drafted the resolution using prior legislative meeting asks and figures provided by interim CAO Drew Martin."
+    },
+    {
+     "title": "Proposal to raise blight ask and define problem",
+     "start": 955,
+     "note": "Councilman Foote proposed stating the city's blight problem is roughly $100 million and asking the legislature for $5 million."
+    },
+    {
+     "title": "Need for evidence on homeless drop-offs",
+     "start": 1034,
+     "note": "Councilman Foote said video evidence of drop-offs would strengthen the city's case with the legislature."
+    },
+    {
+     "title": "CCID court sunset extension",
+     "start": 1104,
+     "note": "Councilman Parkinson said the CCID court is set to sunset next summer and he wants the legislature to extend it, possibly outside this resolution."
+    },
+    {
+     "title": "Water and wastewater $17 million request debated",
+     "start": 1403,
+     "note": "Councilman Foote questioned asking for $17 million while the federal government manages the wastewater plant; others argued the city should still ask."
+    },
+    {
+     "title": "Chief of Staff Dr. Cheney joins discussion",
+     "start": 1720,
+     "note": "Chief of Staff Cheney was asked to clarify the mayor's specific funding requests and amounts."
+    },
+    {
+     "title": "Blight Management and Neighborhood Recovery Master Plan",
+     "start": 1773,
+     "note": "Councilman Hartley described the council-approved master plan as the framework for cleaning up blight."
+    },
+    {
+     "title": "Concern that water funds would go to Ted Hennefin",
+     "start": 1845,
+     "note": "Members asked whether state water funds would go to Ted Hennefin and whether the city would control spending."
+    },
+    {
+     "title": "Decision to keep water request pending clarity",
+     "start": 1974,
+     "note": "Members agreed to keep the $17 million water request in the resolution but seek clarity from the interim CAO and city attorney."
+    },
+    {
+     "title": "Blight ask increased to $6 million",
+     "start": 2070,
+     "note": "Members settled on raising the blight elimination request to $6 million and referencing the master plan's approximately $110 million estimate."
+    },
+    {
+     "title": "Blight War Room briefing for delegation",
+     "start": 2345,
+     "note": "Councilman Foote proposed inviting the state delegation to the Blight War Room in the Heritage Building for a briefing on the master plan."
+    },
+    {
+     "title": "Interim CAO Drew Martin on water funding likelihood",
+     "start": 2647,
+     "note": "Drew Martin said the state is unlikely to give money directly to the city water and sewer system but advised asking anyway."
+    },
+    {
+     "title": "LIWAP low-income water assistance program",
+     "start": 2749,
+     "note": "A member suggested reviving the federal LIWAP program or creating a state low-income water assistance program."
+    },
+    {
+     "title": "State lobbyist Bastillion Strategies",
+     "start": 2821,
+     "note": "Members noted the state lobbyist was not invited and said they want more frequent updates from the firm."
+    },
+    {
+     "title": "Delegating blight cleanup to community groups",
+     "start": 2880,
+     "note": "Councilman Parkinson explained a requested statutory change to let the city delegate nuisance property cleanup to community groups."
+    },
+    {
+     "title": "Homeless drop-off criminalization proposal",
+     "start": 3081,
+     "note": "Attorney Begley proposed making it a crime for state or local employees to drop off homeless people in Jackson and suggested a governor's executive order."
+    },
+    {
+     "title": "Copper theft vehicle forfeiture and scrap dealer records",
+     "start": 3235,
+     "note": "Members discussed copper theft; Parkinson said photograph requirements already exist in state law and proposed vehicle forfeiture, while Brown-Thomas suggested cameras at scrap dealers."
+    }
+   ],
+   "people": [
+    "Brian Grizzell",
+    "Ashby Foote",
+    "Vernon Hartley",
+    "Kevin Parkinson",
+    "Lashia Brown-Thomas",
+    "Montyne Clay",
+    "Shanekia Jordan",
+    "Drew Martin",
+    "Dr. Cheney",
+    "Marcus Chanay",
+    "Attorney Begley",
+    "Ted Hennefin",
+    "RaShall Brackney",
+    "John Horhn"
+   ],
+   "money": [
+    "$2.25 million for unhoused program improvements",
+    "$3.4 million initial blight elimination request, raised to $6 million",
+    "$17 million for water and wastewater stabilization",
+    "approximately $110 million estimated cost to address blight under the master plan",
+    "$100 million to $200 million rough estimate of the city's blight problem",
+    "$600 million in federal funds received for water plants"
+   ],
+   "votes": []
+  },
+  {
+   "id": "sw410625",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-11-23",
+   "duration": 3325,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/410625",
+   "agenda": "https://jacksonms.new.swagit.com/videos/410625/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-16T04:40:05.714Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 7884,
+   "indexed": true,
+   "summary": "The Finance Committee held its first monthly review of October actuals, with general fund revenues at 9% of budget and expenditures at 4% after one month. Members flagged franchise cable television fees as a priority, with the administration pursuing unpaid amounts from providers and expecting possibly over $1 million this year. Concerns were raised about police sworn officer staffing and the pace of spending, and the committee asked for a breakdown of officers by division. The committee also noted that landfill and JTRAN invoices had not been entered for October, and discussed the $100 million DOJ grant and how it will be tracked in a separate fund. The meeting adjourned with a plan to review October and November actuals and possibly the FY24 audit next month.",
+   "topics": [
+    {
+     "title": "Call to order and agenda",
+     "start": 0,
+     "note": "The committee convened at 11:12 a.m. with one agenda item: discussion of October actuals."
+    },
+    {
+     "title": "Revenue packet overview",
+     "start": 78,
+     "note": "Staff distributed general fund and other revenue packets; fiscal year runs October through September and October is the first month closed."
+    },
+    {
+     "title": "General fund revenue at 9%",
+     "start": 195,
+     "note": "CFO Caldwell confirmed general fund revenues collected 9% of budget, on target for the first month."
+    },
+    {
+     "title": "Property tax timing",
+     "start": 273,
+     "note": "Caldwell said the largest property tax deposits come in February and March, with about $13 million last year and $22 million in February and March combined."
+    },
+    {
+     "title": "Delinquent realty taxes",
+     "start": 344,
+     "note": "Delinquent realty taxes are 51% collected and interest 76% collected because the September tax sale moved most into that category; another $400,000 expected."
+    },
+    {
+     "title": "Franchise cable television fees",
+     "start": 515,
+     "note": "Interim CAO Drew Martin said the administration is pursuing providers that owe the city; he would not be surprised if the number exceeds $1 million by year end."
+    },
+    {
+     "title": "Franchise fee legal terms",
+     "start": 556,
+     "note": "Martin explained telecommunications companies owe the city for running fiber across rights of way, and recent state legislation standardized contracts and recovery."
+    },
+    {
+     "title": "Franchise cable budget reduction",
+     "start": 652,
+     "note": "The franchise cable television line was budgeted at $251,000 after being reduced from about $1.2 million because past collections were far lower."
+    },
+    {
+     "title": "Lumen unpaid fees",
+     "start": 683,
+     "note": "Martin said Lumen reported trying to reach the city for about three years, and the city expects to collect past amounts this year."
+    },
+    {
+     "title": "CCID court revenue",
+     "start": 747,
+     "note": "Council members asked where CCID court fines appear; the chair said Judge Holland reported over $600,000 generated, though the time period was unclear."
+    },
+    {
+     "title": "Expenditure packet overview",
+     "start": 910,
+     "note": "Caldwell explained expenditures are reported by department, division, fund, and category, with council budgeting at the department level."
+    },
+    {
+     "title": "Personnel services allocation",
+     "start": 1073,
+     "note": "The chair noted council allocated about $3.25 million in personnel to administration rather than micromanaging division-level lines."
+    },
+    {
+     "title": "Spending pace at 4%",
+     "start": 1160,
+     "note": "After one month the city had collected 9% of revenues but spent 4% of expenditures, which the chair said could indicate underspending but was not yet a problem."
+    },
+    {
+     "title": "Police sworn officer staffing",
+     "start": 1239,
+     "note": "Members questioned why police personnel spending appears on track while sworn officer numbers are reportedly down; a breakdown of patrol and detective staffing was requested."
+    },
+    {
+     "title": "Police non-personnel spending",
+     "start": 1555,
+     "note": "Supplies, other services, and capital outlay in the police department were between 0% and 2% spent, prompting discussion of redirecting funds to personnel."
+    },
+    {
+     "title": "Munis position tracking",
+     "start": 1593,
+     "note": "Caldwell and Martin said the budget office is moving position and vacancy tracking back into Munis so departments can generate their own reports."
+    },
+    {
+     "title": "Other revenues and CCID account issue",
+     "start": 1759,
+     "note": "CCID court revenues are reported by character code in the other revenues packet; Caldwell said a bank account transition issue was resolved about two weeks ago."
+    },
+    {
+     "title": "Interest earned lines",
+     "start": 1914,
+     "note": "Interest earned on investments was budgeted at $6,267 with $1.45 actual; interest on repos was budgeted at $1.5 million with about $116,000 collected."
+    },
+    {
+     "title": "Report formatting feedback",
+     "start": 2015,
+     "note": "Members asked for reports to show funds both individually and by purpose, and requested packets be sent the day before each committee meeting."
+    },
+    {
+     "title": "DOJ grant discussion",
+     "start": 2220,
+     "note": "Members discussed a $100 million DOJ grant over three years; Martin said some funds may be advanced and no expenditure will occur without council approval."
+    },
+    {
+     "title": "Grant fund setup",
+     "start": 2370,
+     "note": "Caldwell said a new fund will be created in the system and possibly a separate bank account for grant funds, especially advances."
+    },
+    {
+     "title": "Grant and officer pay",
+     "start": 2430,
+     "note": "Members discussed whether grant money could support officer raises while maintaining perpetuity; Martin said he was unsure and would look into it."
+    },
+    {
+     "title": "Landfill and sanitation costs",
+     "start": 2580,
+     "note": "The chair flagged landfill sanitation other services and charges budgeted at $13 million on page 5; no October invoices had been entered, and sanitation revenue is about $1.4 million a month."
+    },
+    {
+     "title": "JTRAN expenditures and revenues",
+     "start": 2760,
+     "note": "JTRAN other services and charges are budgeted at $12.5 million with 1% spent; October invoices had not been entered, and federal reimbursements appear in other revenues."
+    },
+    {
+     "title": "JTRAN service reliability",
+     "start": 2917,
+     "note": "Members raised concern about unreliable bus service and driver shortages despite millions invested in buses; staff said the contractor is responsible and RFPs are underway."
+    },
+    {
+     "title": "Adjournment and next steps",
+     "start": 3271,
+     "note": "The chair said next month's meeting may cover October and November actuals and the FY24 audit; the meeting adjourned."
+    }
+   ],
+   "people": [
+    "Jillian Caldwell",
+    "Drew Martin",
+    "Judge Holland",
+    "Chief Brackney",
+    "Ms. Clay",
+    "Ms. Cowell",
+    "Ms. Brown-Thomas",
+    "Ms. O'Flaherty",
+    "Ms. Welch",
+    "Ms. Geist",
+    "Chippers",
+    "Clay",
+    "Mr. Foote",
+    "Dr. Grisald",
+    "Chair President Thomas"
+   ],
+   "money": [
+    "$13 million property tax collected in February or March last year",
+    "$22 million property tax collected in February and March combined last year",
+    "$3 million tax sale amount collected from September and October",
+    "$400,000 additional delinquent realty tax expected",
+    "over $1 million expected franchise cable television fees by year end",
+    "$251,000 budgeted for franchise cable television",
+    "about $1.2 million prior franchise cable television budget",
+    "over $600,000 CCID court revenue reported by Judge Holland",
+    "$356,000 CCID court revenue figure mentioned",
+    "$3.25 million personnel allocation to administration department",
+    "$104,000 October charges for administration finance division",
+    "$1,877,000 police department personal services line",
+    "$6,267 budgeted interest earned on investments",
+    "$1.45 actual interest earned on investments",
+    "$1.5 million budgeted interest earned on repos",
+    "$116,000 interest earned on repos collected",
+    "$100 million DOJ grant over three years",
+    "$30 million hypothetical extra spending on officers",
+    "$13 million budgeted landfill sanitation other services and charges",
+    "about $1.4 million monthly sanitation revenue",
+    "$12.5 million budgeted JTRAN other services and charges"
+   ],
+   "votes": []
   },
   {
    "id": "sw402246",
