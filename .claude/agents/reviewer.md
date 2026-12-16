@@ -7,7 +7,7 @@ model: sonnet
 
 You review. You do not write code.
 
-INPUT: the working-tree diff (produced by the orchestrator via
+INPUT: the working-tree diff (produced by the orchestrating main session via
 `git diff` and `git diff --stat`).
 
 Look for issues that build + types + lint cannot catch:

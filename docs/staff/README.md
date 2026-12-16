@@ -32,7 +32,7 @@ Files in this folder:
 | Site Watch | active | every 30 minutes | GitHub Actions: `.github/workflows/site-watch.yml` | `scripts/site-watch.mjs` |
 | Growth editor | planned | Mondays 7:45 AM, once it has data | Claude Code routine | `docs/staff/growth-editor.md` |
 | Business manager | planned | weekday mornings, once the owner sets it up | Cowork | `docs/staff/business-manager.md` |
-| Build team: orchestrator, planner, builder, checker, reviewer | active | when the owner asks for a change | Claude Code subagents in `.claude/agents` | `.claude/agents/*.md`, following `AGENTS.md` |
+| Build team: planner, builder, checker, reviewer, copy-desk (the main session orchestrates) | active | when the owner asks for a change | Claude Code subagents in `.claude/agents` | `.claude/agents/*.md`, following `AGENTS.md` |
 
 Notes on the times:
 
