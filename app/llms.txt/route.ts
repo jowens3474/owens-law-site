@@ -2,6 +2,7 @@ import { getAllPosts } from "@/lib/posts";
 import { getAllLaws } from "@/lib/laws";
 import { getAllRulings } from "@/lib/rulings";
 import { SPORTS_SECTIONS } from "@/lib/sports";
+import { JSU_PATH } from "@/lib/jackson-state";
 import { SENATE_RACE, senateBannerHeadline } from "@/lib/senate-race";
 import { site, categories } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
@@ -51,6 +52,11 @@ export async function GET() {
 
   lines.push(
     `Sports: ${SPORTS_SECTIONS.map((s) => `[${s.name}](${absoluteUrl(`/sports/${s.slug}`)})`).join(", ")}`,
+    "",
+  );
+
+  lines.push(
+    `Beat: [Jackson State University coverage](${absoluteUrl(JSU_PATH)})`,
     "",
   );
 

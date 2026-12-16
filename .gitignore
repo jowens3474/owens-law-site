@@ -23,6 +23,8 @@
 # misc
 .DS_Store
 *.pem
+# The verification records' PUBLIC key (desks seal records with it). Never a private key.
+!data/verify/records-key.pub.pem
 
 # debug
 npm-debug.log*

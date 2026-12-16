@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { MEETINGS } from "@/lib/meetings";
-import { getAllPosts, modifiedDateTime } from "@/lib/posts";
+import { getAllPosts, isBrief, modifiedDateTime } from "@/lib/posts";
 import { getAllLaws } from "@/lib/laws";
 import { NIL_GUIDE } from "@/lib/nil";
 import { SPORTS_SECTIONS } from "@/lib/sports";
@@ -9,6 +9,7 @@ import { getAllRulings } from "@/lib/rulings";
 import { categories } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
 import { GUIDES } from "@/lib/guides";
+import { JSU_PATH } from "@/lib/jackson-state";
 
 // Refresh at most daily; deploys rebuild it sooner. Each refresh is a billed
 // cache write on Vercel.
@@ -42,6 +43,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: latest,
       changeFrequency: "monthly",
       priority: 0.7,
+    },
+    {
+      url: absoluteUrl("/newsletter"),
+      lastModified: latest,
+      changeFrequency: "monthly",
+      priority: 0.6,
     },
     {
       url: absoluteUrl("/pro"),
@@ -82,6 +89,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     {
       url: absoluteUrl("/data-centers"),
+      lastModified: latest,
+      changeFrequency: "daily",
+      priority: 0.8,
+    },
+    {
+      url: absoluteUrl(JSU_PATH),
       lastModified: latest,
       changeFrequency: "daily",
       priority: 0.8,
@@ -183,7 +196,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  const articlePages: MetadataRoute.Sitemap = posts.map((p) => ({
+  // Morning Briefs digest other outlets' reporting; keep them out of the index.
+  const indexable = posts.filter((p) => !isBrief(p));
+  const articlePages: MetadataRoute.Sitemap = indexable.map((p) => ({
     url: absoluteUrl(`/article/${p.slug}`),
     lastModified: modifiedDateTime(p),
     changeFrequency: "monthly",

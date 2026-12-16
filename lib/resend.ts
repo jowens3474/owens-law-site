@@ -94,3 +94,29 @@ export async function sendEmail(msg: { from: string; to: string | string[]; subj
   if (!r.ok) console.error(`[resend] sendEmail HTTP ${r.status}: ${r.data?.message ?? ""}`);
   return r.ok;
 }
+
+/**
+ * Status-only contact lookup. Returns the HTTP status and nothing else, and
+ * logs nothing. Used by the free-newsletter signup, where only a definitive
+ * 404 means "new contact".
+ */
+export async function getContactStatus(audienceId: string, email: string): Promise<number> {
+  const r = await call(`/audiences/${audienceId}/contacts/${encodeURIComponent(email)}`);
+  return r.status;
+}
+
+/**
+ * Transactional send that reports only { ok, status }. Logs nothing and never
+ * exposes the response body, so callers can log the status code alone.
+ */
+export async function sendEmailStatus(
+  msg: { from: string; to: string | string[]; subject: string; text: string; html?: string },
+  idempotencyKey?: string,
+): Promise<{ ok: boolean; status: number }> {
+  const r = await call("/emails", {
+    method: "POST",
+    headers: idempotencyKey ? { "Idempotency-Key": idempotencyKey } : {},
+    body: JSON.stringify(msg),
+  });
+  return { ok: r.ok, status: r.status };
+}

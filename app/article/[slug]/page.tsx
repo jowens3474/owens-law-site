@@ -13,11 +13,13 @@ import {
   modifiedDateTime,
   publishedDateTime,
 } from "@/lib/posts";
+import { linkify } from "@/lib/linkify";
 import { capNotFoundLife } from "@/lib/not-found-cap";
 import { site, categoryByName } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
 import { SPORTS_SECTIONS } from "@/lib/sports";
 import { SENATE_RACE, SENATE_TAG } from "@/lib/senate-race";
+import { JSU_PATH, isJsuPost } from "@/lib/jackson-state";
 import ArticleImage from "@/app/components/ArticleImage";
 import Timeline from "@/app/components/Timeline";
 import CategoryTag from "@/app/components/CategoryTag";
@@ -37,6 +39,33 @@ export const revalidate = false;
 
 export function generateStaticParams() {
   return getAllPosts().map((post) => ({ slug: post.slug }));
+}
+
+const EXTERNAL_REL = "noopener noreferrer nofollow";
+const LINK_CLASS =
+  "underline text-crimson hover:text-crimson-bright break-words";
+
+function Linked({ text }: { text: string }) {
+  return (
+    <>
+      {linkify(text).map((seg, i) => (
+        <Fragment key={i}>
+          {seg.href ? (
+            <a
+              href={seg.href}
+              target="_blank"
+              rel={EXTERNAL_REL}
+              className={LINK_CLASS}
+            >
+              {seg.text}
+            </a>
+          ) : (
+            seg.text
+          )}
+        </Fragment>
+      ))}
+    </>
+  );
 }
 
 export async function generateMetadata({
@@ -90,6 +119,8 @@ export async function generateMetadata({
       description: post.dek,
       images,
     },
+    // Morning Briefs stay on the site but out of search results.
+    ...(isBrief(post) ? { robots: { index: false, follow: true } } : {}),
   };
 }
 
@@ -278,7 +309,9 @@ export default async function ArticlePage({
           <div className="prose-article mt-8 max-w-2xl">
             {post.body.map((para, i) => (
               <Fragment key={i}>
-                <p>{para}</p>
+                <p>
+                  <Linked text={para} />
+                </p>
                 {i + 1 === signupAfter && (
                   <NewsletterSignup variant="inline" placement="article-middle" />
                 )}
@@ -304,7 +337,7 @@ export default async function ArticlePage({
                       <a
                         href={c.url}
                         target="_blank"
-                        rel="noopener noreferrer nofollow"
+                        rel={EXTERNAL_REL}
                         className="hover:text-crimson"
                       >
                         {c.name}
@@ -326,7 +359,7 @@ export default async function ArticlePage({
 
         {post.note && (
           <p className="mt-8 border-t border-rule pt-4 font-sans text-sm text-muted">
-            {post.note}
+            <Linked text={post.note} />
           </p>
         )}
 
@@ -355,19 +388,29 @@ export default async function ArticlePage({
             ),
           };
           const hubTag = post.tags?.find((t) => hubMap[t]);
-          if (!hubTag) return null;
-          const hub = hubMap[hubTag];
+          const hubs = hubTag ? [hubMap[hubTag]] : [];
+          // Jackson State has no tag; the same matcher the hub page uses.
+          if (isJsuPost(post)) {
+            hubs.push({
+              label: "Jackson State University: all of our coverage",
+              href: JSU_PATH,
+            });
+          }
+          if (hubs.length === 0) return null;
           return (
             <aside className="mt-10 border border-rule p-5">
               <p className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">
                 From this beat
               </p>
-              <Link
-                href={hub.href}
-                className="mt-2 inline-block font-serif text-lg font-bold hover:text-crimson"
-              >
-                {hub.label} →
-              </Link>
+              {hubs.map((hub) => (
+                <Link
+                  key={hub.href}
+                  href={hub.href}
+                  className="mt-2 block font-serif text-lg font-bold hover:text-crimson"
+                >
+                  {hub.label} →
+                </Link>
+              ))}
             </aside>
           );
         })()}

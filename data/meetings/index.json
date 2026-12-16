@@ -1,6 +1,1196 @@
 {
- "updated": "2026-09-29T17:18:21.672Z",
+ "updated": "2026-12-16T04:40:49.763Z",
  "meetings": [
+  {
+   "id": "sw412480",
+   "source": "swagit",
+   "body": "Jackson City Council Public Safety & Parks Committee",
+   "title": "Public Safety & Parks Committee Meeting",
+   "date": "2026-12-14",
+   "duration": 3759,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/412480",
+   "agenda": "https://jacksonms.new.swagit.com/videos/412480/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-15T07:16:40.929Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 9737,
+   "indexed": true,
+   "summary": "The Public Safety & Parks Committee heard Chief Brackney on copper theft, JPD staffing and homicides, and Fire Chief Thomas on the proposed Lexan blight ordinance and JFD staffing. The committee voted 3-2 to send the vacant-property Lexan ordinance back to the full council, with the fire chief opposing it over firefighter egress concerns. JPD reported 214-216 officers against a budgeted 220, and JFD reported 10-12 vacancies and a request for 14 new positions costing about $845,000. The committee then went into closed session on litigation and adjourned with no action taken.",
+   "topics": [
+    {
+     "title": "Call to order and copper theft discussion",
+     "start": 0,
+     "note": "Chair opened the meeting and turned to Chief Brackney on copper and regulated metals theft prevention."
+    },
+    {
+     "title": "Copper theft prevention strategies",
+     "start": 59,
+     "note": "Chief Brackney said most copper is taken from abandoned and blighted buildings and proposed better relationships with pawn shops and recyclers."
+    },
+    {
+     "title": "Absentee owners and prosecution barriers",
+     "start": 204,
+     "note": "Foote and Brackney discussed Virginia College and Briarwood One, where copper stripping drove property values negative and owners walked away."
+    },
+    {
+     "title": "State metal theft law compliance",
+     "start": 334,
+     "note": "Hartley asked whether JPD enforces state precious-metals reporting and photo requirements; Brackney said she would check with property crimes and recyclers."
+    },
+    {
+     "title": "Leads Online and pawn shop reporting",
+     "start": 709,
+     "note": "Brackney confirmed JPD subscribes to Leads Online and receives pawn reports, and said she would verify inspections of recycling facilities."
+    },
+    {
+     "title": "JPD personnel and recruitment",
+     "start": 788,
+     "note": "Brackney reported 214 officers, a budget cut of about $4 million supporting 220 positions, and a Model Cities grant to budget 35 more toward a 255 minimum."
+    },
+    {
+     "title": "Ordinance reading and fraud statute",
+     "start": 925,
+     "note": "Clerk read Mississippi Code 97-7-10 on fraudulent statements, with a fine up to $10,000 or five years imprisonment."
+    },
+    {
+     "title": "Patrol staffing numbers requested",
+     "start": 1012,
+     "note": "Council members asked for patrol officer counts by precinct; Brackney said she would provide the breakdown."
+    },
+    {
+     "title": "Homicide trends and year-to-date count",
+     "start": 1144,
+     "note": "Brackney said two December homicides were solved and reported 79 JPD-investigated homicides year to date, with about 11 by Capitol Police."
+    },
+    {
+     "title": "Vacant property Lexan blight ordinance",
+     "start": 1376,
+     "note": "Grizzell presented the ordinance requiring half-inch polycarbonate securing of vacant buildings and prohibiting plywood; it was moved and seconded."
+    },
+    {
+     "title": "Benefits cited from other cities",
+     "start": 1693,
+     "note": "Grizzell cited Louisville figures including a 63% reduction in vacant property fires and $93,000 in savings, and said rotary drills cost $30 to $80 each."
+    },
+    {
+     "title": "Enforcement and cost mechanics",
+     "start": 1835,
+     "note": "Foote asked who installs and pays for polycarbonate; Grizzell said property owners pay and courts mandate, with city costs a budgetary decision."
+    },
+    {
+     "title": "Title amendment",
+     "start": 2030,
+     "note": "The committee moved and seconded an amendment to the ordinance title to reflect legal changes."
+    },
+    {
+     "title": "Fire chief opposition to Lexan",
+     "start": 2090,
+     "note": "Chief Thomas said polycarbonate blocks firefighter egress and ventilation and that JFD performs interior attacks; he said he is against the ordinance."
+    },
+    {
+     "title": "Debate on rotary saws and egress",
+     "start": 2280,
+     "note": "Thomas said rotary saws are hard to use in thick smoke and that plexiglass softens into rubber; Grizzell argued other cities have proven the approach."
+    },
+    {
+     "title": "Parkinson urges referral with evidence",
+     "start": 2539,
+     "note": "Parkinson said the vote only refers the ordinance to the full council and urged the chief to submit written testimony or studies."
+    },
+    {
+     "title": "Compliance concerns in blighted wards",
+     "start": 2715,
+     "note": "Thomas said only 25 to 30 percent of vacant properties are boarded up; a council member raised poor compliance in the poorest ward."
+    },
+    {
+     "title": "Vote to place ordinance on agenda",
+     "start": 2888,
+     "note": "The committee voted 3-2 to place the Lexan ordinance on the agenda; Clay was absent."
+    },
+    {
+     "title": "JFD personnel status",
+     "start": 2888,
+     "note": "Chief Thomas reported 10 vacancies, over 20 firefighter-one candidates, about seven laterals, and several retirees seeking to return."
+    },
+    {
+     "title": "Fire station staffing levels",
+     "start": 2934,
+     "note": "Thomas said the city has 21 stations with three shifts, an average of three per shift, sometimes two, and an optimum of five per piece of equipment."
+    },
+    {
+     "title": "Station partnerships with schools",
+     "start": 3006,
+     "note": "Thomas said Station 17 partners with Jackson Academy and JFD works with every JPS high school; Foote encouraged middle school outreach."
+    },
+    {
+     "title": "Request for 14 firefighters and cost",
+     "start": 3224,
+     "note": "Thomas said JFD is short 14 firefighters this year and 25 next October, with the 14 positions costing $845,000; council members questioned the per-person math."
+    },
+    {
+     "title": "Payroll delay in filling vacancies",
+     "start": 3293,
+     "note": "Director Martin said retiring employees hold position control numbers for 30 to 45 days pending final pay and vacation payout, delaying new hires."
+    },
+    {
+     "title": "Vacation payout complaints",
+     "start": 3570,
+     "note": "A council member said some separated employees waited months for checks; Martin said the process is improving and should not take months."
+    },
+    {
+     "title": "Closed session and adjournment",
+     "start": 3696,
+     "note": "The committee voted to enter closed session for litigation discussion and adjourned with no action taken."
+    }
+   ],
+   "people": [
+    "Lashia Brown-Thomas",
+    "RaShall Brackney",
+    "Ashby Foote",
+    "Montyne Clay",
+    "Vernon Hartley",
+    "Brian Grizzell",
+    "Kevin Parkinson",
+    "Resean Thomas",
+    "Toya Martin",
+    "Michael Pugh",
+    "Shanekia Jordan",
+    "Jillian Caldwell"
+   ],
+   "money": [
+    "$4 million budget cut supporting 220 JPD positions",
+    "$10,000 maximum fine under Mississippi Code 97-7-10",
+    "$30 to $80 per rotary drill for fire trucks",
+    "$93,000 savings cited from Louisville vacant property program",
+    "$275 event cost cited in the Kid's Corner homicide",
+    "$845,000 for 14 additional JFD firefighter positions",
+    "$975,000 figure raised by a council member for the 14 positions",
+    "about $65,000 per firefighter position"
+   ],
+   "votes": [
+    {
+     "item": "Amendment to the Lexan ordinance title to reflect legal changes",
+     "outcome": "passed",
+     "start": 2030
+    },
+    {
+     "item": "Place the vacant property Lexan blight ordinance on the agenda",
+     "outcome": "passed",
+     "start": 2888
+    },
+    {
+     "item": "Motion to enter closed session for litigation discussion",
+     "outcome": "passed",
+     "start": 3696
+    }
+   ]
+  },
+  {
+   "id": "sw412040",
+   "source": "swagit",
+   "body": "Jackson City Council Planning & Economic Development Committee",
+   "title": "Planning & Economic Development",
+   "date": "2026-12-09",
+   "duration": 3415,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/412040",
+   "agenda": "https://jacksonms.new.swagit.com/videos/412040/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-14T01:32:20.070Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 9633,
+   "indexed": true,
+   "summary": "The Planning and Economic Development Committee reviewed the Bloomberg-funded Adopt-a-Block microgrants program, which has awarded 22 of 37 planned grants totaling $12,750 out of a $22,000 pool, with all wards represented. Dr. Francine Sutton said 64% of funded projects address properties reported as blight in 311 data, and the innovation team's grant was extended to February 2028. Planning Director Angela Brown reported blight enforcement wins, including cleanup at 988 Savannah and favorable rulings against Hotel Oyo and Grand Chateau. Cindy Ayers-Elliot of Footprint Farms proposed urban agriculture, access points, and homesteading on cleared lots, and Benjamin Parker of the Jackson Growth Project urged zoning changes to increase density and a catalog of pre-approved housing plans. No votes were taken; the meeting was discussion only.",
+   "topics": [
+    {
+     "title": "Call to order and attendance",
+     "start": 0,
+     "note": "Chair Ashby Foote convened the committee with Hartley and Parkinson (remote) present and introduced guests from Planning, the Bloomberg program, and Footprint Farms."
+    },
+    {
+     "title": "Blight team and code enforcement update",
+     "start": 130,
+     "note": "Angela Brown described an in-house blight team starting with grass cutting using Public Works equipment, with demo equipment expected in the first quarter of next year."
+    },
+    {
+     "title": "Code enforcement wins: Savannah and Hotel Oyo",
+     "start": 215,
+     "note": "Brown cited cleanup at 988 Savannah and a ruling against Hotel Oyo on Highway 55 allowing eviction and demolition."
+    },
+    {
+     "title": "Grand Chateau and Blossom Apartments status",
+     "start": 276,
+     "note": "Owners at Grand Chateau began cutting weeds, boarding up, and pursuing a renovation permit; Blossom Apartments remains in court."
+    },
+    {
+     "title": "Map of state tax-forfeited properties",
+     "start": 358,
+     "note": "Foote displayed a map of state-owned tax-forfeited properties, calling blight an industrial-scale problem needing industrial-scale solutions."
+    },
+    {
+     "title": "Bloomberg innovation team background",
+     "start": 463,
+     "note": "Dr. Francine Sutton, a Jackson native and Bloomberg fellow via Johns Hopkins, said the team's role was extended until February 2028."
+    },
+    {
+     "title": "Adopt-a-Block microgrant design",
+     "start": 628,
+     "note": "Grants range from $250 to $1,000 for beautification and up to $750 for community cleanups, aimed at resident-led projects."
+    },
+    {
+     "title": "Awards issued to date",
+     "start": 675,
+     "note": "22 awards totaling $12,750 were issued at the October 24 block party, with 15 of 37 awards remaining and all wards represented."
+    },
+    {
+     "title": "Supplies and reporting requirements",
+     "start": 762,
+     "note": "Recipients buy items like weed eaters, mowers, and litter grabbers and must submit before-and-after photos within a year."
+    },
+    {
+     "title": "Program funding and future funding",
+     "start": 876,
+     "note": "The $22,000 pool comes from a Bloomberg grant; the city missed a Love Your Block grant but may pursue matching philanthropic funds."
+    },
+    {
+     "title": "Applicant outreach and application formats",
+     "start": 958,
+     "note": "A November 19 webinar walked applicants through the process, and paper and Google Form versions were tested for usability."
+    },
+    {
+     "title": "Proposal to pair land with grants",
+     "start": 1027,
+     "note": "Foote suggested overlaying city or state-owned cleared lots as in-kind land for community gardens alongside the microgrants."
+    },
+    {
+     "title": "311 data on funded projects",
+     "start": 1140,
+     "note": "Dr. Smith said 64% of funded projects, 14 of 22, address properties reported as blight in 311 data."
+    },
+    {
+     "title": "Recommendations: Neighbors First and vacant property rules",
+     "start": 1276,
+     "note": "Sutton recommended using the Neighbors First Ordinance, revamping the vacant property registry with its $50 first-property fee, and easing accessory dwelling unit rules."
+    },
+    {
+     "title": "CAO comments on ordinances and state partnership",
+     "start": 1416,
+     "note": "Drew Martin supported ordinance changes and said the state may join the city in seeking legislature funding for forfeited properties."
+    },
+    {
+     "title": "Land bank legislation discussion",
+     "start": 1549,
+     "note": "Martin said land bank bills have stalled in the Mississippi legislature and cited Birmingham, Alabama's ordinance as a model."
+    },
+    {
+     "title": "Cindy Ayers-Elliot on urban agriculture",
+     "start": 1689,
+     "note": "Footprint Farms' CEO described farming 68 acres in Ward 4 and USDA-backed urban ag work across 11 states."
+    },
+    {
+     "title": "Footprint Farms funding and training",
+     "start": 1910,
+     "note": "Ayers-Elliot said about $300,000 went to small farmers in Jackson and free training is offered at a 10,000-square-foot facility at the Jackson Medical Mall."
+    },
+    {
+     "title": "Access points and homesteading proposal",
+     "start": 2109,
+     "note": "Ayers-Elliot proposed small bodega-style fresh food access points in each ward and homesteading on assembled lots to restore the tax roll."
+    },
+    {
+     "title": "Urban growing methods and water access",
+     "start": 2368,
+     "note": "She said urban growers should use raised imported soil or hydroponics rather than digging, and cited existing water infrastructure on blighted lots."
+    },
+    {
+     "title": "Benjamin Parker on blight remediation roles",
+     "start": 3092,
+     "note": "Parker said Planning and Development handles pre- and post-remediation while Public Works handles teardowns, and urged coordination across departments."
+    },
+    {
+     "title": "Zoning density and pre-approved housing plans",
+     "start": 3195,
+     "note": "Parker proposed zoning changes for density, noting about 65% of housing stock is single-family, and a catalog of pre-approved plans with local architects."
+    },
+    {
+     "title": "Starter zone recommendation",
+     "start": 3312,
+     "note": "Parker recommended a multi-ward starter zone covering West Jackson, Jackson State, downtown, and the Woodrow Wilson health care corridor."
+    },
+    {
+     "title": "Adjournment",
+     "start": 3415,
+     "note": "Foote thanked presenters and adjourned the meeting with no votes taken."
+    }
+   ],
+   "people": [
+    "Ashby Foote",
+    "Vernon Hartley",
+    "Kevin Parkinson",
+    "Brian Grizzell",
+    "Montyne Clay",
+    "Lashia Brown-Thomas",
+    "Benjamin Parker",
+    "Josh McManus",
+    "Angela Brown",
+    "Francine Sutton",
+    "Cindy Ayers-Elliot",
+    "Paris-Smith",
+    "Brian Smith",
+    "Samantha Gray",
+    "Graves",
+    "Drew Martin",
+    "John Horhn",
+    "Lott",
+    "Chaney"
+   ],
+   "money": [
+    "$250 to $1,000 microgrants for neighborhood beautification",
+    "Up to $750 microgrants for community cleanup events",
+    "$12,750 awarded in 22 microgrants at the October 24 block party",
+    "$22,000 total Bloomberg microgrant pool for 37 awards",
+    "$50 fee for the first property under the vacant property registry",
+    "About $300,000 in small farmer funding in Jackson from Kellogg's-related program",
+    "$8,000 minimum microgrant cited by Footprint Farms",
+    "$150,000 example home value used in Parker's density illustration"
+   ],
+   "votes": []
+  },
+  {
+   "id": "sw411064",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-12-01",
+   "duration": 9327,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/411064",
+   "agenda": "https://jacksonms.new.swagit.com/videos/411064/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-14T01:33:04.261Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 19979,
+   "indexed": true,
+   "summary": "The Council confirmed Kahrna Stimley as Director of Human and Cultural Services and Drew Martin as Chief Administrative Officer (6-1). It ratified a JPD application for a DOJ Model Cities Initiative grant anticipated at $63,986,271 (5-2) and approved $4,718,625.61 in claims. An honorary renaming of Medgar Evers Boulevard was pulled because required public hearing notice was not on the agenda; it moves to the December 29 meeting. A lease amendment for 3880 Bullard Street at $8,200 monthly was tabled for further negotiation, and Dr. Scott Crawford pressed the city on ADA sidewalk compliance.",
+   "topics": [
+    {
+     "title": "Call to order and invocation",
+     "start": 0,
+     "note": "Rabbi Ben Russell of Beth Israel Congregation gave the invocation and Councilman Foote led the Pledge; the meeting opened in memory of Dr. John A. Peoples Jr. and Willie Fred Funchess."
+    },
+    {
+     "title": "Public comments: traffic signal timing",
+     "start": 406,
+     "note": "A rideshare driver asked the city to review long fixed-cycle signals at West/Woodrow Wilson, State/Woodrow Wilson, Lakeland/Old Canton and Silas Brown; CAO Martin said Public Works would review."
+    },
+    {
+     "title": "Public comments: St. Andrews resurfacing savings",
+     "start": 548,
+     "note": "Virgil Payne of Ward 1 urged support for agenda item 24, saying donated engineering and Hinds County funds save the city about $114,000."
+    },
+    {
+     "title": "Public comments: Evers family opposes renaming",
+     "start": 610,
+     "note": "Rena Evers-Everett, Carolyn Evers-Cockrell, Wanda Evers and Sandra McCall asked the Council to vote no on the Medgar Evers Boulevard honorary renaming."
+    },
+    {
+     "title": "Public comments: kratom ordinance",
+     "start": 957,
+     "note": "Laura Romney of the International Plant and Herbal Alliance asked the Council to distinguish natural botanical kratom from synthetic products in the proposed ordinance."
+    },
+    {
+     "title": "Consent agenda",
+     "start": 1228,
+     "note": "The consent agenda, including the 21-19-11 blight resolution and printer/copier rental orders, passed 5-0."
+    },
+    {
+     "title": "Sergeant-at-Arms ordinance introduced",
+     "start": 1262,
+     "note": "Ordinance amending Sections 2-62 and 2-71 on Sergeant-at-Arms authority was introduced; vote expected at the next meeting."
+    },
+    {
+     "title": "Nashville Street honorary naming introduced",
+     "start": 1317,
+     "note": "Ordinance honoring Willie Wright Sr. and Annie Bell Rucker Wright with a Nashville Street naming was introduced; Councilman Stokes noted Mrs. Wright recently died."
+    },
+    {
+     "title": "Synthetic cocaine and kratom ordinance introduced",
+     "start": 1374,
+     "note": "Ordinance amending Chapter 86 to prohibit synthetic cocaine, other synthetic products and kratom was introduced; Stokes cited ICE, wet, spice and fentanyl harms and referred it to public safety committee."
+    },
+    {
+     "title": "Medgar Evers Boulevard renaming delayed",
+     "start": 1557,
+     "note": "The honorary renaming from Freedom Corner to Kolen Wiley Street was pulled because the public hearing was not on the agenda; CAO Martin said publication alone was likely insufficient, so it moves to December 29."
+    },
+    {
+     "title": "Resolution honoring Melvin Johnson",
+     "start": 1781,
+     "note": "The Council honored Melvin Johnson for nearly 40 years at the Mississippi Museum of Art, where he has been chief preparator since 2024; he retires December 31, 2026."
+    },
+    {
+     "title": "Resolution honoring Cpl. Dexter Johnson",
+     "start": 2258,
+     "note": "The Council honored Cpl. Dexter Johnson on retirement after more than 30 years with JPD and service in the Army National Guard."
+    },
+    {
+     "title": "Claims and payroll",
+     "start": 2793,
+     "note": "Claims of $4,718,625.61 passed 6-0-1, including $1,330,960.72 to AJ Construction for Beasley Road and $649,283 to Hinds County for juvenile detention; payroll also approved."
+    },
+    {
+     "title": "Kahrna Stimley confirmed as Human and Cultural Services director",
+     "start": 2928,
+     "note": "Stimley, interim director for about four months, was confirmed 7-0 after presenting her vision for arts, culture, seniors and parks."
+    },
+    {
+     "title": "Drew Martin confirmed as CAO",
+     "start": 3829,
+     "note": "Martin, formerly city attorney and interim CAO, was confirmed 6-1 after pledging responsiveness to the Council and an inventory of city assets."
+    },
+    {
+     "title": "Fairgrounds agreement amended for Christmas parade",
+     "start": 4620,
+     "note": "The no-cost fairgrounds use agreement with the Mississippi Department of Agriculture and Commerce was amended to add school bus and large vehicle parking; passed 7-0."
+    },
+    {
+     "title": "Public records policy adopted",
+     "start": 4708,
+     "note": "The city's new public records policy was adopted, rescinding all prior policies; passed 6-1."
+    },
+    {
+     "title": "Senior transportation contract with Jackson Medical Mall Foundation",
+     "start": 4780,
+     "note": "Contract for transportation for seniors 60 and older from October 1, 2026 to September 30, 2027 passed 7-0; Stokes urged more city support for the medical mall."
+    },
+    {
+     "title": "Zoo software, convention complex event, surplus parcel",
+     "start": 5008,
+     "note": "Species360 zoo software renewal, the December 10 'Doing Business with the City' event license, and declaring parcel 310-34 at 0 Reserve Drive surplus for appraisal each passed 7-0."
+    },
+    {
+     "title": "DOJ Model Cities Initiative grant ratified",
+     "start": 5175,
+     "note": "JPD's application for an anticipated $63,986,271 DOJ grant was ratified 5-2; Chief Brackney described a forensic lab, retention pay, vehicles, RTCC upgrades and a public dashboard."
+    },
+    {
+     "title": "Bullard Street lease amendment tabled",
+     "start": 5880,
+     "note": "The 36-month Hawkban LLC lease at 3880 Bullard Street, $8,200 monthly totaling $295,200, was pulled for further negotiation after work session discussion."
+    },
+    {
+     "title": "St. Andrews reimbursement and Joe McGee bid",
+     "start": 5958,
+     "note": "Reimbursing Hinds County for resurfacing St. Andrews Drive, St. Andrews Place, Polo Drive and Wimbledon Drive passed 5-1-1; the Joe McGee Construction bid for COJ-RS-05 passed 6-0-1."
+    },
+    {
+     "title": "Hanukkah resolution and 2027 legislative priorities",
+     "start": 6000,
+     "note": "The Hanukkah 2026 resolution passed 7-0; the 2027 legislative priorities resolution passed 7-0 with requests including $20 million for roads and $6 million for blight."
+    },
+    {
+     "title": "2027 council meeting schedule",
+     "start": 6416,
+     "note": "The 2027 regular meeting schedule passed 6-0-1; Parkinson noted June 29 conflicts with MML and November 2 with Election Day."
+    },
+    {
+     "title": "Discussion: Hawkins Field crash",
+     "start": 6468,
+     "note": "Stokes raised the fatal crash near Hawkins Field and asked for airport authority briefing at a Thursday community meeting; the mayor said FAA and NTSB investigations continue."
+    },
+    {
+     "title": "Discussion: Keep Jackson Beautiful and volunteer awards",
+     "start": 6735,
+     "note": "Stokes asked for review of Keep Jackson Beautiful's performance; the mayor said a report is coming and gave citizenship awards, with Locke Ward receiving a key to the city."
+    },
+    {
+     "title": "Discussion: ADA compliance on streets and sidewalks",
+     "start": 7530,
+     "note": "Dr. Scott Crawford said resurfacing projects add curb ramps without fixing sidewalks and that Jackson ranks 13th most dangerous for pedestrians; Public Works cited cost constraints and a possible in-house sidewalk crew."
+    },
+    {
+     "title": "Executive session and stop-loss insurance renewal",
+     "start": 8670,
+     "note": "The Council went into closed session on litigation with no action taken, then approved the Reunion/Pennsylvania Manufacturers excess risk insurance renewal 5-1 for about 1,300 covered members."
+    }
+   ],
+   "people": [
+    "Rabbi Ben Russell",
+    "Councilman Foote",
+    "Dr. John A. Peoples Jr.",
+    "Dr. Denise Gregory",
+    "Willie Fred Funchess",
+    "Jara Anderson",
+    "Okola Rasheed",
+    "Shilaris Smiley",
+    "David Farr",
+    "Luke Service",
+    "Virgil Payne",
+    "Rena Evers-Everett",
+    "Carolyn Evers-Cockrell",
+    "Wanda Evers",
+    "Sandra McCall",
+    "Brittany Septon",
+    "Laura Romney",
+    "Natalie Reynolds",
+    "Councilman Stokes",
+    "Councilman McClay",
+    "Councilwoman Clay",
+    "Drew Martin",
+    "Shanique",
+    "Melvin Johnson",
+    "Betsy Bradley",
+    "Jason Bolden",
+    "Corporal Dexter Johnson",
+    "Councilwoman Brown-Thomas",
+    "Councilman Parkinson",
+    "Jillian Caldwell",
+    "Kahrna Stimley",
+    "Mayor Horhn",
+    "Melvin Priester",
+    "Charlene Priester",
+    "Christian Washington",
+    "Sandra Moncure",
+    "Jason Neighbors",
+    "Chandra Guyton",
+    "Mac Pouillard",
+    "Greta Martin",
+    "Dave Martin",
+    "Diane Martin",
+    "Turner Martin",
+    "Janelle Minor",
+    "Cassie Tolliver",
+    "Vic Sexton",
+    "Chief Brackney",
+    "Lorenzo Anderson",
+    "Dr. Scott Crawford",
+    "Albert Adams",
+    "Deborah Whitehead",
+    "Councilman Grizzell",
+    "Locke Ward",
+    "Casey Bridges",
+    "Sean Shoemaker",
+    "Roger Parks",
+    "Mike Bell",
+    "Timothy White",
+    "George Harris"
+   ],
+   "money": [
+    "$114,000 estimated city savings on St. Andrews area resurfacing from donated engineering and Hinds County funds",
+    "$4,718,625.61 total municipal claims docket",
+    "$1,330,960.72 to AJ Construction for Beasley Road pay application No. 1",
+    "$649,283 to Hinds County Board of Supervisors for juvenile detention facility interlocal agreement",
+    "$496,681.45 to Key Risk Insurance for October and November 2026 workers' comp premiums",
+    "$301,718.47 to Metro Jackson Convention and Visitors Bureau for November 2026 transfer taxes",
+    "$63,986,271 anticipated DOJ FY 2026 Model Cities Initiative grant to JPD",
+    "$8,200 monthly rent for 3880 Bullard Street lease with Hawkban LLC",
+    "$295,200 total 36-month Bullard Street lease",
+    "$106,000 cited by Councilwoman Clay for grass cutting consultants",
+    "$6 million legislative request for blight elimination",
+    "$2.25 million legislative request for unhoused and homelessness services",
+    "$20 million legislative request for road infrastructure",
+    "$17 million legislative request for water and wastewater stabilization",
+    "$1 million legislative request for animal shelter reopening and animal control",
+    "close to $300,000 raised through GoFundMe for volunteer city cleanup"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda",
+     "outcome": "passed",
+     "start": 1228
+    },
+    {
+     "item": "Claims docket of $4,718,625.61",
+     "outcome": "passed",
+     "start": 2793
+    },
+    {
+     "item": "Payroll",
+     "outcome": "passed",
+     "start": 2908
+    },
+    {
+     "item": "Confirmation of Kahrna Stimley as Director of Human and Cultural Services",
+     "outcome": "passed",
+     "start": 2928
+    },
+    {
+     "item": "Confirmation of Drew Martin as Chief Administrative Officer",
+     "outcome": "passed",
+     "start": 3829
+    },
+    {
+     "item": "Fairgrounds use agreement amendment for Christmas parade bus parking",
+     "outcome": "passed",
+     "start": 4620
+    },
+    {
+     "item": "Public records policy adoption",
+     "outcome": "passed",
+     "start": 4708
+    },
+    {
+     "item": "Jackson Medical Mall Foundation senior transportation contract",
+     "outcome": "passed",
+     "start": 4780
+    },
+    {
+     "item": "Species360 zoo software renewal",
+     "outcome": "passed",
+     "start": 5008
+    },
+    {
+     "item": "Jackson Convention Complex event license agreement",
+     "outcome": "passed",
+     "start": 5040
+    },
+    {
+     "item": "Declaring parcel 310-34 at 0 Reserve Drive surplus and authorizing appraisal",
+     "outcome": "passed",
+     "start": 5085
+    },
+    {
+     "item": "Ratifying JPD DOJ Model Cities Initiative grant application of $63,986,271",
+     "outcome": "passed",
+     "start": 5175
+    },
+    {
+     "item": "Hawkban LLC lease amendment for 3880 Bullard Street",
+     "outcome": "tabled",
+     "start": 5880
+    },
+    {
+     "item": "Reimbursing Hinds County for St. Andrews area resurfacing",
+     "outcome": "passed",
+     "start": 5958
+    },
+    {
+     "item": "Accepting Joe McGee Construction bid for COJ-RS-05",
+     "outcome": "passed",
+     "start": 5985
+    },
+    {
+     "item": "Hanukkah 2026 resolution",
+     "outcome": "passed",
+     "start": 6000
+    },
+    {
+     "item": "2027 Mississippi Legislative Session funding and policy priorities resolution",
+     "outcome": "passed",
+     "start": 6065
+    },
+    {
+     "item": "2027 regular council meeting schedule",
+     "outcome": "passed",
+     "start": 6416
+    },
+    {
+     "item": "Reunion/Pennsylvania Manufacturers excess risk insurance renewal",
+     "outcome": "passed",
+     "start": 8670
+    }
+   ]
+  },
+  {
+   "id": "sw410837",
+   "source": "swagit",
+   "body": "Jackson City Council Public Works Committee",
+   "title": "Public Works",
+   "date": "2026-11-24",
+   "duration": 3773,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/410837",
+   "agenda": "https://jacksonms.new.swagit.com/videos/410837/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-15T07:17:33.613Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 9689,
+   "indexed": true,
+   "summary": "The Public Works Committee reviewed personnel, landfill, equipment, street resurfacing, and the JXN Water transition plan. Public Works corrected its vacancy count from 24 to 16 funded vacancies, with 11 or 12 remaining after restructuring, and said the landfill should be fully operational by the first of the year pending dozer delivery and MDEQ compliance. The committee discussed VAC truck options, street sweeping, blight cleanup costs, and upcoming paving, including Terry Road and Elton Road. The city plans to file comments on Jackson Water's proposed transition plan by December 4 and will seek 60 to 90 days to develop its own plan, opposing a sale of city infrastructure and supporting a municipal utility authority.",
+   "topics": [
+    {
+     "title": "Personnel status and vacancy count",
+     "start": 0,
+     "note": "Public Works and HR said the verified vacancy count is 16 funded positions, not 24, and restructuring may reduce it to 11 or 12."
+    },
+    {
+     "title": "Deputy director vacancy",
+     "start": 660,
+     "note": "Ms. Martin said the deputy position is unoccupied and Mr. Anderson is about to begin interviews."
+    },
+    {
+     "title": "Landfill status and dozer delivery",
+     "start": 840,
+     "note": "Lakeisha Weathers said the dozer is scheduled for early December delivery and the landfill should be fully operational by the first of the year."
+    },
+    {
+     "title": "Landfill staffing and MDEQ compliance",
+     "start": 960,
+     "note": "Weathers said the landfill has 17 employees against 20 budgeted and that MDEQ inspected the site; additional heavy equipment operators and a scale house clerk were requested."
+    },
+    {
+     "title": "Landfill revenue projection",
+     "start": 1006,
+     "note": "Weathers said she provided a revenue projection to finance but declined to share the number on record."
+    },
+    {
+     "title": "Richards invoices and CPI",
+     "start": 1091,
+     "note": "Staff said three invoices from Richards were received last week and will be entered before month's end; the CPI still needs confirmation."
+    },
+    {
+     "title": "Hazardous waste and Environmental Service Center",
+     "start": 1166,
+     "note": "Staff said hazardous waste collection continues by appointment and the city is considering combining three buildings into bays at a city-owned property."
+    },
+    {
+     "title": "Equipment status and VAC trucks",
+     "start": 1784,
+     "note": "The committee discussed leasing, renting, repairing, or selling three VAC trucks; one is working at about 25% capacity and the lease option was estimated at $75,000 to $90,000 a year."
+    },
+    {
+     "title": "Excavator and swing arm cutters",
+     "start": 2084,
+     "note": "James Caldwell said specs for a 310 excavator are being finalized for bid and swing arm cutter quotes are being corrected."
+    },
+    {
+     "title": "Street sweepers",
+     "start": 2160,
+     "note": "Staff said one sweeper is running part-time and two repairable sweepers are at McAvalon; a full-time operator is needed."
+    },
+    {
+     "title": "Blight management and cost data",
+     "start": 2288,
+     "note": "Caldwell said blight work is in week three with seven November sites and that per-site invoices and photos will be provided for a legislative cost estimate."
+    },
+    {
+     "title": "Street resurfacing update",
+     "start": 2522,
+     "note": "Staff said paving continues on Bailey, Hanging Moss, and Beasley, with St. Andrews and the Joe McGee contract expected before the council on December 1."
+    },
+    {
+     "title": "Terry Road and Elton Road projects",
+     "start": 2640,
+     "note": "Staff said Terry Road paving is planned from McClure Road to the city limits and Elton Road plans are under review with advertising expected in January and work likely in spring 2027."
+    },
+    {
+     "title": "JXN Water transition plan",
+     "start": 2967,
+     "note": "Mr. Martin said the city will submit comments by December 4 and will seek 60 to 90 days to develop its own plan; the city opposes selling infrastructure and supports a municipal utility authority."
+    },
+    {
+     "title": "Jackson Water contracts and audit",
+     "start": 3438,
+     "note": "Officials said Jackson Water was not bound by state procurement laws and that the city wants competitive bidding and a full audit by a national firm."
+    }
+   ],
+   "people": [
+    "Ms. Brown-Thomas",
+    "Mr. Anderson",
+    "Ms. Martin",
+    "Toya",
+    "Mr. Jackson",
+    "Cynthia",
+    "Councilman Parkinson",
+    "Lorenzo",
+    "Councilwoman Clay",
+    "Lakeisha Weathers",
+    "Ms. Stephanie",
+    "Councilman Harley",
+    "Councilman Foote",
+    "James Caldwell",
+    "Timothy White",
+    "Locke Ward",
+    "Dr. Sutton",
+    "Mr. Williamson",
+    "Mr. Martin",
+    "Judge Wingate",
+    "Mr. Hennepin",
+    "Councilman Grizzell"
+   ],
+   "money": [
+    "$19 million Public Works budget",
+    "$45,000 average salary used in vacancy calculation",
+    "$8 to $8.5 million Public Works payroll",
+    "$11 an hour custodial worker pay",
+    "$400,000 dozer for the landfill",
+    "$75,000 to $90,000 a year VAC truck lease option",
+    "$10,000 to $30,000 potential VAC truck repair cost",
+    "$100 million hypothetical city funding reference"
+   ],
+   "votes": [
+    {
+     "item": "Motion to add street resurfacing to the agenda",
+     "outcome": "passed",
+     "start": 2522
+    }
+   ]
+  },
+  {
+   "id": "sw410674",
+   "source": "swagit",
+   "body": "Jackson City Council Legislative Committee",
+   "title": "Legislative",
+   "date": "2026-11-23",
+   "duration": 3537,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/410674",
+   "agenda": "https://jacksonms.new.swagit.com/videos/410674/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-16T04:39:17.450Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 8480,
+   "indexed": true,
+   "summary": "The Legislative Committee discussed a draft resolution on funding requests and policy priorities for the 2027 Mississippi legislative session, with no quorum present and no formal votes taken. Members agreed to raise the blight elimination request from $3.4 million to $6 million and to tie it to the Jackson Blight Management and Neighborhood Recovery Master Plan, which estimates a $110 million need. The $17 million water and wastewater stabilization request was kept despite concerns about federal control and whether funds would reach the city, pending clarification from the interim CAO and city attorney. Members also discussed homelessness drop-offs, copper theft legislation, and plans to brief the Jackson delegation at the Blight War Room before the session.",
+   "topics": [
+    {
+     "title": "Opening and Hawkins Field tragedy",
+     "start": 0,
+     "note": "Chair opened the meeting and members observed a moment for lives lost at Hawkins Field the previous day."
+    },
+    {
+     "title": "Discussion of 2027 legislative priorities resolution",
+     "start": 53,
+     "note": "Chair noted no quorum was present and no decisions would be made; members reviewed the draft resolution of funding requests and policy priorities."
+    },
+    {
+     "title": "Councilman Parkinson's submitted priorities",
+     "start": 139,
+     "note": "Chair noted the draft reflects priorities submitted by Councilman Parkinson by email."
+    },
+    {
+     "title": "Councilman Foote requests document",
+     "start": 180,
+     "note": "Councilman Foote asked the clerk to email him the resolution so he could review it."
+    },
+    {
+     "title": "General support for five funding priority areas",
+     "start": 279,
+     "note": "A member praised the resolution for covering five funding priorities and two non-funding legislative adjustments without overreaching."
+    },
+    {
+     "title": "Blight elimination funding amount questioned",
+     "start": 372,
+     "note": "Councilman Hartley questioned how the blight elimination figure was derived and suggested asking the Secretary of State for estate property cleanup funding."
+    },
+    {
+     "title": "Homelessness drop-offs from state entities",
+     "start": 472,
+     "note": "Councilman Hartley asked for language addressing state agency drop-offs of homeless people in Jackson and called for statewide procedures."
+    },
+    {
+     "title": "Unhoused program improvements specificity",
+     "start": 565,
+     "note": "Councilman Foote asked how the $2.25 million for unhoused program improvements would be spent and referenced a CLUTCH program."
+    },
+    {
+     "title": "Surplus properties program omission",
+     "start": 680,
+     "note": "Councilman Foote noted the surplus properties program discussed a month earlier was absent from the resolution and asked for the administration's position."
+    },
+    {
+     "title": "Origin of dollar figures",
+     "start": 867,
+     "note": "Clerk of Council Shanekia Jordan said she drafted the resolution using prior legislative meeting asks and figures provided by interim CAO Drew Martin."
+    },
+    {
+     "title": "Proposal to raise blight ask and define problem",
+     "start": 955,
+     "note": "Councilman Foote proposed stating the city's blight problem is roughly $100 million and asking the legislature for $5 million."
+    },
+    {
+     "title": "Need for evidence on homeless drop-offs",
+     "start": 1034,
+     "note": "Councilman Foote said video evidence of drop-offs would strengthen the city's case with the legislature."
+    },
+    {
+     "title": "CCID court sunset extension",
+     "start": 1104,
+     "note": "Councilman Parkinson said the CCID court is set to sunset next summer and he wants the legislature to extend it, possibly outside this resolution."
+    },
+    {
+     "title": "Water and wastewater $17 million request debated",
+     "start": 1403,
+     "note": "Councilman Foote questioned asking for $17 million while the federal government manages the wastewater plant; others argued the city should still ask."
+    },
+    {
+     "title": "Chief of Staff Dr. Cheney joins discussion",
+     "start": 1720,
+     "note": "Chief of Staff Cheney was asked to clarify the mayor's specific funding requests and amounts."
+    },
+    {
+     "title": "Blight Management and Neighborhood Recovery Master Plan",
+     "start": 1773,
+     "note": "Councilman Hartley described the council-approved master plan as the framework for cleaning up blight."
+    },
+    {
+     "title": "Concern that water funds would go to Ted Hennefin",
+     "start": 1845,
+     "note": "Members asked whether state water funds would go to Ted Hennefin and whether the city would control spending."
+    },
+    {
+     "title": "Decision to keep water request pending clarity",
+     "start": 1974,
+     "note": "Members agreed to keep the $17 million water request in the resolution but seek clarity from the interim CAO and city attorney."
+    },
+    {
+     "title": "Blight ask increased to $6 million",
+     "start": 2070,
+     "note": "Members settled on raising the blight elimination request to $6 million and referencing the master plan's approximately $110 million estimate."
+    },
+    {
+     "title": "Blight War Room briefing for delegation",
+     "start": 2345,
+     "note": "Councilman Foote proposed inviting the state delegation to the Blight War Room in the Heritage Building for a briefing on the master plan."
+    },
+    {
+     "title": "Interim CAO Drew Martin on water funding likelihood",
+     "start": 2647,
+     "note": "Drew Martin said the state is unlikely to give money directly to the city water and sewer system but advised asking anyway."
+    },
+    {
+     "title": "LIWAP low-income water assistance program",
+     "start": 2749,
+     "note": "A member suggested reviving the federal LIWAP program or creating a state low-income water assistance program."
+    },
+    {
+     "title": "State lobbyist Bastillion Strategies",
+     "start": 2821,
+     "note": "Members noted the state lobbyist was not invited and said they want more frequent updates from the firm."
+    },
+    {
+     "title": "Delegating blight cleanup to community groups",
+     "start": 2880,
+     "note": "Councilman Parkinson explained a requested statutory change to let the city delegate nuisance property cleanup to community groups."
+    },
+    {
+     "title": "Homeless drop-off criminalization proposal",
+     "start": 3081,
+     "note": "Attorney Begley proposed making it a crime for state or local employees to drop off homeless people in Jackson and suggested a governor's executive order."
+    },
+    {
+     "title": "Copper theft vehicle forfeiture and scrap dealer records",
+     "start": 3235,
+     "note": "Members discussed copper theft; Parkinson said photograph requirements already exist in state law and proposed vehicle forfeiture, while Brown-Thomas suggested cameras at scrap dealers."
+    }
+   ],
+   "people": [
+    "Brian Grizzell",
+    "Ashby Foote",
+    "Vernon Hartley",
+    "Kevin Parkinson",
+    "Lashia Brown-Thomas",
+    "Montyne Clay",
+    "Shanekia Jordan",
+    "Drew Martin",
+    "Dr. Cheney",
+    "Marcus Chanay",
+    "Attorney Begley",
+    "Ted Hennefin",
+    "RaShall Brackney",
+    "John Horhn"
+   ],
+   "money": [
+    "$2.25 million for unhoused program improvements",
+    "$3.4 million initial blight elimination request, raised to $6 million",
+    "$17 million for water and wastewater stabilization",
+    "approximately $110 million estimated cost to address blight under the master plan",
+    "$100 million to $200 million rough estimate of the city's blight problem",
+    "$600 million in federal funds received for water plants"
+   ],
+   "votes": []
+  },
+  {
+   "id": "sw410625",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-11-23",
+   "duration": 3325,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/410625",
+   "agenda": "https://jacksonms.new.swagit.com/videos/410625/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-16T04:40:05.714Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 7884,
+   "indexed": true,
+   "summary": "The Finance Committee held its first monthly review of October actuals, with general fund revenues at 9% of budget and expenditures at 4% after one month. Members flagged franchise cable television fees as a priority, with the administration pursuing unpaid amounts from providers and expecting possibly over $1 million this year. Concerns were raised about police sworn officer staffing and the pace of spending, and the committee asked for a breakdown of officers by division. The committee also noted that landfill and JTRAN invoices had not been entered for October, and discussed the $100 million DOJ grant and how it will be tracked in a separate fund. The meeting adjourned with a plan to review October and November actuals and possibly the FY24 audit next month.",
+   "topics": [
+    {
+     "title": "Call to order and agenda",
+     "start": 0,
+     "note": "The committee convened at 11:12 a.m. with one agenda item: discussion of October actuals."
+    },
+    {
+     "title": "Revenue packet overview",
+     "start": 78,
+     "note": "Staff distributed general fund and other revenue packets; fiscal year runs October through September and October is the first month closed."
+    },
+    {
+     "title": "General fund revenue at 9%",
+     "start": 195,
+     "note": "CFO Caldwell confirmed general fund revenues collected 9% of budget, on target for the first month."
+    },
+    {
+     "title": "Property tax timing",
+     "start": 273,
+     "note": "Caldwell said the largest property tax deposits come in February and March, with about $13 million last year and $22 million in February and March combined."
+    },
+    {
+     "title": "Delinquent realty taxes",
+     "start": 344,
+     "note": "Delinquent realty taxes are 51% collected and interest 76% collected because the September tax sale moved most into that category; another $400,000 expected."
+    },
+    {
+     "title": "Franchise cable television fees",
+     "start": 515,
+     "note": "Interim CAO Drew Martin said the administration is pursuing providers that owe the city; he would not be surprised if the number exceeds $1 million by year end."
+    },
+    {
+     "title": "Franchise fee legal terms",
+     "start": 556,
+     "note": "Martin explained telecommunications companies owe the city for running fiber across rights of way, and recent state legislation standardized contracts and recovery."
+    },
+    {
+     "title": "Franchise cable budget reduction",
+     "start": 652,
+     "note": "The franchise cable television line was budgeted at $251,000 after being reduced from about $1.2 million because past collections were far lower."
+    },
+    {
+     "title": "Lumen unpaid fees",
+     "start": 683,
+     "note": "Martin said Lumen reported trying to reach the city for about three years, and the city expects to collect past amounts this year."
+    },
+    {
+     "title": "CCID court revenue",
+     "start": 747,
+     "note": "Council members asked where CCID court fines appear; the chair said Judge Holland reported over $600,000 generated, though the time period was unclear."
+    },
+    {
+     "title": "Expenditure packet overview",
+     "start": 910,
+     "note": "Caldwell explained expenditures are reported by department, division, fund, and category, with council budgeting at the department level."
+    },
+    {
+     "title": "Personnel services allocation",
+     "start": 1073,
+     "note": "The chair noted council allocated about $3.25 million in personnel to administration rather than micromanaging division-level lines."
+    },
+    {
+     "title": "Spending pace at 4%",
+     "start": 1160,
+     "note": "After one month the city had collected 9% of revenues but spent 4% of expenditures, which the chair said could indicate underspending but was not yet a problem."
+    },
+    {
+     "title": "Police sworn officer staffing",
+     "start": 1239,
+     "note": "Members questioned why police personnel spending appears on track while sworn officer numbers are reportedly down; a breakdown of patrol and detective staffing was requested."
+    },
+    {
+     "title": "Police non-personnel spending",
+     "start": 1555,
+     "note": "Supplies, other services, and capital outlay in the police department were between 0% and 2% spent, prompting discussion of redirecting funds to personnel."
+    },
+    {
+     "title": "Munis position tracking",
+     "start": 1593,
+     "note": "Caldwell and Martin said the budget office is moving position and vacancy tracking back into Munis so departments can generate their own reports."
+    },
+    {
+     "title": "Other revenues and CCID account issue",
+     "start": 1759,
+     "note": "CCID court revenues are reported by character code in the other revenues packet; Caldwell said a bank account transition issue was resolved about two weeks ago."
+    },
+    {
+     "title": "Interest earned lines",
+     "start": 1914,
+     "note": "Interest earned on investments was budgeted at $6,267 with $1.45 actual; interest on repos was budgeted at $1.5 million with about $116,000 collected."
+    },
+    {
+     "title": "Report formatting feedback",
+     "start": 2015,
+     "note": "Members asked for reports to show funds both individually and by purpose, and requested packets be sent the day before each committee meeting."
+    },
+    {
+     "title": "DOJ grant discussion",
+     "start": 2220,
+     "note": "Members discussed a $100 million DOJ grant over three years; Martin said some funds may be advanced and no expenditure will occur without council approval."
+    },
+    {
+     "title": "Grant fund setup",
+     "start": 2370,
+     "note": "Caldwell said a new fund will be created in the system and possibly a separate bank account for grant funds, especially advances."
+    },
+    {
+     "title": "Grant and officer pay",
+     "start": 2430,
+     "note": "Members discussed whether grant money could support officer raises while maintaining perpetuity; Martin said he was unsure and would look into it."
+    },
+    {
+     "title": "Landfill and sanitation costs",
+     "start": 2580,
+     "note": "The chair flagged landfill sanitation other services and charges budgeted at $13 million on page 5; no October invoices had been entered, and sanitation revenue is about $1.4 million a month."
+    },
+    {
+     "title": "JTRAN expenditures and revenues",
+     "start": 2760,
+     "note": "JTRAN other services and charges are budgeted at $12.5 million with 1% spent; October invoices had not been entered, and federal reimbursements appear in other revenues."
+    },
+    {
+     "title": "JTRAN service reliability",
+     "start": 2917,
+     "note": "Members raised concern about unreliable bus service and driver shortages despite millions invested in buses; staff said the contractor is responsible and RFPs are underway."
+    },
+    {
+     "title": "Adjournment and next steps",
+     "start": 3271,
+     "note": "The chair said next month's meeting may cover October and November actuals and the FY24 audit; the meeting adjourned."
+    }
+   ],
+   "people": [
+    "Jillian Caldwell",
+    "Drew Martin",
+    "Judge Holland",
+    "Chief Brackney",
+    "Ms. Clay",
+    "Ms. Cowell",
+    "Ms. Brown-Thomas",
+    "Ms. O'Flaherty",
+    "Ms. Welch",
+    "Ms. Geist",
+    "Chippers",
+    "Clay",
+    "Mr. Foote",
+    "Dr. Grisald",
+    "Chair President Thomas"
+   ],
+   "money": [
+    "$13 million property tax collected in February or March last year",
+    "$22 million property tax collected in February and March combined last year",
+    "$3 million tax sale amount collected from September and October",
+    "$400,000 additional delinquent realty tax expected",
+    "over $1 million expected franchise cable television fees by year end",
+    "$251,000 budgeted for franchise cable television",
+    "about $1.2 million prior franchise cable television budget",
+    "over $600,000 CCID court revenue reported by Judge Holland",
+    "$356,000 CCID court revenue figure mentioned",
+    "$3.25 million personnel allocation to administration department",
+    "$104,000 October charges for administration finance division",
+    "$1,877,000 police department personal services line",
+    "$6,267 budgeted interest earned on investments",
+    "$1.45 actual interest earned on investments",
+    "$1.5 million budgeted interest earned on repos",
+    "$116,000 interest earned on repos collected",
+    "$100 million DOJ grant over three years",
+    "$30 million hypothetical extra spending on officers",
+    "$13 million budgeted landfill sanitation other services and charges",
+    "about $1.4 million monthly sanitation revenue",
+    "$12.5 million budgeted JTRAN other services and charges"
+   ],
+   "votes": []
+  },
   {
    "id": "sw402246",
    "source": "swagit",

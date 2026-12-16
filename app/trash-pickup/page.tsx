@@ -3,24 +3,27 @@ import Link from "next/link";
 import { getAllPosts, formatDate } from "@/lib/posts";
 import { site } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
-import { TRASH, HOLIDAY_NOTES, upcomingHolidays } from "@/lib/jackson-trash";
+import { TRASH, HOLIDAY_NOTES, holidayAnswer, upcomingHolidays } from "@/lib/jackson-trash";
 import { centralToday, formatDay } from "@/lib/central-time";
 import MoreGuides from "@/app/components/MoreGuides";
+import NewsletterSignup from "@/app/components/NewsletterSignup";
+import RelatedCoverage from "@/app/components/RelatedCoverage";
 
 // "Next holiday" depends on today's date, so refresh hourly; deploys rebuild
 // it sooner.
 export const revalidate = 3600;
 
 const PATH = "/trash-pickup";
-// Searchers often look for the city's hauler by name, so the title and
-// description name it (from TRASH.hauler, so a new contract changes both).
-const TITLE = `Jackson Trash Pickup: ${TRASH.hauler.name} Schedule, Holidays`;
+// The title and description do not name the hauler; its name stays in the page
+// text, which draws it from TRASH.hauler.
+const TITLE = "Jackson, MS Garbage Pickup: Holiday Schedule and Pickup Rules";
 const DEK =
   "When Jackson collects garbage, what changes around the holidays, what can go to the curb and who to call when a pickup is missed. Taken from the city’s Solid Waste Division.";
 
 export const metadata: Metadata = {
   title: TITLE,
-  description: `${TRASH.hauler.name} garbage pickup in Jackson, Mississippi: the twice-a-week schedule, holiday changes, bulk item rules and who to call about a missed pickup.`,
+  description:
+    "When garbage is picked up in Jackson, Mississippi: the twice-a-week collection rules, holiday changes announced by the city, bulk-item rules and who to call about a missed pickup.",
   alternates: { canonical: PATH },
   openGraph: {
     type: "website",
@@ -44,6 +47,7 @@ export default function TrashPickupPage() {
   const holidays = upcomingHolidays(today);
   const next = holidays[0];
   const note = HOLIDAY_NOTES[next.date];
+  const answer = holidayAnswer(today);
   const coverage = getAllPosts()
     .filter((p) => /landfill|garbage|trash|richard.s disposal/i.test(`${p.title} ${p.dek}`))
     .filter((p) => !p.slug.startsWith("morning-brief"))
@@ -89,6 +93,49 @@ export default function TrashPickupPage() {
         </h1>
         <p className="mt-4 max-w-3xl font-sans text-xl leading-relaxed text-muted">{DEK}</p>
       </header>
+
+      {/* Date-driven answer: a holiday inside the next 14 days, if there is one */}
+      {answer && (
+        <section className="mt-8 border-l-4 border-crimson bg-white/40 p-6" id="holiday-answer">
+          <p className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">
+            Is trash picked up? Holiday check
+          </p>
+          <h2 className="mt-2 font-serif text-2xl font-black leading-tight">
+            {answer.holiday.name}, {formatDay(answer.holiday.date, { year: false })}
+            {answer.daysAway === 0
+              ? " (today)"
+              : answer.daysAway === 1
+                ? " (tomorrow)"
+                : ` (in ${answer.daysAway} days)`}
+          </h2>
+          <div className="mt-3 space-y-3 font-sans text-base leading-relaxed">
+            {answer.note ? (
+              <>
+                <p>{answer.note.text[0]}</p>
+                <p className="text-sm text-muted">
+                  Checked {formatDay(answer.note.checked, { weekday: false })}.{" "}
+                  <a href="#holidays" className="underline hover:text-crimson">
+                    The city&rsquo;s holiday rule, past schedules and sources
+                  </a>
+                  .
+                </p>
+              </>
+            ) : (
+              <p>
+                The Wire has not yet checked for a city announcement about this holiday. See the{" "}
+                <a href={TRASH.sources.schedule} className="underline hover:text-crimson">
+                  city&rsquo;s collection schedule
+                </a>{" "}
+                or dial{" "}
+                <a href={TRASH.sources.city311} className="underline hover:text-crimson">
+                  311
+                </a>{" "}
+                to confirm.
+              </p>
+            )}
+          </div>
+        </section>
+      )}
 
       {/* At a glance */}
       <section className="glow-card mt-8 border border-rule p-6">
@@ -313,6 +360,21 @@ export default function TrashPickupPage() {
           </ol>
         </section>
       )}
+
+      <RelatedCoverage
+        topic="trash"
+        headingClassName={H2}
+        exclude={coverage.map((p) => p.slug)}
+      />
+
+      <div className="mt-14">
+        <NewsletterSignup
+          variant="block"
+          placement="svc_trash"
+          heading="Get holiday schedule changes and city service news in your inbox."
+          blurb="Free. No spam. Unsubscribe in one click."
+        />
+      </div>
 
       <MoreGuides current="/trash-pickup" headingClassName={H2} />
 
