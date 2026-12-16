@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-16",
+    title: "Morning Brief: Dec 16 · Council Extends Neel-Schaffer as Firm Moves to Ridgeland",
+    dek: "Jackson's council extended Neel-Schaffer's contract on the $37 million Medgar Evers rebuild a day after the firm's Ridgeland headquarters move drew rebukes from two council members.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-16",
+    publishedAt: "2026-12-16T20:09:08.747Z",
+    views: 0,
+    body: [
+      "Council extends Neel-Schaffer despite Ridgeland move: The Jackson City Council voted 6-0-1 Tuesday to extend Neel-Schaffer's contract on the Medgar Evers Boulevard rebuild through Dec. 31, 2027, at no cost to the city, WLBT reported. The addendum covers the $37 million RAISE grant project from Woodrow Wilson Avenue to Coleman Avenue. Ward 3 Councilman Kenneth Stokes said he would abstain, calling the firm's move to a new headquarters at Steed Road and Highland Colony Parkway \"total disrespect.\" Mayor John Horhn urged approval, saying unwinding the contract now would do \"detrimental damage\" to the project, but said the company moved \"without giving the city the benefit of making a counteroffer.\" Ward 4's Brian Grizzell said the city should \"look elsewhere\" if firms won't keep a real estate presence in Jackson.",
+      "IT director pay range jumps to $105,758 minimum: The council voted 5-2 Tuesday to move the Director of Information Technology pay range from Range 38 to Range 50, lifting the minimum salary from $73,148.44 to $105,758.99, WLBT reported. Tina Clay and Brian Grizzell voted no, arguing the city should finish a comprehensive salary study first. Chief Administrative Officer Drew Martin cited a 2024 Baton Rouge study listing IT director ranges of $122,000 to $195,000 in Macon, Georgia, and $106,000 to $164,000 in Little Rock. The same Dec. 15 agenda also carried pay range increases for custodian, senior custodian, custodial crew leader and custodial supervisor, per the council packet posted at jacksonms.gov.",
+      "Mayor sets 2,000-home goal, eyes title fix: Mayor John Horhn wants 2,000 apartments and single-family homes built or renovated in Jackson over three years, 16 WAPT reported. He said about 200 units are in the pipeline with one developer and that the city is courting social impact investors. The obstacle he named is title: Jackson holds thousands of tax-forfeited properties, and Horhn said he will ask state lawmakers next year to change the clearing process. Separately, the city's RFP 95883-122226 for the purchase of city-owned Parcel 135-39 closes Thursday, Dec. 17, according to the bid notice on jacksonms.gov. The notice does not list a minimum bid.",
+      "Hinds delegation calls redistricting meeting Thursday: The Hinds County legislative delegation will hold a 6 p.m. meeting Thursday, Dec. 17, at Cardoza Middle School, 3180 McDowell Rd. Ext., on redistricting for the Mississippi Supreme Court, House and Senate, the Mississippi Link reported. State Sen. Sollie Norwood said the plan is \"designed to, at the legislature's discretion, increase the number of Republican performing districts.\" Hinds County election officials and attorneys Jarvis Dortch of the ACLU of Mississippi and Carroll Rhodes are scheduled to attend. The Hinds County Board of Supervisors approved a new supervisor map, Plan 7, after a Dec. 7 public hearing, the Jackson Advocate reported.",
+      "Ridgeland picks Delta Waste for automated pickup: Ridgeland's mayor and Board of Aldermen selected Delta Waste Solutions for garbage collection beginning Oct. 1, 2027, after a competitive request for proposals, WLBT reported. The city said Delta submitted the lowest-priced proposal and will move Ridgeland to automated collection: twice-weekly garbage pickup, twice-monthly brush and limb collection, and a 65-gallon cart for each household. Residents will get information on requesting an additional cart or a 35-gallon cart. Mayor Gene McGee said the change lets the city \"modernize our garbage collection operations\" while remaining \"fiscally responsible.\" The city's announcement does not state the contract value. Residents should keep following current collection procedures until the city announces changes.",
+    ],
+  },
+  {
     slug: "ole-miss-golding-timeline-coordinators-portal-las-vegas-bowl",
     title: "Golding Wants Both Coordinators Hired Before Ole Miss Leaves for Las Vegas",
     seoTitle: "Ole Miss: Golding sets coordinator timeline",
