@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "jackson-convention-center-hotel-rfp-2027-opportunity-zone",
+    title: "Jackson Will Try a Fifth Time for a Convention Center Hotel. The Tax Break It Is Selling Is Already Half Spent.",
+    dek: "Mayor John Horhn says the city will issue a hotel RFP in early 2027 and pitch an Opportunity Zone fund. The downtown tracts keep their designation through 2028, and the new map runs to 2036.",
+    category: "Development",
+    categories: ["Business","Real Estate"],
+    tags: ["pipeline"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-16",
+    publishedAt: "2026-12-16T06:51:16.574Z",
+    views: 0,
+    body: [
+      "Jackson will ask developers for convention center hotel proposals in early 2027, Mayor John Horhn said at a City Hall press conference on Dec. 15. The pitch will lean on a federal tax incentive that has a shorter shelf life than the project it is meant to finance.",
+      "Horhn said the city would set up an Opportunity Zone fund so investors with capital gains could put money into the hotel instead of paying tax on the gain. \"For people who have exposure and risk on capital gains taxes, instead of paying those taxes on the capital gains, they can invest in an Opportunity Zone fund that would be set up, in this case, by the city of Jackson,\" he said, according to WLBT. Chief Administrative Officer Drew Martin told the station a private consultant is advising the city and that his own research went only as far as whether the idea is legal in Mississippi. He said it is.",
+      "The calendar is the part that has not been discussed. Mississippi's original Opportunity Zone tracts, designated in 2018, stay in effect through Dec. 31, 2028, according to a Nov. 5 announcement from Gov. Tate Reeves's office. The replacement map, approved by the U.S. Treasury on Oct. 30, takes effect Jan. 1, 2027 and runs through Dec. 31, 2036. Hinds County has nine tracts on the new list and 10 on the old one, per OpportunityZones.com, which compiles the federal designations.",
+      "That leaves a developer who signs in 2027 roughly two years to close on land and start construction inside the expiring zone, or to build the deal on the new map. The governor's announcement does not say which Hinds tracts carried over. Horhn said in September that Jackson has nine opportunity zones and that only one has drawn substantial investment, the Clarion Ledger reported.",
+      "The site is a roughly eight-acre tract across from the Jackson Convention Complex, now used for event parking. The city retired the $10 million HUD Section 108 loan it used to assemble the parcels in December 2025, leaving the land \"free and clear,\" WLBT reported in June. Horhn said the city held the solicitation until the bribery case that grew out of the last attempt was resolved. Former Mayor Chokwe Antar Lumumba, former Hinds County District Attorney Jody Owens and former Ward 6 Councilman Aaron Banks were sentenced to federal prison, and WLBT reported all three are expected to report Jan. 4.",
+      "The record sets the odds. A 2023 request for proposals drew no responses, WLBT reported, and the 2024 request for qualifications drew three, one of them a company the FBI had created. A 2013 deal collapsed because it was not bid out, and the Jackson Redevelopment Authority rejected a 2011 hotel and garage proposal citing financial risk. The city has now tried five times in 19 years.",
+      "What's next: the request for proposals is expected shortly after Jan. 1, and the city has not published a date, a submission deadline or a selection schedule. The council's next regular meeting is Dec. 29 at 10 a.m. at City Hall, 219 S. President St., where the agenda will show whether the administration asks for procurement authority. Ward 7 Councilman Kevin Parkinson, whose ward holds the site, told WLBT the process \"shouldn't be based on who you know.\"",
+      "Two dates bracket the deal. The three defendants report to prison Jan. 4, and the original Opportunity Zone designations expire Dec. 31, 2028. Anyone weighing a proposal can check whether a parcel sits in a zone on either map at opportunityzones.com, and can read the city's bid postings at jacksonms.gov.",
+    ],
+  },
+  {
     slug: "ferc-texas-eastern-line-31-certificate-ridgeland-traceview-gas",
     title: "FERC Cleared a $131 Million Gas Pipeline for Entergy's Traceview Plant. One Madison County Landowner Is Still Unsettled.",
     seoTitle: "FERC clears $131M gas line for Entergy's Traceview plant",
