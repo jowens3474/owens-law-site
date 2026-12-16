@@ -1,6 +1,245 @@
 {
- "updated": "2026-12-16T04:40:49.763Z",
+ "updated": "2026-12-16T15:05:34.921Z",
  "meetings": [
+  {
+   "id": "sw412766",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-12-15",
+   "duration": 6991,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/412766",
+   "agenda": "https://jacksonms.new.swagit.com/videos/412766/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-16T15:04:23.816Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 14629,
+   "indexed": true,
+   "summary": "The Jackson City Council approved a $6.25 million claims docket, a $925 router purchase, a fire department testing contract, and pay range increases for custodial staff and the IT director. It tabled an ordinance on sergeant-at-arms duties to the Public Safety Committee and failed a resolution supporting Jackson Public Schools leasing space at the Jackson Medical Mall. The council honored hip-hop artist Boo Rossini and recognized Christmas parade winners, while public comment focused on a censure of Councilman Stokes and a request to extend the data center moratorium.",
+   "topics": [
+    {
+     "title": "Public comments on censure and data centers",
+     "start": 215,
+     "note": "Speakers criticized the censure of Councilman Stokes and urged a two-year extension of the hyperscale data center moratorium."
+    },
+    {
+     "title": "Honoring Boo Rossini",
+     "start": 900,
+     "note": "The council presented a resolution honoring hip-hop artist Roderick 'Boo Rossini' Williams for his music and investments in Jackson."
+    },
+    {
+     "title": "Christmas parade winners",
+     "start": 1620,
+     "note": "Full Circle Tattoos won Best Float and Forest Hill High School won the Christopher Sanchez Little Memorial Band Award."
+    },
+    {
+     "title": "Memorial for Jan Hillegas",
+     "start": 2400,
+     "note": "Council President Hartley and Councilman Stokes honored civil rights veteran Jan Hillegas, who recently passed away."
+    },
+    {
+     "title": "Consent agenda",
+     "start": 2580,
+     "note": "The consent agenda was approved by one motion with one abstention."
+    },
+    {
+     "title": "Key box ordinance introduction",
+     "start": 2620,
+     "note": "An ordinance requiring key boxes for fire access was introduced; no vote was taken."
+    },
+    {
+     "title": "Sergeant-at-arms ordinance",
+     "start": 2870,
+     "note": "After debate and a failed amendment, the ordinance was moved to the Public Safety Committee."
+    },
+    {
+     "title": "Claims docket",
+     "start": 3960,
+     "note": "The $6,254,100.05 claims docket passed 4-3; Councilman Stokes asked about raises for Richard's Disposal employees."
+    },
+    {
+     "title": "Payroll",
+     "start": 4180,
+     "note": "The gross payroll was approved 7-0."
+    },
+    {
+     "title": "Fire department testing contract",
+     "start": 4200,
+     "note": "A professional service agreement with Morris and McDaniel for fire department testing passed 6-1."
+    },
+    {
+     "title": "Custodial pay ranges",
+     "start": 4320,
+     "note": "Pay ranges for custodial positions were increased and approved 7-0."
+    },
+    {
+     "title": "IT director pay range",
+     "start": 4380,
+     "note": "A motion to table failed and the pay range increase for the IT director passed."
+    },
+    {
+     "title": "C Spire router purchase",
+     "start": 5460,
+     "note": "Payment of $925 for five C Spire routers was ratified and approved 5-2."
+    },
+    {
+     "title": "Mississippi State Fire Academy payment",
+     "start": 5520,
+     "note": "Payment for past professional services was ratified and approved 6-1."
+    },
+    {
+     "title": "Medgar Evers Boulevard contract extension",
+     "start": 5640,
+     "note": "An addendum extending the Neel-Schaffer engineering contract to December 31, 2027 passed 6-0-1 after criticism of the firm's move to Ridgeland."
+    },
+    {
+     "title": "Holiday resolutions",
+     "start": 6000,
+     "note": "Resolutions supporting Kwanzaa, Christmas, and New Year were each approved 7-0."
+    },
+    {
+     "title": "JPS leasing at Jackson Medical Mall",
+     "start": 6180,
+     "note": "A resolution supporting Jackson Public Schools leasing space at the Jackson Medical Mall failed 3-3-1."
+    },
+    {
+     "title": "Special counsel for COVID-19 funds",
+     "start": 6420,
+     "note": "The item to retain special counsel to recover approximately $1 million in COVID-19 relief funds was held."
+    },
+    {
+     "title": "Water bills update",
+     "start": 6480,
+     "note": "Councilman Stokes held the water bills update until after Christmas."
+    },
+    {
+     "title": "Road to 600 resurfacing update",
+     "start": 6600,
+     "note": "The mayor presented a video on the Road to 600 street resurfacing program, noting about 250 streets completed."
+    }
+   ],
+   "people": [
+    "Vernon Hartley",
+    "Kenneth I. Stokes",
+    "Montyne Clay",
+    "Ashby Foote",
+    "Brian Grizzell",
+    "Kevin Parkinson",
+    "Yolanda Hutton",
+    "Johnny Cole",
+    "Dwight Littu",
+    "Candace Abdul-Tawwab",
+    "Jennifer Hutchinson",
+    "Allison Smith",
+    "Drew Martin",
+    "Robbie Smith",
+    "Roderick 'Boo Rossini' Williams",
+    "Josh Singleton",
+    "Josephine Singleton",
+    "Christopher Stewart",
+    "Eric Green",
+    "Torrey Hampton",
+    "Jan Hillegas",
+    "Elliot Holmes",
+    "RaShall Brackney",
+    "Terry Williamson",
+    "Jillian Caldwell",
+    "Toria Martin",
+    "Nathan Slater",
+    "Lorenzo Anderson",
+    "Deshaun T. Martin"
+   ],
+   "money": [
+    "$20,050.00 for demolition at 337 E. Hamilton St",
+    "$2,700.00 per month for veterinary care at the Jackson Zoo",
+    "$925.00 for five C Spire routers",
+    "$6,254,100.05 claims docket",
+    "$870,573 for September 2026 residential waste collection",
+    "$870,573 for October 2026 residential waste collection",
+    "$806,045.42 for street resurfacing Phase 1B",
+    "$649,283 for Hinds County Juvenile Detention Facility payment",
+    "approximately $1,000,000.00 in COVID-19 relief funds",
+    "$37 million Medgar Evers Boulevard project"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda",
+     "outcome": "passed",
+     "start": 2580
+    },
+    {
+     "item": "Sergeant-at-arms ordinance amendment",
+     "outcome": "failed",
+     "start": 3637
+    },
+    {
+     "item": "Sergeant-at-arms ordinance to Public Safety Committee",
+     "outcome": "passed",
+     "start": 3900
+    },
+    {
+     "item": "Claims docket",
+     "outcome": "passed",
+     "start": 3960
+    },
+    {
+     "item": "Payroll",
+     "outcome": "passed",
+     "start": 4180
+    },
+    {
+     "item": "Fire department testing contract",
+     "outcome": "passed",
+     "start": 4200
+    },
+    {
+     "item": "Custodial pay ranges",
+     "outcome": "passed",
+     "start": 4320
+    },
+    {
+     "item": "IT director pay range",
+     "outcome": "passed",
+     "start": 4380
+    },
+    {
+     "item": "C Spire router purchase",
+     "outcome": "passed",
+     "start": 5460
+    },
+    {
+     "item": "Mississippi State Fire Academy payment",
+     "outcome": "passed",
+     "start": 5520
+    },
+    {
+     "item": "Medgar Evers Boulevard contract extension",
+     "outcome": "passed",
+     "start": 5640
+    },
+    {
+     "item": "Kwanzaa resolution",
+     "outcome": "passed",
+     "start": 6000
+    },
+    {
+     "item": "Christmas resolution",
+     "outcome": "passed",
+     "start": 6060
+    },
+    {
+     "item": "New Year resolution",
+     "outcome": "passed",
+     "start": 6120
+    },
+    {
+     "item": "JPS leasing at Jackson Medical Mall resolution",
+     "outcome": "failed",
+     "start": 6180
+    }
+   ]
+  },
   {
    "id": "sw412480",
    "source": "swagit",
