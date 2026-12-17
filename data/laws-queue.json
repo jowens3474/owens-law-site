@@ -1,14 +1,5 @@
 [
   {
-    "bill": "",
-    "hint": "Seafood country-of-origin labeling for restaurants and markets; find the bill number (2026 session).",
-    "sources": [
-      "https://magnoliatribune.com/2026/06/29/from-teacher-pay-to-illegal-immigration-new-laws-set-to-take-effect-in-mississippi/"
-    ],
-    "attempts": 1,
-    "lastError": "entry is too long (865 words; aim for 450 to 800)"
-  },
-  {
     "bill": "SB 2322",
     "hint": "Driver's licenses: licenses must show sex recorded at birth; lawfully present noncitizens can get a license marked as such that expires with lawful presence; out-of-state licenses issued without proof of lawful presence are invalid in Mississippi and officers must cite and refer to ICE; veteran marker; Social Security number linked. Sponsor Sen. Angela Burks Hill. Approved April 8, 2026, effective July 1, 2026. Companion to SB 2114, already explained on the site, and HB 538.",
     "sources": [
@@ -97,6 +88,15 @@
   {
     "bill": "SB 2294",
     "hint": "Mississippi Math Act and literacy expansion: statewide math initiative (M3) with coaching, universal screening and intervention; literacy work extended to grades 4 to 8; new graduation requirements in financial literacy (J.P. Wilemon Jr. Financial Literacy Act) and computer science including AI; civics in U.S. government courses. Effective July 1, 2026.",
+    "sources": [
+      "https://magnoliatribune.com/2026/06/29/from-teacher-pay-to-illegal-immigration-new-laws-set-to-take-effect-in-mississippi/"
+    ],
+    "attempts": 2,
+    "lastError": "no publishable entry produced"
+  },
+  {
+    "bill": "",
+    "hint": "Seafood country-of-origin labeling for restaurants and markets; find the bill number (2026 session).",
     "sources": [
       "https://magnoliatribune.com/2026/06/29/from-teacher-pay-to-illegal-immigration-new-laws-set-to-take-effect-in-mississippi/"
     ],
