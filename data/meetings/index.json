@@ -1,6 +1,157 @@
 {
- "updated": "2026-12-16T19:48:16.104Z",
+ "updated": "2026-12-17T16:14:40.560Z",
  "meetings": [
+  {
+   "id": "sw412903",
+   "source": "swagit",
+   "body": "Jackson City Council Public Works Committee",
+   "title": "Public Works",
+   "date": "2026-12-16",
+   "duration": 4610,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/412903",
+   "agenda": "https://jacksonms.new.swagit.com/videos/412903/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-17T16:13:29.466Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 11684,
+   "indexed": true,
+   "summary": "The Public Works Committee discussed ADA compliance, with Director Anderson reporting that federal-aid street projects require curb ramp upgrades and that about $1 million in modernization funds is proposed for sidewalk work, while ADA Coordinator Herbert Humphrey said the city's transition plan has not been updated in roughly six years. Dr. Crawford criticized the city for failing to fix known hazards like the Woodrow Wilson bridge railing and protruding bolts, and Councilman Parkinson urged department liaisons to attend the monthly Mayor's ADA Advisory Council. The committee voted to remove the vehicle deadline and municipal garage operations items and add road forum, vac trucks, stormwater, blight debris, landfill, and ward projects. On vac trucks, officials said only one is partly operational while eight or nine sit at Michael Avalon, and the committee asked for an inventory and recommendation by the January meeting. The landfill needs a $400,000 dozer that has not arrived and $300,000 for chipping that is not budgeted, and Elton Road's $600,000 state-funded project is expected to go to bid in spring 2027.",
+   "topics": [
+    {
+     "title": "ADA compliance: sidewalk and curb ramp requirements",
+     "start": 0,
+     "note": "Director Anderson said federal-aid street projects require curb ramp upgrades under 28 CFR and that about $1 million in modernization funds is proposed for sidewalk improvements, pending council approval."
+    },
+    {
+     "title": "Dr. Crawford's ADA concerns",
+     "start": 368,
+     "note": "Dr. Crawford said the city has known about sidewalk deficiencies for seven years and cited the unfixed Woodrow Wilson bridge railing reported in 2023 and protruding bolts reported months ago."
+    },
+    {
+     "title": "Councilman Parkinson on ADA standards",
+     "start": 561,
+     "note": "Parkinson said curb cuts alone do not ensure usability and urged department heads or liaisons to attend the monthly ADA advisory meetings."
+    },
+    {
+     "title": "Raymond Road sidewalk project status",
+     "start": 857,
+     "note": "Anderson said the EJES design is about 75% complete, right-of-way was shifted to the west side, and bid documents could go out around February."
+    },
+    {
+     "title": "Sidewalk crew and speed bump funding ideas",
+     "start": 948,
+     "note": "The chair suggested revisiting an in-house concrete crew for sidewalks, curbs, and gutters and setting aside funds for speed bumps during budget talks."
+    },
+    {
+     "title": "Director Stimley on ADA coordination and grants",
+     "start": 1015,
+     "note": "Stimley said she is engaging departments and the grants division and identified a fiscal year 2027 BUILD grant with a February 28, 2027 deadline."
+    },
+    {
+     "title": "ADA Coordinator Herbert Humphrey on transition plan",
+     "start": 1189,
+     "note": "Humphrey said the Mayor's ADA Advisory Council meets the first Wednesday monthly, the transition plan is required by law and outdated, and a department self-evaluation is needed."
+    },
+    {
+     "title": "Department participation and tracking list",
+     "start": 1524,
+     "note": "The CAO committed to department representation at ADA meetings, and Humphrey agreed to start a tracking list of low-cost ADA fixes for Public Works to check monthly."
+    },
+    {
+     "title": "Agenda changes approved",
+     "start": 1809,
+     "note": "The committee voted to remove vehicle deadline and municipal garage operations and add road forum, vac trucks, stormwater, blight debris, landfill, and ward projects."
+    },
+    {
+     "title": "Road forum presentation",
+     "start": 1904,
+     "note": "Parkinson described a road preservation approach using pavement ratings and regular maintenance rather than only full mill-and-overlay projects."
+    },
+    {
+     "title": "Pavement scoring and 1% Sales Commission",
+     "start": 2213,
+     "note": "Officials discussed camera-based pavement scoring and said two 1% Sales Commission members emailed about a joint site visit; a Rockefeller grant could fund citywide scores."
+    },
+    {
+     "title": "Yazoo Clay and road deterioration",
+     "start": 2436,
+     "note": "Council members raised Yazoo Clay damage on Robertson Road and elsewhere, and Anderson said pavement data would help target engineering responses."
+    },
+    {
+     "title": "Vac trucks and stormwater",
+     "start": 2868,
+     "note": "Officials said one vac truck is partly operational while eight or nine sit at Michael Avalon; a lease was discussed at about $95,000 per year versus $500,000 to $600,000 to buy."
+    },
+    {
+     "title": "Vehicle inventory and auction plan",
+     "start": 3140,
+     "note": "The chair said the city will begin demanding department inventories on January 1 and will auction or scrap unused vehicles and equipment."
+    },
+    {
+     "title": "Landfill dozer and chipping funding",
+     "start": 3508,
+     "note": "Anderson said a roughly $400,000 dozer has not been delivered and a $300,000 chipping proposal was not budgeted, while DEQ requires covered or chipped debris."
+    },
+    {
+     "title": "Landfill staffing and DEQ compliance",
+     "start": 3785,
+     "note": "Officials said about 10 Public Works slots are vacant, DEQ has required continued landfill staffing, and asbestos handling must be managed strategically."
+    },
+    {
+     "title": "Public Works hiring and second chance programs",
+     "start": 3912,
+     "note": "Officials said some skilled positions pay about $35,000 and discussed working with HR on second chance and transitional hiring programs."
+    },
+    {
+     "title": "Blight program and Jackson Rising funding",
+     "start": 4234,
+     "note": "Carwell said blight crews are working Prentice Street from Capitol to the railroad tracks, and officials mentioned a possible $3 million to $7 million blight funding goal."
+    },
+    {
+     "title": "Elton Road project status",
+     "start": 4398,
+     "note": "Anderson said the $600,000 state-funded Elton Road project awaits a combined MDOT review meeting in early January, with advertising and a spring 2027 target."
+    }
+   ],
+   "people": [
+    "Vernon Hartley",
+    "Lorenzo Anderson",
+    "Dr. Crawford",
+    "Brian Grizzell",
+    "Kevin Parkinson",
+    "Lashia Brown-Thomas",
+    "Kahrna Stimley",
+    "Herbert Humphrey",
+    "Drew Martin",
+    "Zedekiah Toy",
+    "Ms. Peavy",
+    "James Carwell",
+    "Mr. Caldwell",
+    "Pete Perry",
+    "Dr. Henry Chia"
+   ],
+   "money": [
+    "$1 million modernization funds proposed for sidewalk improvements",
+    "$95,000 per year estimated lease cost for a vac truck",
+    "$500,000 to $600,000 estimated purchase price for a vac truck",
+    "$15,000 estimated repair cost for a vac truck",
+    "$400,000 dozer for the landfill",
+    "$300,000 proposal for chipping at the landfill",
+    "$50 to $70 per ton gate fee at a transfer station",
+    "$35,000 salary for some skilled Public Works positions",
+    "$600,000 state funding for Elton Road",
+    "$3 million to $7 million mentioned for blight funding",
+    "$150,000 estimated cost for citywide pavement scoring"
+   ],
+   "votes": [
+    {
+     "item": "Motion to remove vehicle deadline and municipal garage operations and add road forum, vac trucks, stormwater, blight debris, landfill, and ward projects",
+     "outcome": "passed",
+     "start": 1809
+    }
+   ]
+  },
   {
    "id": "sw412766",
    "source": "swagit",
@@ -1875,6 +2026,173 @@
     },
     {
      "item": "Order granting extension of special exceptions and use permits for one year",
+     "outcome": "passed",
+     "start": 1553
+    }
+   ]
+  },
+  {
+   "id": "sw408351",
+   "source": "swagit",
+   "body": "Jackson City Council special meeting",
+   "title": "Special City Council",
+   "date": "2026-11-10",
+   "duration": 1599,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/408351",
+   "agenda": "https://jacksonms.new.swagit.com/videos/408351/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-17T16:14:18.145Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 3352,
+   "indexed": true,
+   "summary": "The Jackson City Council held a special meeting to review city ordinances governing council member compliance, decorum, public comment, committee procedures, and agenda rules. Members debated how the rules are enforced, with several citing recent disruptions and a November 3 incident, and the city attorney said legal is drafting constitutionally sound amendments to the speech and conduct provisions. Councilwoman Clay said her rules committee will not meet until council training is arranged. The council then voted to enter executive session to discuss potential legal action related to the November 3 incident.",
+   "topics": [
+    {
+     "title": "Call to order and purpose",
+     "start": 0,
+     "note": "President Hartley opened the special meeting to review council member compliance and accountability ordinances, estimating 20 to 30 minutes."
+    },
+    {
+     "title": "Three major duties of the council",
+     "start": 48,
+     "note": "Hartley outlined financial oversight, ordinance adoption, and committee oversight as the council's core duties."
+    },
+    {
+     "title": "Public participation and three-minute limit",
+     "start": 105,
+     "note": "Ordinance 2-7-1 allocates three minutes for public comment with a 30-second warning and bars meeting disruption."
+    },
+    {
+     "title": "Conduct while addressing the council",
+     "start": 159,
+     "note": "Code 2-71 subsections E and F cover irrelevant speaking and conduct, and criticism of officials alone is not grounds for removal."
+    },
+    {
+     "title": "Derogatory remarks and irrelevant speaking",
+     "start": 211,
+     "note": "The president or a council majority may suspend irrelevant speaking; derogatory remarks about council members or those present are prohibited."
+    },
+    {
+     "title": "Removal from the chamber",
+     "start": 211,
+     "note": "Persons making personal, slanderous, or profane remarks may be barred from the chamber unless a council majority permits them to stay."
+    },
+    {
+     "title": "Handling disruptions during proceedings",
+     "start": 262,
+     "note": "Members should direct complaints and points of order to the presiding officer, with sworn officers maintaining safety at the chamber doors."
+    },
+    {
+     "title": "Duty to fulfill elected responsibilities",
+     "start": 318,
+     "note": "Hartley cited Congressman Thompson and the September 6 Capitol events to stress that members must fulfill their elected duties."
+    },
+    {
+     "title": "Council member ethics and decorum",
+     "start": 382,
+     "note": "Section 2-77 requires members not to bring disgrace on the city and states individual opinions are not official council policy; enforcement needs city attorney review."
+    },
+    {
+     "title": "Sworn officers and bailiffs",
+     "start": 452,
+     "note": "Code 2-74 provides for certified sworn officers at meetings to ensure safety and orderly proceedings."
+    },
+    {
+     "title": "Recognition before speaking",
+     "start": 452,
+     "note": "Members are asked to address the presiding officer and wait to be recognized before speaking on a pending matter."
+    },
+    {
+     "title": "Rules and government operations committee",
+     "start": 510,
+     "note": "Councilwoman Clay chairs the committee reviewing council procedures, with Councilwoman Brown-Thomas as vice chair."
+    },
+    {
+     "title": "Committee attendance and meeting notice",
+     "start": 510,
+     "note": "Section 2-117 addresses unexcused committee absences; committee chairs must give 48 hours notice and written posting in City Hall."
+    },
+    {
+     "title": "Committee scope and investigations",
+     "start": 574,
+     "note": "Committees may act only on noticed matters; the council may investigate departments and compel testimony or records by majority vote."
+    },
+    {
+     "title": "Agenda submission and ordinance adoption",
+     "start": 636,
+     "note": "Council members, the mayor, city attorney, and department directors may submit items by 3 p.m. the preceding Wednesday; unlisted items need unanimous consent of members present."
+    },
+    {
+     "title": "Appeals, zoning, and shared responsibility",
+     "start": 684,
+     "note": "The president's ruling may be appealed by motion and second; zoning matters are heard no later than 42 days after planning board recommendation."
+    },
+    {
+     "title": "Enforcement questions and cell phone use",
+     "start": 829,
+     "note": "Councilman Foote questioned how decorum rules are enforced and objected to speakers reading from cell phones at the podium."
+    },
+    {
+     "title": "Disruptions and removal by bailiff",
+     "start": 963,
+     "note": "Members discussed asking the bailiff or police chief to remove disruptive persons, with Hartley noting ordinance changes would require legal sufficiency review."
+    },
+    {
+     "title": "Clay objects to double standards",
+     "start": 1042,
+     "note": "Councilwoman Clay said the council should not apply double standards and questioned the timing of enforcement efforts."
+    },
+    {
+     "title": "November 3 incident and executive session",
+     "start": 1102,
+     "note": "Hartley said the council would enter executive session to examine the November 3 incident because it may become a legal matter."
+    },
+    {
+     "title": "Discussion limited to posted agenda items",
+     "start": 1172,
+     "note": "A member cited ordinance 2-119 and said agendas have been changed on the floor and discussion has strayed from posted subjects."
+    },
+    {
+     "title": "Absences and committee removal",
+     "start": 1290,
+     "note": "A member said three consecutive absences should warrant some type of removal from committees or council meetings."
+    },
+    {
+     "title": "Parkinson calls colleague's conduct unacceptable",
+     "start": 1334,
+     "note": "Councilman Parkinson said a colleague's actions from the dais were totally unacceptable; Hartley urged caution given possible legal action."
+    },
+    {
+     "title": "City attorney on ordinance amendments",
+     "start": 1420,
+     "note": "Drew Martin said legal is reviewing the ordinances and will bring constitutionally sound amendments, including modernizing the cell phone prohibition."
+    },
+    {
+     "title": "Training before committee meeting",
+     "start": 1480,
+     "note": "Councilwoman Clay said her committee will not meet until council training is arranged, and legal will handle any lawsuit in the meantime."
+    },
+    {
+     "title": "Vote to enter executive session",
+     "start": 1553,
+     "note": "The council voted to go into closed session to discuss findings and recommendations on the November 3 events; the motion passed."
+    }
+   ],
+   "people": [
+    "Vernon Hartley",
+    "Ashby Foote",
+    "Montyne Clay",
+    "Tina Clay",
+    "Lashia Brown-Thomas",
+    "Kevin Parkinson",
+    "Drew Martin",
+    "Congressman Thompson"
+   ],
+   "money": [],
+   "votes": [
+    {
+     "item": "Motion to enter executive session to discuss potential legal action regarding the November 3 incident",
      "outcome": "passed",
      "start": 1553
     }
