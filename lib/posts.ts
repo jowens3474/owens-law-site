@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-17",
+    title: "Morning Brief: Dec 17 · City Shops Financing for Fire Trucks and a Microtransit Pilot",
+    dek: "Jackson posted two RFPs Wednesday, one seeking an interest rate on financing for fire apparatus and one for an on-demand microtransit pilot, as the council's Dec. 21 zoning hearing and a library funding fight both come due.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-17",
+    publishedAt: "2026-12-17T17:03:37.747Z",
+    views: 0,
+    body: [
+      "City seeks rate on fire apparatus financing: Jackson posted RFP 94610-011927 on Wednesday, asking firms for a lease purchase interest rate proposal to finance fire apparatus, according to the city's bid opportunities page. The posting lists a bid opening date of Dec. 17, the same day it was published. The council authorized up to $9,612,416 in October for five Rosenbauer Boss 1 pumpers and two Rosenbauer King Cobra trucks, the Jackson Association of Neighborhoods reported. The RFP page does not show the amount being financed or the rate the city expects to pay. The city's last equipment lease, $1,991,740.10 over three years, drew a J.P. Morgan Chase proposal in October, council records show.",
+      "Microtransit pilot goes out to bid: The city also posted RFP 20827-020227 Wednesday for a turnkey on-demand pilot microtransit service in one designated zone, with proposals due Feb. 2, 2027, according to procurement listings. Mayor John Horhn announced plans in October to test microtransit in 2027, saying the city had signed contracts for new 35-foot buses and a fare system and secured a $2.8 million federal grant for bus shelters and benches, the Clarion Ledger reported. The pilot follows a monthlong JTRAN bus strike this year. The RFP page does not show a budget for the pilot or how many vehicles it would use.",
+      "Zoning hearing Monday on after-school use permit: The City Council's regular zoning hearing is set for Monday, Dec. 21 at 2:30 p.m. in the Council Chamber at 219 S. President St., according to the city's meeting calendar. One item already published is a use permit application at 4355, posted Dec. 10 as \"4355 UP C-1 After School,\" a conditional use in a C-1 commercial district. The zoning agenda packet was not readable Thursday morning, so the full case list and the Planning Board's recommendations are not yet public. Zoning hearings are where neighbors and property owners can speak before a vote; the city's schedule puts them on the third Monday of the month.",
+      "Library system got December money, but the fight is not over: The Jackson-Hinds Library System received its December payment from Hinds County after trustees accused the county of cutting it off, WAPT reported Dec. 11. A Dec. 9 letter from the county attorney said a meeting had to happen before any further disbursement, WLBT reported. The system's board voted 9-1 last month to recommend closing five of 12 branches, and its fiscal 2027 budget is $4.4 million, Mississippi Today reported. Hinds County has not matched Jackson's contribution since 2011, leaving the system about $5.46 million short of what it requested over 15 years, the system's director said.",
+      "Hinds County poll workers still waiting on pay: Some Hinds County poll managers had not been paid weeks after the general and runoff elections, WJTV reported. Election commissioners said processing payment information took time because they had to protect poll workers' personal data, and that they had warned managers payment would be slow. Commissioners said they had submitted the required paperwork and expected final processing within days. The county has been late on poll worker pay before: managers told supervisors in September they had not been paid for the August primary and runoff, the Associated Press reported. The county's election commission met Dec. 15, per its published schedule.",
+    ],
+  },
+  {
     slug: "ridgeland-delta-waste-solutions-garbage-contract-2027",
     title: "Ridgeland Picked Delta Waste Solutions for Garbage. The City Has Not Said What It Costs.",
     seoTitle: "Ridgeland: Delta Waste Solutions wins garbage contract",
