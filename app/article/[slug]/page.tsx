@@ -12,7 +12,14 @@ import {
   isScheduledSlug,
   modifiedDateTime,
   publishedDateTime,
+  todayLocalIso,
 } from "@/lib/posts";
+import {
+  READ_NEXT_ENABLED,
+  pickBriefStories,
+  pickRelated,
+} from "@/lib/related-picks";
+import TrackedLink from "@/app/components/TrackedLink";
 import { capNotFoundLife } from "@/lib/not-found-cap";
 import { site, categoryByName } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
@@ -104,6 +111,17 @@ export default async function ArticlePage({
   }
 
   const related = getRelatedPosts(post, 3);
+  // Read-next experiment (lib/related-picks.ts); null renders production as is.
+  const today = todayLocalIso();
+  const picks = READ_NEXT_ENABLED
+    ? pickRelated(post, getAllPosts(), 4, today)
+    : null;
+  // Briefs show no Read-next card, so their list starts at the first pick.
+  const keepReading = picks
+    ? post.tags?.includes("morning-brief")
+      ? picks.slice(0, 3)
+      : picks.slice(1, 4)
+    : related;
   // Where the compact newsletter box goes in this story, if anywhere.
   const signupAfter = midSignupAfter(post.body);
 
@@ -287,7 +305,49 @@ export default async function ArticlePage({
           </div>
         )}
 
+        {READ_NEXT_ENABLED && post.tags?.includes("morning-brief") && (
+          <section className="mt-12 border-t border-ink pt-4">
+            <h2 className="font-sans text-xs font-bold uppercase tracking-widest text-ink">
+              Latest full stories
+            </h2>
+            <ul>
+              {pickBriefStories(post, getAllPosts(), 5, today).map((p) => (
+                <li key={p.slug} className="border-t border-rule py-3 first:border-t-0">
+                  <TrackedLink
+                    href={`/article/${p.slug}`}
+                    placement="brief_stories"
+                    slug={p.slug}
+                    className="headline-link font-serif text-lg font-bold leading-snug"
+                  >
+                    {p.title}
+                  </TrackedLink>
+                  <p className="mt-1 font-sans text-xs uppercase tracking-wider text-muted">
+                    {formatDate(p.date)}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {post.timeline && <Timeline sections={post.timeline} />}
+
+        {picks && !post.tags?.includes("morning-brief") && picks[0] && (
+          <aside className="mt-10 border border-rule p-5">
+            <p className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">
+              Read next
+            </p>
+            <TrackedLink
+              href={`/article/${picks[0].slug}`}
+              placement="read_next"
+              slug={picks[0].slug}
+              className="mt-2 inline-block font-serif text-lg font-bold hover:text-crimson"
+            >
+              {picks[0].title}
+            </TrackedLink>
+            <p className="mt-1 font-sans text-sm text-muted">{picks[0].dek}</p>
+          </aside>
+        )}
 
         {(() => {
           const citations = extractCitations(post);
@@ -394,14 +454,19 @@ export default async function ArticlePage({
         <NewsletterSignup variant="block" placement="article-end" />
       </div>
 
-      {related.length > 0 && (
+      {keepReading.length > 0 && (
         <section className="mt-14 border border-rule p-6">
           <h2 className="mb-2 border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink">
             Keep Reading
           </h2>
           <div>
-            {related.map((p) => (
-              <ArticleCard key={p.slug} post={p} variant="row" />
+            {keepReading.map((p) => (
+              <ArticleCard
+                key={p.slug}
+                post={p}
+                variant="row"
+                placement={picks ? "keep_reading" : undefined}
+              />
             ))}
           </div>
         </section>

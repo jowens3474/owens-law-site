@@ -2,6 +2,7 @@ import Link from "next/link";
 import { type Post, formatDate, readingTime } from "@/lib/posts";
 import ArticleImage from "./ArticleImage";
 import CategoryTag from "./CategoryTag";
+import TrackedLink from "./TrackedLink";
 
 function Byline({ post }: { post: Post }) {
   return (
@@ -14,9 +15,12 @@ function Byline({ post }: { post: Post }) {
 export default function ArticleCard({
   post,
   variant = "feature",
+  placement,
 }: {
   post: Post;
   variant?: "feature" | "row" | "headline";
+  // When set, the row variant's headline link reports a read_next_click.
+  placement?: string;
 }) {
   const href = `/article/${post.slug}`;
 
@@ -39,9 +43,20 @@ export default function ArticleCard({
       <article className="border-t border-rule py-3">
         <CategoryTag category={post.category} />
         <h3 className="mt-1 font-serif text-lg font-bold leading-snug">
-          <Link href={href} className="headline-link">
-            {post.title}
-          </Link>
+          {placement ? (
+            <TrackedLink
+              href={href}
+              className="headline-link"
+              placement={placement}
+              slug={post.slug}
+            >
+              {post.title}
+            </TrackedLink>
+          ) : (
+            <Link href={href} className="headline-link">
+              {post.title}
+            </Link>
+          )}
         </h3>
         <p className="mt-1 line-clamp-2 font-sans text-sm text-muted">
           {post.dek}
