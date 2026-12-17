@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-nc-state-jackson-mississippi-coliseum-76-southeast-classic",
+    title: "Ole Miss Takes No. 20 Ranking and a Turnover Machine to Jackson to Face NC State",
+    seoTitle: "Ole Miss basketball: Rebels face NC State in Jackson",
+    dek: "Chris Beard's Rebels meet NC State on Saturday at the Mississippi Coliseum in the 76 Southeast Classic, the second of three in-state neutral-site games this season.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-17",
+    publishedAt: "2026-12-17T18:53:59.384Z",
+    views: 0,
+    body: [
+      "Ole Miss plays NC State on Saturday at 6 p.m. Central at the Mississippi Coliseum in Jackson, the second of three neutral-site games the Rebels are playing inside their home state this season. The game is listed as the 76 Southeast Classic, and Ole Miss Athletics said it will air on ESPNU and the Ole Miss Radio Network.",
+      "The Rebels (10-1) are ranked No. 20 in the Associated Press Top 25, their best regular-season ranking since Feb. 10, 2025, the school said. Ole Miss has been ranked 74 times in program history, 23 of them under Chris Beard. The Wolfpack (9-3) are unranked, but Beard told reporters after Tuesday's win over Youngstown State that he considers them a legitimate top-25 team.",
+      "\"I think it's an opportunity on Saturday in Jackson for both teams to really improve,\" Beard said at his Tuesday press conference. He also said the game is \"all I'm thinking about\" and that he would turn to last season's meeting, a 76-62 NC State win in Greensboro, later that night.",
+      "Beard has spent the week asking Mississippi fans to fill the building. On SportsTalk Mississippi, he said he was hopeful that fans, donors and alumni understood those chances do not come easily, and that a game against a legitimate top-20 team in Jackson would draw a great turnout, SuperTalk reported. Ole Miss Athletics' game notes say tickets remain available.",
+      "The trip is part of a stated plan rather than a one-off. Beard said on SportsTalk that the university has a responsibility to alumni, donors, fans and supporters in all parts of the state, and that taking the team around Mississippi is a yearly duty, according to SuperTalk. Ole Miss beat ULM 85-58 at the Landers Center in Southaven on Dec. 12 and plays Southern Miss at the Mississippi Coast Coliseum in Biloxi on Dec. 22.",
+      "Saturday is the sixth meeting between the programs and the fourth on a neutral floor, with NC State leading the series 3-2, according to Ole Miss Athletics. The teams first met in 1928, a 40-35 Ole Miss win in Atlanta.",
+      "The Rebels bring the nation's best turnover margin into the game. Ole Miss Athletics' game notes list the Rebels first nationally at plus 9.6, third in steals (12.3 per game) and fourth in turnovers forced (19.5 per game), and first in the SEC in scoring defense at 61.7 points per game. Budd Clark leads the team at 15.0 points per game, and Ilias Kamardine's 6.43 assist-to-turnover ratio ranks third nationally.",
+      "What's next: Ole Miss plays NC State on Saturday, Dec. 19, at 6 p.m. Central at the Mississippi Coliseum in Jackson. The game will air on ESPNU.",
+    ],
+  },
+  {
     slug: "jackson-fire-ladder-truck-lease-purchase-rfp-94610",
     title: "Jackson Is Financing a $2.1 Million Ladder Truck. The Interest Rate Is Still an Open Bid.",
     seoTitle: "Jackson: Ladder truck financed, rate still open",
