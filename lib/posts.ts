@@ -94,7 +94,7 @@ const POSTS: Post[] = [
     tags: [],
     author: "Jackson Wire Staff",
     date: "2026-12-18",
-    publishedAt: "2026-12-18T17:32:25.000Z",
+    publishedAt: "2026-12-18T19:14:08.000Z",
     views: 0,
     body: [
       "The Jackson City Council voted 6-0-1 Tuesday to extend Neel-Schaffer's contract on the $37 million rebuild of Medgar Evers Boulevard through Dec. 31, 2027, at no cost to the city, WLBT reported. Before the vote, several city leaders criticized the engineering firm for moving its headquarters to Ridgeland. Mayor John Horhn said the firm had received more work over the decades than any other engineering firm and decided to leave \"for the convenience of the company and not the benefit of the city,\" according to the Wire's transcript of the city's meeting video.",
