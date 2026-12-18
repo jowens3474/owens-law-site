@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-12-18",
   "cities": [
     "Jackson",
     "Ridgeland",
@@ -14472,6 +14472,72 @@
         "amount": 47211.71,
         "fytd": 187315.5
       }
+    },
+    "2026-11": {
+      "Jackson": {
+        "amount": 2636271.95,
+        "fytd": 13259569.63
+      },
+      "Ridgeland": {
+        "amount": 1636501.26,
+        "fytd": 7934206.57
+      },
+      "Madison": {
+        "amount": 977326.09,
+        "fytd": 4830342.01
+      },
+      "Flowood": {
+        "amount": 1411924.4,
+        "fytd": 7019654.83
+      },
+      "Pearl": {
+        "amount": 1263665.86,
+        "fytd": 6119387.65
+      },
+      "Brandon": {
+        "amount": 825668.83,
+        "fytd": 3850582.83
+      },
+      "Clinton": {
+        "amount": 523191.86,
+        "fytd": 2532189.37
+      },
+      "Byram": {
+        "amount": 340076.61,
+        "fytd": 1708349.05
+      },
+      "Canton": {
+        "amount": 379412.56,
+        "fytd": 1644829.34
+      },
+      "Richland": {
+        "amount": 809090.89,
+        "fytd": 4002162.66
+      },
+      "Florence": {
+        "amount": 89167.93,
+        "fytd": 461253.88
+      },
+      "Raymond": {
+        "amount": 19469.22,
+        "fytd": 138153.24
+      },
+      "Terry": {
+        "amount": 25372.06,
+        "fytd": 130660.26
+      },
+      "Edwards": {
+        "amount": 5125.79,
+        "fytd": 25801.64
+      },
+      "Bolton": {
+        "amount": 19504.54,
+        "fytd": 106325.08
+      },
+      "Pelahatchie": {
+        "amount": 47781.94,
+        "fytd": 235097.44
+      }
     }
   },
   "reports": {
@@ -15503,6 +15569,11 @@
     "2026-10": {
       "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_div1026.pdf",
       "fetched": "2026-11-16",
+      "revised": false
+    },
+    "2026-11": {
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_div1126.pdf",
+      "fetched": "2026-12-18",
       "revised": false
     }
   }
