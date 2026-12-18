@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:14:40.560Z",
+ "updated": "2026-12-18T16:04:44.621Z",
  "meetings": [
   {
    "id": "sw412903",
@@ -2197,6 +2197,48 @@
      "start": 1553
     }
    ]
+  },
+  {
+   "id": "sw405791",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-11-03",
+   "duration": 8575,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/405791",
+   "agenda": "https://jacksonms.new.swagit.com/videos/405791/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-18T16:02:53.614Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 18683,
+   "indexed": false,
+   "summary": "",
+   "topics": [],
+   "people": [],
+   "money": [],
+   "votes": []
+  },
+  {
+   "id": "sw405292",
+   "source": "swagit",
+   "body": "Jackson City Council Public Works Committee",
+   "title": "Public Works",
+   "date": "2026-10-27",
+   "duration": 4145,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/405292",
+   "agenda": "https://jacksonms.new.swagit.com/videos/405292/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-18T16:04:06.907Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 10984,
+   "indexed": false,
+   "summary": "",
+   "topics": [],
+   "people": [],
+   "money": [],
+   "votes": []
   },
   {
    "id": "sw402246",
