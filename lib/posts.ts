@@ -94,7 +94,7 @@ const POSTS: Post[] = [
     tags: [],
     author: "Jackson Wire Staff",
     date: "2026-12-18",
-    publishedAt: "2026-12-18T20:07:01.000Z",
+    publishedAt: "2026-12-18T22:25:52.000Z",
     views: 0,
     body: [
       "Workers for Richard's Disposal, Jackson's garbage contractor, say they haven't received their raises, Ward 3 Councilman Kenneth Stokes said at Tuesday's City Council meeting. \"Can we find out whether those employees have received their raises?\" Stokes asked Mayor John Horhn as the council took up two monthly payments of $870,573 each to the company.",
