@@ -87,22 +87,23 @@ export const HOLIDAY_NOTES: Record<string, HolidayNote> = {
   },
   "2026-12-25": {
     text: [
-      "The city had not announced a Christmas 2026 collection schedule when the Wire checked on Dec. 12.",
-      "The city’s standing rule: collection days do not change unless your day falls on or after one of five holidays, Christmas among them. If it does, your garbage is collected on your following collection day.",
-      "Precedent: for Christmas 2024, WLBT reported on Dec. 23, 2024, that Richard’s Disposal would not collect on Christmas Day, with missed routes picked up Saturday, Dec. 28.",
+      "Christmas pickup: Jackson’s Friday, Dec. 25, garbage route moves to Tuesday, Dec. 29. Saturday, Dec. 26, and Monday, Dec. 28, pickups stay on schedule.",
+      "Richard’s Disposal will be closed on Christmas Day, the city said in its announcement. For questions, the announcement says to call the city’s Solid Waste Division at 601-960-1193.",
     ],
-    checked: "2026-12-12",
+    checked: "2026-12-18",
     sources: [
-      { label: "City of Jackson, garbage collection schedule", url: "https://jacksonms.gov/government/city-departments/public-works-department/solid-waste-division/garbage-collection-schedule/" },
-      { label: "WLBT, Dec. 23, 2024", url: "https://www.wlbt.com/2024/12/23/jackson-releases-trash-collection-schedule-ahead-christmas-holiday/" },
+      {
+        label: "City of Jackson, Christmas garbage collection schedule",
+        url: "https://jacksonms.gov/department-of-communications/#:~:text=Christmas%20Holiday%20Garbage%20Collection%20Schedule",
+      },
     ],
   },
   "2027-01-01": {
     text: [
-      "The city had not announced a New Year’s Day 2027 collection schedule when the Wire checked on Dec. 12.",
+      "The city had not announced a New Year’s Day 2027 collection schedule when the Wire checked on Dec. 18.",
       "The city’s standing rule: collection days do not change unless your day falls on or after one of five holidays, New Year’s Day among them. If it does, your garbage is collected on your following collection day.",
     ],
-    checked: "2026-12-12",
+    checked: "2026-12-18",
     sources: [
       { label: "City of Jackson, garbage collection schedule", url: "https://jacksonms.gov/government/city-departments/public-works-department/solid-waste-division/garbage-collection-schedule/" },
     ],
