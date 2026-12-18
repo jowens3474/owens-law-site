@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Social poster — reads today's freshly published articles from feed.xml
-// and posts them to X (Twitter), Bluesky, and the Wire's Facebook Page.
+// Social poster — reads freshly published articles (dated today or yesterday
+// in Chicago) from feed.xml and posts them to X (Twitter), Bluesky, and the Wire's Facebook Page.
 // Plain Node, fetch only, no new deps (X's OAuth 1.0a signing is done with
 // node:crypto). Each platform is independently optional: missing
 // credentials for one platform just skip that platform, they don't block
@@ -8,10 +8,14 @@
 // Run by .github/workflows/social.yml: on a daily cron, after a person's
 // push to lib/posts.ts, and when a desk hands off a new story
 // (scripts/hand-off-social.sh).
+// Quiet hours: nothing posts from 9 p.m. to 7 a.m. America/Chicago. A held
+// run exits 0; stories wait for the 7 a.m. run (the yesterday window keeps
+// late-evening stories postable). SOCIAL_IGNORE_QUIET_HOURS=1 skips the check.
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { randomBytes, createHmac } from "node:crypto";
 import { tagUrl } from "./lib/utm.mjs";
+import { isQuietHours, postableDates } from "./lib/quiet-hours.mjs";
 
 const SITE_URL = "https://www.thejacksonwire.com";
 const FEED_URL = `${SITE_URL}/feed.xml`;
@@ -41,18 +45,10 @@ class CredentialsError extends Error {}
 
 // --- Time helpers ------------------------------------------------------------
 
-// Today's calendar date (YYYY-MM-DD) in America/Chicago, matching how
-// lib/posts.ts and the autopilot scripts date articles.
-function todayLocalIso() {
-  return new Intl.DateTimeFormat("en-CA", {
-    timeZone: "America/Chicago",
-  }).format(new Date());
-}
-
 // feed.xml builds each item's <pubDate> from `new Date(post.date).toUTCString()`,
 // where post.date is a bare "YYYY-MM-DD" (parsed as UTC midnight). Formatting
 // that instant back out in the UTC zone recovers the exact original date
-// string, which is what we want to compare against "today" -- not a
+// string, which is what we want to compare against the postable dates -- not a
 // timezone-shifted reinterpretation of the pubDate instant.
 function itemDateIso(pubDate) {
   const d = new Date(pubDate);
@@ -476,8 +472,18 @@ async function main() {
     process.exit(0);
   }
 
-  const today = todayLocalIso();
-  console.log(`[social] today=${today} (America/Chicago)`);
+  if (process.env.SOCIAL_IGNORE_QUIET_HOURS === "1") {
+    console.log("[social] SOCIAL_IGNORE_QUIET_HOURS=1 -- skipping the quiet-hours check.");
+  } else if (isQuietHours(new Date())) {
+    console.log(
+      "[social] Quiet hours (9 p.m. to 7 a.m. Chicago): holding posts for the 7 a.m. run. Nothing posted.",
+    );
+    return;
+  }
+
+  const [today, yesterday] = postableDates(new Date());
+  const postableSet = new Set([today, yesterday]);
+  console.log(`[social] today=${today} yesterday=${yesterday} (America/Chicago)`);
 
   console.log(`[social] Fetching ${FEED_URL}...`);
   const feedRes = await fetch(FEED_URL);
@@ -491,18 +497,18 @@ async function main() {
   // No slice here: the per-run cap is applied per platform AFTER filtering
   // out already-posted slugs, so re-runs work through any backlog instead
   // of permanently skipping articles beyond the cap.
-  const todaysItems = items
+  const postableItems = items
     .map((item) => ({ ...item, slug: slugFromLink(item.link) }))
-    .filter((item) => item.slug && itemDateIso(item.pubDate) === today);
+    .filter((item) => item.slug && postableSet.has(itemDateIso(item.pubDate)));
 
-  if (todaysItems.length === 0) {
-    console.log("[social] No articles published today. Nothing to do.");
+  if (postableItems.length === 0) {
+    console.log(`[social] No articles dated today or yesterday (${today}, ${yesterday}). Nothing to do.`);
     console.log("[social] Done.");
     return;
   }
 
   console.log(
-    `[social] ${todaysItems.length} article(s) published today: ${todaysItems.map((i) => i.slug).join(", ")}`,
+    `[social] ${postableItems.length} article(s) dated today or yesterday (${today}, ${yesterday}): ${postableItems.map((i) => i.slug).join(", ")}`,
   );
 
   const posted = loadPosted();
@@ -515,7 +521,7 @@ async function main() {
 
   // --- Bluesky ---
   if (blueskyCreds) {
-    const blueskyItems = todaysItems
+    const blueskyItems = postableItems
       .filter((item) => !postedBluesky.has(item.slug))
       .slice(0, MAX_POSTS_PER_RUN);
     if (blueskyItems.length === 0) {
@@ -556,7 +562,7 @@ async function main() {
 
   // --- X ---
   if (xCreds) {
-    const xItems = todaysItems
+    const xItems = postableItems
       .filter((item) => !postedX.has(item.slug))
       .slice(0, MAX_POSTS_PER_RUN);
     if (xItems.length === 0) {
@@ -585,7 +591,7 @@ async function main() {
 
   // --- Facebook Page ---
   if (facebookCreds) {
-    const facebookItems = todaysItems
+    const facebookItems = postableItems
       .filter((item) => !postedFacebook.has(item.slug))
       .slice(0, MAX_POSTS_PER_RUN);
     if (facebookItems.length === 0) {
