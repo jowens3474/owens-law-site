@@ -66,6 +66,61 @@ export interface Law {
 
 export const LAWS: Law[] = [
   {
+    slug: "employer-child-care-stipend-tax-credit",
+    bill: "SB 2867",
+    title: "Employers get a bigger, capped tax break for paying workers' child care",
+    session: "2026 Regular Session",
+    becameLaw: "signed",
+    signedOn: "2026-04-08",
+    effective: "2026-07-01",
+    topics: ["Taxes and budget","Business and jobs","Courts and families"],
+    oneSentence: "Mississippi now lets an employer claim a tax credit of up to $3,000 per child for paying at least $2,000 toward an employee's child care.",
+    whatItDoes: [
+      "The law rewrites an existing break called the Child Care Business Tax Credit. An employer that pays at least $2,000 per child, straight to a licensed or registered Mississippi child care provider, can claim a credit equal to 50% of what it spent. The credit is capped at $3,000 per year for each child of a participating employee.",
+      "Before this law, the bill says, an employer had to put up at least $6,000 per child to qualify. The bill also tightens the paperwork: the employer must certify to the Department of Revenue the names of the employees, the amount paid for each, and the provider's federal identification number and state license or registration number.",
+      "A credit is not a check. It reduces what a business owes in state income tax, dollar for dollar. Any unused credit can be carried forward for five years, and the bill says it is not refundable after that.",
+    ],
+    whyItHappened: [
+      "Almost nobody used the old credit. A survey by the Mississippi Economic Council found that less than 3% of Mississippi businesses were taking advantage of it and other child care incentives, Mississippi Today reported in April 2025.",
+      "Business groups said the $6,000 threshold was the problem. Scott Waller, president and CEO of the Mississippi Economic Council, told a Senate study committee that child care does not cost $6,000 in some parts of the state, so the minimum was unrealistic for many employers, WJTV reported. He asked lawmakers to lower it to $2,000 per child.",
+      "The Mississippi Early Learning Alliance, an early childhood advocacy group, said the credit also stayed hard to use because of paperwork, not lack of interest. It called the 2026 changes a collaboration between business and early childhood groups.",
+    ],
+    whatsBehindIt: [
+      "Sen. Nicole Boyd, a Republican, filed the bill, and it went to the Senate Finance Committee. The Senate passed it with a committee substitute on February 25, 2026, according to Mississippi First, which tracks education bills. The House sent it to conference, the step where the two chambers settle their differences, and both chambers sent it to the governor by the end of March.",
+      "The substitute added the $1 million statewide cap, which was not in the bill as introduced. Mississippi First noted that the cap, and the $3,000 per-child ceiling, may limit the credit's effect for employers and families.",
+      "The Wire could not find recorded vote counts for either chamber, and could not find any organized opposition. A companion House bill, HB 4039, also proposed lowering the stipend threshold to $2,000.",
+    ],
+    whatItCosts: [
+      "The state's cost is capped by the bill itself: no more than $1 million in credits may be allocated in a calendar year. That is the ceiling on what the state can lose in tax collections, not a projection of what it will lose.",
+      "The Wire could not find a fiscal note for this bill, so it could not find an official estimate of the actual revenue loss.",
+      "For a business, the math is simple. Pay $2,000 toward one child's care and the credit is $1,000. Pay $6,000 and the credit is $3,000, the maximum. The state pays half the bill up to that ceiling, and the employer pays the rest.",
+    ],
+    whatChangesForYou: [
+      "Nothing changes unless your employer offers the benefit. The law gives a break to the business, not to you, and the money moves from your employer to your child care provider, not to you.",
+      "If your employer does participate, it must pay a licensed or registered Mississippi provider directly, during your working hours. Ask whether the provider is licensed or registered with the State Department of Health, because the bill requires the employer to report that license or registration number to the Department of Revenue.",
+      "The credit covers children 12 and younger at licensed or registered programs. The bill also lists older children and adult dependents in some settings, which the Department of Revenue certifies.",
+    ],
+    jackson: [
+      "The Mississippi Early Learning Alliance, which pushed for the change and published recommendations on running the credit, is based in Jackson. Its April 2026 report recommends a centralized third-party administrator to handle enrollment, payments and compliance, and points to Michigan's Tri-Share Child Care Program as a model.",
+    ],
+    watchFor: [
+      "The credit applies to tax years beginning July 1, 2026, so the first claims would show up on returns filed in 2027. Watch whether employers actually sign up, and whether the $1 million cap is reached.",
+      "The Mississippi Early Learning Alliance recommended that the state hire a third-party administrator to run the paperwork. The Wire found no sign that lawmakers have acted on that.",
+      "Lawmakers did not renew the state's $15 million for the Child Care Payment Program, the voucher program for low-income families, Mississippi First reported. About 20,000 households were on that waitlist, Mississippi Today reported in March 2026.",
+    ],
+    sources: [
+      { name: "SB 2867 as sent to the governor, Mississippi Legislature", url: "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2800-2899/SB2867SG.htm" },
+      { name: "Magnolia Tribune, new laws taking effect July 1, 2026", url: "https://magnoliatribune.com/2026/06/29/from-teacher-pay-to-illegal-immigration-new-laws-set-to-take-effect-in-mississippi/" },
+      { name: "Mississippi First legislative tracker, Senate Bill 2867", url: "https://www.mississippifirst.org/legislative_tracker/house-bill-2867" },
+      { name: "Mississippi First, 2026 legislative session review", url: "https://www.mississippifirst.org/2026-legislative-session-review" },
+      { name: "Mississippi First, legislative updates week of February 23, 2026", url: "https://www.mississippifirst.org/legislative-updates-week-of-february-23" },
+      { name: "Mississippi Early Learning Alliance, recommendations on the updated child care tax credit", url: "https://msearlylearning.org/mela-publishes-new-recommendations-to-help-employers-access-updated-child-care-tax-credit" },
+    ],
+    author: "Jackson Wire Staff",
+    date: "2026-12-16",
+    note: "The Wire read the bill text as sent to the governor, the Mississippi First tracker and weekly updates, the Mississippi Early Learning Alliance release, and Magnolia Tribune's list of laws taking effect July 1. LegiScan and WJTV both refused the Wire's automated reader, so the vote counts and the WJTV quotes come from search results rather than pages the Wire opened in full. The Wire could not find a fiscal note, could not find recorded vote totals for either chamber, and did not contact Sen. Boyd or the Department of Revenue. The Wire also could not find any organized opposition to the bill.",
+  },
+  {
     slug: "university-faculty-pay-raise-appropriation",
     bill: "SB 3053",
     title: "Mississippi's university budget sets aside $2,000 raises for professors",
