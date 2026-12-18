@@ -1,10 +1,12 @@
 name: Social
 
-# Posts today's freshly published articles to X (Twitter), Bluesky, and the
+# Posts freshly published articles (dated today or yesterday in Chicago) to X (Twitter), Bluesky, and the
 # Wire's Facebook Page. Runs on a daily cron, when a person's push changes
 # lib/posts.ts, and when a desk starts it after publishing
 # (scripts/hand-off-social.sh). Each platform is independently optional --
 # missing secrets for one platform just skip it, they don't block the others.
+# Quiet hours: the poster posts nothing from 9 p.m. to 7 a.m. America/Chicago;
+# a run in that window exits green and the 7 a.m. run picks the stories up.
 # Uses BLUESKY_HANDLE, BLUESKY_APP_PASSWORD, X_API_KEY, X_API_SECRET,
 # X_ACCESS_TOKEN, X_ACCESS_SECRET, FACEBOOK_PAGE_ID, and FACEBOOK_PAGE_TOKEN
 # from repo Settings → Secrets and variables → Actions. See
@@ -21,10 +23,17 @@ on:
     branches: [main]
     paths:
       - "lib/posts.ts"
-  # Daily run. The poster takes only stories dated today in Chicago, so this
-  # cannot recover a story published after it runs; the desks' hand-off
-  # covers those.
+  # Daily runs. The poster takes stories dated today or yesterday in Chicago
+  # and holds everything during quiet hours (9 p.m. to 7 a.m. Chicago).
+  # A story published after the last run of the day goes out on the next
+  # morning's 7 a.m. run.
   schedule:
+    # 7 a.m. Chicago release. GitHub cron is UTC with no time zone support,
+    # so both are scheduled: 12:03 UTC is 7:03 AM CDT (summer) and 13:03 UTC
+    # is 7:03 AM CST (winter). The other one lands in quiet hours (6:03 AM
+    # CST in winter) or finds nothing left to post (8:03 AM CDT in summer).
+    - cron: "3 12 * * *"
+    - cron: "3 13 * * *"
     # Daily at 15:45 UTC (10:45 AM CDT / 9:45 AM CST).
     - cron: "45 15 * * *"
   workflow_dispatch:
@@ -94,8 +103,9 @@ jobs:
       # scripts/hand-off-social.sh), starts before the site has rebuilt, so
       # the RSS feed the poster reads would still be stale. Give the deploy a
       # head start. The poster reads the feed once, so a deploy that outlasts
-      # this wait loses the story; the daily cron can recover it only if it
-      # runs later the same Chicago day.
+      # this wait misses the story on this run; a later run picks it up,
+      # because the poster takes stories dated today or yesterday (the next
+      # 7 a.m. run at the latest).
       - name: Wait for deploy (runs started by a new story)
         if: ${{ (github.event_name == 'push' || inputs.wait_for_deploy) && steps.config.outputs.configured == 'true' }}
         run: sleep 360

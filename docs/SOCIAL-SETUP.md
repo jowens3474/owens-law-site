@@ -103,6 +103,19 @@ email, and the publisher JSON-LD all read it from there. When the Page's
 username changes, update it there; the old `profile.php?id=` link keeps
 redirecting to the Page.
 
+## Quiet hours
+
+- Nothing posts from 9 p.m. to 7 a.m. Chicago time. A run in that window
+  finishes normally and says it is holding posts.
+- Stories published during those hours go out at about 7 a.m.
+- The poster takes stories dated today or yesterday that have not been
+  posted yet.
+- It posts at most 3 per platform per run, so any extra stories wait for the
+  next run.
+- To override for a manual test on your own computer, run with
+  `SOCIAL_IGNORE_QUIET_HOURS=1 DRY_RUN=1 node scripts/post-social.mjs`.
+  DRY_RUN=1 alone still obeys quiet hours.
+
 ## Verify
 
 Run the workflow manually once (**Actions → Social → Run workflow**), or
