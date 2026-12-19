@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getPostsByCategorySlug } from "@/lib/posts";
 import { categories, categoryBySlug, site } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
-import ArticleCard from "@/app/components/ArticleCard";
+import SectionList from "@/app/components/SectionList";
 import Sidebar from "@/app/components/Sidebar";
 
 // Refresh at most daily; deploys rebuild it sooner. Each refresh is a billed
@@ -51,8 +50,6 @@ export default async function CategoryPage({
   const cat = categoryBySlug(category);
   if (!cat) notFound();
 
-  const posts = getPostsByCategorySlug(category);
-
   return (
     <div className="mx-auto max-w-6xl px-4 py-8">
       <header className="border-b border-rule pb-5">
@@ -69,17 +66,12 @@ export default async function CategoryPage({
 
       <div className="mt-8 grid gap-12 lg:grid-cols-3">
         <div className="lg:col-span-2">
-          {posts.length === 0 ? (
-            <p className="py-12 text-muted">
-              No stories in this section yet. Check back soon.
-            </p>
-          ) : (
-            <div>
-              {posts.map((post) => (
-                <ArticleCard key={post.slug} post={post} variant="row" />
-              ))}
-            </div>
-          )}
+          <SectionList
+            slug={cat.slug}
+            name={cat.name}
+            blurb={cat.blurb}
+            page={1}
+          />
         </div>
         <Sidebar />
       </div>
