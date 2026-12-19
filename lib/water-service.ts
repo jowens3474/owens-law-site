@@ -1,5 +1,5 @@
-// Facts shared by /jxn-water and /jackson-water-winter-storm. Both pages are
-// taken from official JXN Water, MSDH and EPA pages. When a fact changes,
+// Shared facts for the Jackson Wire's JXN Water service guides.
+// Taken from official JXN Water, MSDH and EPA pages. When a fact changes,
 // change the page and move CHECKED forward.
 
 export const WATER_SERVICE = {

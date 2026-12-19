@@ -115,13 +115,11 @@ export default function WinterStormWaterPage() {
               In February 2021, the EPA says, Jackson &ldquo;experienced a system-wide failure
               due to extreme weather conditions that caused pipes to freeze and lose
               pressure.&rdquo; Many areas of the system were without water for several weeks,
-              the EPA said in its{" "}
-              EPA release on the 2021 freeze.
+              the EPA said in a 2021 news release.
             </p>
             <p>
               In December 2022, a severe cold snap kept temperatures well below freezing for 48
-              hours, the EPA said in its{" "}
-              EPA release on the 2022 freeze. The city lost pressure to thousands of customers. A precautionary citywide boil
+              hours, the EPA said in a 2022 news release. The city lost pressure to thousands of customers. A precautionary citywide boil
               water notice followed.
             </p>
             <p>
@@ -131,13 +129,6 @@ export default function WinterStormWaterPage() {
               </a>{" "}
               that 12,000 customers in five zip codes in south and west Jackson were still
               under a boil water notice.
-            </p>
-            <p>
-              Who runs the system today? Read our{" "}
-              <Link href="/jxn-water" className={LINK}>
-                JXN Water guide
-              </Link>
-              .
             </p>
           </div>
         </section>
@@ -355,17 +346,12 @@ export default function WinterStormWaterPage() {
 
       <p className="mt-12 max-w-3xl border-t border-rule pt-6 font-sans text-sm leading-relaxed text-muted">
         Reporting note: These facts are from the{" "}
-        EPA releases linked above, JXN Water&rsquo;s own updates and the{" "}
+        EPA releases cited above, JXN Water&rsquo;s own updates and the{" "}
         <a href={MSDH_NOTICES} className={LINK}>
           Mississippi State Department of Health
         </a>
         . Last checked {formatDay(WATER_SERVICE.checked, { weekday: false })}. JXN Water had
-        posted no 2026-27 winter weather advisory when the Wire checked. For account help, see
-        our{" "}
-        <Link href="/jxn-water" className={LINK}>
-          JXN Water guide
-        </Link>
-        .
+        posted no 2026-27 winter weather advisory when the Wire checked.
       </p>
     </div>
   );
