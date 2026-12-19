@@ -66,6 +66,61 @@ export interface Law {
 
 export const LAWS: Law[] = [
   {
+    slug: "driver-license-sex-at-birth-immigration-status",
+    bill: "SB 2322",
+    title: "Mississippi licenses must show sex at birth, and some out-of-state licenses are void",
+    session: "2026 Regular Session",
+    becameLaw: "signed",
+    signedOn: "2026-04-08",
+    effective: "2026-07-01",
+    topics: ["Transportation","Courts and families","Local government"],
+    oneSentence: "Mississippi licenses must show the sex recorded at birth, noncitizens need proof of lawful presence, and some out-of-state licenses are void here.",
+    whatItDoes: [
+      "The biggest change is on the card itself. Any new, renewed or duplicate Mississippi driver's license, temporary permit or commercial license must show the sex the holder was determined to have at birth, according to the bill. The old law let the Department of Public Safety set the form of the license and did not require that marker.",
+      "The bill allows only three corrections to that marker: a scrivener's error, a misidentification at birth caused by a verifiable disorder of sex development, or fixing a license someone had already changed.",
+      "The bill also says the commissioner may issue a license to a noncitizen or someone without a Social Security number only if the person is lawfully present. That license must carry a designation that the holder is not a U.S. citizen and must expire the day the person is no longer lawfully present. A license from another state issued to someone who could not prove lawful presence is invalid in Mississippi.",
+    ],
+    whyItHappened: [
+      "Sen. Angela Hill, a Republican from Picayune who wrote the bill, told Magnolia Tribune the state was codifying what the Department of Public Safety had already been doing in 2026 to remove illegal drivers from the roads. She said those efforts produced some 400 interactions.",
+      "\"It's all common sense,\" Hill said. \"Too many people who can't speak English or read road signs have caused death and injury on the highways across the country, even in Mississippi.\"",
+      "The House rewrote the Senate's narrower bill on March 10 with a strike-all amendment, a move that replaces a bill's whole text. Rep. Joey Hood, a Republican, said the aim was to void the license of anyone in the country illegally, whichever state issued it, and to send them to federal immigration agents.",
+    ],
+    whatsBehindIt: [
+      "Republicans backed the bill and Democrats opposed it, mostly along party lines. The conference report, the final compromise between the two chambers, passed the Senate 29 to 16 and the House 76 to 38, Magnolia Tribune reported. Sen. Chad McMahan of Guntown is the cosponsor.",
+      "Hood told the House the bill would not touch people here legally, and that officers could write a citation instead of calling immigration agents. Sen. David Blount, a Democrat, said licenses legal elsewhere would stop being recognized here, creating confusion for drivers and police.",
+      "The ACLU of Mississippi opposes the bill. Its policy manager, Lydia Grizzell, told Magnolia Tribune a routine traffic stop can now escalate into immigration enforcement, and that fear could push people away from licensing and insurance. Sen. Rod Hickman, a Democrat, wrote in Mississippi Today that the sex marker provision \"does not make a single Mississippian safer.\" McMahan said on Facebook that accurate licenses matter because \"it can be a matter of life and death as to whether a physician knows a person's proper sex.\"",
+    ],
+    whatItCosts: [
+      "The Wire could not find a published cost estimate for this bill. The Legislature's own fiscal note, which is its estimate of what a bill will cost, is listed in the bill's history file, but the link returned an error when the Wire tried to open it.",
+      "The bill itself carries no appropriation, meaning no money set aside by the Legislature, and no fee for the new sex marker. It does direct the Department of Public Safety to write rules to carry it out.",
+      "A driver cited under the bill is charged with driving without a license under Section 63-1-41. The Wire could not find the penalty for that charge in the pages it read, and the bill sets no fine of its own.",
+    ],
+    whatChangesForYou: [
+      "If your Mississippi license comes up for renewal, the sex printed on it will match what was recorded at birth. Someone who changed that marker earlier would have it changed back, unless one of the three exceptions applies.",
+      "A noncitizen applying for a Mississippi license will need proof of lawful presence. The card will say the holder is not a U.S. citizen and will expire when that lawful presence ends.",
+      "If a police officer stops you holding an out-of-state license issued without proof of lawful presence, the bill says the officer shall cite you and refer you to U.S. Immigration and Customs Enforcement. The same referral applies to a justice court judge, a license examiner or a Department of Public Safety employee who encounters that license. Separately, the bill keeps the veteran \"Vet\" marker and requires a Social Security number on file, cross-referenced to the license number.",
+    ],
+    watchFor: [
+      "The law took effect July 1, 2026, and the Department of Public Safety is directed to adopt rules to implement it. The Wire could not find those rules.",
+      "The ACLU of Mississippi would not say whether it will sue. Magnolia Tribune reported that some of the session's immigration laws are expected to face legal challenges.",
+      "The bill has a severability clause, meaning the rest of the law stays in force if one part is struck down. The Wire could not find a lawsuit filed over this law as of December 19, 2026.",
+    ],
+    sources: [
+      { name: "Mississippi Legislature, SB 2322 as sent to governor", url: "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2300-2399/SB2322SG.htm" },
+      { name: "Mississippi Legislature, SB 2322 as introduced", url: "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2300-2399/SB2322IN.htm" },
+      { name: "Mississippi Legislature, SB 2322 history file", url: "https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB2322.xml" },
+      { name: "Magnolia Tribune, Mississippi addresses biological sex, immigration status on driver's licenses", url: "https://magnoliatribune.com/2026/04/13/mississippi-addresses-biological-sex-immigration-status-on-drivers-licenses" },
+      { name: "Magnolia Tribune, New Mississippi laws aimed at curbing illegal immigration could face challenges from ACLU", url: "https://magnoliatribune.com/2026/04/15/new-mississippi-laws-aimed-at-curbing-illegal-immigration-could-face-challenges-from-aclu" },
+      { name: "Magnolia Tribune, House wants to crack down on illegal immigration drivers", url: "https://magnoliatribune.com/2026/03/11/house-wants-to-crack-down-on-illegal-immigration-drivers" },
+      { name: "ACLU of Mississippi, SB 2322", url: "https://www.aclu-ms.org/legislation/sb-2322" },
+      { name: "The Advocate, Mississippi passes restrictive transgender driver's license law", url: "https://www.advocate.com/mississippi-transgender-drivers-licenses" },
+      { name: "Bill Sponsor, Mississippi Senate Bill 2322 (2026)", url: "https://www.billsponsor.com/bills/801251/mississippi-senate-bill-2322-session-2026" },
+    ],
+    author: "Jackson Wire Staff",
+    date: "2026-12-19",
+    note: "The Wire read the bill text as introduced and as sent to governor, the Legislature's history file, and reporting from Magnolia Tribune, the ACLU of Mississippi, The Advocate and a bill-tracking site. Both pages the editor supplied, the policyrisk.com entry and the Star-Herald copy of the Magnolia Tribune story, refused the connection, so the Wire used the Tribune's original. The fiscal note link in the history file returned an error, so the Wire could not report a cost estimate. The Wire did not contact Sen. Hill, the Department of Public Safety or the ACLU. The Wire could not find a lawsuit over this law, and the ACLU would not say whether one is coming.",
+  },
+  {
     slug: "employer-child-care-stipend-tax-credit",
     bill: "SB 2867",
     title: "Employers get a bigger, capped tax break for paying workers' child care",
