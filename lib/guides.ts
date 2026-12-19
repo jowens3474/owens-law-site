@@ -7,6 +7,7 @@ import { TRASH } from "./jackson-trash";
 import { COUNCIL } from "./jackson-council";
 import { JPS } from "./jackson-schools";
 import { HOMICIDES } from "./jackson-homicides";
+import { WATER_SERVICE } from "./water-service";
 
 export interface Guide {
   href: string;
@@ -59,6 +60,20 @@ export const GUIDES: Guide[] = [
       "Twice-a-week collection rules, the holiday schedule, bulk items, and who to call about a missed pickup.",
     checked: TRASH.checked,
     changeFrequency: "weekly",
+    priority: 0.8,
+  },
+  {
+    href: "/jxn-water",
+    footerLabel: "JXN Water",
+    label: "JXN Water: pay your bill, report a problem, contacts",
+    crossLabel: "JXN Water: pay your bill, report a problem and contacts",
+    summary:
+      "Who runs Jackson's water system, how to pay a JXN Water bill, how to report a leak, billing disputes, assistance, and where boil-water notices are posted.",
+    llmsTitle: "JXN Water bill pay, login and contacts",
+    llmsSummary:
+      "Who runs Jackson's water system, how to pay a JXN Water bill, how to report a leak or outage, customer service contacts, billing disputes, assistance programs and where boil-water notices are posted.",
+    checked: WATER_SERVICE.checked,
+    changeFrequency: "monthly",
     priority: 0.8,
   },
   {
