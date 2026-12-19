@@ -75,6 +75,7 @@ const orgJsonLd = {
       "@id": absoluteUrl("/#org"),
       name: site.name,
       url: absoluteUrl("/"),
+      parentOrganization: { "@type": "Organization", name: site.owner },
       logo: {
         "@type": "ImageObject",
         "@id": absoluteUrl("/#logo"),

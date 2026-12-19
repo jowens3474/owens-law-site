@@ -353,6 +353,15 @@ export default function AboutPage() {
 
       <section className="mt-12">
         <h2 className="mb-3 border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink">
+          Ownership
+        </h2>
+        <p className="mt-4 text-base leading-relaxed">
+          The Jackson Wire is owned by Jackson Wire Partnership.
+        </p>
+      </section>
+
+      <section className="mt-12">
+        <h2 className="mb-3 border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink">
           Who runs the Wire
         </h2>
         <div className="prose-article mt-4">
