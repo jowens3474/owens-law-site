@@ -24,6 +24,8 @@ import ComingUp from "./components/ComingUp";
 import LawsRail from "./components/LawsRail";
 import RulingsRail from "./components/RulingsRail";
 import CategoryTag from "./components/CategoryTag";
+import NewsletterSignup from "./components/NewsletterSignup";
+import { HOME_LEAD_SIGNUP_ENABLED } from "@/lib/signup-experiment";
 
 function SectionHeading({ children }: { children: React.ReactNode }) {
   return (
@@ -170,6 +172,12 @@ export default function Home() {
               </Link>
             )}
           </article>
+
+          {HOME_LEAD_SIGNUP_ENABLED && (
+            <div className="mt-8 lg:hidden">
+              <NewsletterSignup variant="inline" placement="home_lead" />
+            </div>
+          )}
 
           {/* On phones the rail stacks below this column, which buried the
               newest stories under eight older ones. Show them here first;

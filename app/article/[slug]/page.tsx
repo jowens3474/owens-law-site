@@ -29,6 +29,12 @@ import ReadingProgress from "@/app/components/ReadingProgress";
 import ShareBar from "@/app/components/ShareBar";
 import { extractCitations } from "@/lib/citations";
 import { midSignupAfter } from "@/lib/mid-signup";
+import SocialSignupBar from "@/app/components/SocialSignupBar";
+import {
+  BRIEF_SIGNUP_ENABLED,
+  SOCIAL_BAR_ENABLED,
+  briefSignupAfter,
+} from "@/lib/signup-experiment";
 
 // Rebuilt on every deploy and otherwise served from cache. Each refresh is a
 // billed cache write on Vercel, and the daily automated commits redeploy the
@@ -280,7 +286,8 @@ export default async function ArticlePage({
                 sep > 0 && sep < 100 ? para.slice(0, sep) : `Item ${i + 1}`;
               const body = sep > 0 && sep < 100 ? para.slice(sep + 2) : para;
               return (
-                <li key={i} className="grid gap-4 sm:grid-cols-[60px_1fr]">
+                <Fragment key={i}>
+                <li className="grid gap-4 sm:grid-cols-[60px_1fr]">
                   <span
                     aria-hidden
                     className="font-serif text-5xl font-bold leading-none text-muted sm:text-6xl"
@@ -302,6 +309,13 @@ export default async function ArticlePage({
                     />
                   )}
                 </li>
+                {BRIEF_SIGNUP_ENABLED &&
+                  i + 1 === briefSignupAfter(post.body.length) && (
+                    <li className="list-none">
+                      <NewsletterSignup variant="inline" placement="brief_middle" />
+                    </li>
+                  )}
+                </Fragment>
               );
             })}
           </ol>
@@ -449,6 +463,9 @@ export default async function ArticlePage({
           </div>
         </section>
       )}
+
+      {/* Last in the page so its spacer keeps the bar off the final content. */}
+      {SOCIAL_BAR_ENABLED && <SocialSignupBar />}
     </div>
   );
 }
