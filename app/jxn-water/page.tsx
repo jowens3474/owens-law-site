@@ -327,10 +327,6 @@ export default function JxnWaterPage() {
               <Link href="/boil-water-notices" className={LINK}>
                 boil-water notices in effect today
               </Link>
-              . Planning for cold weather? Read our{" "}
-              <Link href="/jackson-water-winter-storm" className={LINK}>
-                Jackson winter storm water guide
-              </Link>
               .
             </p>
           </div>
