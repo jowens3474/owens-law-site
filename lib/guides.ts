@@ -7,6 +7,7 @@ import { TRASH } from "./jackson-trash";
 import { COUNCIL } from "./jackson-council";
 import { JPS } from "./jackson-schools";
 import { HOMICIDES } from "./jackson-homicides";
+import { WATER_SERVICE } from "./water-service";
 
 export interface Guide {
   href: string;
@@ -100,6 +101,20 @@ export const GUIDES: Guide[] = [
     llmsSummary:
       "Homicides in Jackson, Mississippi, for each year since 2015, with each count attributed to its source (WLBT, the Clarion Ledger, the FBI, and police figures as reported by news outlets), the 2026 count as of a stated date, and rates per 100,000 residents computed by the Wire from WLBT's counts and Census estimates.",
     checked: HOMICIDES.checked,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
+  {
+    href: "/jackson-water-winter-storm",
+    footerLabel: "Winter Storm Water Guide",
+    label: "Winter storm water guide: freezes, pressure and boil notices",
+    crossLabel: "Jackson winter storm water guide: freezes, pressure and boil notices",
+    summary:
+      "What happened in Jackson's 2021 and 2022 freezes, how to protect pipes, what to do if pressure drops or a boil notice is issued, and where official updates appear.",
+    llmsTitle: "Jackson winter storm water guide",
+    llmsSummary:
+      "What happened in Jackson's 2021 and 2022 freezes, how to protect pipes, what to do if pressure drops or a boil notice is issued, and where official updates appear.",
+    checked: WATER_SERVICE.checked,
     changeFrequency: "monthly",
     priority: 0.8,
   },
