@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-19",
+    title: "Morning Brief: Dec 19 · Jackson Shops $9.5M Fire-Truck Financing as Nissan's Canton Number Lands",
+    dek: "Jackson is asking banks for a fixed rate on roughly $9.49 million in lease-purchase financing for seven fire apparatus, with proposals due Jan. 19, while Nissan's Canton expansion is now priced at $651 million and 548 jobs.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-19",
+    publishedAt: "2026-12-19T15:41:12.799Z",
+    views: 0,
+    body: [
+      "Jackson prices $9.5M in fire-truck debt: The city's legal notice, published Dec. 17 and again Dec. 24, asks banks, leasing companies and financial institutions for tax-exempt lease-purchase financing of approximately $9,486,138.15 for seven fire apparatus bought through the state's NASPO ValuePoint fire-truck contract. Proposals are due Tuesday, Jan. 19, 2027 at 3:30 p.m. Central. The RFP asks for quotes at seven and ten years, bank-qualified and non-bank-qualified, and caps the rate at 11 percent. It also states the city is not represented by an independent registered municipal advisor. Payments depend on annual appropriation, and the city's taxing power is not pledged. Questions go in writing to Purchasing Manager Monica Oliver, moliver@jacksonms.gov, 601-960-1028.",
+      "Nissan's Canton number is now $651 million: The Mississippi Development Authority's Dec. 11 release puts Nissan North America's Canton expansion at a $651 million corporate investment creating 548 jobs, to be filled by 2030, with more than $650 million of that going to new equipment. MDA is assisting with equipment installation and infrastructure and through the Mississippi Flexible Tax Incentive program; Madison County and AccelerateMS are also assisting. Nissan's own announcement the same morning described the Canton investment as nearly $700 million, part of a $1.4 billion package across Mississippi and Tennessee, and neither release explains the gap. Five frame-based Nissan and INFINITI models are coming, led by the Xterra targeted for summer 2029.",
+      "Microtransit bidders get a Dec. 28 conference: Jackson's RFP for an on-demand pilot microtransit service carries a pilot budget not to exceed $1,000,000, funded through the Federal Transit Administration's 5307 grant program, with up to three one-year options. The RFP sets an optional virtual pre-proposal conference for Monday, Dec. 28 at 2 p.m. Central, written questions due Jan. 6 at 3:30 p.m., and proposals due Feb. 2, 2027 at 3:30 p.m. The city says JTRAN's 12 fixed routes carried about 1,200 passengers per weekday in 2025 across a 61-square-mile service area. The procurement contact is Marilyn Guice, mguice@jacksonms.gov, (601) 960-0864.",
+      "Library closures pause, and the funding gap stays: Plans to close five of the Jackson-Hinds Library System's 12 branches are on hold after the library board met with Hinds County supervisors on Dec. 16, Mississippi Today reported. The system's own notice says the pause is to explore ways to address \"systemic structural issues\" with its funding authorities. The underlying numbers have not changed: for fiscal 2027 Jackson contributed about $1.9 million and Hinds County about $1.4 million, against a total budget of about $4.4 million, which Mississippi Today reported is $486,869 less than the system requested. The county has not matched Jackson's contributions since 2011, per library documentation.",
+      "Airport wraps a year of 1.29 million passengers: The Jackson Municipal Airport Authority says JAN served more than 1.2 million passengers and handled nearly 20 million pounds of air cargo, mail and packages in 2026, and Mayor John Horhn told a Dec. 17 event the figure was 1.29 million, WAPT reported. JMAA also says it secured a $1 million U.S. Department of Transportation grant toward restoring daily nonstop service between Jackson and Chicago. CEO Rosa Beckett said litigation slows the authority but does not change its core mission. Holiday travel at JAN runs Dec. 17 through Jan. 4; garage parking is $19 per day, the surface lot $17, long-term $13 with a shuttle.",
+    ],
+  },
+  {
     slug: "stokes-richards-disposal-garbage-workers-raises-jackson-pay-dec-15",
     title: "Stokes Asks Whether Richard's Garbage Workers Got Raises. Horhn Says the City Will Look Into It.",
     seoTitle: "Richard's Disposal workers' raises questioned in Jackson",
