@@ -15,8 +15,12 @@ import {
   todayLocalIso,
 } from "@/lib/posts";
 import {
+  BRIEF_STORIES_MAX,
+  KEEP_READING_MAX,
   READ_NEXT_ENABLED,
+  READ_NEXT_PICKS,
   pickBriefStories,
+  withoutSlugs,
   pickRelated,
 } from "@/lib/related-picks";
 import TrackedLink from "@/app/components/TrackedLink";
@@ -113,14 +117,26 @@ export default async function ArticlePage({
   const related = getRelatedPosts(post, 3);
   // Read-next experiment (lib/related-picks.ts); null renders production as is.
   const today = todayLocalIso();
+  const allPosts = getAllPosts();
+  const isMorningBrief = post.tags?.includes("morning-brief") ?? false;
   const picks = READ_NEXT_ENABLED
-    ? pickRelated(post, getAllPosts(), 4, today)
+    ? pickRelated(
+        post,
+        allPosts,
+        isMorningBrief ? BRIEF_STORIES_MAX + KEEP_READING_MAX : READ_NEXT_PICKS,
+        today,
+      )
     : null;
+  // Briefs list their latest full stories separately; Keep Reading skips those.
+  const briefStories =
+    READ_NEXT_ENABLED && isMorningBrief
+      ? pickBriefStories(post, allPosts, BRIEF_STORIES_MAX, today)
+      : [];
   // Briefs show no Read-next card, so their list starts at the first pick.
   const keepReading = picks
-    ? post.tags?.includes("morning-brief")
-      ? picks.slice(0, 3)
-      : picks.slice(1, 4)
+    ? isMorningBrief
+      ? withoutSlugs(picks, briefStories, KEEP_READING_MAX)
+      : picks.slice(1, 1 + KEEP_READING_MAX)
     : related;
   // Where the compact newsletter box goes in this story, if anywhere.
   const signupAfter = midSignupAfter(post.body);
@@ -305,13 +321,13 @@ export default async function ArticlePage({
           </div>
         )}
 
-        {READ_NEXT_ENABLED && post.tags?.includes("morning-brief") && (
+        {briefStories.length > 0 && (
           <section className="mt-12 border-t border-ink pt-4">
             <h2 className="font-sans text-xs font-bold uppercase tracking-widest text-ink">
               Latest full stories
             </h2>
             <ul>
-              {pickBriefStories(post, getAllPosts(), 5, today).map((p) => (
+              {briefStories.map((p) => (
                 <li key={p.slug} className="border-t border-rule py-3 first:border-t-0">
                   <TrackedLink
                     href={`/article/${p.slug}`}
@@ -332,8 +348,8 @@ export default async function ArticlePage({
 
         {post.timeline && <Timeline sections={post.timeline} />}
 
-        {picks && !post.tags?.includes("morning-brief") && picks[0] && (
-          <aside className="mt-10 border border-rule p-5">
+        {picks && !isMorningBrief && picks[0] && (
+          <aside aria-label="Read next" className="mt-10 border border-rule p-5">
             <p className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">
               Read next
             </p>

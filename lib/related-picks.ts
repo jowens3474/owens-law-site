@@ -4,6 +4,10 @@
 // app/article/[slug]/page.tsx.
 
 export const READ_NEXT_ENABLED = true;
+// Limits used at the call sites.
+export const READ_NEXT_PICKS = 4;
+export const KEEP_READING_MAX = 3;
+export const BRIEF_STORIES_MAX = 5;
 
 export type PickPost = {
   slug: string;
@@ -95,4 +99,14 @@ export function pickBriefStories<T extends PickPost>(
     .sort((a, b) => (a.p.date === b.p.date ? a.i - b.i : a.p.date < b.p.date ? 1 : -1))
     .map((x) => x.p)
     .slice(0, limit);
+}
+
+// Picks whose slugs are not in `exclude`, at most `limit`.
+export function withoutSlugs<T extends PickPost>(
+  picks: T[],
+  exclude: PickPost[],
+  limit: number,
+): T[] {
+  const skip = new Set(exclude.map((p) => p.slug));
+  return picks.filter((p) => !skip.has(p.slug)).slice(0, limit);
 }
