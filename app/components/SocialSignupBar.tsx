@@ -50,7 +50,7 @@ export default function SocialSignupBar() {
   const [fraction, setFraction] = useState(0);
   const [closed, setClosed] = useState(false);
   const [height, setHeight] = useState(0);
-  const barRef = useRef<HTMLDivElement>(null);
+  const barRef = useRef<HTMLElement>(null);
   const shownSent = useRef(false);
   const { status, message, email, setEmail, onSubmit } = useSubscribe(
     "You're in. First brief lands tomorrow morning.",
@@ -141,8 +141,9 @@ export default function SocialSignupBar() {
   return (
     <>
       <div aria-hidden style={{ height }} />
-      <div
+      <aside
         ref={barRef}
+        aria-label="Newsletter sign-up"
         className="fixed inset-x-0 bottom-0 z-40 border-t border-rule bg-paper px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]"
       >
         <div className="mx-auto max-w-3xl">
@@ -191,7 +192,7 @@ export default function SocialSignupBar() {
             </div>
           </div>
         </div>
-      </div>
+      </aside>
     </>
   );
 }
