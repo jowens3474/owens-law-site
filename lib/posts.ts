@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "mississippi-state-football-2027-defensive-staff-chart",
+    title: "Mississippi State's 2027 Defensive Staff: Who's In, Who's Out, What's Still Open",
+    seoTitle: "Mississippi State: 2027 defensive staff taking shape",
+    dek: "Jeff Lebby has filled the coordinator, linebackers and cornerbacks jobs. The safeties job is still open, and the school's own staff page still lists a fired assistant.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-19",
+    publishedAt: "2026-12-19T18:10:58.140Z",
+    views: 0,
+    body: [
+      "Mississippi State's defensive staff for 2027 is nearly assembled, and one job is still open. The Bulldogs have announced a new defensive coordinator, a new linebackers coach and a new cornerbacks coach since the season ended. The safeties job vacated by Evan Harvey has not been filled in any school announcement.",
+      "The school's own football coaches page shows the shape of the rebuilt staff. Zach Arnett is listed as defensive coordinator, Zac Spavital as linebackers coach and Aaron Fletcher as cornerbacks coach. Vincent Dancy (defensive ends and outside linebackers), Kevie Thompson (defensive backs and nickels), Ty Warren (defensive line) and Jermauria Rasco (assistant defensive line) remain listed from the 2026 staff.",
+      "The turnover started at the top. Mississippi State had the worst scoring defense in the SEC in 2026 at 29.0 points allowed per game and the conference's worst pass defense at 248.3 yards per game, the Clarion Ledger reported. Harvey, in his first season as safeties coach after a promotion from assistant defensive backs coach, was fired Nov. 29 along with strength and conditioning coach Shaud Williams, a program spokesperson confirmed to the Clarion Ledger.",
+      "The hires followed in a cluster. Arnett returned as defensive coordinator, the role he held from 2020 to 2022 before becoming head coach. Spavital, most recently Maryland's defensive coordinator, was announced Thursday as linebackers coach. Fletcher, Colorado's cornerbacks coach in 2026, was announced Friday. \"Aaron knows what it takes to play corner at this level,\" Lebby said in the school's release. \"His approach to the game makes him a great fit for our program.\"",
+      "The school's coaches page still lists Arnett as defensive coordinator, but it also still carries a 2026 label and lists no safeties coach. That gap is the clearest item left on Lebby's defensive to-do list. The page also still lists Cliff Odom, who was fired as special teams coordinator on Nov. 15, according to the Clarion Ledger, even though Mississippi State announced Tom McMahon in that job on Wednesday.",
+      "The defensive changes sit inside a broader overhaul. Lebby relieved four assistants of their duties after the 2026 regular season while three others departed for other programs, according to Mississippi State's On SI site. Offensive line coach Phil Loadholt and Odom were fired Nov. 15, the Clarion Ledger reported. McMahon, a veteran of nearly two decades in the NFL, was hired as special teams coordinator, and the school announced its 2027 schedule on Wednesday.",
+      "The stakes are on the record. Lebby is 12-25 in three seasons at Mississippi State and 3-22 in SEC games, and the Bulldogs went 5-7 in 2026, losing seven straight games against FBS opponents after quarterback Kamario Taylor's injury. Taylor and running back Fluff Bothwell have said they will return. The 2027 schedule the school released Wednesday gives the new staff seven home games, including Florida on Sept. 18, Arkansas on Oct. 2, Texas A&M on Oct. 30 and Ole Miss on Nov. 27.",
+      "What's next: Mississippi State has no game scheduled. The next decision belongs to Lebby, who must still name a safeties coach to complete the defensive staff. The Bulldogs open the 2027 season at home against Missouri State on Aug. 28, with kickoff time and television not yet announced.",
+    ],
+  },
+  {
     slug: "jackson-microtransit-rfp-1-million-fta-5307-northside-zone",
     title: "Jackson's Microtransit Pilot Has a $1 Million Cap and a Federal Grant Behind It. The Zone Map Is Not Public Yet.",
     seoTitle: "Jackson: $1M microtransit pilot RFP omits zone map",
