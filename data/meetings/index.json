@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:04:44.621Z",
+ "updated": "2026-12-19T15:22:36.838Z",
  "meetings": [
   {
    "id": "sw412903",
@@ -2239,6 +2239,569 @@
    "people": [],
    "money": [],
    "votes": []
+  },
+  {
+   "id": "sw405290",
+   "source": "swagit",
+   "body": "Jackson City Council Planning & Economic Development Committee",
+   "title": "Planning & Economic Development",
+   "date": "2026-10-27",
+   "duration": 2878,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/405290",
+   "agenda": "https://jacksonms.new.swagit.com/videos/405290/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-19T15:20:44.506Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 8124,
+   "indexed": true,
+   "summary": "The committee discussed the data center ordinance, with City Attorney Drew Martin saying the six-month moratorium is not in danger of lapsing in the next 30 days and that a draft ordinance is still being finalized. The ordinance would require state and utility review of water, power and environmental impacts, with specifics handled at site plan review and community benefits agreements negotiated later. Javonda Stanton of the Mississippi Housing Partnership presented the Homeward JXN plan to house 300 unsheltered people and 1,100 others over two years, targeting a first encampment closure in early November. The committee also heard that JTRAN remains short of drivers, with about 39 to low 40s of 45 needed daily, and that an RFP for transit service is expected within 120 days. A developer has purchased the old Roses site on Terry Road and is trying to buy the adjacent Food Depot for a grocery store and distribution center, which would require rezoning and site plan review. The committee then entered executive session on litigation and a personnel matter and took no action.",
+   "topics": [
+    {
+     "title": "Call to order and quorum",
+     "start": 0,
+     "note": "Chair Ashby Foote called the Planning and Economic Development Committee to order with a quorum present and Councilman Grizzell participating by phone."
+    },
+    {
+     "title": "Data center ordinance timeline",
+     "start": 0,
+     "note": "Foote noted the six-month data center moratorium set in June is nearing its end and asked for the ordinance status."
+    },
+    {
+     "title": "JTRAN bus service concerns raised",
+     "start": 36,
+     "note": "Foote said Ms. O'Flaherty is discouraged by the lack of buses running and asked staff to address JTRAN status."
+    },
+    {
+     "title": "Moratorium expiration date clarified",
+     "start": 201,
+     "note": "City Attorney Drew Martin said the moratorium took effect later than understood and is not in danger of lapsing in the next 30 days; he will circulate the exact date."
+    },
+    {
+     "title": "Draft ordinance status",
+     "start": 267,
+     "note": "Martin said he missed his internal deadlines but needs only a day or two to finish the draft and send it to the council."
+    },
+    {
+     "title": "Ordinance requirements and state review",
+     "start": 330,
+     "note": "Martin said the ordinance would require MDEQ review, Jackson Water review of water usage, and energy sign-off on power usage, with outside engineering consultation possibly on standby."
+    },
+    {
+     "title": "Ordinance versus site plan review",
+     "start": 386,
+     "note": "Martin said the ordinance is relatively general and that zoning and site plan review will handle sound buffers, setbacks, height and on-site power plants."
+    },
+    {
+     "title": "Public hearings and community input",
+     "start": 445,
+     "note": "Councilman Hartley asked about public hearings; Martin said the council controls the timeline and can hold as many community meetings as it wants."
+    },
+    {
+     "title": "Community benefits agreements",
+     "start": 625,
+     "note": "Martin said the city would negotiate community benefits agreements with any developer, citing contributions to water systems, infrastructure, public safety and parks."
+    },
+    {
+     "title": "Developer interest and revenue potential",
+     "start": 754,
+     "note": "Foote said data centers could generate significant revenue, and Martin said Hinds County economic development officials remain constructive about up to two data centers in Jackson."
+    },
+    {
+     "title": "Homeward JXN introduction",
+     "start": 823,
+     "note": "Javonda Stanton introduced herself as program manager and director of Homeward JXN, the city's plan to address unsheltered homelessness."
+    },
+    {
+     "title": "Homeward JXN goals and strategies",
+     "start": 908,
+     "note": "Stanton said the plan targets 300 people living on the streets or in encampments and 1,100 others falling into homelessness over two years, using outreach, behavioral health, landlord navigation and case management."
+    },
+    {
+     "title": "First encampment closure target",
+     "start": 1192,
+     "note": "Stanton said four candidates, two couples, have been selected and the target date to close the first encampment is the first week in November."
+    },
+    {
+     "title": "Housing inventory and landlord agreements",
+     "start": 1291,
+     "note": "Stanton said no agreements are signed yet but several landlords have agreed to work with the program and six or seven housing options may be offered to the two couples."
+    },
+    {
+     "title": "Case managers and behavioral health",
+     "start": 1414,
+     "note": "Stanton said only two case managers are ready, outreach identifies encampment residents, and Hinds Behavioral Health provides assessments and services."
+    },
+    {
+     "title": "Trust and shelter alternatives",
+     "start": 1556,
+     "note": "Stanton said one couple initially declined housing but reconsidered after repeated outreach; residents were also offered shelter beds but declined."
+    },
+    {
+     "title": "Mississippi Housing Partnership role",
+     "start": 1675,
+     "note": "Tim Collins, executive director of the Mississippi Housing Partnership, said the partnership was approved about two months ago as third-party administrator for Homeward JXN."
+    },
+    {
+     "title": "Pittman Park MOU discussion",
+     "start": 1870,
+     "note": "Hartley said a meeting was held on the Pittman Park MOU with planning, Human and Cultural Services, Collins, Stanton and Pastor Robert Berry to address feeding and drop-offs at the park."
+    },
+    {
+     "title": "JTRAN added as emergency item",
+     "start": 2009,
+     "note": "A motion to add an emergency discussion item on JTRAN was made, seconded and approved by voice vote."
+    },
+    {
+     "title": "Sheila O'Flaherty on JTRAN reliability",
+     "start": 2012,
+     "note": "Ward 5 resident Sheila O'Flaherty said buses are unreliable, the 35-65 route runs every two hours, tracking is inaccurate and she has repeatedly called customer service."
+    },
+    {
+     "title": "Driver shortage and MV Transportation",
+     "start": 2160,
+     "note": "Christine Welch said JTRAN needs 45 drivers daily but averages the low 40s or high 39s, with two retirements and one departure since last Thursday; MV Transportation hires the workforce."
+    },
+    {
+     "title": "City's limited role and RFP plans",
+     "start": 2386,
+     "note": "Martin said the city has limited ability to affect the contractor's driver shortage; Welch said an RFP process is expected within 120 days and microtransit options will be considered."
+    },
+    {
+     "title": "Grocery development on Terry Road",
+     "start": 2564,
+     "note": "Angela Brown said developers Theodore Holloway and Charlotte Reeves purchased the old Roses site and are trying to buy the adjacent Food Depot for a grocery store and distribution center; the area is not zoned for a distribution center."
+    },
+    {
+     "title": "Proactive grocery store recruitment",
+     "start": 2648,
+     "note": "Parkinson urged the city to make sites shovel-ready and proactively recruit local, regional and national grocery chains, noting smaller footprints like Aldi and Dollar General grocery formats."
+    },
+    {
+     "title": "Executive session and adjournment",
+     "start": 2847,
+     "note": "The committee voted to go into closed session for litigation and a personnel matter; afterward the chair said no action was taken and adjourned the meeting."
+    }
+   ],
+   "people": [
+    "Ashby Foote",
+    "Brian Grizzell",
+    "Vernon Hartley",
+    "Kevin Parkinson",
+    "Lashia Brown-Thomas",
+    "Kerry Johnson",
+    "Drew Martin",
+    "Christine Welch",
+    "Sheila O'Flaherty",
+    "Javonda Stanton",
+    "Tim Collins",
+    "Angela Brown",
+    "Kahrna Stimley",
+    "Robert Berry",
+    "Theodore Holloway",
+    "Charlotte Reeves",
+    "Ronald Thomas"
+   ],
+   "money": [],
+   "votes": [
+    {
+     "item": "Motion to add emergency discussion item on JTRAN",
+     "outcome": "passed",
+     "start": 2009
+    },
+    {
+     "item": "Motion to add emergency discussion item on grocery development",
+     "outcome": "passed",
+     "start": 2564
+    },
+    {
+     "item": "Motion to go into closed session for litigation and personnel matter",
+     "outcome": "passed",
+     "start": 2847
+    }
+   ]
+  },
+  {
+   "id": "sw404605",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-10-20",
+   "duration": 6531,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/404605",
+   "agenda": "https://jacksonms.new.swagit.com/videos/404605/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-19T15:21:20.497Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 14649,
+   "indexed": true,
+   "summary": "The Jackson City Council approved a $10.35 million claims docket including a $1.71 million property insurance premium and three $1.04 million hybrid electric transit buses, and accepted a $617,395.04 insurance settlement for fire department garage damage. It introduced ordinances creating a leisure and recreation district at Banner Hall and a vacant property blight reduction program requiring polycarbonate instead of plywood, both set for November 3 votes. The council approved an MOU with Word of Life Christian Fellowship for Pittman Park maintenance and reservations, and authorized a $120,000 engineering task order for the Westbrook Road Bridge. A fire department discussion covered a $207,850 promotional exam cost and a $9.9 million apparatus purchase, with Councilwoman Clay asking for a November 3 vote on the exam funding. Visit Jackson's Ricky Thigpen promoted the November 3 tourism tax referendum, and the mayor announced a $5 million fundraising gap for the HOMER Jackson unhoused program.",
+   "topics": [
+    {
+     "title": "Call to order and invocation",
+     "start": 0,
+     "note": "Pastor Zach Beasley of Pratt Memorial United Methodist Church gave the invocation, followed by the Pledge of Allegiance led by Councilman Foote."
+    },
+    {
+     "title": "Public comment on data center moratorium",
+     "start": 232,
+     "note": "Hart Jefferson, SGA president at Jackson State University, spoke for Mississippi for a Just World urging that any data center moratorium consider students and infrastructure needs."
+    },
+    {
+     "title": "Consent agenda with items 6 and 11 removed",
+     "start": 326,
+     "note": "The council voted on the consent agenda after removing items 6 and 11 for separate discussion."
+    },
+    {
+     "title": "Advantage Business Systems copier rental",
+     "start": 531,
+     "note": "Item 6 was amended to set the contract term as November 1, 2026 through October 31, 2030, then passed 5-0."
+    },
+    {
+     "title": "Lloyds of London insurance settlement",
+     "start": 693,
+     "note": "Item 11 accepted $520,773.48 for property damage and $96,622.56 for content damage at the fire department maintenance garage, with the order substituted to correct the insurer's name to Lloyds of London."
+    },
+    {
+     "title": "Leisure and recreation district at Banner Hall",
+     "start": 767,
+     "note": "Ordinance 14 establishing a leisure and recreation district at 4465 I-55 North was introduced for a November 3 vote; a council member suggested designating areas rather than single buildings."
+    },
+    {
+     "title": "Department code amendment",
+     "start": 886,
+     "note": "Ordinance 15 amending Chapter 2, Article 4 was introduced; the interim CAO said it reflects parks and rec no longer being a department and moves housing and community development under the mayor's office, which Councilwoman Clay questioned."
+    },
+    {
+     "title": "Vacant property blight reduction program",
+     "start": 946,
+     "note": "Ordinance 16 requiring vacant buildings to be secured with half-inch transparent polycarbonate instead of plywood was introduced; Councilman Grizzell said the cost falls on property owners, roughly $100 per panel, with no cost to the city."
+    },
+    {
+     "title": "Pittman Park MOU with Word of Life",
+     "start": 1221,
+     "note": "The council approved an MOU with Word of Life Christian Fellowship for care, maintenance, and pavilion reservations at Pittman Park at no cost to the city; Valerie Clark spoke for the church and requested a coordination meeting."
+    },
+    {
+     "title": "Domestic Violence Awareness Month proclamation",
+     "start": 1663,
+     "note": "Mayor Horne presented the proclamation recognizing October 2026, with remarks from Mississippi Coalition Against Domestic Violence CEO Lanisha Bell."
+    },
+    {
+     "title": "Breast Cancer Awareness Month resolution",
+     "start": 1954,
+     "note": "The council declared October 2026 Breast Cancer Awareness Month and honored Jackson teacher Tamika Battle, who was diagnosed in September 2025 and finished treatment in February 2026."
+    },
+    {
+     "title": "Bailey APAC volleyball team recognition",
+     "start": 2482,
+     "note": "Councilman Parkinson honored the Bailey APAC middle school volleyball team for an 8-1 season and back-to-back championship, with remarks from Principal Ferguson and Coach Anderson."
+    },
+    {
+     "title": "Claims docket",
+     "start": 3057,
+     "note": "The council approved $10,349,522.95 in claims, including $1,713,986.16 for the 2026-2027 property insurance premium and three $1,040,781 payments to Gillig Corporation for hybrid electric transit buses 853, 854, and 855."
+    },
+    {
+     "title": "Payroll, vehicle titles, and lease purchase financing",
+     "start": 3162,
+     "note": "The council approved gross payroll, release of city-owned vehicle titles for online auction by GovDeals, and a JPMorgan Chase lease purchase financing proposal for vehicles and equipment, each 6-0."
+    },
+    {
+     "title": "State Auditor compliance questionnaire and petty cash funds",
+     "start": 3247,
+     "note": "The council approved the 2026 municipal compliance questionnaire and petty cash funds for the Department of Administration and the Municipal Clerk for FY 2026-2027."
+    },
+    {
+     "title": "State of the City event license ratification",
+     "start": 3287,
+     "note": "An order amending the October 6 order for a Jackson Convention Complex event license for the State of the City address passed 4-2."
+    },
+    {
+     "title": "HUD HOME grant reduction",
+     "start": 3347,
+     "note": "The council approved a voluntary grant reduction of up to $2,065,754.92 in HOME Investment Partnership funds; the CFO said it reduces grant allocations and does not draw on the general fund."
+    },
+    {
+     "title": "Zoo produce procurement ratification",
+     "start": 3426,
+     "note": "The council ratified produce procurement from Robinson Produce of Mississippi for the Jackson Zoo; the vote was recorded as 5-1."
+    },
+    {
+     "title": "Area Agency on Aging grant",
+     "start": 3477,
+     "note": "The council authorized a contract with the Central Mississippi Planning and Development District Area Agency on Aging for congregate and home-delivered meals, transportation, and outreach, with matching funds, 6-0."
+    },
+    {
+     "title": "Smith Robertson Museum MOU",
+     "start": 3526,
+     "note": "The council approved an MOU with the Negro and Mississippi Historical Society for a collaborative partnership with the Smith Robertson Museum and Cultural Center; Dr. Clopton spoke about her mother Dr. Jessie Mosley's work."
+    },
+    {
+     "title": "Light Cloud internet services extension",
+     "start": 3698,
+     "note": "The council amended the Light Cloud contract extension from November 1, 2026 to January 1, 2027 and approved it 5-1."
+    },
+    {
+     "title": "UKG ChronoSystems invoice ratification",
+     "start": 3790,
+     "note": "The council ratified timekeeping subscription services and payment of $149,061.40 in invoices; the city attorney said the payment period had passed, and the item passed 4-1."
+    },
+    {
+     "title": "Munis ERP emergency procurement",
+     "start": 4069,
+     "note": "The council ratified an emergency procurement and renewal from Mestrick Solutions to restore the city's Munis ERP system, 5-1."
+    },
+    {
+     "title": "Project Safe Neighborhoods grant",
+     "start": 4129,
+     "note": "The council authorized a DOJ grant application of $33,179; Councilman Foote noted the agenda heading misstated the figure but the order was correct."
+    },
+    {
+     "title": "Waste tire recycling grant and landfill equipment",
+     "start": 4245,
+     "note": "The council authorized an MDEQ waste tire recycling grant application and accepted a Stribbling Equipment bid for a crawler dozer for the rubbish facility."
+    },
+    {
+     "title": "Pest control agreements",
+     "start": 4332,
+     "note": "The council approved seven commercial services agreements with Integrated Pest Control Maintenance for seven Public Works facilities for FY 2027, 6-0."
+    },
+    {
+     "title": "Westbrook Road Bridge engineering task order",
+     "start": 4374,
+     "note": "The council approved a $120,000 task order to Integrated Management Services for preliminary engineering design; Public Works Director Lorenzo Anderson said construction is estimated for late 2027."
+    },
+    {
+     "title": "Kia/Hyundai settlement",
+     "start": 4595,
+     "note": "The council accepted a full and final settlement in City of Jackson v. Kia America; the interim CAO said the net amount to the city is a little under $100,000, passed 6-0."
+    },
+    {
+     "title": "Faircloth Demolition settlement",
+     "start": 4672,
+     "note": "The council authorized payment of a full and final settlement of legal claims by Faircloth Demolition, 6-0."
+    },
+    {
+     "title": "Fire Department promotion exam and apparatus",
+     "start": 4722,
+     "note": "Councilwoman Clay asked for a November 3 vote on $207,850 for firefighter promotional testing and cited $9,898,992 for five Rosenbauer apparatus; Chief Thomas said 70% of fires are caused by the unhoused population."
+    },
+    {
+     "title": "HOMER Jackson unhoused program",
+     "start": 5106,
+     "note": "Mayor Horne said the city committed $3.1 million in HOME ARP funds and has about $5 million total, with another $5 million needed; four people are participating in the pilot."
+    },
+    {
+     "title": "Burned property demolition equipment",
+     "start": 5427,
+     "note": "The mayor estimated $300,000 to buy equipment for the fire department to demolish irreparable burned properties and said the city will seek state help with unhoused individuals being dropped off in Jackson."
+    },
+    {
+     "title": "Visit Jackson tourism tax referendum",
+     "start": 5657,
+     "note": "Dr. Ricky Thigpen and council members urged support for the November 3 referendum raising the tourism tax, unchanged since 1983, which requires a 60% vote; examples given were 10 cents on a $20 cheeseburger and $1 on a $100 hotel room."
+    },
+    {
+     "title": "Vacuum truck condition",
+     "start": 6014,
+     "note": "Public Works Director Lorenzo Anderson said the city has one and a half vacuum trucks, neither fully operational; Councilman Foote criticized a report that a citizen was told there was no money to fix them."
+    },
+    {
+     "title": "Mayor's announcements",
+     "start": 6237,
+     "note": "The mayor announced a November 2 KPI rollout, a comprehensive compensation benchmark analysis, a Monday meeting with the Jackson legislative delegation, and a Saturday Adopt a Block kickoff with grants from $250 to $1,000."
+    }
+   ],
+   "people": [
+    "Zach Beasley",
+    "Councilman Foote",
+    "Hart Jefferson",
+    "Terry Williamson",
+    "Drew Martin",
+    "Councilman Grizzell",
+    "Councilman Parkinson",
+    "Valerie Clark",
+    "Pastor Robert Berry",
+    "Councilman Hartley",
+    "Captain Lonnie",
+    "Lorenzo Anderson",
+    "Councilwoman Clay",
+    "Mayor Horne",
+    "Lanisha Bell",
+    "Tamika Battle",
+    "Principal Ferguson",
+    "Coach Anderson",
+    "Jillian Caldwell",
+    "Karna Stimley",
+    "Dr. Clopton",
+    "Dr. Jessie Mosley",
+    "Sandra Moncure",
+    "Chief Thomas",
+    "Dr. Ricky Thigpen",
+    "Councilman Stokes",
+    "Councilwoman Thomas"
+   ],
+   "money": [
+    "$520,773.48 property damage settlement from Lloyds of London for the fire department maintenance garage",
+    "$96,622.56 content damage settlement from Lloyds of London for the fire department maintenance garage",
+    "about $100 per 30x48 polycarbonate panel for vacant building securing, paid by property owners",
+    "$10,349,522.95 total claims docket",
+    "$1,713,986.16 2026-2027 property insurance premium to Fisher Brown Bottrell Insurance",
+    "$1,040,781 each for hybrid electric transit buses 853, 854, and 855 from Gillig Corporation",
+    "up to $2,065,754.92 voluntary HUD HOME Investment Partnership grant reduction",
+    "$149,061.40 UKG ChronoSystems timekeeping invoices",
+    "$33,179 Project Safe Neighborhoods DOJ grant application",
+    "$120,000 preliminary engineering design task order for the Westbrook Road Bridge",
+    "a little under $100,000 net settlement to the city in City of Jackson v. Kia America",
+    "$9,898,992 for five Rosenbauer apparatus including one pumper and two King Cobra trucks",
+    "$207,850 cost of firefighter promotional testing",
+    "$3.1 million in HOME ARP funds committed to HOMER Jackson",
+    "about $5 million total raised for HOMER Jackson, with another $5 million needed",
+    "about $300,000 estimated for equipment to demolish burned properties",
+    "10 cents extra on a $20 cheeseburger under the tourism tax referendum",
+    "$1 extra on a $100 hotel room under the tourism tax referendum",
+    "$250 to $750 grants for nonprofit cleanup efforts under Adopt a Block",
+    "up to $1,000 grants for neighborhood beautification under Adopt a Block"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda with items 6 and 11 removed",
+     "outcome": "passed",
+     "start": 531
+    },
+    {
+     "item": "Item 6 Advantage Business Systems copier rental as amended",
+     "outcome": "passed",
+     "start": 627
+    },
+    {
+     "item": "Item 11 Lloyds of London insurance settlement as substituted",
+     "outcome": "passed",
+     "start": 767
+    },
+    {
+     "item": "Pittman Park MOU with Word of Life Christian Fellowship",
+     "outcome": "passed",
+     "start": 1663
+    },
+    {
+     "item": "Claims docket of $10,349,522.95",
+     "outcome": "passed",
+     "start": 3162
+    },
+    {
+     "item": "Gross payroll",
+     "outcome": "passed",
+     "start": 3200
+    },
+    {
+     "item": "Release of city-owned vehicle titles for online auction",
+     "outcome": "passed",
+     "start": 3228
+    },
+    {
+     "item": "JPMorgan Chase lease purchase financing",
+     "outcome": "passed",
+     "start": 3247
+    },
+    {
+     "item": "State Auditor municipal compliance questionnaire",
+     "outcome": "passed",
+     "start": 3267
+    },
+    {
+     "item": "Petty cash fund for Department of Administration",
+     "outcome": "passed",
+     "start": 3287
+    },
+    {
+     "item": "State of the City event license ratification",
+     "outcome": "passed",
+     "start": 3307
+    },
+    {
+     "item": "Petty cash fund for Municipal Clerk",
+     "outcome": "passed",
+     "start": 3347
+    },
+    {
+     "item": "HUD HOME grant reduction of up to $2,065,754.92",
+     "outcome": "passed",
+     "start": 3386
+    },
+    {
+     "item": "Zoo produce procurement ratification",
+     "outcome": "passed",
+     "start": 3426
+    },
+    {
+     "item": "Area Agency on Aging grant contract",
+     "outcome": "passed",
+     "start": 3526
+    },
+    {
+     "item": "Smith Robertson Museum MOU",
+     "outcome": "passed",
+     "start": 3698
+    },
+    {
+     "item": "Light Cloud internet services extension as amended to January 1, 2027",
+     "outcome": "passed",
+     "start": 3747
+    },
+    {
+     "item": "UKG ChronoSystems invoice ratification",
+     "outcome": "passed",
+     "start": 4069
+    },
+    {
+     "item": "Munis ERP emergency procurement ratification",
+     "outcome": "passed",
+     "start": 4129
+    },
+    {
+     "item": "Project Safe Neighborhoods grant application",
+     "outcome": "passed",
+     "start": 4189
+    },
+    {
+     "item": "Jackson Police Department coordination with Merit Health Central",
+     "outcome": "passed",
+     "start": 4229
+    },
+    {
+     "item": "MDEQ waste tire recycling grant application",
+     "outcome": "passed",
+     "start": 4308
+    },
+    {
+     "item": "Stribbling Equipment crawler dozer bid",
+     "outcome": "passed",
+     "start": 4332
+    },
+    {
+     "item": "Integrated Pest Control Maintenance agreements",
+     "outcome": "passed",
+     "start": 4374
+    },
+    {
+     "item": "Westbrook Road Bridge engineering task order",
+     "outcome": "passed",
+     "start": 4595
+    },
+    {
+     "item": "Kia America settlement",
+     "outcome": "passed",
+     "start": 4635
+    },
+    {
+     "item": "Faircloth Demolition settlement",
+     "outcome": "passed",
+     "start": 4672
+    }
+   ]
   },
   {
    "id": "sw402246",
