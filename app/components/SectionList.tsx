@@ -58,7 +58,7 @@ export default function SectionList({
     <div>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       {latestBrief && (
         <p className="pb-3 font-sans text-sm">
@@ -97,7 +97,7 @@ export default function SectionList({
           ) : (
             <span aria-hidden="true" />
           )}
-          <span aria-current="page" className="font-sans text-sm text-muted">
+          <span className="font-sans text-sm text-muted">
             Page {page} of {pageCount}
           </span>
           {page < pageCount ? (
