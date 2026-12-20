@@ -118,6 +118,20 @@ export const GUIDES: Guide[] = [
     changeFrequency: "monthly",
     priority: 0.8,
   },
+  {
+    href: "/jackson-water-winter-storm",
+    footerLabel: "Winter Storm Water Guide",
+    label: "Winter storm water guide: freezes, pressure and boil notices",
+    crossLabel: "Jackson winter storm water guide: freezes, pressure and boil notices",
+    summary:
+      "What happened in Jackson's 2021 and 2022 freezes, how to protect pipes, what to do if pressure drops or a boil notice is issued, and where official updates appear.",
+    llmsTitle: "Jackson winter storm water guide",
+    llmsSummary:
+      "What happened in Jackson's 2021 and 2022 freezes, how to protect pipes, what to do if pressure drops or a boil notice is issued, and where official updates appear.",
+    checked: WATER_SERVICE.checked,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
 ];
 
 // How many guides the sidebar box and the footer column list before they
