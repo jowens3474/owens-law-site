@@ -1,3 +1,4 @@
+import { preloadArticleFont } from "@/app/components/preloadArticleFont";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
@@ -29,6 +30,7 @@ export const metadata: Metadata = {
 };
 
 export default function EditorPage() {
+  preloadArticleFont();
   const personJsonLd = {
     "@context": "https://schema.org",
     "@type": "ProfilePage",

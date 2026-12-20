@@ -1,3 +1,4 @@
+import { preloadArticleFont } from "@/app/components/preloadArticleFont";
 import { Fragment } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -147,6 +148,7 @@ export async function generateMetadata({
 export default async function ArticlePage({
   params,
 }: PageProps<"/article/[slug]">) {
+  preloadArticleFont();
   const { slug } = await params;
   const post = getPostBySlug(slug);
   if (!post) {
@@ -428,6 +430,24 @@ export default async function ArticlePage({
           </aside>
         )}
 
+        {keepReading.length > 0 && (
+          <section className="mt-10 border border-rule p-6">
+            <h2 className="mb-2 border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink">
+              Keep Reading
+            </h2>
+            <div>
+              {keepReading.map((p) => (
+                <ArticleCard
+                  key={p.slug}
+                  post={p}
+                  variant="row"
+                  placement={picks ? "keep_reading" : undefined}
+                />
+              ))}
+            </div>
+          </section>
+        )}
+
         {sources.length > 0 && (
           <aside className="mt-8 border-t border-rule pt-4">
             <h2 className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">
@@ -533,24 +553,6 @@ export default async function ArticlePage({
       <div className="mt-12">
         <NewsletterSignup variant="block" placement="article-end" />
       </div>
-
-      {keepReading.length > 0 && (
-        <section className="mt-14 border border-rule p-6">
-          <h2 className="mb-2 border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink">
-            Keep Reading
-          </h2>
-          <div>
-            {keepReading.map((p) => (
-              <ArticleCard
-                key={p.slug}
-                post={p}
-                variant="row"
-                placement={picks ? "keep_reading" : undefined}
-              />
-            ))}
-          </div>
-        </section>
-      )}
 
       {/* Last in the page so its spacer keeps the bar off the final content. */}
       {SOCIAL_BAR_ENABLED && <SocialSignupBar />}

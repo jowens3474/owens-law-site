@@ -7,6 +7,7 @@ import WebVitals from "./components/WebVitals";
 // builds never fetch from Google Fonts; see that script to change fonts.
 import "./fonts.css";
 import { fontPreloads } from "./font-preloads";
+import { siteFontPreloads } from "@/lib/font-policy";
 import "./globals.css";
 import { site } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
@@ -136,7 +137,7 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  for (const href of fontPreloads) {
+  for (const href of siteFontPreloads(fontPreloads)) {
     preload(href, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
   }
 

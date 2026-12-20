@@ -19,7 +19,8 @@ const orderHref = `mailto:${site.email}?subject=${encodeURIComponent(
   orderSubject,
 )}&body=${encodeURIComponent(orderBody)}`;
 
-export default function Sidebar() {
+// The homepage shows its own guides block, so it hides the guides list here.
+export default function Sidebar({ showGuides = true }: { showGuides?: boolean }) {
   const archive = getFromTheArchive(5);
 
   return (
@@ -43,6 +44,7 @@ export default function Sidebar() {
         </Link>
       </section>
 
+      {showGuides && (
       <section>
         <h2 className="border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink">
           Jackson Guides
@@ -66,6 +68,7 @@ export default function Sidebar() {
           All guides →
         </Link>
       </section>
+      )}
 
       {archive.length > 0 && (
         <section>
