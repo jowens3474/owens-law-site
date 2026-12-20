@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-mississippi-state-2027-sec-schedule-egg-bowl-100",
+    title: "Ole Miss Opens 2027 With Four Home Games; the 100th Egg Bowl Closes It in Starkville",
+    seoTitle: "Ole Miss, Mississippi State: 2027 SEC schedules",
+    dek: "The SEC's 2027 slate gives Ole Miss seven home games and a Nov. 27 trip to Starkville for the 100th Egg Bowl. Mississippi State opens with Missouri State, then goes to Alabama.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-20",
+    publishedAt: "2026-12-20T18:13:30.848Z",
+    views: 0,
+    body: [
+      "Ole Miss will open the 2027 season with four straight home games, and its regular season will end in Starkville on Nov. 27 in the 100th Egg Bowl, according to the 2027 schedule the Southeastern Conference released Wednesday and Ole Miss published the same day.",
+      "The Rebels play seven games at Vaught-Hemingway Stadium, including each of their first four. Eastern Illinois visits on Aug. 28 for the first meeting between the programs, Ole Miss announced, and Charlotte comes in Sept. 4, a year after the Rebels beat the 49ers 41-9. Kentucky opens the SEC slate in Oxford on Sept. 11, and Oregon State visits Sept. 18 as the second 2027 opponent Ole Miss has never faced.",
+      "The first road trip is Sept. 25 at Arkansas, followed by Oct. 2 at Texas A&M. The Rebels are off Oct. 9, then host South Carolina on Oct. 16, play at LSU on Oct. 23 and host Alabama on Oct. 30. A second open date falls on Nov. 6, ahead of a Nov. 13 game at Tennessee and a Nov. 20 home finale against Oklahoma.",
+      "The SEC lists dates as subject to change for television, and kickoff times for the 2027 games have not been announced. Ole Miss said season tickets for the 2027 campaign go on sale in January 2027.",
+      "Mississippi State's slate starts at home against Missouri State on Aug. 28, then sends the Bulldogs to Alabama on Sept. 4 for their second game of the season. Minnesota visits Starkville on Sept. 11, Florida comes in for the Sept. 18 SEC opener, and State plays at Vanderbilt on Sept. 25.",
+      "The Bulldogs host Arkansas on Oct. 2 and UT-Chattanooga on Oct. 9, then take an open date on Oct. 16. The back half of the schedule is at Tennessee on Oct. 23, home against Texas A&M on Oct. 30, at Georgia on Nov. 6, a second open date on Nov. 13, at Kentucky on Nov. 20 and home against Ole Miss on Nov. 27.",
+      "The Egg Bowl date matches the one the conference used for the 2026 meeting, a 41-17 Ole Miss win in Oxford on Nov. 27. The 2027 game flips the site back to Davis Wade Stadium, and under the SEC's format each school plays nine conference games, three annual opponents and the remaining six on a rotation that brings every program to campus at least once every four years.",
+      "What's next: Ole Miss plays its final game of the 2026 season on Thursday, Dec. 31 against USC in the Las Vegas Bowl at 2:45 p.m. Central, with ESPN televising, according to ESPN's schedule. Mississippi State's 2026 season is over at 5-7, and its next step is signing day for the 2027 class.",
+    ],
+  },
+  {
     slug: "jmaa-terminal-predevelopment-agreement-deadline-2026-airport-land",
     title: "JMAA's Terminal Deal Is Due by Dec. 31. Its Board Has Posted No Minutes Since September.",
     seoTitle: "JMAA: Terminal deal due by Dec. 31, minutes lag",
