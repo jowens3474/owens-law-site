@@ -9,8 +9,18 @@ import { JPS } from "./jackson-schools";
 import { HOMICIDES } from "./jackson-homicides";
 import { WATER_SERVICE } from "./water-service";
 
+// Sections of the /guides index, in the order they are shown.
+export const GUIDE_GROUPS = [
+  "City services",
+  "Government and schools",
+  "Public safety data",
+] as const;
+
+export type GuideGroup = (typeof GUIDE_GROUPS)[number];
+
 export interface Guide {
   href: string;
+  group: GuideGroup;
   // Short name for the footer column.
   footerLabel: string;
   // Headline for the sidebar box and the /guides index.
@@ -34,6 +44,7 @@ export interface Guide {
 export const GUIDES: Guide[] = [
   {
     href: "/boil-water-notices",
+    group: "City services",
     footerLabel: "Boil-Water Notices",
     label: "Boil-water notices in effect today",
     crossLabel: "Jackson boil-water notices in effect today",
@@ -50,6 +61,7 @@ export const GUIDES: Guide[] = [
   },
   {
     href: "/trash-pickup",
+    group: "City services",
     footerLabel: "Trash Pickup",
     label: "Trash pickup: schedule, holidays and rules",
     crossLabel: "Jackson trash pickup: schedule, holidays and rules",
@@ -64,6 +76,7 @@ export const GUIDES: Guide[] = [
   },
   {
     href: "/jxn-water",
+    group: "City services",
     footerLabel: "JXN Water",
     label: "JXN Water: pay your bill, report a problem, contacts",
     crossLabel: "JXN Water: pay your bill, report a problem and contacts",
@@ -78,6 +91,7 @@ export const GUIDES: Guide[] = [
   },
   {
     href: "/city-council",
+    group: "Government and schools",
     footerLabel: "City Council Guide",
     label: "City Council: members, meetings, how to speak",
     crossLabel: "Jackson City Council: members, meetings and how to speak",
@@ -92,6 +106,7 @@ export const GUIDES: Guide[] = [
   },
   {
     href: "/jackson-public-schools",
+    group: "Government and schools",
     footerLabel: "Jackson Public Schools",
     label: "Jackson Public Schools: calendar, board, pay",
     crossLabel: "Jackson Public Schools: calendar, board, pay and enrollment",
@@ -106,6 +121,7 @@ export const GUIDES: Guide[] = [
   },
   {
     href: "/jackson-homicides",
+    group: "Public safety data",
     footerLabel: "Homicides by Year",
     label: "Jackson homicides by year, with sources",
     crossLabel: "Jackson homicides by year: counts and their sources",
@@ -120,6 +136,7 @@ export const GUIDES: Guide[] = [
   },
   {
     href: "/jackson-water-winter-storm",
+    group: "City services",
     footerLabel: "Winter Storm Water Guide",
     label: "Winter storm water guide: freezes, pressure and boil notices",
     crossLabel: "Jackson winter storm water guide: freezes, pressure and boil notices",

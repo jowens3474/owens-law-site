@@ -246,6 +246,10 @@ export default function WinterStormWaterPage() {
               <Link href="/boil-water-notices" className={LINK}>
                 boil-water notices page
               </Link>
+              . To pay a bill or report a leak, see our{" "}
+              <Link href="/jxn-water" className={LINK}>
+                JXN Water bill pay and contacts guide
+              </Link>
               .
             </p>
           </div>
