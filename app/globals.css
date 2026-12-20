@@ -147,7 +147,7 @@ body {
   }
 }
 
-/* Measure: ch is taken from the paragraph own serif face. */
+/* Measure: ch is taken from the paragraph's own serif face. */
 .prose-article p,
 .prose-plain p {
   max-width: 68ch;
