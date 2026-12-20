@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:22:36.838Z",
+ "updated": "2026-12-20T15:33:28.649Z",
  "meetings": [
   {
    "id": "sw412903",
@@ -2800,6 +2800,261 @@
      "item": "Faircloth Demolition settlement",
      "outcome": "passed",
      "start": 4672
+    }
+   ]
+  },
+  {
+   "id": "sw404294",
+   "source": "swagit",
+   "body": "Jackson City Council zoning meeting",
+   "title": "Zoning Meeting",
+   "date": "2026-10-19",
+   "duration": 5036,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/404294",
+   "agenda": "https://jacksonms.new.swagit.com/videos/404294/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-20T15:32:04.605Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 11358,
+   "indexed": true,
+   "summary": "The Council approved an amendment to a special exception at 621 East Northside Drive to name Peter Teeuwissen as grantee, and approved a use permit for a surface parking lot at 277 East Pearl Street. It reversed the Planning Board's failed motion and approved a rezoning at 350 North Mart Plaza from C-3 to Urban Town Center after a 3-2 vote, despite neighborhood opposition over noise and parking. Two items were remanded to the Planning Board: a bar use permit at 975 West Northside Drive and a tiny-home rezoning at 5356 North State Street. The Council also renewed six special exceptions and use permits for one year and directed JPD to meet with the Fondren North neighborhood about ordinance enforcement.",
+   "topics": [
+    {
+     "title": "Case 3844: Special exception amendment, 621 East Northside Drive",
+     "start": 0,
+     "note": "Staff and Planning Board recommended approval to list Peter Teeuwissen as grantee for the professional office; Council approved after correcting the spelling of his name."
+    },
+    {
+     "title": "Case 4306: Rezoning, 350 North Mart Plaza",
+     "start": 256,
+     "note": "Staff recommended approval from C-3 to Urban Town Center; Planning Board motion to approve failed 2-9, and neighbors opposed over noise and parking."
+    },
+    {
+     "title": "Public opposition to 350 North Mart Plaza rezoning",
+     "start": 696,
+     "note": "Jennifer Bond and Liz Brister spoke against the rezoning, citing noise, parking, and disruption from Taste Bar and Grill."
+    },
+    {
+     "title": "Applicant counsel supports 350 North Mart Plaza rezoning",
+     "start": 976,
+     "note": "Terrence Harris argued the area has changed, parking issues were addressed, and the denial would be arbitrary."
+    },
+    {
+     "title": "Council debate on 350 North Mart Plaza",
+     "start": 1236,
+     "note": "Stokes urged support for young Black business owners; Parkinson and Foote raised parking and permanence concerns; Clay supported giving the business a chance."
+    },
+    {
+     "title": "JPD jurisdiction question raised",
+     "start": 1915,
+     "note": "Jennifer Bond said JPD refers calls to Capitol Police; Council asked Chief Brackney to meet with the neighborhood."
+    },
+    {
+     "title": "Council amends motion to approve 350 North Mart Plaza rezoning",
+     "start": 2533,
+     "note": "Stokes moved to approve the C-3 to UTC rezoning; the amendment passed 3-2 and the item as amended passed 3-2."
+    },
+    {
+     "title": "Case 4332: Bar use permit, 975 West Northside Drive",
+     "start": 2804,
+     "note": "Planning Board recommended denial; Council remanded the item to the Planning Board after Stokes raised concerns about nearby clubs."
+    },
+    {
+     "title": "Case 4341: Surface parking lot, 277 East Pearl Street",
+     "start": 3223,
+     "note": "Staff and Planning Board recommended approval 10-0; Council approved the use permit for a surface parking lot in the C-4 district."
+    },
+    {
+     "title": "Chief Brackney clarifies JPD ordinance enforcement",
+     "start": 3560,
+     "note": "Brackney said JPD covers the whole city and Capitol Police cannot enforce city ordinances; residents should call the non-emergency number."
+    },
+    {
+     "title": "Case 4342: Tiny-home rezoning, 5356 North State Street",
+     "start": 3771,
+     "note": "Staff recommended denial of PUD and approval of R-2A; Planning Board voted 10-0 to deny PUD and 10-0 to approve R-2A."
+    },
+    {
+     "title": "Public opposition to 5356 North State Street rezoning",
+     "start": 4107,
+     "note": "Albert Wilson of Genesis and Light Center opposed the tiny rental homes, citing crime, homelessness, and ongoing economic development."
+    },
+    {
+     "title": "Applicant Tara Sheriff speaks for tiny homes",
+     "start": 4763,
+     "note": "Sheriff said she lives nearby and wants affordable tiny homes; she said a grocery store did not fit the zoning."
+    },
+    {
+     "title": "Council remands 5356 North State Street to Planning Board",
+     "start": 4933,
+     "note": "After confusion over PUD versus R-2A motions, Council voted 5-0 to remand the case to the Planning Board."
+    },
+    {
+     "title": "Special exception and use permit renewals",
+     "start": 4993,
+     "note": "Council approved one-year renewals for six special exceptions and use permits, including Brad Reeves, YANA Club, Osama Nasser, Vishal Patel, Ernest King Jr., and Dr. Selika Sweet."
+    }
+   ],
+   "people": [
+    "Eric Lewis",
+    "Peter Teeuwissen",
+    "Anthony R. Simon",
+    "Kenneth I. Stokes",
+    "Kevin Parkinson",
+    "Clifton Rogers",
+    "Doug Boone",
+    "Jennifer Bond",
+    "Brenda Smith Davis",
+    "Sarah Weisenberger",
+    "Robert Hutchison",
+    "Liz Brister",
+    "Terrence Harris",
+    "Carrie Johnson",
+    "Ashby Foote",
+    "Montyne Clay",
+    "Kenny Ellis",
+    "Prentice Walker",
+    "Dylan Curtis",
+    "Jerry Pierce",
+    "RaShall Brackney",
+    "Tara Sheriff",
+    "Marcus Hall",
+    "Albert Wilson",
+    "Lashia Brown-Thomas"
+   ],
+   "money": [],
+   "votes": [
+    {
+     "item": "Case 3844: Amendment to special exception at 621 East Northside Drive",
+     "outcome": "passed",
+     "start": 256
+    },
+    {
+     "item": "Case 4306: Motion to deny rezoning at 350 North Mart Plaza",
+     "outcome": "unclear",
+     "start": 486
+    },
+    {
+     "item": "Case 4306: Amendment to approve rezoning at 350 North Mart Plaza",
+     "outcome": "passed",
+     "start": 2533
+    },
+    {
+     "item": "Case 4306: Rezoning at 350 North Mart Plaza as amended",
+     "outcome": "passed",
+     "start": 2648
+    },
+    {
+     "item": "Case 4332: Remand bar use permit at 975 West Northside Drive to Planning Board",
+     "outcome": "passed",
+     "start": 3182
+    },
+    {
+     "item": "Case 4341: Use permit for surface parking lot at 277 East Pearl Street",
+     "outcome": "passed",
+     "start": 3400
+    },
+    {
+     "item": "Case 4342: Remand tiny-home rezoning at 5356 North State Street to Planning Board",
+     "outcome": "passed",
+     "start": 4933
+    },
+    {
+     "item": "Special exception and use permit renewals for October 2026",
+     "outcome": "passed",
+     "start": 4993
+    }
+   ]
+  },
+  {
+   "id": "sw403960",
+   "source": "swagit",
+   "body": "Jackson City Council Public Safety & Parks Committee",
+   "title": "Public Safety & Parks Committee Meeting",
+   "date": "2026-10-14",
+   "duration": 2186,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/403960",
+   "agenda": "https://jacksonms.new.swagit.com/videos/403960/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-20T15:33:00.934Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 5627,
+   "indexed": true,
+   "summary": "The Public Safety & Parks Committee discussed park prioritization, with members requesting a phased evaluation of park maintenance, attendance, and condition, and highlighting Battlefield Park as a signature park for Ward 7. The committee also addressed council meeting security, where the police chief proposed a rotating schedule of assigned officers rather than a full-time sergeant-at-arms, and the city attorney said an ordinance could be drafted if the council wants more authority. On Flock cameras, the chief announced the city will not renew its Flock contract, and the city attorney will prepare a public response to constituent emails. The committee went into executive session on personnel matters with no action taken, and disaster preparedness was briefly discussed with the fire chief before being tabled to the next meeting.",
+   "topics": [
+    {
+     "title": "Prioritization of Parks",
+     "start": 0,
+     "note": "Committee reviewed a park inventory document and requested a phased evaluation of maintenance, attendance, and condition, with Battlefield Park named as a signature park for Ward 7."
+    },
+    {
+     "title": "Park partnerships and MOUs",
+     "start": 600,
+     "note": "Members discussed an upcoming MOU with Word of Life Church for Aniva Mae Pittman Park and asked for a list of parks with existing MOUs."
+    },
+    {
+     "title": "Park condition assessment for FY28 budget",
+     "start": 720,
+     "note": "A member requested a condition assessment of park assets by April to inform FY28 budget allocations."
+    },
+    {
+     "title": "Council Meeting Security",
+     "start": 870,
+     "note": "The city attorney and police chief proposed a rotating schedule of assigned officers for council meetings instead of a full-time sergeant-at-arms."
+    },
+    {
+     "title": "Security ordinance discussion",
+     "start": 1200,
+     "note": "The city attorney said an ordinance would be needed for a full-time sergeant-at-arms and agreed to research best practices and AG opinions."
+    },
+    {
+     "title": "Flock Cameras",
+     "start": 1470,
+     "note": "The chief confirmed the city has Flock cameras and announced the city will not renew the Flock contract; the city attorney will prepare a public response to emails."
+    },
+    {
+     "title": "Executive session on personnel matters",
+     "start": 2046,
+     "note": "The committee moved into executive session to discuss personnel matters; no official action was taken."
+    },
+    {
+     "title": "Disaster Preparedness",
+     "start": 2095,
+     "note": "The fire chief said the department is prepared for weather-related disasters and partners with Hinds County EOC; the item was tabled to the next meeting."
+    }
+   ],
+   "people": [
+    "Lashia Brown-Thomas",
+    "Vernon Hartley",
+    "Brian Grizzell",
+    "Ashby Foote",
+    "Montyne Clay",
+    "Kevin Parkinson",
+    "Jason Nabors",
+    "RaShall Brackney",
+    "Drew Martin",
+    "Resean Thomas",
+    "Jackie Watson",
+    "Detective Brown",
+    "Chief Buckley",
+    "Mr. Kitt",
+    "Tony Smith",
+    "Steve Hutton",
+    "Peter",
+    "Sandra Bell",
+    "Mr. Cartwell",
+    "Pam Junior"
+   ],
+   "money": [
+    "$5,000 example for making one park 'miraculous' during FY28 budget discussion"
+   ],
+   "votes": [
+    {
+     "item": "Motion to go into executive session to discuss personnel matters",
+     "outcome": "passed",
+     "start": 2046
     }
    ]
   },
