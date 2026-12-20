@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-jackson-mississippi-coliseum-4177-crowd-and-what-is-unknown",
+    title: "Ole Miss Drew a Reported 4,177 in Jackson, and the Money Questions Outnumber the Numbers",
+    seoTitle: "Ole Miss: 4,177 in Jackson, and what is unknown",
+    dek: "No. 20 Ole Miss beat NC State 84-66 in the first 76 Southeast Classic. The announced crowd was 4,177 in a building that seats about 6,500. Who paid, and what it returned, has not been disclosed.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-20",
+    publishedAt: "2026-12-20T15:56:58.981Z",
+    views: 0,
+    body: [
+      "No. 20 Ole Miss beat NC State 84-66 on Saturday night at the Mississippi Coliseum in Jackson, and the announced crowd was 4,177, according to SuperTalk Mississippi. The Fairgrounds lists the Coliseum at about 6,500 seats, so the first 76 Southeast Classic filled roughly two-thirds of the house.",
+      "Chris Beard noticed. \"I want to thank everybody who came to the game tonight,\" Beard said after the game, per SuperTalk. He called it one of the best basketball crowds of his Ole Miss tenure and said the players were talking about it.",
+      "The comparison to Ole Miss's last trip to Jackson is not close. When the Rebels beat Southeastern Louisiana 69-47 at the Coliseum on Dec. 12, 2018, the announced attendance was 3,564, and Ole Miss game notes that week listed the arena at 6,500. That night was the program's first game in Jackson in 11 seasons, and the notes said the Rebels had played 11 neutral-site games in the capital dating to 1959, going 7-4. The Wire could not verify an announced attendance for a 2019-20 Ole Miss game in Jackson from the sources available Sunday.",
+      "The building itself has been the subject of public spending. WLBT reported in January 2020 that legislators approved a $2.5 million project at the Coliseum, starting with 1,200 brand new seats, and quoted Commissioner of Agriculture and Commerce Andy Gipson thanking legislators for making it possible. The Fairgrounds now describes an all-season arena with about 6,500 permanent seats and up to 3,500 temporary seats for concerts.",
+      "What the game was worth to Jackson is not public. Visit Jackson announced the inaugural 76 Southeast Classic, presented by the 76 brand, with tickets sold through Ticketmaster and additional event information directed to gsglobalsports.com. Neither Visit Jackson, the Fairgrounds nor Ole Miss has released a figure for ticket revenue, sponsorship money, expenses or what the city or county put in, and no such figure appears in the school's postgame release or in news coverage of the game. Ticket prices were not published in the materials reviewed; a secondary ticket site listed seats from $56 on Saturday morning. Any dollar figure for the event's local effect would be an estimate, and none has been released.",
+      "The broader context is a city that has shrunk. Census figures compiled by BiggestUSCities show Jackson's population peaking at 202,895 in 1980 and falling to 152,846 by 2020, with the city 29.2 percent smaller than it was in 1980. The same data show Jackson 82.2 percent Black and 16.5 percent white. None of that is offered here as a cause of Saturday's crowd; it is the backdrop against which a 4,177-seat turnout in the capital gets read.",
+      "Ole Miss has not said whether it will return. The game was announced as the inaugural Southeast Classic, which implies a second edition, but no future date, opponent or venue has been announced by Ole Miss, Visit Jackson or the Fairgrounds. The Rebels' 2026-27 schedule as listed by ESPN shows no other game in Jackson.",
+      "What's next: Ole Miss plays Southern Miss on Tuesday, Dec. 22, at 3 p.m. at the Mississippi Coast Coliseum in Biloxi, with SECN+ carrying the game, per ESPN's schedule. It is the second of three Ole Miss games in the state away from Oxford this season.",
+    ],
+  },
+  {
     slug: "mississippi-state-football-2027-defensive-staff-chart",
     title: "Mississippi State's 2027 Defensive Staff: Who's In, Who's Out, What's Still Open",
     seoTitle: "Mississippi State: 2027 defensive staff taking shape",
