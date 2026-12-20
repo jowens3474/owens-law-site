@@ -15,7 +15,6 @@ import { capNotFoundLife } from "@/lib/not-found-cap";
 import { site } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
 import EntrySection from "@/app/components/EntrySection";
-import ReadingProgress from "@/app/components/ReadingProgress";
 import ShareBar from "@/app/components/ShareBar";
 
 // Rebuilt on every deploy and otherwise served from cache. Each refresh is a
@@ -102,7 +101,6 @@ export default async function LawPage({ params }: PageProps<"/laws/[slug]">) {
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-8">
-      <ReadingProgress targetId="law" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
