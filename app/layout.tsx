@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { preload } from "react-dom";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import WebVitals from "./components/WebVitals";
@@ -17,6 +17,14 @@ import Footer from "./components/Footer";
 // Set NEXT_PUBLIC_GA_ID (e.g. "G-XXXXXXXXXX") in the deployment environment to
 // turn on Google Analytics. Left unset (as in local dev), nothing is loaded.
 const gaId = process.env.NEXT_PUBLIC_GA_ID;
+
+export const viewport: Viewport = {
+  colorScheme: "light dark",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#141414" },
+  ],
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

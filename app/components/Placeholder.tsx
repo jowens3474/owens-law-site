@@ -2,15 +2,12 @@ import { site } from "@/lib/site";
 
 // Decorative stand-in for article art. No external images, so each story gets a
 // deterministic tinted "plate" with the publication monogram, like a newspaper
-// placeholder cut.
-const TINTS: [string, string][] = [
-  ["#f3f3f3", "#e6e6e6"],
-  ["#f5efe9", "#e8dcd0"],
-  ["#eef2f5", "#d9e2ea"],
-  ["#f2efe6", "#e2dbc6"],
-  ["#eef1ee", "#dbe4db"],
-  ["#f1eef2", "#e2dbe4"],
-];
+// placeholder cut. The tints are --jw-tint-* variables (app/globals.css), so
+// they darken with the page.
+const TINTS: [string, string][] = [0, 1, 2, 3, 4, 5].map((i) => [
+  `var(--jw-tint-${i}-a)`,
+  `var(--jw-tint-${i}-b)`,
+]);
 
 function hash(seed: string): number {
   let h = 0;
@@ -40,7 +37,7 @@ export default function Placeholder({
         className="absolute inset-0 opacity-[0.12]"
         style={{
           backgroundImage:
-            "repeating-linear-gradient(45deg, #fff 0 1px, transparent 1px 9px)",
+            "repeating-linear-gradient(45deg, var(--color-newsprint) 0 1px, transparent 1px 9px)",
         }}
       />
       {monogram && (
