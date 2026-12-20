@@ -16,11 +16,14 @@ export default function ArticleCard({
   post,
   variant = "feature",
   placement,
+  showDate = false,
 }: {
   post: Post;
   variant?: "feature" | "row" | "headline";
   // When set, the row variant's headline link reports a read_next_click.
   placement?: string;
+  // Opt-in: show the publish date on the row variant. Off by default.
+  showDate?: boolean;
 }) {
   const href = `/article/${post.slug}`;
 
@@ -61,6 +64,11 @@ export default function ArticleCard({
         <p className="mt-1 line-clamp-2 font-sans text-sm text-muted">
           {post.dek}
         </p>
+        {showDate && (
+          <p className="mt-1 font-sans text-[0.7rem] uppercase tracking-wider text-muted">
+            <time dateTime={post.date}>{formatDate(post.date)}</time>
+          </p>
+        )}
       </article>
     );
   }
