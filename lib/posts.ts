@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "protect-college-sports-act-mississippi-state-ole-miss-nil-cap-transfer-rule",
+    title: "Protect College Sports Act Clears Congress: What It Means for Mississippi State and Ole Miss",
+    seoTitle: "Mississippi State: PCSA cap and transfer rule explained",
+    dek: "The bill passed the Senate 71-27 early Sunday and awaits President Trump's signature. It sets a national spending ceiling, one free transfer and a 2028 deadline for booster NIL deals.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-21",
+    publishedAt: "2026-12-21T22:01:02.597Z",
+    views: 0,
+    body: [
+      "Congress has finished its work on college sports, and the bill now sits on President Donald Trump's desk. The Senate gave final approval to the House-amended Protect College Sports Act by a 71-27 vote early Sunday morning, CBS Sports reported, after the House passed it 218-205 on Dec. 15. The Senate Commerce Committee, which announced the House vote, said the bill would \"establish a clear, enforceable national rulebook for college sports.\"",
+      "For Mississippi State and Ole Miss, the first number is the spending ceiling. CBS Sports reported schools can spend up to around $48.8 million a year on athletes: the House settlement's roughly $21.3 million revenue-sharing cap, a $22.5 million retention fund for athletes who have played at least a full season at the school, and as much as $5 million extra that grows with NIL pay to women's and Olympic athletes. The retention fund lasts nine years, and schools must meet academic benchmarks to use it.",
+      "The part that changes how the two SEC programs do business arrives later. The federal ban on schools, collectives and conferences paying athletes in ways that get around the cap does not take effect until Jan. 1, 2028, CBS Sports reported. Yahoo Sports reported that NIL agreements with school-affiliated third parties count against the revenue-share cap starting that same date, giving schools a one-year runway to end such methods. Until then, booster-funded deals sit outside the ceiling.",
+      "That runway matters in Starkville, where the roster is being rebuilt around quarterback Kamario Taylor. The Clarion Ledger reported Taylor announced his return for 2027, and that Mississippi State went 5-7 in Jeff Lebby's third season, ending with a 41-17 loss at Ole Miss in the Egg Bowl on Nov. 27. The Clarion Ledger also reported the transfer portal opens Jan. 4 and closes Jan. 13.",
+      "The transfer rule is the other half of the law. Yahoo Sports reported athletes get one transfer without losing eligibility, with extra free transfers if a head coach leaves, a sport is discontinued, an athlete graduates or is a victim of assault or harassment. A second transfer otherwise costs a year of eligibility. Yahoo Sports also reported the rule is not expected to be retroactive: upon signing, athletes who have previously transferred would get one free transfer.",
+      "Mississippi's own NIL statute loses its grip on these questions. Yahoo Sports reported the act preempts state laws that conflict with it, and CBS Sports reported states can no longer regulate how the NCAA, conferences and schools set NIL, transfer and eligibility rules, though state contract, tort, civil rights and criminal law still apply. Mississippi loosened its law in 2022, when Gov. Tate Reeves signed Senate Bill 2690, which let schools facilitate NIL opportunities for athletes. Forbes reported Mississippi lawmakers considered an NIL income tax exemption this year, but it did not pass.",
+      "Coaches are covered too. Yahoo Sports reported that at schools with an annual budget of at least $80 million, school-funded buyouts to a coach or general manager cannot exceed that person's annual average salary. It also reported FBS head coaches and coordinators cannot leave before their season ends, including postseason games, to begin duties at another school. Collectives cannot pay high school athletes before they sign with a college.",
+      "What's next: Trump's signature, which Yahoo Sports reported is likely to come at the site of a College Football Playoff game on New Year's Day. Once signed, schools are expected to have an expanded $49 million cap to finish the academic year through June, with another $49 million cap available for the 2027-28 academic year that starts July 1, according to Yahoo Sports. Mississippi State's next roster step comes when the transfer portal opens Jan. 4.",
+    ],
+  },
+  {
     slug: "madison-county-hotel-pracon-60-day-extension-lien",
     title: "Madison County Gave Its Hotel Developer 60 More Days. The Lien It Holds Is the Reason.",
     seoTitle: "Madison County: 60-day hotel extension over lien",
