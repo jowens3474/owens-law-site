@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { GUIDES } from "@/lib/guides";
+import { GUIDES, GUIDE_GROUPS } from "@/lib/guides";
 import { formatDay } from "@/lib/central-time";
 import { site } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
@@ -46,7 +46,7 @@ export default function GuidesPage() {
   };
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
+    <div className="mx-auto max-w-5xl px-4 py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -61,24 +61,35 @@ export default function GuidesPage() {
         <p className="mt-3 font-sans text-lg text-muted">{DEK}</p>
       </header>
 
-      <ul className="divide-y divide-rule">
-        {GUIDES.map((g) => (
-          <li key={g.href} className="py-6">
-            <Link
-              href={g.href}
-              className="font-serif text-2xl font-bold leading-snug hover:text-crimson"
-            >
-              {g.label}
-            </Link>
-            <p className="mt-2 font-sans text-base leading-relaxed">{g.summary}</p>
-            <p className="mt-1 font-sans text-sm text-muted">
-              {g.checked
-                ? `Facts last checked ${formatDay(g.checked, { weekday: false })}.`
-                : g.liveNote}
-            </p>
-          </li>
-        ))}
-      </ul>
+      {GUIDE_GROUPS.map((group) => (
+        <section key={group} className="mt-10">
+          <h2 className="border-b border-rule pb-2 font-sans text-xs font-bold uppercase tracking-[0.2em] text-crimson">
+            {group}
+          </h2>
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+            {GUIDES.filter((g) => g.group === group).map((g) => (
+              <li key={g.href}>
+                <Link
+                  href={g.href}
+                  className="block h-full border border-rule p-4 hover:border-crimson focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-crimson"
+                >
+                  <span className="block font-serif text-xl font-bold leading-snug">
+                    {g.label}
+                  </span>
+                  <span className="mt-2 block font-sans text-base leading-relaxed">
+                    {g.summary}
+                  </span>
+                  <span className="mt-2 block font-sans text-sm text-muted">
+                    {g.checked
+                      ? `Facts last checked ${formatDay(g.checked, { weekday: false })}.`
+                      : g.liveNote}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
 
       <p className="mt-6 border-t border-rule pt-5 font-sans text-sm text-muted">
         See something out of date on a guide?{" "}
