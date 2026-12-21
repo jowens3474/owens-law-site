@@ -146,3 +146,9 @@ body {
     line-height: 1.65;
   }
 }
+
+/* Measure: ch is taken from the paragraph's own serif face. */
+.prose-article p,
+.prose-plain p {
+  max-width: 68ch;
+}
