@@ -69,3 +69,27 @@ test("the scout prompt carries what is already published and the tips, and the r
   assert.match(SCOUT_SYSTEM_PROMPT, /cannot call, email, interview, ask for comment or file a records request/);
   assert.match(scoutUserPrompt({ today: "2026-11-18", weekday: "Wednesday" }), /\(no tips today\)/);
 });
+
+test("the scout prompt leads with Jackson State and the City of Jackson and keeps Ole Miss and Mississippi State to the listed angles", () => {
+  const p = SCOUT_SYSTEM_PROMPT;
+  assert.match(p, /Priority: Jackson State and the City of Jackson/);
+  assert.match(p, /the stadium, the UMMC land, city partnerships/);
+  for (const topic of ["IHL", "athletics finances", "public-private deals", "NIL law", "stadium and facility funding", "economic impact claims"]) {
+    assert.ok(p.includes(topic), `core beat names ${topic}`);
+  }
+  assert.match(p, /Ole Miss and Mississippi State appear only where an idea intersects with economics, business, education, governance or statewide developments/);
+  assert.ok(p.indexOf("Jackson State and the City of Jackson") < p.indexOf("Ole Miss and Mississippi State"), "JSU and the city come first");
+  assert.doesNotMatch(p, /Ole Miss and Mississippi State first/);
+});
+
+test("the scout prompt excludes recaps, previews, recruiting and routine coaching churn, and may return no ideas", () => {
+  const p = SCOUT_SYSTEM_PROMPT;
+  assert.match(p, /NOT the beat: game recaps, game previews, recruiting, and routine assistant-coach churn/);
+  assert.match(p, /A coaching idea qualifies only with a contract, money or public-institution angle/);
+  assert.doesNotMatch(p, /a recruiting flip|a staff firing|attendance, a defense/);
+  assert.match(p, /return \{"ideas": \[\]\}/);
+  assert.doesNotMatch(p, /Give 5 or 6/);
+  // The desk's "No ideas today" fallback relies on an empty list formatting to nothing.
+  assert.deepEqual(parseScoutIdeas('{"ideas": []}'), []);
+  assert.deepEqual(formatIdeas(parseScoutIdeas('{"ideas": []}')), []);
+});
