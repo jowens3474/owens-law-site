@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { getFromTheArchive, formatDate } from "@/lib/posts";
 import { categories, site } from "@/lib/site";
@@ -6,18 +5,8 @@ import { pro } from "@/lib/pro";
 import { GUIDES, SIDEBAR_GUIDE_COUNT } from "@/lib/guides";
 import NewsletterSignup from "./NewsletterSignup";
 
-const orderSubject = "STOKES Hat order";
-const orderBody = `Hi —
-
-I'd like to order [quantity] STOKES hat(s).
-
-Name:
-Shipping address:
-
-Thanks!`;
-const orderHref = `mailto:${site.email}?subject=${encodeURIComponent(
-  orderSubject,
-)}&body=${encodeURIComponent(orderBody)}`;
+// The right-hand column: newsletter sign-up, membership, guides, archive,
+// sections and the tip line.
 
 export default function Sidebar() {
   const archive = getFromTheArchive(5);
@@ -131,33 +120,6 @@ export default function Sidebar() {
           className="mt-3 inline-block font-sans text-sm font-bold uppercase tracking-wide text-crimson hover:text-crimson-bright"
         >
           {site.email}
-        </a>
-      </section>
-
-      <section className="glow-card border border-rule p-5">
-        <h2 className="border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink">
-          Shop
-        </h2>
-        <Image
-          src="/stokes-hat.png"
-          alt="Black structured baseball cap with white embroidered STOKES lettering."
-          width={800}
-          height={600}
-          className="mt-4 h-auto w-full bg-white p-3"
-        />
-        <p className="mt-4 font-serif text-xl font-black">STOKES Hat</p>
-        <p className="mt-1 font-sans text-sm text-muted">
-          $25 · Black structured cap, white embroidery. One size, adjustable
-          strap.
-        </p>
-        <p className="mt-2 font-sans text-xs text-muted">
-          Flat $5 shipping (US only). All sales final.
-        </p>
-        <a
-          href={orderHref}
-          className="mt-4 inline-block bg-ink px-4 py-3 font-sans text-sm font-bold uppercase tracking-wide text-newsprint transition-colors hover:bg-crimson"
-        >
-          Order by email →
         </a>
       </section>
     </aside>
