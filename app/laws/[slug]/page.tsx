@@ -1,3 +1,4 @@
+import { preloadArticleFont } from "@/app/components/preloadArticleFont";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -58,6 +59,7 @@ export async function generateMetadata({
 }
 
 export default async function LawPage({ params }: PageProps<"/laws/[slug]">) {
+  preloadArticleFont();
   const { slug } = await params;
   const law = getLawBySlug(slug);
   if (!law) {

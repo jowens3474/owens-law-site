@@ -1,3 +1,4 @@
+import { preloadArticleFont } from "@/app/components/preloadArticleFont";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
@@ -26,6 +27,7 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
+  preloadArticleFont();
   // The court rulings clause waits for the first published ruling.
   const hasRulings = getAllRulings().length > 0;
   return (

@@ -1,3 +1,4 @@
+import { preloadArticleFont } from "@/app/components/preloadArticleFont";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pro } from "@/lib/pro";
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
 };
 
 export default function ProWelcomePage() {
+  preloadArticleFont();
   return (
     <div className="mx-auto max-w-2xl px-4 py-16">
       <p className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">{pro.name}</p>

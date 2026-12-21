@@ -30,7 +30,7 @@ export default function GuidesBlock() {
       </ul>
       <Link
         href="/guides"
-        className="mt-3 inline-block font-sans text-xs font-bold uppercase tracking-wide text-crimson hover:text-crimson-bright"
+        className="mt-3 inline-flex min-h-11 items-center font-sans text-xs font-bold uppercase tracking-wide text-crimson hover:text-crimson-bright"
       >
         All guides →
       </Link>

@@ -13,8 +13,8 @@ export default function SummaryBox({
         The short version
       </h2>
       <ul className="mt-3 list-disc space-y-2 pl-5 font-sans text-base text-ink">
-        {summary.points.map((p) => (
-          <li key={p}>{p}</li>
+        {summary.points.map((p, i) => (
+          <li key={`${i}-${p}`}>{p}</li>
         ))}
       </ul>
       <p className="mt-3 font-sans text-xs text-muted">

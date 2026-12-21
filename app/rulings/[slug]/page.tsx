@@ -1,3 +1,4 @@
+import { preloadArticleFont } from "@/app/components/preloadArticleFont";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -63,6 +64,7 @@ export async function generateMetadata({
 }
 
 export default async function RulingPage({ params }: PageProps<"/rulings/[slug]">) {
+  preloadArticleFont();
   const { slug } = await params;
   const ruling = getRulingBySlug(slug);
   if (!ruling) {

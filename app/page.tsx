@@ -251,7 +251,7 @@ export default function Home() {
         </div>
 
         <div className="lg:col-span-4 lg:border-l lg:border-rule lg:pl-6">
-          <Sidebar />
+          <Sidebar showGuides={false} />
         </div>
       </div>
     </div>
