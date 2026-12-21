@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:33:28.649Z",
+ "updated": "2026-12-21T19:41:39.462Z",
  "meetings": [
   {
    "id": "sw412903",
@@ -3057,6 +3057,535 @@
      "start": 2046
     }
    ]
+  },
+  {
+   "id": "sw403136",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-10-06",
+   "duration": 6693,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/403136",
+   "agenda": "https://jacksonms.new.swagit.com/videos/403136/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-21T19:39:56.272Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 15476,
+   "indexed": true,
+   "summary": "The council tabled an order to declare three Pearl River parcels surplus and authorize an option sale, after members raised concerns that the $1,000 option and $111,000 purchase price undervalue land that could become far more valuable if a casino or One Lake project proceeds. It approved a $105,000 right-of-way and median maintenance contract with Wescole Services over Councilwoman Clay's objection that the money could fund permanent public works hires, and approved a $4.7 million claims docket and payroll. The council also approved several grant applications, a settlement in Jessica Mason v. City of Jackson, a litter-removal agreement with Coxwell & Associates, and resolutions on dyslexia and domestic violence awareness. Public comment was dominated by residents urging a longer data center moratorium and more community engagement; the interim CAO said a draft ordinance is still being reviewed and public hearings will precede any vote.",
+   "topics": [
+    {
+     "title": "Call to order and announcements",
+     "start": 0,
+     "note": "The president called the meeting to order at 10:03 a.m.; a member announced the State of the City address on October 13 at 4 p.m. at the Jackson Convention Center."
+    },
+    {
+     "title": "Invocation and Pledge of Allegiance",
+     "start": 40,
+     "note": "Pastor Zachary Mullins of Lynch Street CME Church gave the invocation, followed by the Pledge of Allegiance."
+    },
+    {
+     "title": "Public comments: data center moratorium",
+     "start": 181,
+     "note": "Erin Shirley Ory, Logan McClinton, Candace Abdul-Tawwab, and Sydney Armstrong urged the council to extend the data center moratorium, hold public hearings, and disclose water and wastewater terms."
+    },
+    {
+     "title": "Public comments: street conditions near Waste Management",
+     "start": 427,
+     "note": "J.J. Thompson described dangerous street conditions, cave-ins, and lack of lighting near Waste Management on Country Club Drive and asked for city help."
+    },
+    {
+     "title": "Public comments: JPD complaint",
+     "start": 1319,
+     "note": "James Taylor said he had received death threats and had been unable to obtain a police report; the council referred him to JPD staff."
+    },
+    {
+     "title": "Consent agenda",
+     "start": 1417,
+     "note": "The consent agenda, including approval of prior meeting minutes, was enacted by one motion without separate discussion."
+    },
+    {
+     "title": "Solid waste facility disposal fee ordinance",
+     "start": 1457,
+     "note": "The council adopted an ordinance amending landfill disposal fees to use scale-based measurement; one member abstained."
+    },
+    {
+     "title": "Claims docket",
+     "start": 1500,
+     "note": "The council approved a claims docket of $4,729,990.91; the CFO listed the four largest claims, including $870,573 to Richards Disposal and $506,936.72 to MV Contract Transportation."
+    },
+    {
+     "title": "Payroll",
+     "start": 1580,
+     "note": "The council approved gross payroll and payroll deduction claims."
+    },
+    {
+     "title": "Downtown Jackson BID district plan hearing",
+     "start": 1629,
+     "note": "The council set a public hearing for the Downtown Jackson Business Improvement District district plan; the vote was 4-2."
+    },
+    {
+     "title": "Cityworks license renewal with Azteca Systems",
+     "start": 1674,
+     "note": "The council ratified a 12-month renewal of the Cityworks license and maintenance agreement for 311 constituent service requests; the 311 manager said quarterly ward-level reports are provided."
+    },
+    {
+     "title": "State of the City event license agreement",
+     "start": 1859,
+     "note": "The council authorized an event license agreement with the Jackson Convention Complex for the October 13, 2026 State of the City address at no cost to the city."
+    },
+    {
+     "title": "Byrne JAG grant application",
+     "start": 1899,
+     "note": "The council authorized a grant application to the U.S. Department of Justice for the FY2026 Edward Byrne Memorial Justice Assistance Grant requesting $215,111."
+    },
+    {
+     "title": "Crisis response training grant application",
+     "start": 1951,
+     "note": "The council authorized a Bureau of Justice Assistance FY2026 crisis response training grant application requesting $650,000."
+    },
+    {
+     "title": "COSSUP opioid grant ratification",
+     "start": 1991,
+     "note": "The council did not act on ratification of a $1.3 million COSSUP grant application because JPD had withdrawn the item."
+    },
+    {
+     "title": "Jackson Zoo debris removal payment",
+     "start": 2074,
+     "note": "The council ratified a $7,000 payment to Peoples Place Enterprise for tree and limb debris removal at the Jackson Zoo; members discussed keeping the zoo's $1 million budget allocation earmarked."
+    },
+    {
+     "title": "Crime Gun Intelligence Center grant application",
+     "start": 2169,
+     "note": "The council ratified a Bureau of Justice Assistance FY2026 Crime Gun Intelligence Center Integration Initiative grant application requesting $300,000; JPD officials discussed drug activity reporting through 311 and precinct captains."
+    },
+    {
+     "title": "USGS water resources joint funding agreement",
+     "start": 2405,
+     "note": "The council authorized the mayor to execute the FY2027 joint funding agreement with the U.S. Geological Survey for water resources investigations."
+    },
+    {
+     "title": "CivilTech engineering amendment for resurfacing",
+     "start": 2448,
+     "note": "The council approved Amendment No. 1 with CivilTech for construction engineering and inspection on the Beasley Road/NW Industrial Parkway/NW Progress Parkway resurfacing project; Stokes raised county paving concerns."
+    },
+    {
+     "title": "Wescole right-of-way and median maintenance contract",
+     "start": 2520,
+     "note": "The council approved a $105,000 contract with Wescole Services for right-of-way and median maintenance through March 31, 2027, over Clay's objection that the funds could hire permanent public works staff; the vote was 6-1."
+    },
+    {
+     "title": "Airport grant for Chicago O'Hare service",
+     "start": 2892,
+     "note": "The council authorized the Jackson Municipal Airport Authority to accept a U.S. Department of Transportation grant to restore air service between Jackson-Medgar Wiley Evers International Airport and Chicago O'Hare; the vote was 6-1."
+    },
+    {
+     "title": "Jessica Mason settlement",
+     "start": 2940,
+     "note": "The council authorized full and final settlement of all claims in Jessica Mason v. City of Jackson in the U.S. District Court for the Southern District of Mississippi; one member opposed."
+    },
+    {
+     "title": "Coxwell & Associates High Street litter removal agreement",
+     "start": 2980,
+     "note": "The council authorized an agreement with Coxwell & Associates PLLC for litter and debris removal on the High Street corridor; members asked for consistent signage rules for adopt-a-street donors."
+    },
+    {
+     "title": "Pearl River parcels surplus and option sale",
+     "start": 3420,
+     "note": "The council tabled an order declaring three parcels near the Pearl River on Highway 55 surplus and authorizing an option sale for $1,000 with a $111,000 purchase price, citing possible casino or One Lake value and prior Xanadu history."
+    },
+    {
+     "title": "Farish Street precinct and signage resolution",
+     "start": 4822,
+     "note": "The council adopted a resolution supporting reopening the Farish Street police precinct and installing one-way and do-not-enter signs; the police chief suggested a public safety plan rather than a substation."
+    },
+    {
+     "title": "Dyslexia Awareness Month resolution",
+     "start": 5057,
+     "note": "The council adopted a resolution recognizing October as Dyslexia Awareness Month and October 8 as Dyslexia Day."
+    },
+    {
+     "title": "Domestic Violence Awareness Month resolution",
+     "start": 5468,
+     "note": "The council adopted a resolution recognizing October 2026 as Domestic Violence Awareness Month and honored Eva Jones of Butterflies by Grace, Defined by Faith."
+    },
+    {
+     "title": "Privilege tax monthly report",
+     "start": 5823,
+     "note": "The council received the monthly report of privilege taxes required under Section 27-17-501 of the Mississippi Code."
+    },
+    {
+     "title": "Crawford Street and Ludlow Avenue four-way stop",
+     "start": 5878,
+     "note": "Stokes said a promised four-way stop or roundabout at Crawford Street and Ludlow Avenue has not been installed and vehicles repeatedly strike a fourplex."
+    },
+    {
+     "title": "Home repair assistance discussion",
+     "start": 5978,
+     "note": "Stokes asked whether city funds or grants are available to help elderly homeowners with repairs; the interim CAO said planning staff would follow up."
+    },
+    {
+     "title": "North Flag Chapel road repair discussion",
+     "start": 6094,
+     "note": "Clay said the county is willing to contribute $250,000 toward a $1,070,000 repair of Flag Chapel Road from Northside Drive to Clinton Boulevard and asked the city to find the remaining $820,000."
+    },
+    {
+     "title": "Key performance indicators presentation",
+     "start": 6280,
+     "note": "Consultant Michael Thomas presented a Munistats-style KPI reporting process for city departments, with monthly reports to the mayor and baseline data before targets are set."
+    },
+    {
+     "title": "Executive session and adjournment",
+     "start": 6556,
+     "note": "The council entered executive session to discuss a legal matter and reported no official action; the meeting was adjourned after closing comments."
+    }
+   ],
+   "people": [
+    "Zachary Mullins",
+    "Erin Shirley Ory",
+    "J.J. Thompson",
+    "Logan McClinton",
+    "Candace Abdul-Tawwab",
+    "Sydney Armstrong",
+    "Drew Martin",
+    "James Taylor",
+    "Jillian Caldwell",
+    "Andy Boone",
+    "Lorenzo Anderson",
+    "Chief Bratton",
+    "Michael Thomas",
+    "Eva Jones",
+    "Tony Smith",
+    "Robert Walker",
+    "Billy Sims",
+    "Earl Jones",
+    "Councilman Stokes",
+    "Councilwoman Clay",
+    "Councilman Foote",
+    "Councilman Parkinson",
+    "Councilman Grizzell"
+   ],
+   "money": [
+    "$4,729,990.91 claims docket",
+    "$870,573 to Richards Disposal for August 2026 residential waste collection",
+    "$506,936.72 to MV Contract Transportation for July 2026 fixed route monthly fee",
+    "$479,935 to Key Risk Insurance Company for workers' annual premium",
+    "$309,727.88 to Metro Jackson Convention and Visitors Bureau for September 2026 transfer taxes",
+    "$215,111 FY2026 Edward Byrne Memorial Justice Assistance Grant request",
+    "$650,000 FY2026 crisis response training grant request",
+    "$1,300,000 COSSUP grant application",
+    "$7,000 to Peoples Place Enterprise for Jackson Zoo tree and limb debris removal",
+    "$300,000 FY2026 Crime Gun Intelligence Center Integration Initiative grant request",
+    "$105,000 Wescole Services right-of-way and median maintenance contract",
+    "$1,000 option price for Pearl River parcels",
+    "$111,000 purchase price for Pearl River parcels",
+    "$250,000 county contribution toward Flag Chapel Road repair",
+    "$1,070,000 total cost to repair Flag Chapel Road",
+    "$820,000 city share sought for Flag Chapel Road repair",
+    "$1 million budget allocation for the Jackson Zoo"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda",
+     "outcome": "passed",
+     "start": 1417
+    },
+    {
+     "item": "Solid waste facility disposal fee ordinance",
+     "outcome": "passed",
+     "start": 1457
+    },
+    {
+     "item": "Claims docket",
+     "outcome": "passed",
+     "start": 1500
+    },
+    {
+     "item": "Payroll",
+     "outcome": "passed",
+     "start": 1580
+    },
+    {
+     "item": "Downtown Jackson BID district plan public hearing",
+     "outcome": "passed",
+     "start": 1629
+    },
+    {
+     "item": "Cityworks license renewal with Azteca Systems",
+     "outcome": "passed",
+     "start": 1674
+    },
+    {
+     "item": "State of the City event license agreement",
+     "outcome": "passed",
+     "start": 1859
+    },
+    {
+     "item": "Byrne JAG grant application",
+     "outcome": "passed",
+     "start": 1899
+    },
+    {
+     "item": "Crisis response training grant application",
+     "outcome": "passed",
+     "start": 1951
+    },
+    {
+     "item": "COSSUP grant ratification",
+     "outcome": "unclear",
+     "start": 1991
+    },
+    {
+     "item": "Jackson Zoo debris removal payment",
+     "outcome": "passed",
+     "start": 2074
+    },
+    {
+     "item": "Crime Gun Intelligence Center grant application",
+     "outcome": "passed",
+     "start": 2169
+    },
+    {
+     "item": "USGS water resources joint funding agreement",
+     "outcome": "passed",
+     "start": 2405
+    },
+    {
+     "item": "CivilTech engineering amendment",
+     "outcome": "passed",
+     "start": 2448
+    },
+    {
+     "item": "Wescole right-of-way and median maintenance contract",
+     "outcome": "passed",
+     "start": 2520
+    },
+    {
+     "item": "Airport grant for Chicago O'Hare service",
+     "outcome": "passed",
+     "start": 2892
+    },
+    {
+     "item": "Jessica Mason settlement",
+     "outcome": "passed",
+     "start": 2940
+    },
+    {
+     "item": "Coxwell & Associates High Street litter removal agreement",
+     "outcome": "passed",
+     "start": 2980
+    },
+    {
+     "item": "Pearl River parcels surplus and option sale",
+     "outcome": "tabled",
+     "start": 3420
+    },
+    {
+     "item": "Farish Street precinct and signage resolution",
+     "outcome": "passed",
+     "start": 4822
+    },
+    {
+     "item": "Dyslexia Awareness Month resolution",
+     "outcome": "passed",
+     "start": 5057
+    },
+    {
+     "item": "Domestic Violence Awareness Month resolution",
+     "outcome": "passed",
+     "start": 5468
+    },
+    {
+     "item": "Motion to enter executive session",
+     "outcome": "passed",
+     "start": 6556
+    }
+   ]
+  },
+  {
+   "id": "sw402919",
+   "source": "swagit",
+   "body": "Jackson City Council Public Works Committee",
+   "title": "Public Works",
+   "date": "2026-10-05",
+   "duration": 4053,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/402919",
+   "agenda": "https://jacksonms.new.swagit.com/videos/402919/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-21T19:40:59.304Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 9814,
+   "indexed": true,
+   "summary": "The Public Works Committee reviewed the 1% Sales Tax Program, with Director Lorenzo Anderson reporting roughly $195 million in capital projects and Phase 1A complete, 1B about 60% and 1C about 90% done, with Phase 2 design underway under a $550,000 commission allocation. Commission member Pete Perry said the commission has obligated $16 million for Phase 2 construction and that the 2020 $35 million sales tax bond is fully committed, leaving about $4-5 million in modernization bond funds for new projects. Council members pressed for a street prioritization formula and criticized the lack of a rating system, and the item was carried to the next meeting. HR Director Toya Martin reported 24 Public Works vacancies with seven actively recruited, and the committee urged reclassifying vacancies toward engineering and striping positions. The Blight Team's week-one plan began that morning, limited to right-of-ways, lot clearing and open dumps until a roughly $400,000 dozer arrives around December 1.",
+   "topics": [
+    {
+     "title": "1% Sales Tax Program overview",
+     "start": 80,
+     "note": "Anderson said the 1% commission funds roughly $11-12 million per phase; Phase 1A is complete, 1B about 60% and 1C about 90% complete, targeted for year-end pending weather."
+    },
+    {
+     "title": "Phase 2 design and term bids",
+     "start": 208,
+     "note": "The commission approved $550,000 for Phase 2 design with EJES; Anderson said the city may use term bids or the current contractor ADCAMP for nearby streets."
+    },
+    {
+     "title": "Capital projects spreadsheet",
+     "start": 350,
+     "note": "Anderson said the city has about $195 million in capital improvement projects across 1%, CCID, FHWA, MDOT and DEQ funding, including Medgar Evers at $42 million and Woodrow Wilson at $7 million."
+    },
+    {
+     "title": "Bridge closures and detours",
+     "start": 462,
+     "note": "Anderson said detours follow MUTCD standards and run up to about 20-25 minutes, citing a 10-mile, 20-minute detour on Dixon Road; the state's annual inspections trigger closures."
+    },
+    {
+     "title": "Proactive bridge inspection proposal",
+     "start": 685,
+     "note": "Parkinson asked whether the city could assess its own bridges; Anderson cited axle-weight limits as a signal and said funding is the constraint, noting May Street needs $6-7 million."
+    },
+    {
+     "title": "Elton Road schedule",
+     "start": 838,
+     "note": "Brown-Thomas asked about the January pushback; Anderson said design by IMS is due end of October, MDOT review in November and advertising in December, with no risk to the three-year funding deadline."
+    },
+    {
+     "title": "ADCAMP contract and competitive bidding",
+     "start": 946,
+     "note": "Parkinson questioned extending the 2024 ADCAMP contract; City Attorney Terry Williamson said same work at same unit prices is likely safe, while Parkinson called long extensions legally questionable."
+    },
+    {
+     "title": "Old Canton Road funding",
+     "start": 1338,
+     "note": "Foote and Perry discussed the county's roughly $3.5 million CMPDD award against a $10 million estimate; the 1% commission committed $1 million for engineering, and the city wants a hybrid project including signals and sidewalks."
+    },
+    {
+     "title": "St. Andrews Drive county funds",
+     "start": 1619,
+     "note": "Foote said about $96,000 the county offered for resurfacing near St. Andrews Drive should be used before it lapses at year-end."
+    },
+    {
+     "title": "Monument Street status",
+     "start": 1725,
+     "note": "Anderson said the spreadsheet entry was outdated: Monument Street has been advertised, bid and awarded, with the contractor expected to start in mid-to-late October."
+    },
+    {
+     "title": "Bond funds available for new projects",
+     "start": 1850,
+     "note": "Anderson said the $40 million modernization bond has $31 million under contract and about $4-5 million left for bridge clearing; Perry said the 2020 $35 million sales tax bond is fully committed."
+    },
+    {
+     "title": "Phase 2 commission obligations",
+     "start": 2024,
+     "note": "Williamson said the Special Sales Tax Commission has obligated $16 million for Phase 2 construction and $550,000 for engineering, per Perry."
+    },
+    {
+     "title": "History of the sales tax bond",
+     "start": 2119,
+     "note": "Perry said the 2020 $35 million bond paid for Riverside Drive, Medgar Evers Drive and West Capitol Street, and about $5 million left unspent was redirected to empty the account."
+    },
+    {
+     "title": "How streets were selected",
+     "start": 2333,
+     "note": "Perry said Phase 1 streets came from a survey of homeowners associations, with about 62 of 95 responding, and that the commission does not select by ward."
+    },
+    {
+     "title": "Street rating and prioritization debate",
+     "start": 2570,
+     "note": "Clay proposed rating streets and allocating by worst condition; Perry opposed ward-based selection, and the committee asked Anderson to bring a prioritization formula to the next meeting."
+    },
+    {
+     "title": "Phase 2 speed and engineering requirement",
+     "start": 2893,
+     "note": "Anderson said state law requires engineering for work over $150,000 and that only about two to three months of paving weather remain; the committee asked for verification of the $16 million construction figure."
+    },
+    {
+     "title": "Public Works vacancies",
+     "start": 3110,
+     "note": "HR Director Toya Martin reported 24 Public Works vacancies, including bridges and drainage, landfill, fleet and grounds positions, with seven actively recruited."
+    },
+    {
+     "title": "Job listings on city website",
+     "start": 3259,
+     "note": "Brown-Thomas said residents could not find Public Works listings; Martin said jobs are under 'apply for jobs' and can be filtered by department, and agreed to ask IT to simplify."
+    },
+    {
+     "title": "Engineering and support staff",
+     "start": 3424,
+     "note": "Foote raised the loss of engineering staff and institutional knowledge; Interim CAO Drew Martin agreed more engineers are needed and said positions should be posted and recruited."
+    },
+    {
+     "title": "Reclassification and pay retention",
+     "start": 3534,
+     "note": "Anderson said he is working with HR to reclassify vacancies and address pay so staff are not lost to MDOT; Martin said departments can reclassify within budget and larger changes need Council approval."
+    },
+    {
+     "title": "Striping crew shortage",
+     "start": 3694,
+     "note": "A council member said the city has only one person doing road striping and called it a safety priority; Anderson said it is high on his list."
+    },
+    {
+     "title": "Blight Team week one",
+     "start": 3844,
+     "note": "Anderson said the Blight Team's week-one plan started that morning, focusing on right-of-ways, line-of-sight, lot clearing and open dumps until a roughly $400,000 dozer arrives around December 1."
+    },
+    {
+     "title": "State blight reimbursement proposal",
+     "start": 3930,
+     "note": "A council member said the lieutenant governor mentioned a state plan to reimburse the city $1,000 per property cleaned up or demolished."
+    },
+    {
+     "title": "KPIs deferred",
+     "start": 4020,
+     "note": "The committee said Michael Thomas was expected to present the Public Works KPI handout, but the meeting adjourned without that discussion."
+    }
+   ],
+   "people": [
+    "Lorenzo Anderson",
+    "Vernon Hartley",
+    "Brian Grizzell",
+    "Kevin Parkinson",
+    "Lashia Brown-Thomas",
+    "Ashby Foote",
+    "Montyne Clay",
+    "Terry Williamson",
+    "Pete Perry",
+    "Toya Martin",
+    "Drew Martin",
+    "Michael Thomas",
+    "Carwell"
+   ],
+   "money": [
+    "$11-12 million per phase for the 1% Sales Tax Program",
+    "$550,000 approved by the 1% commission for Phase 2 design",
+    "$195 million in total capital improvement projects",
+    "$42 million Medgar Evers resurfacing project",
+    "$7 million Woodrow Wilson project",
+    "$2 million Officer Kessler bridge",
+    "$6-7 million needed for May Street bridge",
+    "$125-150 per ton asphalt pricing",
+    "$117 per ton for Phase 1C",
+    "$100,000-$200,000 mobilization charge",
+    "$3.5 million CMPDD award for Old Canton Road",
+    "$10 million estimated Old Canton Road project",
+    "$1 million 1% sales tax engineering for Old Canton Road",
+    "$96,000 county funds offered for St. Andrews Drive resurfacing",
+    "$40 million modernization bond",
+    "$31 million of modernization bond under contract",
+    "$4-5 million remaining modernization bond funds",
+    "$35 million 2020 sales tax bond",
+    "$4 million per year sales tax revenue paying the bond",
+    "$5 million left in the bond fund redirected to Phase 1B/1C",
+    "$3.5 million originally obligated for Phase 2",
+    "$12-13 million obligated for Phase 2 streets",
+    "$16 million obligated by the commission for Phase 2 construction",
+    "$150,000 engineering threshold under state law",
+    "$45,000 starting pay versus $80,000 at MDOT",
+    "$400,000 dozer for the landfill",
+    "$1,000 per property state blight reimbursement proposal"
+   ],
+   "votes": []
   },
   {
    "id": "sw402246",
