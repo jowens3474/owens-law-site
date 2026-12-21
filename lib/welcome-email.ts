@@ -29,9 +29,14 @@ function escapeHtml(s: string): string {
     .replace(/'/g, "&#39;");
 }
 
-/** Stable per-address key so a double-submit does not send two welcomes. */
-export function welcomeIdempotencyKey(email: string): string {
-  const hex = createHash("sha256").update(email.trim().toLowerCase()).digest("hex");
+/**
+ * Stable per-address key so a double-submit does not send two welcomes.
+ * SHA-256 of audienceId:email, so no raw address appears (72 chars).
+ */
+export function welcomeIdempotencyKey(audienceId: string, email: string): string {
+  const hex = createHash("sha256")
+    .update(`${audienceId}:${email.trim().toLowerCase()}`)
+    .digest("hex");
   return `welcome-${hex}`;
 }
 
