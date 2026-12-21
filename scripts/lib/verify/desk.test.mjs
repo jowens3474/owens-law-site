@@ -178,3 +178,16 @@ test("sourcesFromUrls keeps http(s) only, drops fragments and repeats, caps the 
   assert.deepEqual(sourcesFromUrls(urls), [{ url: "https://a.gov/x" }, { url: "http://b.gov/" }]);
   assert.equal(sourcesFromUrls(Array.from({ length: 30 }, (_, i) => `https://a.gov/${i}`)).length, 12);
 });
+
+test("a failed verifier call seals modelError (never failed_generation content) and a clean run has none", async () => {
+  const lastError = { status: 400, type: "invalid_request_error", code: "json_validate_failed", hasFailedGeneration: true, message: "Failed to generate JSON" };
+  const failing = Object.assign(async () => { throw new Error("verifier HTTP 400"); }, {
+    usage: { calls: 1, failures: 1, retries: 0, promptTokens: 0, completionTokens: 0, unmeteredFailures: 1 },
+    lastError,
+  });
+  const bad = await run({ mode: "shadow", over: { model: failing } });
+  assert.equal(bad.result.publish, true);
+  assert.deepEqual(bad.opened.modelError, lastError);
+  const clean = await run({ mode: "shadow" });
+  assert.equal("modelError" in clean.opened, false);
+});

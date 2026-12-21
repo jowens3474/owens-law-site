@@ -89,3 +89,27 @@ Run the tests with `node --test "scripts/lib/verify/*.test.mjs"`.
 - Negation and antonyms ("approved" vs "rejected") are not detected in code.
 - Figures are not bound to their subject ("the plant cost 4 million" vs the library).
 - Claims are not matched to the specific cited source; evidence is pooled.
+
+## Failed verifier calls
+
+When a verifier call fails, the sealed record carries `modelError`:
+`{status, type, code, hasFailedGeneration, message}`. `type` and `code` are the
+provider error type and code (`[A-Za-z0-9_.-]{1,64}`); `message` is the
+provider message with ids, emails and key-like tokens redacted, whitespace
+collapsed and cut to 300 characters. `hasFailedGeneration` says only whether
+the provider returned a `failed_generation`; its content (the model raw output,
+which may contain story text) is never stored. `usage.unmeteredFailures` counts
+failed calls that reported no token use, so a failed call is unknown, not zero.
+
+Status of the production HTTP 400: the most likely cause (medium confidence,
+not confirmed against Groq) is `json_validate_failed`, raised when gpt-oss-120b
+in `json_object` mode produces output Groq validator rejects during claim
+extraction. The request now sets `max_completion_tokens: 8192` and, for
+`openai/gpt-oss*` models, `reasoning_effort: "low"`. A 400 with code
+`json_validate_failed` is retried once without `response_format` (counted in
+`usage.retries`); any other 400, or a failed retry, is sealed in `modelError`.
+`VERIFY_MODE` stays `shadow`.
+
+Acceptance: the next autopilot or Morning Brief sealed record shows claims > 0
+and nonzero `promptTokens`. If it still fails, its `modelError.code` and message
+name the real cause; that is new information, not a repeat failure.
