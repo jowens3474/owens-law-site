@@ -20,6 +20,7 @@ import {
 } from "@/lib/senate-race";
 import ArticleImage from "./components/ArticleImage";
 import Sidebar from "./components/Sidebar";
+import GuidesBlock from "./components/GuidesBlock";
 import ComingUp from "./components/ComingUp";
 import LawsRail from "./components/LawsRail";
 import RulingsRail from "./components/RulingsRail";
@@ -102,7 +103,7 @@ export default function Home() {
       {SENATE_RACE.showBanner && (
         <Link
           href={`/${SENATE_RACE.slug}`}
-          className="mb-6 block border-y-2 border-crimson bg-paper px-4 py-3 hover:bg-white"
+          className="mb-6 block border-y-2 border-crimson bg-paper px-4 py-3 hover:bg-newsprint"
         >
           <p className="flex items-center gap-2 font-sans text-[0.68rem] font-bold uppercase tracking-widest text-crimson">
             <span aria-hidden="true" className="inline-block h-2 w-2 rounded-full bg-crimson" />
@@ -138,8 +139,9 @@ export default function Home() {
         </>
       )}
 
+      {/* Row 1: the lead beside the newest stories. The DOM order is the phone
+          order (lead, sign-up, Latest), so Latest is in the page once. */}
       <div className="grid gap-10 lg:grid-cols-12">
-        {/* Lead package */}
         <div className="lg:col-span-8">
           <article>
             <CategoryTag category={lead.category} />
@@ -178,71 +180,64 @@ export default function Home() {
               <NewsletterSignup variant="inline" placement="home_lead" />
             </div>
           )}
-
-          {/* On phones the rail stacks below this column, which buried the
-              newest stories under eight older ones. Show them here first;
-              the rail's copy appears once the two-column layout kicks in. */}
-          {railItems.length > 0 && (
-            <section className="mt-10 lg:hidden">
-              <SectionHeading>Latest</SectionHeading>
-              <LatestList posts={railItems} />
-            </section>
-          )}
-
-          {/* Full-width double rule before "More coverage" */}
-          {moreItems.length > 0 && (
-            <div className="mt-12 border-b-4 border-double border-ink" />
-          )}
-
-          {moreItems.length > 0 && (
-            <section className="mt-8">
-              <SectionHeading>More coverage</SectionHeading>
-              <div
-                className={`grid gap-8 ${
-                  moreItems.length < 3
-                    ? "sm:grid-cols-2"
-                    : "sm:grid-cols-2 lg:grid-cols-4 lg:[&>*:not(:nth-child(4n+1))]:border-l lg:[&>*:not(:nth-child(4n+1))]:border-rule lg:[&>*:not(:nth-child(4n+1))]:pl-5"
-                }`}
-              >
-                {moreItems.map((post) => (
-                  <article key={post.slug}>
-                    <CategoryTag category={post.category} />
-                    <h3 className="mt-1 font-serif text-xl font-bold leading-tight">
-                      <Link href={`/article/${post.slug}`} className="headline-link">
-                        {post.title}
-                      </Link>
-                    </h3>
-                    <p className="mt-2 font-sans text-sm leading-relaxed text-muted">
-                      {post.dek}
-                    </p>
-                    <p className="mt-2 font-sans text-[0.7rem] uppercase tracking-wider text-muted">
-                      {formatDate(post.date)} · {readingTime(post)} min read
-                    </p>
-                  </article>
-                ))}
-              </div>
-              {hasMore && (
-                <div className="mt-10 flex justify-center">
-                  <Link
-                    href="/archive"
-                    className="glow-card border border-rule px-6 py-3.5 font-sans text-sm font-bold uppercase tracking-wide hover:text-crimson"
-                  >
-                    All articles ({allRest.length}) →
-                  </Link>
-                </div>
-              )}
-            </section>
-          )}
         </div>
 
-        {/* Right rail */}
-        <div className="lg:col-span-4 lg:border-l lg:border-rule lg:pl-6">
-          {railItems.length > 0 && (
-            <section className="hidden lg:block">
-              <SectionHeading>Latest</SectionHeading>
-              <LatestList posts={railItems} />
-            </section>
-          )}
+        {railItems.length > 0 && (
+          <section className="lg:col-span-4 lg:border-l lg:border-rule lg:pl-6">
+            <SectionHeading>Latest</SectionHeading>
+            <LatestList posts={railItems} />
+          </section>
+        )}
+      </div>
+
+      {/* Row 2: More coverage, full width */}
+      {moreItems.length > 0 && (
+        <>
+          <div className="mt-12 border-b-4 border-double border-ink" />
+          <section className="mt-8">
+            <SectionHeading>More coverage</SectionHeading>
+            <div
+              className={`grid gap-8 ${
+                moreItems.length < 3
+                  ? "sm:grid-cols-2"
+                  : "sm:grid-cols-2 lg:grid-cols-4 lg:[&>*:not(:nth-child(4n+1))]:border-l lg:[&>*:not(:nth-child(4n+1))]:border-rule lg:[&>*:not(:nth-child(4n+1))]:pl-5"
+              }`}
+            >
+              {moreItems.map((post) => (
+                <article key={post.slug}>
+                  <CategoryTag category={post.category} />
+                  <h3 className="mt-1 font-serif text-xl font-bold leading-tight">
+                    <Link href={`/article/${post.slug}`} className="headline-link">
+                      {post.title}
+                    </Link>
+                  </h3>
+                  <p className="mt-2 font-sans text-sm leading-relaxed text-muted">
+                    {post.dek}
+                  </p>
+                  <p className="mt-2 font-sans text-[0.7rem] uppercase tracking-wider text-muted">
+                    {formatDate(post.date)} · {readingTime(post)} min read
+                  </p>
+                </article>
+              ))}
+            </div>
+            {hasMore && (
+              <div className="mt-10 flex justify-center">
+                <Link
+                  href="/archive"
+                  className="glow-card border border-rule px-6 py-3.5 font-sans text-sm font-bold uppercase tracking-wide hover:text-crimson"
+                >
+                  All articles ({allRest.length}) →
+                </Link>
+              </div>
+            )}
+          </section>
+        </>
+      )}
+
+      {/* Row 3: guides and explainers, with the sidebar beside them */}
+      <div className="mt-12 grid gap-10 lg:grid-cols-12">
+        <div className="lg:col-span-8">
+          <GuidesBlock />
 
           <div className="mt-10">
             <ComingUp />
@@ -253,10 +248,10 @@ export default function Home() {
           </div>
 
           <RulingsRail />
+        </div>
 
-          <div className="mt-10">
-            <Sidebar />
-          </div>
+        <div className="lg:col-span-4 lg:border-l lg:border-rule lg:pl-6">
+          <Sidebar />
         </div>
       </div>
     </div>
