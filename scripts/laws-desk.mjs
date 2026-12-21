@@ -25,8 +25,9 @@
 // exits non-zero. The second run has the entry in: if it fails, lib/laws.ts is
 // restored and the queue item moves to the back, as for a rejected draft.
 
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync, realpathSync } from "node:fs";
 import { execSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import OpenAI from "openai";
 import { fetchUrl } from "./lib/fetch-url.mjs";
 import { webSearch } from "./lib/search.mjs";
@@ -37,6 +38,9 @@ import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
 const LAWS_FILE = "lib/laws.ts";
 const QUEUE_FILE = "data/laws-queue.json";
 const MAX_ITERATIONS = 14;
+// When this few iterations are left, research stops and the model must draft.
+const DRAFT_RESERVE = 3;
+const DRAFT_NOW = "Research is over. Do not search or fetch anything more. Using only the pages you have already fetched above, call publish_law now with the full entry (or report_not_law if it never became law). Where something is unknown, say the Wire could not find it.";
 // The revision pass may spend up to this many model turns getting one usable
 // publish_law call (a declined search or a broken call uses a turn). Only one
 // revised entry is ever checked.
@@ -107,6 +111,8 @@ LENGTH (the desk counts words and rejects an entry outside its limits)
 - The count is oneSentence plus every paragraph of whatItDoes, whyItHappened, whatsBehindIt, whatItCosts, whatChangesForYou, jackson and watchFor. The title, sources and note are not counted.
 - Plan about 100 words each for whatItDoes, whyItHappened, whatsBehindIt, whatItCosts, whatChangesForYou and watchFor, and under 60 for jackson. Add up your total before you submit. If it is over 700, cut.
 - Cut background first: history, earlier versions of the bill, procedure (committee stages, readings), side details, a second example where one will do. Cut reader-facing facts last: what the law does, the amounts, the dates, who pays, and what changes for a household; keep the sponsor and the vote count.
+- Hard sentence limits, checked by the desk on every paragraph: at most 4 sentences in a paragraph, and at most 40 words in a sentence (aim for 25 or fewer). A paragraph that runs long is split into two paragraphs, or cut, and a long sentence is split in two. Example of a paragraph inside every limit, 3 sentences and 36 words: "Sen. Hill wrote the bill. The Legislative Budget Office estimated it will cost the state $2 million a year. Lawmakers passed it 98 to 20 in the House and 36 to 14 in the Senate."
+- Budget the words section by section and count as you write. A section of 100 words is two paragraphs of about 50 words each, or one paragraph of 4 sentences of 25 words. An entry that comes to 800 words or more is already too long: cut it before you submit, because a draft that is over 850 words is sent back and the rewrite has to come out under the same limit.
 
 Call publish_law exactly once, when the research is done.`;
 
@@ -321,6 +327,7 @@ const LIMITS = {
   titleChars: 90,
   paragraphChars: 40,
   noteChars: 60,
+  sectionFloorWords: 30,
 };
 
 const textWords = (s) => (typeof s === "string" ? s : "").split(/\s+/).filter(Boolean).length;
@@ -345,6 +352,29 @@ function wordsBySection(law) {
     .join(", ");
 }
 
+// For an over-long draft: the sections over their share of the target total,
+// each with a word budget. A model cannot count its own words, so a bare "cut
+// 60 words" tends to come back 10 words lighter and fail again. Budgets are cut
+// proportionally, so each section gets a number to write to. Sections within
+// 10 words of their budget are left out.
+function cutBudgets(law, target = LIMITS.aimWords) {
+  const total = wordCount(law);
+  if (!total || total <= target) return [];
+  const ratio = target / total;
+  return ["oneSentence", ...PARAGRAPH_FIELDS, "jackson"].flatMap((key) => {
+    const now = [law[key]].flat().reduce((sum, p) => sum + textWords(p), 0);
+    if (key === "oneSentence") return now > LIMITS.oneSentenceAim ? [{ key, now, budget: LIMITS.oneSentenceAim }] : [];
+    const budget = Math.max(LIMITS.sectionFloorWords, Math.floor((now * ratio) / 5) * 5);
+    return now - budget >= 10 ? [{ key, now, budget }] : [];
+  });
+}
+
+function budgetLine(law) {
+  const budgets = cutBudgets(law);
+  if (!budgets.length) return "";
+  return ` Write each of these to its budget or under: ${budgets.map((b) => `${b.key} ${b.budget} words (now ${b.now})`).join(", ")}.`;
+}
+
 // One entry per validator rule that has a number worth measuring, matched on
 // the validator's own message. A "scan" rule reports every paragraph at fault
 // in one pass, however often the validator repeated itself. A problem that
@@ -355,9 +385,9 @@ const FEEDBACK_RULES = [
     lines: (law, error) => {
       const total = wordCount(law);
       const now = `Words now (the title, sources and note are not counted): ${wordsBySection(law)}.`;
-      const aim = `aim for ${LIMITS.aimMinWords} to ${LIMITS.aimMaxWords}`;
+      const aim = error.startsWith("entry is too long") ? `aim for ${LIMITS.aimMinWords} to ${LIMITS.aimWords}` : `aim for ${LIMITS.aimMinWords} to ${LIMITS.aimMaxWords}`;
       return error.startsWith("entry is too long")
-        ? `Total words ${fmt(total)}, limit ${LIMITS.maxWords} (${aim}): cut ${fmt(total - LIMITS.aimMaxWords)} or more words, to reach ${LIMITS.aimMaxWords}, mostly background. Aim for about ${LIMITS.aimWords} so a small miscount does not fail it again. ${now}`
+        ? `Total words ${fmt(total)}, limit ${LIMITS.maxWords} (${aim}): cut ${fmt(total - LIMITS.aimWords)} or more words, to reach about ${LIMITS.aimWords}, mostly background. Aim for ${LIMITS.aimWords}, not ${LIMITS.aimMaxWords}: a rewrite usually lands well above its target and is checked against the same limit. ${now}${budgetLine(law)}`
         : `Total words ${fmt(total)}, minimum ${LIMITS.minWords} (${aim}): add ${fmt(LIMITS.aimMinWords - total)} or more words, using only facts from pages you fetched. ${now}`;
     },
   },
@@ -641,6 +671,87 @@ async function reviseDraft(client, messages, rejected, lawsSource, fetched) {
   return { law: null, errors: [] };
 }
 
+// The research loop. It never spends its whole budget on research: once only
+// DRAFT_RESERVE iterations are left, the model is told research is over and
+// must write the entry from the pages already fetched. From then on any search
+// or fetch still attempted is declined; publish_law is forced only on the
+// final iteration, so report_not_law stays available before it. The
+// draft goes through the same validate() as ever, and MAX_ITERATIONS is not
+// raised. Returns { law, rejected, lastErrors }, or { notLaw: reason }.
+async function researchLoop(client, messages, lawsSource, fetched, deps = {}) {
+  const search = deps.webSearch ?? webSearch;
+  const fetchPage = deps.fetchUrl ?? fetchUrl;
+  let law = null;
+  let lastErrors = [];
+  let rejected = null;
+
+  for (let iteration = 1; iteration <= MAX_ITERATIONS && !law && !rejected; iteration++) {
+    const drafting = iteration > MAX_ITERATIONS - DRAFT_RESERVE;
+    if (iteration === MAX_ITERATIONS - DRAFT_RESERVE + 1) {
+      console.log(`[laws-desk] iteration ${iteration}: research is over, ${DRAFT_RESERVE} turns left to write the entry.`);
+      messages.push({ role: "user", content: DRAFT_NOW });
+    }
+    const response = await askModel(client, messages, iteration === MAX_ITERATIONS);
+    const msg = response.choices[0].message;
+    console.log(`[laws-desk] iteration ${iteration}: finish=${response.choices[0].finish_reason}, tool_calls=${msg.tool_calls?.length ?? 0}`);
+    messages.push(msg);
+    if (!msg.tool_calls?.length) {
+      messages.push({ role: "user", content: drafting ? DRAFT_NOW : "Keep going: use the tools to research, then call publish_law." });
+      continue;
+    }
+
+    for (const tc of msg.tool_calls) {
+      const name = tc.function.name;
+      let args = {};
+      try {
+        args = JSON.parse(tc.function.arguments || "{}");
+      } catch {
+        messages.push({ role: "tool", tool_call_id: tc.id, content: "Arguments were not valid JSON. Retry with valid JSON." });
+        continue;
+      }
+      if (drafting && (name === "web_search" || name === "fetch_url")) {
+        console.log(`[laws-desk] declined ${name}; research is over`);
+        messages.push({ role: "tool", tool_call_id: tc.id, content: `Declined. ${DRAFT_NOW}` });
+      } else if (name === "web_search") {
+        console.log(`[laws-desk] search: "${args.query}"`);
+        try {
+          messages.push({ role: "tool", tool_call_id: tc.id, content: await search(args.query, { prefix: "laws-desk" }) });
+        } catch (e) {
+          messages.push({ role: "tool", tool_call_id: tc.id, content: `Search error: ${e.message}` });
+        }
+      } else if (name === "fetch_url") {
+        console.log(`[laws-desk] fetch_url: ${args.url}`);
+        try {
+          const { contentType, text } = await fetchPage(args.url);
+          fetched.add(normalizeUrl(args.url));
+          const truncated = text.length > 18000 ? text.slice(0, 18000) + "\n\n[truncated]" : text;
+          messages.push({ role: "tool", tool_call_id: tc.id, content: `[${contentType}]\n${truncated}` });
+        } catch (e) {
+          messages.push({ role: "tool", tool_call_id: tc.id, content: `Fetch failed: ${e.message}. Try a syndication copy or another outlet.` });
+        }
+      } else if (name === "report_not_law") {
+        return { law: null, rejected: null, lastErrors, notLaw: args.reason };
+      } else if (name === "publish_law") {
+        const candidate = cleanArgs(args);
+        const errors = validate(candidate, lawsSource, fetched);
+        if (errors.length) {
+          lastErrors = errors;
+          rejected = { candidate, errors };
+          console.log(`[laws-desk] validation 1 (first draft): publish_law rejected: ${errors.join("; ")}`);
+          messages.push({ role: "tool", tool_call_id: tc.id, content: "Not published. The next message lists each rule this draft failed." });
+        } else {
+          law = candidate;
+          console.log("[laws-desk] validation 1 (first draft): passed");
+          messages.push({ role: "tool", tool_call_id: tc.id, content: "Received." });
+        }
+      } else {
+        messages.push({ role: "tool", tool_call_id: tc.id, content: `Unknown tool ${name}.` });
+      }
+    }
+  }
+  return { law, rejected, lastErrors };
+}
+
 async function main() {
   if (!process.env.DEEPSEEK_API_KEY) throw new Error("Missing DEEPSEEK_API_KEY");
 
@@ -704,75 +815,15 @@ async function main() {
     { role: "user", content: task },
   ];
   const fetched = new Set();
-  let law = null;
-  let lastErrors = [];
-  let rejected = null; // the draft that failed validation, held for the one revision pass
-
-  for (let iteration = 1; iteration <= MAX_ITERATIONS && !law && !rejected; iteration++) {
-    const isFinal = iteration === MAX_ITERATIONS;
-    if (isFinal) {
-      messages.push({
-        role: "user",
-        content: "Research time is over. Using only the material gathered above, call publish_law now (or report_not_law). Where something is unknown, say the Wire could not find it.",
-      });
-    }
-    const response = await askModel(client, messages, isFinal);
-    const msg = response.choices[0].message;
-    console.log(`[laws-desk] iteration ${iteration}: finish=${response.choices[0].finish_reason}, tool_calls=${msg.tool_calls?.length ?? 0}`);
-    messages.push(msg);
-    if (!msg.tool_calls?.length) {
-      messages.push({ role: "user", content: "Keep going: use the tools to research, then call publish_law." });
-      continue;
-    }
-
-    for (const tc of msg.tool_calls) {
-      const name = tc.function.name;
-      let args = {};
-      try {
-        args = JSON.parse(tc.function.arguments || "{}");
-      } catch {
-        messages.push({ role: "tool", tool_call_id: tc.id, content: "Arguments were not valid JSON. Retry with valid JSON." });
-        continue;
-      }
-      if (name === "web_search") {
-        console.log(`[laws-desk] search: "${args.query}"`);
-        try {
-          messages.push({ role: "tool", tool_call_id: tc.id, content: await webSearch(args.query, { prefix: "laws-desk" }) });
-        } catch (e) {
-          messages.push({ role: "tool", tool_call_id: tc.id, content: `Search error: ${e.message}` });
-        }
-      } else if (name === "fetch_url") {
-        console.log(`[laws-desk] fetch_url: ${args.url}`);
-        try {
-          const { contentType, text } = await fetchUrl(args.url);
-          fetched.add(normalizeUrl(args.url));
-          const truncated = text.length > 18000 ? text.slice(0, 18000) + "\n\n[truncated]" : text;
-          messages.push({ role: "tool", tool_call_id: tc.id, content: `[${contentType}]\n${truncated}` });
-        } catch (e) {
-          messages.push({ role: "tool", tool_call_id: tc.id, content: `Fetch failed: ${e.message}. Try a syndication copy or another outlet.` });
-        }
-      } else if (name === "report_not_law") {
-        console.log(`[laws-desk] Not a law: ${args.reason}`);
-        retireQueueItem(queuePick, `did not become law: ${args.reason ?? ""}`, { drop: true });
-        return;
-      } else if (name === "publish_law") {
-        const candidate = cleanArgs(args);
-        const errors = validate(candidate, lawsSource, fetched);
-        if (errors.length) {
-          lastErrors = errors;
-          rejected = { candidate, errors };
-          console.log(`[laws-desk] validation 1 (first draft): publish_law rejected: ${errors.join("; ")}`);
-          messages.push({ role: "tool", tool_call_id: tc.id, content: "Not published. The next message lists each rule this draft failed." });
-        } else {
-          law = candidate;
-          console.log("[laws-desk] validation 1 (first draft): passed");
-          messages.push({ role: "tool", tool_call_id: tc.id, content: "Received." });
-        }
-      } else {
-        messages.push({ role: "tool", tool_call_id: tc.id, content: `Unknown tool ${name}.` });
-      }
-    }
+  const loop = await researchLoop(client, messages, lawsSource, fetched);
+  if (loop.notLaw !== undefined) {
+    console.log(`[laws-desk] Not a law: ${loop.notLaw}`);
+    retireQueueItem(queuePick, `did not become law: ${loop.notLaw ?? ""}`, { drop: true });
+    return;
   }
+  let law = loop.law;
+  let lastErrors = loop.lastErrors;
+  const rejected = loop.rejected; // the draft that failed validation, held for the one revision pass
 
   // One revision pass, even when the first draft came on the last research
   // turn. If the corrected entry fails too, the item is rotated below as before.
@@ -829,7 +880,12 @@ async function main() {
   console.log(`[laws-desk] Published ${law.bill}.`);
 }
 
-main().catch((err) => {
-  console.error("[laws-desk] FAILED:", err?.message || err);
-  process.exit(1);
-});
+// Exported for the tests. Importing this file does not start a run.
+export { researchLoop, MAX_ITERATIONS, DRAFT_RESERVE, validate, reviseDraft, revisionFeedback, wordCount, cutBudgets };
+
+if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
+  main().catch((err) => {
+    console.error("[laws-desk] FAILED:", err?.message || err);
+    process.exit(1);
+  });
+}
