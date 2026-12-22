@@ -1,6 +1,164 @@
 {
- "updated": "2026-12-21T19:41:39.462Z",
+ "updated": "2026-12-22T17:25:27.812Z",
  "meetings": [
+  {
+   "id": "sw413214",
+   "source": "swagit",
+   "body": "Jackson City Council zoning meeting",
+   "title": "Zoning Meeting",
+   "date": "2026-12-21",
+   "duration": 2892,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/413214",
+   "agenda": "https://jacksonms.new.swagit.com/videos/413214/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-22T17:23:12.014Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 6719,
+   "indexed": true,
+   "summary": "The Council denied a bar use permit at 975 West Northside Drive after staff noted a May 2026 amendment made the use impermissible, and denied a rezoning to I1 for truck parking at Forest Hill Road. A used car sales use permit at 5454 I-55 North Frontage Road was tabled because the applicant did not appear. The Council approved a use permit for a detached garage living quarters at 4335 Raymond Road, denied a tobacco paraphernalia retail permit at Ridgewood Court Drive, and granted one-year extensions of special exceptions and use permits.",
+   "topics": [
+    {
+     "title": "Call to order and scheduling",
+     "start": 0,
+     "note": "Meeting opened at 2:33 p.m.; staff noted the next zoning meeting falls on the third Monday, January 25."
+    },
+    {
+     "title": "Petition 4332: bar use permit, 975 West Northside Drive",
+     "start": 118,
+     "note": "Staff recommended approval with annual renewal and no exterior amplified sound, but the Planning Board voted 11-0 to deny; a neighbor opposed the bar."
+    },
+    {
+     "title": "Staff explains May 2026 amendment",
+     "start": 409,
+     "note": "Staff said the bar use was permissible when filed but a May 2026 amendment means it is no longer a permissible land use."
+    },
+    {
+     "title": "Council denies bar use permit",
+     "start": 443,
+     "note": "Motion to deny the use permit for a bar lounge tavern in C2 passed; Councilman Stokes had not provided input."
+    },
+    {
+     "title": "Petition 4345: used auto sales, 5454 I-55 North Frontage Road",
+     "start": 516,
+     "note": "Staff recommended approval with annual renewal for Willie Mack's used automobile sales business; Planning Board voted 11-0 to approve."
+    },
+    {
+     "title": "Questions on screening and inventory",
+     "start": 796,
+     "note": "Councilman Parkinson asked about screening rules; staff said screening applies to inoperable vehicles and site plan review, and the applicant leases a suite with room for three cars."
+    },
+    {
+     "title": "Fencing and enforcement discussion",
+     "start": 1139,
+     "note": "Councilman Grizzell raised containers at a scrapyard near Mega Evers and Woodrow Wilson; staff said they would send inspectors and provide regulations to the clerk."
+    },
+    {
+     "title": "Council tables used car permit",
+     "start": 1384,
+     "note": "Councilwoman Clay moved to table because the applicant was absent; the motion passed."
+    },
+    {
+     "title": "Petition 4346: accessory living quarters, 4335 Raymond Road",
+     "start": 1406,
+     "note": "Staff recommended approval for Patrice Jenkins to convert a detached garage into living quarters for family; Planning Board voted 11-0 to approve."
+    },
+    {
+     "title": "Applicant speaks on family housing",
+     "start": 1613,
+     "note": "Patrice Jenkins said the space is for her 23-year-old and 18-year-old sons to save money; she said she would not charge rent."
+    },
+    {
+     "title": "Council approves accessory living quarters",
+     "start": 1880,
+     "note": "The use permit for the converted detached garage passed."
+    },
+    {
+     "title": "Petition 4347: rezoning for truck parking, Forest Hill Road",
+     "start": 1944,
+     "note": "Staff recommended denial of rezoning from C2 to I1 for a truck terminal or parking; Planning Board voted 11-0 to deny."
+    },
+    {
+     "title": "Council denies truck parking rezoning",
+     "start": 2080,
+     "note": "Motion to deny Makai Israel's rezoning passed 6-0; staff said a zoning violation remains and could go to environmental court."
+    },
+    {
+     "title": "Petition 4349: tobacco paraphernalia retail, Ridgewood Court Drive",
+     "start": 2293,
+     "note": "Staff recommended approval with annual renewal for Osama Nasser, but the Planning Board voted 11-0 to deny after a letter of opposition."
+    },
+    {
+     "title": "Council denies tobacco paraphernalia permit",
+     "start": 2504,
+     "note": "Councilman Foote cited the Planning Board denial; Councilman Parkinson explained the applicant opposed his own request to exit a lease."
+    },
+    {
+     "title": "Special exception and use permit renewals",
+     "start": 2805,
+     "note": "The Council granted one-year extensions of special exceptions and use permits by a 4-0 vote."
+    },
+    {
+     "title": "Adjournment",
+     "start": 2860,
+     "note": "With no further zoning items, the meeting adjourned."
+    }
+   ],
+   "people": [
+    "Kenny Ellis",
+    "Prentice Walker",
+    "Katie M. Knight",
+    "Willie Mack",
+    "LaShawn Hearn",
+    "Patrice Jenkins",
+    "Melvin Jenkins",
+    "Makaya Israel",
+    "Jerry Nichols",
+    "Osama Nasser",
+    "Vernon Hartley",
+    "Kenneth I. Stokes",
+    "Kevin Parkinson",
+    "Brian Grizzell",
+    "Ashby Foote",
+    "Montyne Clay",
+    "Lashia Brown-Thomas"
+   ],
+   "money": [
+    "over $1 million for surrounding land owned by Mossy Oaks, mentioned during the 4335 Raymond Road discussion"
+   ],
+   "votes": [
+    {
+     "item": "Deny use permit for bar at 975 West Northside Drive (Petition 4332)",
+     "outcome": "passed",
+     "start": 443
+    },
+    {
+     "item": "Table use permit for used automobile sales at 5454 I-55 North Frontage Road (Petition 4345)",
+     "outcome": "tabled",
+     "start": 1384
+    },
+    {
+     "item": "Approve use permit for accessory living quarters at 4335 Raymond Road (Petition 4346)",
+     "outcome": "passed",
+     "start": 1880
+    },
+    {
+     "item": "Deny rezoning from C2 to I1 for truck parking at Forest Hill Road (Petition 4347)",
+     "outcome": "passed",
+     "start": 2080
+    },
+    {
+     "item": "Deny use permit for tobacco paraphernalia retail at 6392 Ridgewood Court Drive (Petition 4349)",
+     "outcome": "passed",
+     "start": 2504
+    },
+    {
+     "item": "Grant one-year extensions of special exceptions and use permits",
+     "outcome": "passed",
+     "start": 2805
+    }
+   ]
+  },
   {
    "id": "sw412903",
    "source": "swagit",
@@ -4900,6 +5058,222 @@
      "item": "FY2027 budget",
      "outcome": "passed",
      "start": 14340
+    }
+   ]
+  },
+  {
+   "id": "sw399923",
+   "source": "swagit",
+   "body": "Jackson City Council special meeting",
+   "title": "Special City Council",
+   "date": "2026-09-03",
+   "duration": 10236,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/399923",
+   "agenda": "https://jacksonms.new.swagit.com/videos/399923/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-22T17:23:45.256Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 24384,
+   "indexed": true,
+   "summary": "The Jackson City Council ratified an emergency surveying procurement for a collapsed sewer line on St. Ann and Laurel streets and authorized an MOU with Jackson State University for off-duty JPD overtime at 2026 home football games, with JSU reimbursing salaries, benefits, fuel and vehicle costs. The council adopted the school district ad valorem levy seeking $96.2 million and the city municipal and library levy at the same millage as last year, with members stressing no tax increase. The FY2026-2027 municipal budget was not adopted; deliberations centered on a roughly $9.5 million gap, Public Works Director Lorenzo Anderson's request for about $2.6 million more than the $14.25 million proposed, and competing priorities of police, fire, paving and blight. Council members pressed for department consolidation, elimination of redundant positions, and raises for lower-paid employees, with a legal deadline of September 15 and further meetings planned.",
+   "topics": [
+    {
+     "title": "Call to order and roll",
+     "start": 0,
+     "note": "President Vernon Hartley called the special meeting to order and confirmed Councilwoman Lashia Brown-Thomas was participating by phone."
+    },
+    {
+     "title": "Emergency surveying procurement ratification",
+     "start": 30,
+     "note": "Council ratified emergency surveying by Baird Engineering for a collapsed sewer line on St. Ann and Laurel streets; Foote confirmed the city remains responsible because the project predates the third-party sewer manager."
+    },
+    {
+     "title": "JSU law enforcement MOU for 2026 home games",
+     "start": 100,
+     "note": "Council approved an MOU for 15 to 25 off-duty JPD officers per game plus six for tailgating, with JSU reimbursing overtime, benefits, fuel and vehicle costs; first game was that Saturday."
+    },
+    {
+     "title": "JSU MOU questions and partner agencies",
+     "start": 180,
+     "note": "Chief RaShall Brackney said the detail uses off-duty officers and does not reduce patrol manpower; JSU Deputy General Counsel Monica Allen said Hinds County Sheriff, Capitol Police, Highway Patrol and JSU Public Safety also cover games."
+    },
+    {
+     "title": "School district ad valorem tax levy",
+     "start": 400,
+     "note": "CAO Pieter Teeuwissen said the district requested $96.2 million, with millage slightly lower than last year; the resolution passed."
+    },
+    {
+     "title": "No tax increase statements",
+     "start": 560,
+     "note": "Members stated neither the school district nor the city is raising taxes this year and that the county has indicated a 1.5 mill increase."
+    },
+    {
+     "title": "City municipal and library tax levy",
+     "start": 660,
+     "note": "The city levy was adopted at the same millage rate as last year; Parkinson cited $23 to $25 million in general fund spending reductions."
+    },
+    {
+     "title": "Budget deliberations open",
+     "start": 780,
+     "note": "Parkinson said the revenue gap narrowed from about $11.5 million to about $9.5 million and identified police, fire and public works as expenditure priorities."
+    },
+    {
+     "title": "Public Works metrics and budget request",
+     "start": 1080,
+     "note": "Lorenzo Anderson reported 6,771 work orders received and 4,399 completed (65%) from July 2025 to July 2026, and asked for $16,858,000 instead of the proposed $14,250,000."
+    },
+    {
+     "title": "Public Works staffing breakdown",
+     "start": 1320,
+     "note": "Anderson listed 8 in traffic, 7 in fleet, 41 in care and maintenance, 18 in solid waste, 15 in paving and 27 in bridges, with parks and recreation at 45 to 55."
+    },
+    {
+     "title": "Personnel spending gap",
+     "start": 1500,
+     "note": "Foote noted FY26 personnel was budgeted at $11.4 million but actuals were about $6 million as of June 30, against a proposed $8.5 million and revised $10.5 million."
+    },
+    {
+     "title": "CAO response to $2.8 million request",
+     "start": 1600,
+     "note": "Teeuwissen said the additional $2.8 million does not exist and asked what goals the money would accomplish, suggesting alternatives such as canceling grass-cutting contracts."
+    },
+    {
+     "title": "Anderson justifies personnel additions",
+     "start": 1770,
+     "note": "Anderson said the roughly $2.6 million would add about 45 people, including taking paving from 15 to 45, and cited blight, potholes, fallen trees and downed traffic lights."
+    },
+    {
+     "title": "911 call volume comparison",
+     "start": 2070,
+     "note": "Chief Brackney reported 681,693 year-to-date 911 calls, which the president characterized as about 8,900 calls a week."
+    },
+    {
+     "title": "Blight removed from Public Works request",
+     "start": 2130,
+     "note": "Hartley directed that blight be taken off the table and the budget examined without it, saying blight funding would be pursued separately through a neighborhood recovery plan."
+    },
+    {
+     "title": "Public safety priority",
+     "start": 2220,
+     "note": "A councilwoman argued crime control and first responders should be the top priority, saying people will not stay if they do not feel safe."
+    },
+    {
+     "title": "Stokes memo on consolidation and police",
+     "start": 2760,
+     "note": "Stokes proposed reducing departments from 11 or more to five, planning for 350 police officers, moving planning divisions under police, and cited $200,000 for housing in planning."
+    },
+    {
+     "title": "Consolidation and redundant positions",
+     "start": 3300,
+     "note": "Foote proposed consolidating IT, communications, HR and constituent services; Teeuwissen said redundant clerical positions should be eliminated and more dollars directed to field staff."
+    },
+    {
+     "title": "Budget deadline and next meetings",
+     "start": 3600,
+     "note": "Parkinson said the budget must pass by September 15 and the council may meet twice on Tuesday; he said the budget would not be adopted that day, citing unseen outside funds and a Munis software glitch."
+    },
+    {
+     "title": "Raises for lower-paid employees",
+     "start": 4260,
+     "note": "Teeuwissen said scenarios are being prepared for raises for employees earning under $40,000, possibly effective in January rather than October."
+    },
+    {
+     "title": "FY26 spending versus revenue",
+     "start": 4800,
+     "note": "CFO Jillian Caldwell reported about $92 million spent and about $100 million collected through August against a $135 million budget, and PERS contributions of about $1 million a month."
+    },
+    {
+     "title": "Planning department budget",
+     "start": 5030,
+     "note": "Planning proposed about $11.7 million versus $13 million last year; after moving a $4.4 million electricity bill to Public Works the general fund portion falls to about $7 million, including $3 million for JTRAN."
+    },
+    {
+     "title": "Code enforcement placement",
+     "start": 5490,
+     "note": "Members debated moving code enforcement to the police department; the planning director said the barriers are in the back-end enforcement process."
+    },
+    {
+     "title": "City Attorney on nuisance enforcement",
+     "start": 5990,
+     "note": "Drew Martin said the office will present a faster legal path for community improvement matters, is working with the Attorney General on two properties under new utility-theft statutes, and can pursue nuisance suits."
+    },
+    {
+     "title": "Legal department budget and court security",
+     "start": 6360,
+     "note": "Martin said the legal department made no new requests beyond freezing positions and forgoing raises; Stokes raised courtroom decorum and Martin agreed to speak with judges and the court administrator."
+    },
+    {
+     "title": "Parking meter contract and adjournment",
+     "start": 6570,
+     "note": "Martin said the office has a roadmap on the parking meter contract and will brief the council in executive session; the meeting adjourned for the holiday weekend."
+    }
+   ],
+   "people": [
+    "Vernon Hartley",
+    "Lashia Brown-Thomas",
+    "Ashby Foote",
+    "Kenneth Stokes",
+    "Brian Grizzell",
+    "Kevin Parkinson",
+    "John Horhn",
+    "Pieter Teeuwissen",
+    "Jillian Caldwell",
+    "Lorenzo Anderson",
+    "RaShall Brackney",
+    "Monica Allen",
+    "Drew Martin",
+    "Brandon Jackson",
+    "Keith",
+    "Kane Ditto",
+    "Von Anderson",
+    "Francine Sutton",
+    "Sylvia"
+   ],
+   "money": [
+    "$96.2 million school district ad valorem tax request for FY2026-2027",
+    "$23 to $25 million in general fund spending reductions cited by Parkinson",
+    "$11.5 million initial budget gap, narrowed to about $9.5 million",
+    "$22 million approved FY2026 Public Works budget",
+    "$14,250,000 proposed Public Works budget, an $8 million cut",
+    "$16,858,000 Public Works request by Director Anderson",
+    "$2.6 million additional Public Works request for about 45 personnel",
+    "$11.4 million FY26 Public Works personnel budget versus about $6 million actuals",
+    "$8.5 million proposed and $10.5 million revised Public Works personnel figures",
+    "$200,000 for housing in the planning department cited by Stokes",
+    "$136 million projected FY26 revenues; $135 million budgeted",
+    "$92 million spent and about $100 million collected through August",
+    "About $1 million per month in PERS employer contributions",
+    "$13 million prior-year planning budget versus $11.7 million proposed",
+    "$4.4 million electricity bill moving from planning to Public Works",
+    "$3 million general fund support for JTRAN transportation",
+    "$4.8 million FY26 planning personnel budget versus $4.1 million proposed"
+   ],
+   "votes": [
+    {
+     "item": "Order ratifying emergency procurement of surveying services from Baird Engineering for the collapsed sewer line on St. Ann and Laurel streets",
+     "outcome": "passed",
+     "start": 30
+    },
+    {
+     "item": "Order authorizing the mayor to enter an MOU with Jackson State University for law enforcement support during 2026 home football games",
+     "outcome": "passed",
+     "start": 100
+    },
+    {
+     "item": "Resolution establishing ad valorem tax levy for the Jackson Municipal Separate School District for FY2026-2027",
+     "outcome": "passed",
+     "start": 400
+    },
+    {
+     "item": "Resolution establishing ad valorem tax levy for the City of Jackson for municipal and library purposes for FY2026-2027",
+     "outcome": "passed",
+     "start": 660
+    },
+    {
+     "item": "Resolution approving and adopting the municipal budget for FY2026-2027",
+     "outcome": "unclear",
+     "start": 780
     }
    ]
   },
