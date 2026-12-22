@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-22",
+    title: "Morning Brief: Dec 22 · Nissan's Two-Thirds Abatement Clears Madison County",
+    dek: "Madison County supervisors approved a fee-in-lieu-of-taxes deal Monday that lets Nissan pay one-third of its property taxes for a decade on a $651 million Canton expansion, and the county's own development director says the full bill arrives in year 11.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-22",
+    publishedAt: "2026-12-22T18:01:32.875Z",
+    views: 0,
+    body: [
+      "Nissan pays one-third of its property taxes for a decade: The Madison County Board of Supervisors approved a fee-in-lieu-of-taxes agreement Monday for Nissan's $651 million Canton plant expansion, WLBT reported. Under the deal, Nissan pays a fee equal to one-third of its property taxes, a two-thirds abatement on assets for 10 years, MCEDA executive director Joey Deason said. \"In year 11, they pay their full boat of taxes at that point,\" Deason said. The agreement runs 30 years. The project adds 548 jobs by 2030 and a family of five frame-based Nissan and INFINITI models, including the Xterra, per the Madison County Economic Development Authority. MDA is assisting through its MFLEX tax incentive program. The county's agenda packet does not show the dollar value of the foregone revenue.",
+      "Jackson will borrow about $9.5 million for seven fire trucks: A request for proposals the city published Dec. 17 seeks tax-exempt, fixed-rate lease-purchase financing of approximately $9,486,138.15 for seven fire apparatus, with sealed proposals due Tuesday, Jan. 19, 2027 at 3:30 p.m. Central. The trucks are bought off the state's NASPO ValuePoint contract; this RFP covers financing only. Bidders must quote seven-year and ten-year terms, bank-qualified and non-bank-qualified rates, and both escrow and delivery funding. The rate is capped at 11 percent. The agreement is not a general obligation, the city's taxing power is not pledged, and payments depend on annual appropriation. The city says it is not represented by an independent municipal advisor. Questions go to purchasing manager Monica Oliver at moliver@jacksonms.gov or 601-960-1028.",
+      "Prado's hotel deadline moves to March 1: Madison County supervisors voted 3-2 Monday to extend PraCon Global Investments' financing deadline for a roughly $60 million hotel at Prado Vista in Ridgeland from Dec. 31 to March 1, 2027, per the meeting video. Board President Gerald Steen and Supervisors Paul Griffin and Karl Banks voted yes; Casey Brannon and Trey Baxter voted no. Deason said the holdup is the county's lien on the five hotel acres, not the money. Baxter pressed: \"If I remember correctly, Mr. Prado said that he was moving forward on the hotel with or without the county.\" Under the September master development agreement, if financing is not secured, Prado must repurchase the 13 acres the county bought for the conference center, or the county takes the five hotel acres.",
+      "Metrocenter lease is void, and the Fifth Circuit said why: The Fifth Circuit affirmed in August 2025 that Jackson's lease of the old McRae's building at Metrocenter is unenforceable under Mississippi's minutes rule, which holds that public boards speak only through their recorded minutes. The panel found the minutes showed only that the council authorized a lease and later sought to terminate it, and that \"at best, the minutes reflect that the City may have an obligation to pay up to $487,000 a year for 20 years.\" The court also held judicial estoppel cannot bind the city to a contract that failed the rule. Retro Metro, owned by Socrates Garrett and Leroy Walker, sued in 2023 after the council voted to move employees out.",
+      "Jackson's data center ban runs to April 4: The city's moratorium on new and expanded data center permits stays in place until April 4, 2027, after the council voted 2-5 on Nov. 17 against an ordinance that would have repealed it. At the Dec. 15 meeting, Mississippi for a Just World's Candace Abdul-Tawwab asked the council to extend the ban to two years, saying the city had produced no independent environmental, health or economic studies and had not answered 183 questions her group submitted, according to the Jackson Association of Neighborhoods recap. The repeal ordinance would not have approved any specific project; it would have let the mayor field data center and casino proposals and report back. Councilman Kenneth Stokes argued for repeal, saying the city needed access to those proposals.",
+    ],
+  },
+  {
     slug: "protect-college-sports-act-mississippi-state-ole-miss-nil-cap-transfer-rule",
     title: "Protect College Sports Act Clears Congress: What It Means for Mississippi State and Ole Miss",
     seoTitle: "Mississippi State: PCSA cap and transfer rule explained",
