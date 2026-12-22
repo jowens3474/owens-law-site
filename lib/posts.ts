@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-southern-miss-biloxi-no-19-rebels",
+    title: "No. 19 Ole Miss Takes Five-Game Win Streak to Biloxi to Face Southern Miss",
+    seoTitle: "Ole Miss: No. 19 Rebels face Southern Miss in Biloxi",
+    dek: "The Rebels, ranked 19th in Monday's AP poll, meet Southern Miss at 3 p.m. Tuesday at the Mississippi Coast Coliseum, the Golden Eagles' last non-conference game before Sun Belt play resumes.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-22",
+    publishedAt: "2026-12-22T20:16:33.236Z",
+    views: 0,
+    body: [
+      "Ole Miss plays Southern Miss on Tuesday at 3 p.m. at the Mississippi Coast Coliseum in Biloxi, a neutral-site meeting that closes the Golden Eagles' non-conference schedule and sends the Rebels into the SEC slate. The game airs on SECN+, and Southern Miss lists the building's capacity at 11,500.",
+      "The Rebels (11-1) moved up to No. 19 in the Associated Press Top 25 released Monday, the school announced. It is their best regular-season ranking since Feb. 10, 2025, and Ole Miss has now been ranked 75 times in program history, 24 of them under coach Chris Beard. The Rebels climbed from No. 20 a week earlier after beating Youngstown State 94-64 and NC State 84-66.",
+      "That NC State win came Saturday at the Mississippi Coliseum in Jackson, Ole Miss's second game in the capital this month. The Rebels have won five straight since their only loss, 84-66 to Arizona on Nov. 25, and they are doing it with a roster Southern Miss describes as largely new: four players averaging double figures, all in their first season in Oxford. Adam \"Budd\" Clark leads at 14.8 points per game, followed by Corey Stephenson (14.2), Ben Henshall (12.4) and Santiago Trouet (10.7).",
+      "The numbers behind the streak are defensive. Ole Miss is 13th nationally in scoring defense at 62.1 points allowed per game, per Southern Miss's preview, and sixth in the country with 18.8 forced turnovers per game. The Rebels' 243 assists against 116 turnovers give them a 2.09 ratio, fourth nationally. Against Youngstown State they handed out 31 assists, a record for both the Beard era and the SJB Pavilion.",
+      "Southern Miss (6-8) is chasing its first win over Ole Miss in more than a decade. The schools' records list six Ole Miss wins and two Southern Miss wins in the series, with the Rebels winning the last three meetings, all in Biloxi. The Golden Eagles' last win in the series came in December 2011.",
+      "The Golden Eagles are also playing for momentum after dropping their Sun Belt opener to James Madison on Saturday. Jalyke Gaines-Wyatt leads Southern Miss at 15.7 points and 2.8 assists per game, while Isaac Taveras, who has missed the last two games, holds team highs of seven rebounds and 2.3 steals per game. Southern Miss has scored 70 points or fewer in three straight games after topping 80 in five of the six before that.",
+      "For Ole Miss, the trip is a scheduling choice as much as a game. The Rebels play two more non-conference dates before opening SEC play at home against Georgia on Jan. 2, and both are in-state: Tuesday in Biloxi and Dec. 28 against Jackson State in Oxford. A win Tuesday would give Ole Miss its 12th victory before New Year's Day and keep its top-20 standing intact heading into league play.",
+      "What's next: Ole Miss faces Southern Miss on Tuesday, Dec. 22 at 3 p.m. at the Mississippi Coast Coliseum in Biloxi, with the game on SECN+. After that, the Rebels host Jackson State on Monday, Dec. 28 at 6 p.m. at the Sandy and John Black Pavilion at Ole Miss.",
+    ],
+  },
+  {
     slug: "jackson-council-retains-special-counsel-covid-relief-funds",
     title: "Jackson Will Hire Outside Lawyers to Chase $1 Million in COVID Relief Funds. The Council Set No Cap on the Fee.",
     seoTitle: "Jackson: Outside lawyers to chase $1M in COVID relief funds",
