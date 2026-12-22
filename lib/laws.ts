@@ -66,6 +66,64 @@ export interface Law {
 
 export const LAWS: Law[] = [
   {
+    slug: "childrens-promise-act-tax-credit-expansion",
+    bill: "HB 1944",
+    title: "Mississippi adds $6 million in tax credits for special purpose schools",
+    session: "2026 Regular Session",
+    becameLaw: "signed",
+    signedOn: "2026-04-08",
+    effective: "2026-01-01",
+    topics: ["Taxes and budget","Schools"],
+    oneSentence: "Mississippi adds $6 million a year in tax credits for donations to nonprofit schools serving students with disabilities, raising the Children's Promise Act cap to $24 million.",
+    whatItDoes: [
+      "The Children's Promise Act lets people who donate to certain charities cut their state taxes dollar for dollar. A tax credit subtracts from the tax bill itself, unlike a deduction, which only shrinks the income being taxed. The old law handed out $18 million a year in credits, split evenly: $9 million for foster care groups and $9 million for private schools.",
+      "HB 1944 pulls special purpose schools out of that second bucket and gives them their own pot of up to $6 million. A special purpose school is a nonprofit school organized to serve students with physical, intellectual, developmental or emotional disabilities, according to the Department of Revenue.",
+      "Foster care groups keep $9 million, other private schools keep $9 million, and the total rises to $24 million starting in 2027. Credits nobody claims by October 1 can now move to the other category.",
+    ],
+    whyItHappened: [
+      "House Ways and Means Chairman Trey Lamar, a Republican from Senatobia, has pushed to grow this program for years. Mississippi Today reported that his attempts to raise the cap substantially failed in 2023, 2024 and 2025. This was the first time money was added since 2022.",
+      "The 2026 session was dominated by a fight over school choice. House Speaker Jason White made it the House's top priority, and the Senate killed his sweeping education package. Mississippi Today reported that the only school choice measure headed to the governor's desk was this tax credit increase.",
+      "Supporters say the credits steer private money to schools and charities that serve children the state does not reach. Opponents say the program is an indirect way for the state to send tax dollars to private schools.",
+    ],
+    whatsBehindIt: [
+      "Lamar filed the bill on February 16, 2026. The House passed it 80 to 35 on February 25, according to The Parents' Campaign. The Senate rewrote it and passed it on March 17, with 17 senators voting no, Magnolia Tribune reported.",
+      "Sen. David Blount offered an amendment to send the existing private school credits to special purpose schools instead of adding $6 million. It failed 24 to 26, with two senators voting present. Sen. Daniel Sparks, who handled the bill, said he would welcome more discussion in conference.",
+      "The Parents' Campaign said House members were told the credits work like a church donation. It argued a $5,000 church gift saves a donor about $220, while a $5,000 credit donation saves $5,000. The Wire could not find a fiscal note for the bill.",
+    ],
+    whatItCosts: [
+      "The state collects less tax money. The cap goes from $18 million to $24 million, so up to $6 million more a year in credits can be claimed starting in 2027. The Wire could not find a fiscal note putting a number on the cost.",
+      "The Wire could not find a published estimate of what this costs an individual household. The money comes out of the state general fund, which also pays for public schools, Medicaid and roads.",
+      "The Parents' Campaign and TPCREF both argue $20 million a year for private schools is about what it would cost to give every assistant teacher a $2,000 raise. Assistant teachers got a $2,000 raise this session anyway, under SB 2103.",
+    ],
+    whatChangesForYou: [
+      "Most households will see no change in their own taxes. The credits go to businesses and sole proprietors against state income tax, and to individual taxpayers against local property taxes on real estate. A donor can use credits worth up to 50% of their state tax liability and up to 50% of their property tax bill.",
+      "If you donate to a special purpose school, that school now has its own $6 million pool, so your donation is more likely to qualify for a credit. Unused credits can be carried forward for five years.",
+      "If you give to a foster care organization, your pool stays at $9 million. But credits left unclaimed by October 1 can now be shifted to the other category.",
+    ],
+    jackson: [
+      "TPCREF listed Magnolia Speech School, which it places in Jackson, among the private schools that received the maximum per-school amount in 2025. Jackson Academy also appeared on that list.",
+    ],
+    watchFor: [
+      "The higher $24 million cap starts with calendar year 2027, so the first year to watch is the 2027 credit cycle. The Department of Revenue allocates credits as applications come in, and private school credits have been claimed within minutes in past years.",
+      "The Department of Revenue must certify which schools qualify as special purpose schools. Its 2026 legislation page says the bill sets annual limits on credits allocated, but the Wire could not open that page.",
+      "The Wire found no lawsuit challenging the law. The 2027 session is the last of the current four-year term, and school choice groups have said they will try again.",
+    ],
+    sources: [
+      { name: "Mississippi Legislature, HB 1944 as passed the House", url: "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1900-1999/HB1944PS.htm" },
+      { name: "Mississippi Professional Educators, 2026 bill tracker", url: "https://cdn.ymaws.com/www.mpe.org/resource/resmgr/pdf/2026/final.billtracker.041526.pdf" },
+      { name: "Mississippi First, 2026 legislative session review", url: "https://www.mississippifirst.org/2026-legislative-session-review/" },
+      { name: "Mississippi First, House Bill 1944 tracker page", url: "https://www.mississippifirst.org/legislative_tracker/house-bill-1944" },
+      { name: "Mississippi Today via DeSoto County News, Legislature votes to add $6M to private school tax credit program", url: "https://desotocountynews.com/mississippi-news/legislature-votes-to-add-6m-to-private-school-tax-credit-program" },
+      { name: "Mississippi Today via DeSoto County News, What lived and died in the 2026 Mississippi legislative session", url: "https://desotocountynews.com/mississippi-news/what-lived-and-died-in-the-2026-mississippi-legislative-session/" },
+      { name: "The Parents' Campaign, Private School Funding Bill Passes House", url: "https://msparentscampaign.org/private-school-funding-bill-passes-house-call-senators" },
+      { name: "The Parents' Campaign, See How Your Senator Voted on Funding for Private Schools", url: "https://msparentscampaign.org/see-how-your-senator-voted-on-funding-for-private-schools" },
+      { name: "TPCREF, HB 1944 Private School Funding analysis", url: "https://tpcref.org/legislative-analysis/hb-1944-private-school-funding" },
+    ],
+    author: "Jackson Wire Staff",
+    date: "2026-12-22",
+    note: "The Wire read the House-passed text of HB 1944, the Mississippi Professional Educators tracker, Mississippi First's session review and tracker page, two Mississippi Today stories republished by DeSoto County News, two Parents' Campaign posts and TPCREF's analysis. The Mississippi Department of Revenue's 2026 legislation page, the Magnolia Tribune story and the Star-Herald copy returned errors, so the Wire relied on search excerpts for the Senate vote and the per-school caps. The enrolled version of the bill could not be read, and the Wire could not find a fiscal note. The Wire did not contact Rep. Lamar, Sen. Sparks or the Department of Revenue. TPCREF and The Parents' Campaign oppose the program, so their cost comparisons are their own.",
+  },
+  {
     slug: "driver-license-sex-at-birth-immigration-status",
     bill: "SB 2322",
     title: "Mississippi licenses must show sex at birth, and some out-of-state licenses are void",
