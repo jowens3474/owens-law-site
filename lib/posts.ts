@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-23",
+    title: "Morning Brief: Dec 23 · Jackson Shops $9.5M Fire Truck Loan; Microtransit Cap Set at $1M",
+    dek: "Jackson will take sealed proposals until 3:30 p.m. Jan. 19 on financing roughly $9.49 million for seven fire apparatus, the largest dollar figure the city has put on the table this month.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-23",
+    publishedAt: "2026-12-23T17:57:37.388Z",
+    views: 0,
+    body: [
+      "Jackson seeks rate on $9.5M fire truck loan: The city's legal notice, published Dec. 17 and again Dec. 24, asks banks and leasing companies for tax-exempt lease-purchase financing \"in the approximate amount of $9,486,138.15\" for seven fire apparatus, with sealed proposals due 3:30 p.m. Tuesday, Jan. 19, 2027. The RFP caps the rate at 11 percent, requires quotes at seven and ten years, and bars variable rates. The city says it will not pledge its taxing power: payments depend on annual appropriation, and the only security is the trucks. The city is not represented by an independent municipal advisor, the document states. Questions go to Purchasing Manager Monica Oliver, moliver@jacksonms.gov, 601-960-1028.",
+      "Microtransit pilot carries $1M cap and a Dec. 28 briefing: The RFP the city posted Dec. 17 for on-demand microtransit sets a pilot budget \"not to exceed $1,000,000,\" plus up to three one-year options, funded through the Federal Transit Administration's 5307 grant program, according to the document. Proposals are due Tuesday, Feb. 2, 2027 at 3:30 p.m. An optional virtual pre-proposal conference is set for Monday, Dec. 28 at 2 p.m. The RFP's own dates disagree: its milestone table lists written questions due Friday, Jan. 8, 2027, while Section 2.2 lists Monday, Jan. 6. The city has not published the zone map. Questions go to Marilyn Guice, mguice@jacksonms.gov, (601) 960-0864.",
+      "Grand Chateau owner freed with ankle monitor: Jackson Environmental Court Judge Jeffery Reynolds suspended Ramesh Ramchandran's 630-day sentence Monday and released him from the Hinds County Detention Center, Mississippi Today reported. Ramchandran, who lives in Alpharetta, Georgia, was extradited last week to serve time for failing to fix or demolish the blighted west Jackson complex after seven code violations. Reynolds had told him in court, \"I suspended your sentence. You went back to Georgia and ignored it.\" The release came with conditions including a GPS ankle monitor restricting his movements to Jackson, parts of Georgia and transit. The city's leverage now runs through the monitor, not a cell.",
+      "Rankin County bills corrected on Pineland assessments: Supervisors voted Dec. 7 to have the Tax Collector void and reissue Pineland PID assessment bills for five parcels, H11-58-90, H11-59, H11-29-180, H11-28-30 and H12-1-30, after an error in the history file caused them to be assessed on incorrect acreage, the agenda states. The same agenda says those parcels were incorrectly coded as exempt for the 2026 tax year. Property owners in a public improvement district pay an assessment on top of taxes; a wrong acreage figure changes the bill. The board also approved a $75,710 letter of credit for The Preserve, Phase 2A, final plat in District 2.",
+      "DuPree wins Senate seat that expires next year: Johnny DuPree won Tuesday's special election in Senate District 34, Mississippi Today reported, filling the Pine Belt seat Juan Barnett resigned in August. DuPree, elected to District 45 in a 2025 special, moved to District 34 because the return to 2022 maps put his residence there, Magnolia Tribune reported. The quirk: the district ceases to exist after next year, so the winner will have to run again under new lines. Mississippi Today's headline called it a district \"that will cease to exist after next year.\" Special elections in Mississippi are nonpartisan, and DuPree appeared on the ballot without a party label.",
+    ],
+  },
+  {
     slug: "ole-miss-southern-miss-biloxi-no-19-rebels",
     title: "No. 19 Ole Miss Takes Five-Game Win Streak to Biloxi to Face Southern Miss",
     seoTitle: "Ole Miss: No. 19 Rebels face Southern Miss in Biloxi",
