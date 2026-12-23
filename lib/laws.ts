@@ -66,6 +66,61 @@ export interface Law {
 
 export const LAWS: Law[] = [
   {
+    slug: "small-community-hospital-pilot-con-exemptions",
+    bill: "HB 1622",
+    title: "Small rural hospitals can skip state approval for new services under pilot",
+    officialTitle: "Small Community Hospital Pilot Program",
+    session: "2026 Regular Session",
+    becameLaw: "signed",
+    signedOn: "2026-03-23",
+    effective: "2026-03-23",
+    topics: ["Health care","Business and jobs"],
+    oneSentence: "About 55 small rural hospitals can skip state certificate of need approval for one or two projects near their main campus, if they apply by June 30, 2027.",
+    whatItDoes: [
+      "Mississippi requires a certificate of need before a health provider opens a service or makes a costly upgrade. A certificate of need is a state permission slip: the provider must show the service is needed in that area. HB 1622 creates the Small Community Hospital Pilot Program, which lets qualifying hospitals skip that review for certain projects.",
+      "A hospital qualifies if it sits in a county with no city over 15,000 people, or in the Delta Public Health Region. Each gets one exemption, or two in the Delta. The exemption covers the main campus and a five-mile radius, and it does not cover clinics off campus or services under a state moratorium.",
+      "The law also lets any qualifying hospital open a geriatric psychiatric unit without a certificate of need, and that exemption does not count against its limit. It removes Humphreys and Issaquena counties from certificate of need requirements and lets the state health officer license up to eight dialysis facilities statewide.",
+    ],
+    whyItHappened: [
+      "More than half of Mississippi's rural hospitals are at risk of closing, Mississippi Today reported. Supporters say certificate of need rules stop struggling hospitals from adding services that bring in money.",
+      "The rules also slow projects down. Sen. Hob Bryan, an Amory Democrat, chairs the Senate Public Health and Welfare Committee. He said there has been only one case in which a party won a certificate of need appeal, but many appeals have held up the process anyway.",
+      "The law also re-enacts long-standing moratoriums on new nursing home beds and home health agencies, according to a Mississippi Center for Public Policy paper. A moratorium is a flat ban on new licenses for a service.",
+    ],
+    whatsBehindIt: [
+      "Rep. Sam Creekmore, the New Albany Republican who chairs the House Public Health and Human Services Committee, sponsored the bill. He told Mississippi Today he drafted it to give rural hospitals more flexibility, \"hopefully making them more profitable, and providing better health care services at the same time.\"",
+      "The House passed it 121 to 1. Rep. Missy McGee, a Hattiesburg Republican who chairs the House Medicaid Committee, cast the only no vote. She said the bill was broad and worried it was \"blowing the whole (certificate of need) open in our state.\"",
+      "Americans for Prosperity-Mississippi, which wants certificate of need laws repealed outright, praised the bill and thanked Creekmore. The Mississippi Center for Public Policy, which has campaigned for repeal, called it \"the more transformative\" of the session's two health bills. The Wire could not find a group that publicly opposed it.",
+    ],
+    whatItCosts: [
+      "The Wire could not find a fiscal note for HB 1622. A fiscal note is the Legislature's own estimate of what a bill will cost. The state health department's FAQ lists a $1,500 processing fee for each exemption application, paid to the department, and says an application is not processed until the fee arrives.",
+      "The bigger cost falls on whoever appeals a certificate of need decision and loses. Under the law, that party must pay the winning applicant's attorneys' fees, consultant costs and related expenses, the Mississippi Center for Public Policy wrote.",
+      "The Wire could not find an estimate of what the exemptions save a hospital. The law does not change what a patient pays.",
+    ],
+    whatChangesForYou: [
+      "If you live near a small rural hospital, that hospital may soon offer a service it could not add before, such as a geriatric psychiatric unit or, for up to eight hospitals, outpatient dialysis. The health department says a certificate of need exemption does not by itself let a hospital bill Medicare or Medicaid.",
+      "The health department posts notice of each exemption application on its website within five business days of receiving it, so you can see what a hospital near you is asking to do. The department says it reviews a complete application within 45 days.",
+      "Hospitals must apply by June 30, 2027, or lose the chance. The department's Office of Health Planning and Resource Development takes questions at 601-364-5789 and hprd@msdh.ms.gov.",
+    ],
+    watchFor: [
+      "The application deadline is June 30, 2027. The health department says it will start awarding dialysis exemptions 45 days after July 1, 2026, and will judge all complete applications filed by August 15, 2026 together. No more than two dialysis exemptions go to each of the four public health regions.",
+      "The law directs the health department to review and report by December 1, 2026, and each December 1 after that, according to a bill summary. The Wire could not read the bill text to confirm the report's contents.",
+      "The law makes the state health officer's decision to license a dialysis facility or geriatric psychiatric unit final and not subject to judicial review, the Mississippi Center for Public Policy wrote. The Wire could not find a lawsuit challenging HB 1622.",
+    ],
+    sources: [
+      { name: "Mississippi State Department of Health, Small Community Hospital Pilot Program FAQ", url: "https://msdh.ms.gov/resources/media/21924.pdf" },
+      { name: "Mississippi Center for Public Policy, Certificate of Need Reform: HB3 and HB1622", url: "https://mspolicy.org/Certificate-of-Need-Impact.pdf" },
+      { name: "Phelps Dunbar, Mississippi Small Community Hospital Pilot Program Delivers CON Flexibility", url: "https://www.phelps.com/insights/mississippi-small-community-hospital-pilot-program-delivers-con-flexibility.html" },
+      { name: "DeSoto County News, Mississippi governor signs law to ease rural hospital service expansions", url: "https://desotocountynews.com/mississippi-news/mississippi-governor-signs-law-to-ease-rural-hospital-service-expansions/" },
+      { name: "Tippah News, Mississippi lawmakers send bill to governor easing approvals for rural hospitals", url: "https://tippahnews.com/mississippi-news/mississippi-lawmakers-send-bill-to-governor-easing-approvals-for-rural-hospitals" },
+      { name: "OurTupelo (Mississippi Today), Governor signs bill for hospital improvements as lawmakers work to boost rural facilities", url: "https://ourtupelo.com/governor-signs-bill-for-hospital-improvements-as-lawmakers-work-to-boost-rural-facilities/" },
+      { name: "SuperTalk Mississippi, Bill reforming Mississippi's CON laws heads to governor's desk with unanimous support", url: "https://www.supertalk.fm/bill-reforming-mississippis-con-laws-heads-to-governors-desk-with-unanimous-support" },
+      { name: "Americans for Prosperity-Mississippi, statement on HB 1622", url: "https://americansforprosperity.org/press-release/afp-mississippi-applauds-lawmakers-for-advancing-rural-hospital-reform-calls-on-gov-reeves-to-sign-hb-1622" },
+    ],
+    author: "Jackson Wire Staff",
+    date: "2026-12-23",
+    note: "The Wire read the state health department's five-page FAQ on the pilot, a Mississippi Center for Public Policy paper on HB 3 and HB 1622, a Phelps Dunbar law firm summary, and news reports from Mississippi Today (through OurTupelo and Tippah News), DeSoto County News and SuperTalk. The policyrisk.com page the desk sent returned a 403 error, and the Wire could not open the bill text on LegiScan or BillTrack50, so the vote counts and the December 1 report language come from news coverage and a bill summary rather than the enrolled bill. The 121 to 1 House vote is from Mississippi Today's Feb. 5 story on the House-passed version; the Wire could not find a separate Senate vote tally for the final version. The Wire did not contact Creekmore, McGee, Bryan or the health department.",
+  },
+  {
     slug: "childrens-promise-act-tax-credit-expansion",
     bill: "HB 1944",
     title: "Mississippi adds $6 million in tax credits for special purpose schools",
