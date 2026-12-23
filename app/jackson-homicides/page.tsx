@@ -9,11 +9,13 @@ import {
   YEARS,
   rateRows,
   homicidesTitle,
+  homicidesDescription,
   type Cite,
   type Figure,
   type YearRow,
 } from "@/lib/jackson-homicides";
 import { formatDay } from "@/lib/central-time";
+import { lastModified } from "@/lib/last-modified";
 import MoreGuides from "@/app/components/MoreGuides";
 import NewsletterSignup from "@/app/components/NewsletterSignup";
 import RelatedCoverage from "@/app/components/RelatedCoverage";
@@ -34,12 +36,12 @@ const CHECKED = day(HOMICIDES.checked);
 const CHECKED_SHORT = shortDay(HOMICIDES.checked);
 
 const PATH = "/jackson-homicides";
-const TITLE = homicidesTitle(Y.year, AS_OF);
+const TITLE = homicidesTitle(Y.year, Y.total, AS_OF);
 const DEK = `The number of homicides in Jackson for each year since 2015, with who reported each count, and the count so far in ${Y.year}. Police, the FBI and local newsrooms do not always agree, so each number is shown with its source.`;
 
 export const metadata: Metadata = {
   title: TITLE,
-  description: `Jackson, Mississippi homicides in ${Y.year}: the count as of ${AS_OF}, plus the total for each year since 2015, the source of every count and the rate per 100,000 residents.`,
+  description: homicidesDescription(Y.year, Y.total, AS_OF),
   alternates: { canonical: PATH },
   openGraph: {
     type: "website",
@@ -143,7 +145,7 @@ export default function JacksonHomicidesPage() {
     name: TITLE,
     description: DEK,
     url: absoluteUrl(PATH),
-    dateModified: HOMICIDES.checked,
+    dateModified: lastModified(HOMICIDES),
     isPartOf: { "@id": absoluteUrl("/#org") },
   };
 

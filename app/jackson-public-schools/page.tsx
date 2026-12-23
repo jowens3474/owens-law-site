@@ -19,6 +19,7 @@ import {
   type SchoolDate,
 } from "@/lib/jackson-schools";
 import { centralToday, formatDay } from "@/lib/central-time";
+import { lastModified } from "@/lib/last-modified";
 import MoreGuides from "@/app/components/MoreGuides";
 import NewsletterSignup from "@/app/components/NewsletterSignup";
 import RelatedCoverage from "@/app/components/RelatedCoverage";
@@ -35,7 +36,7 @@ const DEK =
 // only while the lead is about the break, set by the date in Jackson.
 export function generateMetadata(): Metadata {
   const wording = calendarWording(scheduleLead(centralToday()));
-  const title = `JPS ${SCHOOL_YEAR} Calendar: ${wording.topics}`;
+  const { title } = wording;
   return {
     title,
     description: wording.description,
@@ -111,7 +112,7 @@ export default function JacksonPublicSchoolsPage() {
   const lead = scheduleLead(today);
   const leadText = lead ? leadSentence(lead, today) : null;
   const wording = calendarWording(lead);
-  const TITLE = `JPS ${SCHOOL_YEAR} Calendar: ${wording.topics}`;
+  const TITLE = wording.title;
 
   const facts = [
     {
@@ -144,7 +145,7 @@ export default function JacksonPublicSchoolsPage() {
     name: TITLE,
     description: DEK,
     url: absoluteUrl(PATH),
-    dateModified: JPS.checked,
+    dateModified: lastModified(JPS),
     isPartOf: { "@id": absoluteUrl("/#org") },
     about: {
       "@type": "EducationalOrganization",

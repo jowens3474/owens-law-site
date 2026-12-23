@@ -6,13 +6,16 @@
 
 // The .ts ending lets node --test load this file; tsconfig does not allow it.
 // @ts-expect-error TS5097
-import { daysBetween } from "./central-time.ts";
+import { daysBetween, formatDay } from "./central-time.ts";
 
 const JPS_SITE = "https://www.jackson.k12.ms.us";
 
 export const JPS = {
   // The day these facts were last compared with the sources.
   checked: "2026-11-25",
+  // ISO date this page's content last changed; move it forward whenever the
+  // page's facts or text change. Feeds the machine-readable last-modified date.
+  updated: "2026-12-12",
   name: "Jackson Public School District",
   office: {
     phone: "601-960-8700",
@@ -341,19 +344,43 @@ export function scheduleLead(today: string): ScheduleLead | null {
 // is about the break (coming up or under way); otherwise the title, heading
 // and description stay neutral so they do not promise a break that has passed.
 export interface CalendarWording {
+  // The search and share title; `topics` finishes the on-page heading.
+  title: string;
   topics: string;
   description: string;
 }
 
 export function calendarWording(lead: ScheduleLead | null): CalendarWording {
-  const onBreak = lead?.kind === "break-upcoming" || lead?.kind === "break-underway";
-  return onBreak
-    ? {
-        topics: "Winter Break, Key Dates, Board and Pay",
-        description: `Jackson Public Schools (JPS) ${SCHOOL_YEAR} calendar: winter break dates, the day classes resume and other key dates, plus school board meetings, the superintendent, teacher pay and enrollment.`,
-      }
-    : {
-        topics: "Key Dates, Board and Pay",
-        description: `Jackson Public Schools (JPS) ${SCHOOL_YEAR} calendar: key dates, plus school board meetings, the superintendent, teacher pay and enrollment.`,
-      };
+  const short = (iso: string) => formatDay(iso, { weekday: false, year: false });
+  const calendar = `JPS ${SCHOOL_YEAR} Calendar`;
+  if (lead?.kind === "break-upcoming" || lead?.kind === "break-underway") {
+    const { entry, returns } = lead;
+    const back = returns ? short(returns.start) : null;
+    return {
+      title: back
+        ? `JPS Winter Break ${SCHOOL_YEAR}: Students Return ${back}`
+        : `JPS Winter Break ${SCHOOL_YEAR} Dates`,
+      topics: "Winter Break, Key Dates, Board and Pay",
+      description: `JPS winter break is ${short(entry.start)} to ${short(lastDayOf(entry))}.${back ? ` Students return ${back}.` : ""} Plus ${SCHOOL_YEAR} calendar dates, school board meetings, teacher pay and enrollment.`,
+    };
+  }
+  const topics = "Key Dates, Board and Pay";
+  if (!lead) {
+    return {
+      title: `${calendar}: ${topics}`,
+      topics,
+      description: `Jackson Public Schools (JPS) ${SCHOOL_YEAR} calendar: key dates, plus school board meetings, the superintendent, teacher pay and enrollment.`,
+    };
+  }
+  const { entry } = lead;
+  const when = entry.end ? `${short(entry.start)} to ${short(entry.end)}` : short(entry.start);
+  // The last day is only offered while it is still ahead of the next day off.
+  const lastDayAhead = entry.start <= LAST_DAY;
+  return {
+    title: lastDayAhead
+      ? `${calendar}: Days Off, Last Day ${short(LAST_DAY)}`
+      : `${calendar}: ${topics}`,
+    topics,
+    description: `Next JPS day off: ${entry.name}, ${when}.${lastDayAhead ? ` Last day for students is ${short(LAST_DAY)}.` : ""} ${SCHOOL_YEAR} calendar, school board, teacher pay, enrollment.`,
+  };
 }
