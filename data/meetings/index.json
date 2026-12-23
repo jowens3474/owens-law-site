@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:25:27.812Z",
+ "updated": "2026-12-23T17:02:19.953Z",
  "meetings": [
   {
    "id": "sw413214",
@@ -5274,6 +5274,439 @@
      "item": "Resolution approving and adopting the municipal budget for FY2026-2027",
      "outcome": "unclear",
      "start": 780
+    }
+   ]
+  },
+  {
+   "id": "sw399422",
+   "source": "swagit",
+   "body": "Jackson City Council special meeting",
+   "title": "Special City Council",
+   "date": "2026-08-27",
+   "duration": 1452,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/399422",
+   "agenda": "https://jacksonms.new.swagit.com/videos/399422/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-23T17:00:10.283Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 3352,
+   "indexed": true,
+   "summary": "A special council meeting called for a public hearing on the FY 2026-2027 millage and budget lacked a quorum, so no official action could be taken on the three agenda items. Two West Jackson residents, Annie Ricks and Sheikah Epps, urged the city to fund and staff Public Works, citing overgrown streets, drainage problems, and blight. Councilman Foote and CAO Peter Tavison responded, with Tavison citing over $1 million in new equipment and a blight program, and Foote describing a Blight Management and Neighborhood Recovery Master Plan. The meeting adjourned without votes.",
+   "topics": [
+    {
+     "title": "Public hearing opened without quorum",
+     "start": 0,
+     "note": "City Attorney Drew Martin said the millage and budget public hearing was noticed, but no quorum meant no official action could be taken."
+    },
+    {
+     "title": "Annie Ricks on Public Works funding",
+     "start": 43,
+     "note": "West Jackson resident Annie Ricks asked for sustained investment in Public Works, citing street repairs, drainage, and abandoned properties."
+    },
+    {
+     "title": "Councilman Foote response on metrics",
+     "start": 337,
+     "note": "Foote agreed with Ricks and proposed setting monthly Public Works metrics such as potholes filled and miles resurfaced."
+    },
+    {
+     "title": "Sheikah Epps on West Capitol Corridor",
+     "start": 483,
+     "note": "Sheikah Epps described five years of cleanup work and said she lost government funding for six properties because streets were overgrown."
+    },
+    {
+     "title": "Epps requests city help on Alabama Street",
+     "start": 600,
+     "note": "Epps asked for Public Works, Solid Waste, and code enforcement help clearing North Alabama Street and said JPD had done its part."
+    },
+    {
+     "title": "Community cleanup and orchard work",
+     "start": 813,
+     "note": "Epps described partnerships that knocked down 44 properties, created a green space and walking trail, and planted a 28-tree orchard."
+    },
+    {
+     "title": "Council president invites public comment",
+     "start": 990,
+     "note": "The presiding council member said residents were invited because they rarely get to tell the city how money should be spent."
+    },
+    {
+     "title": "Attorney confirms no official action",
+     "start": 1041,
+     "note": "Drew Martin repeated that the council could not take official action without a quorum."
+    },
+    {
+     "title": "Epps identifies Ward 5",
+     "start": 1083,
+     "note": "Epps said she lives in Ward 5, and the presiding member acknowledged the comments."
+    },
+    {
+     "title": "CAO Tavison on blight program",
+     "start": 1126,
+     "note": "CAO Peter Tavison said the administration hears residents and that a blight program began about a year ago but equipment purchases were delayed."
+    },
+    {
+     "title": "New Public Works equipment",
+     "start": 1162,
+     "note": "Tavison said the city now has over $1 million in new equipment and praised crews working in Washington Addition."
+    },
+    {
+     "title": "Budget deficit and hiring",
+     "start": 1205,
+     "note": "Tavison said the city faces a serious budget deficit but is still buying equipment and hiring for Public Works."
+    },
+    {
+     "title": "Blight Management Master Plan",
+     "start": 1236,
+     "note": "The presiding member said a citywide Blight Management and Neighborhood Recovery Master Plan was completed and would be shared with the administration."
+    },
+    {
+     "title": "Washington Addition pilot project",
+     "start": 1287,
+     "note": "The presiding member said the Washington Addition cleanup was only a pilot covering about 20% of needed work."
+    },
+    {
+     "title": "Plan to seek outside funding",
+     "start": 1413,
+     "note": "The presiding member said the blight plan would be shared with directors and used to pursue federal, state, and local partners."
+    },
+    {
+     "title": "Adjournment without quorum",
+     "start": 1450,
+     "note": "The clerk of council said absent members were unavailable, and the meeting was adjourned."
+    }
+   ],
+   "people": [
+    "Drew Martin",
+    "Annie Ricks",
+    "Councilman Foote",
+    "Sheikah Epps",
+    "Peter Tavison",
+    "Zacchaeus Summers"
+   ],
+   "money": [
+    "over $1 million in new Public Works equipment"
+   ],
+   "votes": []
+  },
+  {
+   "id": "sw399124",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-08-25",
+   "duration": 6063,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/399124",
+   "agenda": "https://jacksonms.new.swagit.com/videos/399124/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-23T17:00:26.922Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 14422,
+   "indexed": true,
+   "summary": "The council approved a $7.6 million claims docket and payroll, and voted 5-2 to replace Ice Miller Strategies with Taft, Stettinius and Hollister as the city's federal lobbyists. It approved a resolution of intent to raise the tourist and convention tax by 1% on hotels and 0.5% on restaurants, setting an election, and approved the Vieux Carre TIF plan and development agreement on 5-2 votes. A $220,000 two-year agreement with Mississippi Housing Partnership for the Homeward Jackson tenant-based rental assistance program passed 5-1-1 after extended debate. The council tabled a resolution on millage negotiations with Hinds County over a new jail and a discussion on Timothy White, and heard a presentation on youth violence from the Office of Neighborhood Safety and Engagement.",
+   "topics": [
+    {
+     "title": "Call to order, invocation, Pledge",
+     "start": 0,
+     "note": "Meeting called to order at 6:03 p.m.; Dr. Michael Gibson gave the invocation and Dean Rosenblatt led the Pledge of Allegiance."
+    },
+    {
+     "title": "Public comments: Chateau Apartments",
+     "start": 179,
+     "note": "Sophia Williams of the Party of Socialism and Liberation criticized the city's response to the Grand Chateau Apartments crisis and said landlords have not been held responsible."
+    },
+    {
+     "title": "Public comments: Nostalgia Skate Center",
+     "start": 345,
+     "note": "Tierney Brent asked for a date when the council will vote on the proposed skate center at 540 Raymond Road, tabled at the August 17 zoning meeting."
+    },
+    {
+     "title": "Public comments: youth activities",
+     "start": 504,
+     "note": "Dewana Kors questioned why nightclubs and bars open easily while youth programs face obstacles."
+    },
+    {
+     "title": "Public comments: Georgetown sidewalks and creek",
+     "start": 545,
+     "note": "Geneva Johnson reported snakes, downed trees and a blocked walkway near Town Creek; Councilman Stokes said the city should find money for snake control on the golf course."
+    },
+    {
+     "title": "Consent agenda",
+     "start": 865,
+     "note": "Consent agenda approved by one motion without discussion."
+    },
+    {
+     "title": "Ordinance introductions",
+     "start": 943,
+     "note": "Canine Community Ambassador Program ordinance introduced; the municipal court conduct ordinance was held by Councilman Stokes pending a budget memo."
+    },
+    {
+     "title": "Claims",
+     "start": 1034,
+     "note": "Claims docket of $7,598,695.94 approved; largest items included $1,925,943 to Trustmark for the state tort appropriation and $870,573 to Richards Disposal."
+    },
+    {
+     "title": "Payroll",
+     "start": 1287,
+     "note": "Gross payroll approved."
+    },
+    {
+     "title": "Federal lobbying contract",
+     "start": 1347,
+     "note": "Contract with Taft, Stettinius and Hollister replacing Ice Miller Strategies for Jarred Loadholt and Michael Stroud approved 5-2 after Stokes questioned results."
+    },
+    {
+     "title": "Planning Board appointments",
+     "start": 2006,
+     "note": "Donnell S. Bell and Shante Crockett confirmed to the Planning Board; Stokes asked about his own Ward 4 nominations."
+    },
+    {
+     "title": "William Henry Lanier Day resolution",
+     "start": 2296,
+     "note": "Council adopted a resolution declaring September 6, 2026 William Henry Lanier Day, presented to Lanier High School representatives."
+    },
+    {
+     "title": "Grove Park Pool change order",
+     "start": 2580,
+     "note": "Change order for Sela Aquatics LLC of $16,591.02 for additional work at Grove Park Pool approved."
+    },
+    {
+     "title": "Precinct 4 lease extension",
+     "start": 2633,
+     "note": "Second addendum to the I-55 Management lease for Precinct 4 approved 3-2 over objection that the council had voted to exit the lease."
+    },
+    {
+     "title": "Precinct 1 repairs",
+     "start": 2684,
+     "note": "Repairs at Precinct 1 funded from the Modernization Fund for canopy restoration and interior floor replacement approved."
+    },
+    {
+     "title": "COSSUP grant application",
+     "start": 2723,
+     "note": "Council ratified the police department's $1,300,000 COSSUP grant application; Chief Brackney said grants administrator Dr. Mary McNoggin now oversees compliance."
+    },
+    {
+     "title": "BrassTrax procurement",
+     "start": 2909,
+     "note": "Sole-source agreement with LeadsOnline LLC for a BrassTrax ballistic imaging system approved, contingent on grant funding."
+    },
+    {
+     "title": "Internet service agreements",
+     "start": 2937,
+     "note": "Comcast Business Ethernet agreement approved 5-1; third addendum with LiteCloud through October 1, 2026 approved."
+    },
+    {
+     "title": "Homeward Jackson rental assistance",
+     "start": 2957,
+     "note": "Two-year, $220,000 agreement with Mississippi Housing Partnership for tenant-based rental assistance approved 5-1-1 after debate on homelessness and drug addiction."
+    },
+    {
+     "title": "Monument Street Bridge contract",
+     "start": 3920,
+     "note": "Construction engineering and inspection contract with CivilTech Inc. approved; a member changed their vote to make it 7-0."
+    },
+    {
+     "title": "Museum of Art maintenance",
+     "start": 3960,
+     "note": "Amended order with Upchurch Services LLC for preventive maintenance at the Mississippi Museum of Art approved after discussion of vendor payment timeliness."
+    },
+    {
+     "title": "Tourist and convention tax",
+     "start": 4254,
+     "note": "Resolution of intent to raise the tax 1% on hotels and motels and 0.5% on restaurants, with an election set, approved 7-0."
+    },
+    {
+     "title": "Vieux Carre TIF plan",
+     "start": 4291,
+     "note": "TIF plan for the Vieux Carre redevelopment project approved 5-2 after one resident argued the area does not need a TIF."
+    },
+    {
+     "title": "Vieux Carre development agreement",
+     "start": 4537,
+     "note": "Development and reimbursement agreement authorizing reimbursement from TIF revenue bonds approved 5-2."
+    },
+    {
+     "title": "Water and sewer transition plan",
+     "start": 4560,
+     "note": "Resolution supporting city participation in the final transition plan approved 6-1; City Attorney Drew Martin said the city is at the table with the federal government."
+    },
+    {
+     "title": "Hinds County jail millage negotiations",
+     "start": 4740,
+     "note": "Resolution supporting millage negotiations with Hinds County over a new jail was held; Stokes said the county intends to raise millage 1.5 mills for $2.3 million."
+    },
+    {
+     "title": "Mayes Street area discussion",
+     "start": 5160,
+     "note": "Stokes raised gunfire and the closed Mayes Street bridge, saying businesses are at risk."
+    },
+    {
+     "title": "Office of Neighborhood Safety presentation",
+     "start": 5267,
+     "note": "Director Keisha Coleman reported six homicides under 18 this year, 12 overdoses among school-aged youth, and over 280 children served; she cited Mulan Butler's death at Hinds Detention Center."
+    },
+    {
+     "title": "Timothy White discussion tabled",
+     "start": 5940,
+     "note": "Councilwoman Clay tabled the discussion to the next meeting."
+    },
+    {
+     "title": "Executive session and adjournment",
+     "start": 5981,
+     "note": "Council entered executive session for three litigation matters, took no action, received the monthly financial report and adjourned."
+    }
+   ],
+   "people": [
+    "Dr. Michael Gibson",
+    "Dean Rosenblatt",
+    "Sophia Williams",
+    "Tierney Brent",
+    "Dewana Kors",
+    "Geneva Johnson",
+    "Kenny I. Stokes",
+    "Jillian Caldwell",
+    "Jarred Loadholt",
+    "Michael Stroud",
+    "Donnell S. Bell",
+    "Shante Crockett",
+    "Rochelle Brackney",
+    "Dr. Mary McNoggin",
+    "Angela Brown",
+    "Tina Clay",
+    "Keisha Coleman",
+    "Drew Martin",
+    "Peter Tavis",
+    "Lorenzo Adams",
+    "Anthony Moore",
+    "Mulan Butler",
+    "Cedrus Reed"
+   ],
+   "money": [
+    "$7,598,695.94 claims docket",
+    "$1,925,943 to Trustmark National Bank for State Tort Appropriation FY26",
+    "$870,573 to Richards Disposal for July 2026 residential waste collection",
+    "$855,833.23 to Adcamp for street resurfacing phase 1C",
+    "$628,937.26 to Hemphill Construction for MLK Jr. Drive Bridge pay application No. 2",
+    "$16,591.02 change order for Sela Aquatics at Grove Park Pool",
+    "$115,000 lump sum previously voted to exit the Precinct 4 lease",
+    "$1,300,000 COSSUP grant request to the Department of Justice",
+    "$220,000 two-year agreement with Mississippi Housing Partnership for rental assistance",
+    "$600 million brought to the city during the water crisis, per Michael Stroud",
+    "$2.25 million in FEMA/DHS earmarks for Queens and Midtown storm drainage",
+    "$5.6 million congressional earmark sought for blighted home removal",
+    "up to $100 million per city under the DOJ Model Cities Initiative",
+    "$2.3 million from a proposed 1.5 mill Hinds County millage increase"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda",
+     "outcome": "passed",
+     "start": 865
+    },
+    {
+     "item": "Claims docket",
+     "outcome": "passed",
+     "start": 1034
+    },
+    {
+     "item": "Payroll",
+     "outcome": "passed",
+     "start": 1287
+    },
+    {
+     "item": "Taft lobbying contract",
+     "outcome": "passed",
+     "start": 1347
+    },
+    {
+     "item": "Donnell S. Bell Planning Board appointment",
+     "outcome": "passed",
+     "start": 2006
+    },
+    {
+     "item": "Shante Crockett Planning Board appointment",
+     "outcome": "passed",
+     "start": 2052
+    },
+    {
+     "item": "Sela Aquatics change order",
+     "outcome": "passed",
+     "start": 2580
+    },
+    {
+     "item": "Precinct 4 lease extension",
+     "outcome": "passed",
+     "start": 2633
+    },
+    {
+     "item": "Precinct 1 repairs",
+     "outcome": "passed",
+     "start": 2684
+    },
+    {
+     "item": "COSSUP grant application ratification",
+     "outcome": "passed",
+     "start": 2723
+    },
+    {
+     "item": "LeadsOnline BrassTrax procurement",
+     "outcome": "passed",
+     "start": 2909
+    },
+    {
+     "item": "Comcast Ethernet agreement",
+     "outcome": "passed",
+     "start": 2937
+    },
+    {
+     "item": "LiteCloud third addendum",
+     "outcome": "passed",
+     "start": 2957
+    },
+    {
+     "item": "Mississippi Housing Partnership rental assistance agreement",
+     "outcome": "passed",
+     "start": 2957
+    },
+    {
+     "item": "CivilTech Monument Street Bridge contract",
+     "outcome": "passed",
+     "start": 3920
+    },
+    {
+     "item": "Upchurch Services maintenance order",
+     "outcome": "passed",
+     "start": 3960
+    },
+    {
+     "item": "Tourist and convention tax resolution",
+     "outcome": "passed",
+     "start": 4254
+    },
+    {
+     "item": "Vieux Carre TIF plan",
+     "outcome": "passed",
+     "start": 4291
+    },
+    {
+     "item": "Vieux Carre development and reimbursement agreement",
+     "outcome": "passed",
+     "start": 4537
+    },
+    {
+     "item": "Water and sewer transition plan resolution",
+     "outcome": "passed",
+     "start": 4560
+    },
+    {
+     "item": "Hinds County jail millage negotiations resolution",
+     "outcome": "tabled",
+     "start": 4740
+    },
+    {
+     "item": "Executive session for litigation matters",
+     "outcome": "passed",
+     "start": 5981
     }
    ]
   },
