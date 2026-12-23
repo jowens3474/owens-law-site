@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-oc-search-kinne-stays-texas-state",
+    title: "Ole Miss's Top OC Target Stays at Texas State; Golding's Search Nears His Own Deadline",
+    seoTitle: "Ole Miss: GJ Kinne stays at Texas State, OC search continues",
+    dek: "G.J. Kinne took a new Texas State contract worth an average of $3 million a year instead of the Ole Miss offensive coordinator job. Pete Golding wanted the hire made before the transfer portal opens Jan. 4.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-23",
+    publishedAt: "2026-12-23T19:50:01.099Z",
+    views: 0,
+    body: [
+      "Ole Miss's offensive coordinator search lost its most prominent name Wednesday. Texas State coach G.J. Kinne agreed to a new contract to stay in San Marcos, ESPN reported, ending a courtship that had made him the Rebels' top target.",
+      "The new deal will average $3 million per year over the remaining five years on Kinne's contract, a source told ESPN's Pete Thamel, a salary that makes him the highest-paid coach in the Pac-12. Texas State gave Kinne a contract averaging $2 million per year in 2024. CBS Sports' Matt Zenitz reported Wednesday that Kinne was staying put.",
+      "Kinne, 38, has gone 31-21 at Texas State, with four winning seasons and bowl victories in four consecutive years. Those are the program's only four bowl appearances since it moved to the FBS in 2012. The Bobcats finished their first Pac-12 season 8-5, beating Western Michigan 65-17 in the Famous Idaho Potato Bowl on Monday.",
+      "Ole Miss has been looking since Dec. 11, when John David Baker accepted the offensive coordinator job at Baylor. Baker, who will still call plays for the Rebels in the Las Vegas Bowl, is the second coordinator Ole Miss has had to replace this cycle. Golding has already hired former Cal coach Tosh Lupoi as defensive coordinator for 2027.",
+      "Golding has been public about his timeline. He said on \"Reb Talk\" on Dec. 16 that he had narrowed the pool to four finalists. \"We started with 15 elite guys,\" Golding said. \"I did phone interviews and Zoom interviews or in-person. I've got it down to four. We'll make that decision by Sunday.\"",
+      "Sunday passed without a hire, and Wednesday's news pushed the search into another week. Golding has said he wants both coordinator jobs filled before the transfer portal opens on Jan. 4, and ideally before the team leaves for Las Vegas on Dec. 27. He has also said he will not force a decision to hit a date.",
+      "The stakes are not only staffing. Ole Miss is trying to hold together a roster for 2027 while it recruits the portal, and the Rebels have already re-signed a group of players for next season. Golding said the coordinator hires matter most for the players Ole Miss adds, not the ones already in the building.",
+      "What's next: Ole Miss plays USC in the Las Vegas Bowl on Thursday, Dec. 31, at 2:45 p.m. Central at Allegiant Stadium, with ESPN televising. Golding's stated deadline for both coordinator hires is the Jan. 4 portal opening.",
+    ],
+  },
+  {
     slug: "morning-brief-2026-12-23",
     title: "Morning Brief: Dec 23 · Jackson Shops $9.5M Fire Truck Loan; Microtransit Cap Set at $1M",
     dek: "Jackson will take sealed proposals until 3:30 p.m. Jan. 19 on financing roughly $9.49 million for seven fire apparatus, the largest dollar figure the city has put on the table this month.",
