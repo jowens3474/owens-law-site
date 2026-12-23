@@ -350,7 +350,7 @@ export interface CalendarWording {
   description: string;
 }
 
-export function calendarWording(lead: ScheduleLead | null): CalendarWording {
+export function calendarWording(lead: ScheduleLead | null, today: string): CalendarWording {
   const short = (iso: string) => formatDay(iso, { weekday: false, year: false });
   const calendar = `JPS ${SCHOOL_YEAR} Calendar`;
   if (lead?.kind === "break-upcoming" || lead?.kind === "break-underway") {
@@ -374,13 +374,15 @@ export function calendarWording(lead: ScheduleLead | null): CalendarWording {
   }
   const { entry } = lead;
   const when = entry.end ? `${short(entry.start)} to ${short(entry.end)}` : short(entry.start);
-  // The last day is only offered while it is still ahead of the next day off.
-  const lastDayAhead = entry.start <= LAST_DAY;
+  // A break already in progress is not "next".
+  const opening = entry.end && isUnderWay(entry, today) ? "Now on the JPS calendar" : "Next JPS day off";
+  // The last day is offered until it has passed.
+  const lastDayAhead = today <= LAST_DAY;
   return {
     title: lastDayAhead
       ? `${calendar}: Days Off, Last Day ${short(LAST_DAY)}`
       : `${calendar}: ${topics}`,
     topics,
-    description: `Next JPS day off: ${entry.name}, ${when}.${lastDayAhead ? ` Last day for students is ${short(LAST_DAY)}.` : ""} ${SCHOOL_YEAR} calendar, school board, teacher pay, enrollment.`,
+    description: `${opening}: ${entry.name}, ${when}.${lastDayAhead ? ` Last day for students is ${short(LAST_DAY)}.` : ""} ${SCHOOL_YEAR} calendar, school board, teacher pay, enrollment.`,
   };
 }

@@ -35,7 +35,8 @@ const DEK =
 // The title, heading and description follow the schedule: winter-break wording
 // only while the lead is about the break, set by the date in Jackson.
 export function generateMetadata(): Metadata {
-  const wording = calendarWording(scheduleLead(centralToday()));
+  const today = centralToday();
+  const wording = calendarWording(scheduleLead(today), today);
   const { title } = wording;
   return {
     title,
@@ -111,7 +112,7 @@ export default function JacksonPublicSchoolsPage() {
   const boardWhere = `${JPS.board.room} at ${JPS.board.address}`;
   const lead = scheduleLead(today);
   const leadText = lead ? leadSentence(lead, today) : null;
-  const wording = calendarWording(lead);
+  const wording = calendarWording(lead, today);
   const TITLE = wording.title;
 
   const facts = [
