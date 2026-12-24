@@ -66,6 +66,60 @@ export interface Law {
 
 export const LAWS: Law[] = [
   {
+    slug: "keeping-kids-safe-online-act",
+    bill: "HB 1224",
+    title: "Mississippi requires social media safety classes and bars misleading safety claims",
+    officialTitle: "Mississippi Keeping Kids Safe Online Act",
+    session: "2026 Regular Session",
+    becameLaw: "signed",
+    signedOn: "2026-04-08",
+    effective: "2026-07-01",
+    topics: ["Schools","Technology","Courts and families"],
+    oneSentence: "Mississippi now requires social media safety lessons in grades 6 through 12 and bars online services from misleading parents about addictive features.",
+    whatItDoes: [
+      "The biggest change is a new set of rules for what the law calls covered interactive computer services. That means apps and sites used by minors that have features designed to keep them scrolling, such as infinite scroll, autoplay, push alerts, badges, in-game purchases and appearance filters.",
+      "Under Section 11-79-5, those services may not knowingly tell a minor or a parent something false. They may not claim a service is not addictive when it has addictive features, or claim it is safe when evidence shows it is harmful. They also must disclose and warn about the harms.",
+      "The law also orders the Mississippi Department of Education to publish internet safety resources online and to build a social media safety curriculum for grades 6 through 12. Parents may opt their child out of the lessons.",
+    ],
+    whyItHappened: [
+      "Lawmakers said they were responding to growing concern about children's safety online. Rep. Joey Hood, the Republican who wrote the bill, said during the February House debate that children and parents have no lobbyists.",
+      "The bill followed Mississippi's 2024 Walker Montgomery Protecting Children Online Act, which requires age verification and parental consent on some platforms. The Attorney General's Office told Magnolia Tribune it is defending that law in court and suing several large tech companies.",
+      "Magnolia Tribune reported the new law mirrors measures already in effect in New Mexico and California.",
+    ],
+    whatsBehindIt: [
+      "Rep. Hood was the principal author, joined by Reps. Ford (73rd), Mansell, Arnold and Hale. Sen. Angela Hill, a Republican, called it a common sense way to protect children from online predators.",
+      "The votes were lopsided. The House passed it 102 to 1 on February 11, 2026, and the Senate passed it 51 to 0 on March 11, according to LegiScan's roll call record. A conference committee settled the differences, and the House adopted that report 95 to 17 on April 1.",
+      "The Wire found no organized opposition to this bill in the pages it read. The tech trade group NetChoice has fought the earlier Walker Montgomery Act in federal court, arguing such laws violate the First Amendment and threaten Mississippians' privacy.",
+    ],
+    whatItCosts: [
+      "The Legislature's bill status page lists no fiscal note for HB 1224. A fiscal note is the Legislature's own estimate of what a bill will cost. So the Wire could not find a published price tag for the curriculum or the website resources.",
+      "The law puts money at risk for platforms, not households. The Attorney General may seek civil penalties of up to $10,000 per violation, according to Magnolia Tribune and the bill tracker bill-of-wrongs.com.",
+      "Parents get a route to court. A parent or guardian may sue a provider whose knowing violation caused a minor's repeated exposure to material harmful to minors, and recover actual damages and attorney's fees, according to bill-of-wrongs.com. The Wire found no dollar estimate of what the law costs the state.",
+    ],
+    whatChangesForYou: [
+      "If you have a child in grades 6 through 12, your school district must post the social media safety materials on its website and tell you they are there. You can opt your child out of the instruction.",
+      "Schools must block student access to social media on district internet, except when a teacher directs it for class. Districts must also adopt an internet safety policy that limits students to age-appropriate material.",
+      "The Department of Education must publish a guide for families, including video or written help setting up app installation and time limits on a child's device linked to a parent's account.",
+    ],
+    watchFor: [
+      "The State Board of Education voted on October 15, 2026 to begin the rulemaking process for Rule 55.3, an Internet Safety and Social Media Protection Policy for public school districts. That rule sets the minimum each district must put in its local policy.",
+      "The Department of Education must still adopt rules under both sections of the law, and the curriculum and family guide must be published on its website. The Wire could not find a deadline for that.",
+      "Watch whether NetChoice or another group challenges this law the way it challenged the Walker Montgomery Act. Magnolia Tribune reported the Attorney General is defending that earlier law in federal appeals court.",
+    ],
+    sources: [
+      { name: "Mississippi Legislature Bill Status, HB 1224", url: "https://billstatus.lbo.ms.gov/sessions/2026/measures/HB/1224" },
+      { name: "HB 1224 as sent to the governor (full text)", url: "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1200-1299/HB1224SG.htm" },
+      { name: "Magnolia Tribune, Legislation seeking to keep kids safe online signed into law, April 15, 2026", url: "https://magnoliatribune.com/2026/04/15/legislation-seeking-to-keep-kids-safe-online-signed-into-law" },
+      { name: "Magnolia Tribune, From teacher pay to illegal immigration: New laws set to take effect in Mississippi, June 29, 2026", url: "https://magnoliatribune.com/2026/06/29/from-teacher-pay-to-illegal-immigration-new-laws-set-to-take-effect-in-mississippi/" },
+      { name: "Tippah News, Mississippi law requires parental consent for youth on social media, April 16, 2026", url: "https://tippahnews.com/mississippi-news/mississippi-law-requires-parental-consent-for-youth-on-social-media" },
+      { name: "Tippah News, Mississippi education board approves online safety policy, December 23, 2026", url: "https://tippahnews.com/mississippi-news/mississippi-education-board-approves-online-safety-policy-appoints-holmes-county-interim-superintendent" },
+      { name: "Bill-of-wrongs.com social media bill tracker, Mississippi HB1224", url: "https://bill-of-wrongs.com/bill/95" },
+    ],
+    author: "Jackson Wire Staff",
+    date: "2026-12-24",
+    note: "The Wire read the bill status page, the full text of HB 1224 as sent to the governor, two Magnolia Tribune reports, two Tippah News reports and a bill tracker. LegiScan's bill page and the Department of Education's rule PDF refused the connection, so the vote counts come from LegiScan's search summary and the Rule 55.3 details come from the Tippah News report on the board's December meeting. The Wire could not find a fiscal note, a dollar cost to the state, or any organized opposition to this specific bill. The Wire did not contact Rep. Hood, the Department of Education or NetChoice. One thing readers should know: the bill as introduced would have required parental consent and age verification for minors on social media, and the version that passed does not. The final text instead bars false or misleading safety claims and orders the school curriculum.",
+  },
+  {
     slug: "small-community-hospital-pilot-con-exemptions",
     bill: "HB 1622",
     title: "Small rural hospitals can skip state approval for new services under pilot",
