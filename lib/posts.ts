@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-24",
+    title: "Morning Brief: Dec 24 · Jackson Shops $9.5M Fire Truck Financing; Water Rate Fight Awaits Wingate",
+    dek: "Jackson's second legal notice for $9,486,138.15 in lease-purchase financing for seven fire apparatus ran today, with proposals due Jan. 19, while the city's fight with JXN Water over another rate increase sits with a federal judge.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-24",
+    publishedAt: "2026-12-24T17:49:30.744Z",
+    views: 0,
+    body: [
+      "Jackson re-advertises $9.5M fire truck financing: The city's second legal notice for RFP 94654-011927 ran today, Dec. 24, seeking tax-exempt lease-purchase financing of approximately $9,486,138.15 for seven fire apparatus bought through the state's NASPO ValuePoint fire truck contract. Proposals are due Tuesday, Jan. 19, 2027, at 3:30 p.m. Central, to the Municipal Clerk's Office at 219 South President Street or at jacksonmsbids.com. The RFP caps the annual rate at 11 percent, requires quotes at seven and ten years, and says the city will not pledge its taxing power: payments depend on the council appropriating money each year. Questions go in writing to Purchasing Manager Monica Oliver, 601-960-1028.",
+      "Water rate fight sits with Judge Wingate: JXN Water says the city's Dec. 19 report found no savings and that it will pursue the rate increase anyway, calling it \"not punitive, political, or optional\" in a statement posted to its site. The utility says the money keeps contractors working and preserves borrowing needed to stop raw sewage from reaching streets and streams. The city's position, filed with U.S. District Judge Henry Wingate, is that a second increase is unfair to customers while tens of millions go uncollected each year. The last court-approved increase, about 12 percent, took effect in March 2026 and lifted the average combined bill to roughly $88 a month.",
+      "Data center ban runs to April 4: Jackson's moratorium on new and expanded data centers, passed July 14 and effective Aug. 13, holds until April 4, 2027, after the council voted 2-5 on Nov. 17 against repealing it. Councilman Kenneth Stokes argued for repeal so the city could see proposals; the ordinance would have let the mayor field data center and casino investment offers and report back. No replacement ordinance has been published, and any draft still needs Planning Board review and a public hearing before the ban lapses. The council's next regular meeting is Jan. 5, 2027, at 10 a.m. at City Hall.",
+      "Legislature returns Jan. 5 with Jackson money on the table: The 2027 regular session convenes at noon Tuesday, Jan. 5, per the Legislature's own timetable, and it is the last 90-day session of the term. Two threads from 2026 carry in: HB 898 created a Sales Tax Diversion Study Committee to check whether cities are getting the sales tax revenue they are owed, and it is to recommend reforms before the 2027 session. Separately, the House voted in 2023 to restrict Jackson's 1 percent local sales tax to water system work. General bills must be introduced by Jan. 18.",
+      "Airport terminal deal due by year end: The Jackson Municipal Airport Authority board authorized negotiations on a pre-development agreement for a new passenger terminal at Jackson-Medgar Wiley Evers International on Oct. 26, with the Jackson Forward team led by CAG Holdings, Yates Construction and Gensler. JMAA said the agreement was expected by the end of 2026, which is now a week away. The authority also holds a $1 million U.S. Department of Transportation grant to support restoring daily nonstop service between JAN and Chicago, and it announced a Terminal Enhancement Project this year. JMAA's first State of the Authority address was held at the Two Mississippi Museums.",
+    ],
+  },
+  {
     slug: "ole-miss-oc-search-kinne-stays-texas-state",
     title: "Ole Miss's Top OC Target Stays at Texas State; Golding's Search Nears His Own Deadline",
     seoTitle: "Ole Miss: GJ Kinne stays at Texas State, OC search continues",
