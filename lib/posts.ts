@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "mississippi-state-kamario-taylor-7-5-million-who-pays",
+    title: "Mississippi State's $7.5 Million for Kamario Taylor: What Is Public, What Is Not",
+    seoTitle: "Mississippi State: the money behind Kamario Taylor's deal",
+    dek: "The reported $7.5 million to keep Taylor in Starkville is the biggest number in the Bulldogs' offseason. No one has said who writes the check, and the public filings do not say.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-24",
+    publishedAt: "2026-12-24T19:50:44.283Z",
+    views: 0,
+    body: [
+      "Mississippi State's biggest offseason transaction is a reported $7.5 million deal to keep quarterback Kamario Taylor in Starkville for 2027, and six weeks after the news broke, the public record still does not say who pays it. On3's Pete Nakos and Chris Low reported the figure on Nov. 11, the day Taylor announced he was returning. On3 reported the deal could climb to about $9 million with incentives.",
+      "The reporting has been consistent on the size and silent on the source. USA TODAY put the deal at \"$7.5 million, plus incentives\" and called it the second-largest single-season contract in college football history, trailing only Darian Mensah's 2026 deal at Miami. The Clarion Ledger reported a deal worth at least $7 million, citing USA TODAY. Mississippi State has not published terms, and athletic director Zac Selmon has not described the funding.",
+      "That silence matters because the money can come from two places with different rules. Schools may pay athletes directly out of athletics revenue, up to a cap that is $21.3 million for 2026-27, according to Civly's analysis of federal Equity in Athletics Disclosure Act filings. Third-party name, image and likeness money is uncapped and does not count against that cap. A $7.5 million payment is a very different proposition depending on which bucket it comes from.",
+      "The department's own filings show how large that number is. Mississippi State reported $157.3 million in athletic revenue and $157.3 million in expenses for 2024-25, with football at $37.6 million in revenue against $37.6 million in expenses, according to the same EADA data. Civly calculates that paying the full $21.3 million cap would take 13.5% of everything the department took in. USA TODAY, citing The Sideline, put Mississippi State's estimated NIL market value in 2026 at $27.5 million and noted that Taylor's deal would be 27% of that figure.",
+      "The Bulldogs have been building for this. In 2024 the school announced an $8 million gift from an anonymous family to launch the State Excellence Fund, which On3 reported would help jumpstart Mississippi State's investment in revenue sharing. The department also works closely with The Bulldog Initiative, which MSU Athletics named its official collective in August 2023. The Bulldog Initiative is an LLC based in Starkville, and Civly's review of IRS filings found no booster foundation or collective it could match to the program.",
+      "The stakes rose again Thursday. Cornerback Jett Jefferson, who had 10 pass breakups and 61 tackles this season, plans to enter the transfer portal when it opens Jan. 4, his agent told ESPN's Pete Thamel. The Clarion Ledger reported that Mississippi State signed only 14 players in its 2027 recruiting class, and that the Bulldogs went 5-7 and lost seven straight games against FBS opponents after Taylor's season-ending foot surgery on Oct. 28. Every retention and replacement now carries a price.",
+      "What is not in dispute is the leverage. Taylor, a junior in 2027, is not eligible for the NFL draft until 2028, and he was an early Heisman candidate while leading the Bulldogs to a 4-0 start. USA TODAY framed the choice plainly: pay him, or watch another program do it. Mississippi State chose to pay. Whether that money is a line in an athletics budget or a pledge from private donors is a question the school has not answered.",
+      "What's next: the transfer portal opens Jan. 4 and closes Jan. 13, and Mississippi State's retention and replacement decisions in that window will show how much of the roster the Taylor money can still buy around him. The Bulldogs open the 2027 season Aug. 28 against Missouri State at Davis Wade Stadium, with kickoff time and television to be announced.",
+    ],
+  },
+  {
     slug: "jackson-fire-apparatus-lease-purchase-rfp-94654-terms",
     title: "Jackson Will Pay No Fee It Cannot See, and No Rating It Cannot Get, on $9.49 Million in Fire-Truck Debt",
     seoTitle: "Jackson: $9.49M fire-truck financing terms, Jan. 19 deadline",
