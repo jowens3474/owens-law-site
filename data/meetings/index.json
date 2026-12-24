@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:02:19.953Z",
+ "updated": "2026-12-24T17:01:57.142Z",
  "meetings": [
   {
    "id": "sw413214",
@@ -5707,6 +5707,371 @@
      "item": "Executive session for litigation matters",
      "outcome": "passed",
      "start": 5981
+    }
+   ]
+  },
+  {
+   "id": "sw398774",
+   "source": "swagit",
+   "body": "Jackson City Council special meeting",
+   "title": "Special City Council",
+   "date": "2026-08-21",
+   "duration": 4069,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/398774",
+   "agenda": "https://jacksonms.new.swagit.com/videos/398774/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-24T17:00:28.650Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 9687,
+   "indexed": true,
+   "summary": "The Jackson City Council held a special meeting on the FY26-27 budget, focusing on revenue projections and department funding priorities. Council members and the administration discussed interest earnings on city funds, property tax and sales tax forecasts, and a projected $20 million payroll underspend. Public Works Director Lorenzo Anderson presented photos of overgrown roadways and warned that his proposed budget was cut from $22 million to $14 million. Councilman Stokes urged prioritizing police, fire, and public works, and Councilman Foote proposed an action plan to sell underutilized city properties to reduce debt service. No formal votes were taken; the next budget public hearing is scheduled for Thursday evening.",
+   "topics": [
+    {
+     "title": "Call to order and budget deliberations",
+     "start": 1,
+     "note": "Council President Hartley called the special meeting to order at approximately 10:03 a.m. for FY26-27 budget deliberations."
+    },
+    {
+     "title": "Interest earnings projection",
+     "start": 55,
+     "note": "Councilman Parkinson asked for a realistic interest revenue figure; Councilman Foote calculated $2.313 million from $90 million at 2.57%, and CAO Teeuwissen recommended budgeting $1.5 to $1.75 million conservatively."
+    },
+    {
+     "title": "Monthly interest earnings",
+     "start": 452,
+     "note": "Councilman Foote noted the city should be earning about $192,000 per month, or roughly $550,000 for July through September, which was not budgeted for the current year."
+    },
+    {
+     "title": "Property tax revenue line 41.11",
+     "start": 497,
+     "note": "Staff projected $36.5 million for FY27 property tax revenue, higher than the proposed $35 million, with FY26 expected to end near $38 million."
+    },
+    {
+     "title": "State sales tax revenue line 45.15",
+     "start": 632,
+     "note": "The administration projected $27 million for FY27 state sales tax, down from an initial $29.5 million draft, after receiving $25.5 million through August 15."
+    },
+    {
+     "title": "Cash flow management",
+     "start": 753,
+     "note": "CAO Teeuwissen explained that sales tax runs 60 days behind and property tax arrives mainly in the second quarter, and that state law allows short-term loans for cash flow."
+    },
+    {
+     "title": "Payroll spending versus budget",
+     "start": 1004,
+     "note": "Councilman Foote noted the city had spent $68.825 million on payroll against an $88 million budget, a roughly $20 million gap he attributed to unfilled positions."
+    },
+    {
+     "title": "Debate over vacancy savings",
+     "start": 1118,
+     "note": "Councilman Parkinson argued the $88 million payroll figure was never realistic and that conservative revenue projections would free department heads to hire."
+    },
+    {
+     "title": "Grand Gulf special fund ordinance",
+     "start": 1319,
+     "note": "Councilman Foote proposed amending an ordinance that diverts 10% of the $1.5 million Grand Gulf payment into a special fund holding $800,000, so all future money goes to the general fund."
+    },
+    {
+     "title": "Council budget priorities",
+     "start": 1432,
+     "note": "Hartley reported council consensus priorities in order: police department funding for at least 250 officers, public works crews, fire department, and an action plan for excess city properties."
+    },
+    {
+     "title": "Public works conditions presentation",
+     "start": 1584,
+     "note": "Councilman Stokes presented photos of overgrown roadways and blocked stop signs in Ward 7 and other neighborhoods, citing resident complaints and 311 calls."
+    },
+    {
+     "title": "Public Works budget cut",
+     "start": 1813,
+     "note": "Director Lorenzo Anderson said his budget was cut from $22 million to $14 million by finance and administration, and that the department can respond to only 55% to 60% of over 6,000 requests."
+    },
+    {
+     "title": "Parkinson funding proposals",
+     "start": 2040,
+     "note": "Councilman Parkinson said he proposed adding over $3 million to police, over $1.6 million to fire, and $750,000 to public works, and asked what would be cut to fund them."
+    },
+    {
+     "title": "Administration budget reduction explanation",
+     "start": 2122,
+     "note": "CAO Teeuwissen said the administration cut $23 million across all departments to reach $112 million based on prior-year actual spending, and that the city is always hiring by necessity."
+    },
+    {
+     "title": "Millage and county coordination",
+     "start": 2300,
+     "note": "Councilman Stokes urged the city to negotiate with the county and sheriff over a proposed millage increase for the jail, citing a past practice of offsetting increases; the city has advertised a zero mill increase."
+    },
+    {
+     "title": "Vehicle tax impact of millage",
+     "start": 2556,
+     "note": "CAO Teeuwissen noted that Mississippi taxes automobiles as real property, so a millage increase also raises car tag costs."
+    },
+    {
+     "title": "Stokes calls for police, fire, public works funding",
+     "start": 3007,
+     "note": "Councilman Stokes said the budget must fund police above the chief's request, fully fund fire, and fund public works, and suggested merging departments such as planning and constituency services to save money."
+    },
+    {
+     "title": "Zoo funding discussion",
+     "start": 3433,
+     "note": "Stokes asked about a $1 million zoo allocation from the prior budget; staff said a study was done and the city is pursuing grants and plans."
+    },
+    {
+     "title": "Police staffing target debate",
+     "start": 3473,
+     "note": "Stokes said the city cannot afford to cut police to 250 officers and suggested 275 to 350, warning the legislature could merge Capitol Police with JPD."
+    },
+    {
+     "title": "Next budget public hearing",
+     "start": 3619,
+     "note": "Hartley announced the next budget public hearing is scheduled for Thursday evening and offered to schedule additional meetings if needed."
+    },
+    {
+     "title": "General fund debt service",
+     "start": 3706,
+     "note": "CFO Caldwell reported $1.6 million in annual general fund debt service, including $579,000 for the JRA bond ($445,000 principal and $134,000 interest)."
+    },
+    {
+     "title": "Action plan for excess properties",
+     "start": 3840,
+     "note": "Councilman Foote proposed selling underutilized city buildings and properties and applying proceeds to pay down JRA debt, freeing general fund money for police and public works."
+    },
+    {
+     "title": "Closing comments and adjournment",
+     "start": 4032,
+     "note": "Councilman Grizzell said he would send his requests in a memorandum; Hartley noted a city-owned acre on Highway 80 has not been maintained and adjourned the meeting."
+    }
+   ],
+   "people": [
+    "Vernon Hartley",
+    "Kevin Parkinson",
+    "Ashby Foote",
+    "Pieter Teeuwissen",
+    "Jillian Caldwell",
+    "Kenneth Stokes",
+    "Lorenzo Anderson",
+    "Brian Grizzell",
+    "Lashia Brown-Thomas",
+    "Resean Thomas",
+    "Montyne Clay",
+    "John Horhn"
+   ],
+   "money": [
+    "$2.313 million estimated annual interest earnings on $90 million at 2.57%",
+    "$1.5 to $1.75 million recommended conservative interest revenue budget",
+    "$192,000 per month in interest earnings, about $550,000 for July through September",
+    "$36.5 million projected FY27 property tax revenue (line 41.11)",
+    "$27 million projected FY27 state sales tax revenue (line 45.15)",
+    "$25.5 million state sales tax received through August 15",
+    "$68.825 million payroll spent against an $88 million budget",
+    "$1.5 million annual Grand Gulf payment with 10% diverted to a special fund holding $800,000",
+    "$22 million approved FY26 public works budget cut to $14 million proposed",
+    "Over $3 million proposed addition to police, over $1.6 million to fire, $750,000 to public works",
+    "$23 million cut across departments to reach a $112 million budget",
+    "$1.6 million annual general fund debt service, including $579,000 for the JRA bond ($445,000 principal, $134,000 interest)",
+    "$1 million zoo allocation in the prior budget"
+   ],
+   "votes": []
+  },
+  {
+   "id": "sw396720",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-08-19",
+   "duration": 5294,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/396720",
+   "agenda": "https://jacksonms.new.swagit.com/videos/396720/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-24T17:01:08.653Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 13037,
+   "indexed": true,
+   "summary": "The Finance Committee continued FY27 budget deliberations, with Police Chief Brackney presenting three staffing options ranging from $37 million to $32.9 million and warning that the proposed $32.9 million budget would freeze hiring and leave debts unpaid. Council members pressed for 275 sworn officers, questioned police spending and staffing, and discussed revenue projections, asset monetization, and the Grand Gulf and modernization funds. The chair proposed lowering revenue estimates by over $5 million and raising several department budgets, which would require finding about $11.5 million elsewhere. The council voted to enter closed session to discuss personnel and litigation matters.",
+   "topics": [
+    {
+     "title": "Opening remarks and council deliberations",
+     "start": 0,
+     "note": "Chair Parkinson opened the Finance Committee meeting and invited colleagues to share opening thoughts on the budget process."
+    },
+    {
+     "title": "PEG YouTube channel and camera coverage",
+     "start": 86,
+     "note": "A member noted the city's PEG YouTube channel needs additional camera coverage for professional broadcasts."
+    },
+    {
+     "title": "Police budget presentation overview",
+     "start": 311,
+     "note": "Chief Brackney presented a budget intended to meet public safety needs within city budget constraints."
+    },
+    {
+     "title": "Legacy contracts and unfunded obligations",
+     "start": 400,
+     "note": "Brackney cited legacy contracts including Axon, Huntington, Motorola, and PowerDMS, plus unfunded animal control and EOC/911 operations."
+    },
+    {
+     "title": "Three police budget options",
+     "start": 576,
+     "note": "Brackney outlined option one at $37 million with 427 personnel, option two at 265 officers, and option three at 255 officers, noting debts remain fixed."
+    },
+    {
+     "title": "Grants and funding streams",
+     "start": 790,
+     "note": "Brackney described awarded and outstanding grants, including a $1.5 million opioid grant and a $110 million Model Cities application."
+    },
+    {
+     "title": "Cost of equipping an officer",
+     "start": 960,
+     "note": "Brackney said uniforms, weapons, and basic equipment for sworn officers cost about $2.2 million."
+    },
+    {
+     "title": "Request for interagency loan forgiveness",
+     "start": 1083,
+     "note": "Brackney said about $645,000 in JPD debts were paid from the general fund and asked for loan forgiveness."
+    },
+    {
+     "title": "Huntington lease payment and camera buyout",
+     "start": 1117,
+     "note": "CFO Caldwell said a $345,000 Huntington payment is budgeted in FY26 and noted a $1 buyout clause for 131 cameras."
+    },
+    {
+     "title": "Foote questions sworn officer staffing",
+     "start": 1199,
+     "note": "Foote asked about actual sworn and support staffing; Brackney said 221 sworn officers and about 125 support staff against 275 and 152 budgeted."
+    },
+    {
+     "title": "Precinct zones and shift staffing",
+     "start": 1290,
+     "note": "Brackney said the city has four precincts with six zones each and three shifts, but declined to disclose tactical shift numbers publicly."
+    },
+    {
+     "title": "Hartley questions Real-Time Command Center",
+     "start": 1700,
+     "note": "Hartley asked about staffing for the Real-Time Command Center; Brackney said four positions were previously supported and more are being reclassified."
+    },
+    {
+     "title": "Performance indicators and CompStat",
+     "start": 1905,
+     "note": "Hartley requested performance indicators; Brackney said CompStat data is posted weekly and cited legacy records systems as a data limitation."
+    },
+    {
+     "title": "Public questions on police budget options",
+     "start": 2346,
+     "note": "The chair questioned why debt service and other charges were lower under option one, and Brackney clarified option one reflects FY26 while FY27 payments come due."
+    },
+    {
+     "title": "Police spending to date",
+     "start": 2676,
+     "note": "Caldwell reported $28 million spent as of mid-August, including $24.066 million personnel and $1.4 million overtime."
+    },
+    {
+     "title": "City attorney requests executive session",
+     "start": 3022,
+     "note": "City Attorney Drew Martin asked to address the council in executive session on a non-budget matter."
+    },
+    {
+     "title": "Chair's revenue and expenditure proposals",
+     "start": 3059,
+     "note": "The chair proposed lowering six revenue line items by more than $5 million and raising police, fire, public works, legal, and human services budgets, requiring about $11.5 million elsewhere."
+    },
+    {
+     "title": "Proposed $12 minimum wage for 39 employees",
+     "start": 3362,
+     "note": "The chair proposed raising 39 employees earning under $12 an hour to $12, estimated at about $87,000 including benefits."
+    },
+    {
+     "title": "Interest earnings on J.P. Morgan funds",
+     "start": 3607,
+     "note": "Foote said the city could earn about $2 million in interest on roughly $90 million held at J.P. Morgan, versus $78,000 budgeted."
+    },
+    {
+     "title": "Asset monetization discussion",
+     "start": 3746,
+     "note": "Foote and others discussed selling or auctioning city assets to reduce debt service, while the chair questioned whether proceeds should be built into the FY27 budget."
+    },
+    {
+     "title": "Grand Gulf and modernization funds",
+     "start": 4112,
+     "note": "Officials discussed $1.5 million annual Grand Gulf payments, about $800,000 set aside, and $12–$13 million in annual modernization tax revenue with about $4 million in bond payments."
+    },
+    {
+     "title": "JPD auction contract and GovDeals",
+     "start": 4597,
+     "note": "Grizzell criticized the VMS auction contract's 80-20 split after $200,000 recouped; officials said GovDeals returns 100% to the city and more items should be listed."
+    },
+    {
+     "title": "Next steps and closed session vote",
+     "start": 5121,
+     "note": "The chair announced a Friday special council meeting and next week's public hearing, then the council voted to enter closed session on personnel and litigation matters."
+    }
+   ],
+   "people": [
+    "Kevin Parkinson",
+    "Ashby Foote",
+    "Vernon Hartley",
+    "Brian Grizzell",
+    "Lashia Brown-Thomas",
+    "Montyne Clay",
+    "Kenneth Stokes",
+    "RaShall Brackney",
+    "Jillian Caldwell",
+    "Drew Martin",
+    "Pieter Teeuwissen",
+    "Lorenzo Anderson",
+    "Shanekia Jordan",
+    "Tommy Brown",
+    "Pamela Junior"
+   ],
+   "money": [
+    "$32.9 million proposed FY27 police budget",
+    "$37 million police budget option one",
+    "$26 million personnel services under option two",
+    "$25 million personnel services under option three",
+    "$1.5 million opioid addiction grant",
+    "$110 million Model Cities grant application",
+    "$20,000 Project Safe Neighborhoods grant",
+    "$2.2 million to equip sworn officers with uniforms and weapons",
+    "$645,000 in JPD debts paid from the general fund",
+    "$345,000 Huntington lease payment due October 1",
+    "$1 buyout per camera for 131 cameras",
+    "$28 million police spending as of mid-August",
+    "$24.066 million police personnel spending to date",
+    "$1.4 million police overtime to date",
+    "$36,241,409.02 proposed police expenditure",
+    "$400,000 proposed for animal control",
+    "$27 million proposed fire budget",
+    "$15 million proposed public works budget",
+    "$11 million proposed legal budget",
+    "$200,000 proposed for human and cultural services category 650",
+    "$87,000 estimated cost to raise 39 employees to $12 an hour",
+    "$11.5 million in cuts needed to fund proposed adjustments",
+    "$78,000 budgeted interest earnings from J.P. Morgan",
+    "about $2 million potential annual interest on $90 million",
+    "$1.5 million annual Grand Gulf payment",
+    "about $800,000 set aside from Grand Gulf funds",
+    "$160,000 annual transfer to the set-aside fund",
+    "$12 to $13 million annual modernization tax revenue",
+    "about $4 million annual modernization bond payment",
+    "about $37 to $38 million from modernization bond sale",
+    "$5 million reimbursement for advanced engineering costs",
+    "about $32 million appropriated for ditch cleaning and paving",
+    "$35,000 reported from JPD auction",
+    "$40,000 received from city equipment auctions",
+    "$200,000 recouped by VMS before the 80-20 split",
+    "$2 million target from GovDeals next year"
+   ],
+   "votes": [
+    {
+     "item": "Motion to enter closed session to discuss personnel matters",
+     "outcome": "passed",
+     "start": 5121
+    },
+    {
+     "item": "Motion to enter closed session to discuss personnel and litigation matters",
+     "outcome": "passed",
+     "start": 5267
     }
    ]
   },
