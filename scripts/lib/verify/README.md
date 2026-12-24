@@ -92,6 +92,12 @@ Run the tests with `node --test "scripts/lib/verify/*.test.mjs"`.
 
 ## Failed verifier calls
 
+A judge call that succeeds but returns a bad answer for one claim no longer
+discards the record. That claim is `cannot_check` (`judge_answer_malformed`);
+if only `source_says` is missing, a non-`supported` verdict is kept with the
+override `judge_omitted_source_says`. A failed or timed-out call still makes the
+record `verifier_unavailable`.
+
 When a verifier call fails, the sealed record carries `modelError`:
 `{status, type, code, hasFailedGeneration, message}`. `type` and `code` are the
 provider error type and code (`[A-Za-z0-9_.-]{1,64}`); `message` is the

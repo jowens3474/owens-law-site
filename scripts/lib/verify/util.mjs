@@ -104,7 +104,9 @@ export function wrapModel(model, timeoutMs = 60_000) {
       call.catch(() => {});
       const out = await Promise.race([call, timeout]);
       if (out === null || typeof out !== "object") {
-        throw new VerifyModelError("model returned malformed output");
+        const err = new VerifyModelError("model returned malformed output");
+        err.malformedAnswer = true;
+        throw err;
       }
       return out;
     } catch (err) {

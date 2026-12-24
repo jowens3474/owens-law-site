@@ -205,7 +205,9 @@ test("deliberate failure: malformed model JSON => hold", async () => {
     assert.equal(r.release, false);
   }
   const garbageJudge = await run({ model: makeModel({ judge: () => ({ verdict: "yes please" }) }) });
-  assert.equal(garbageJudge.verdict, "hold");
+  assert.equal(garbageJudge.verdict, "revise");
+  assert.equal(garbageJudge.release, false);
+  assert.ok(garbageJudge.claims.every((c) => c.verdict === "cannot_check" && c.reason === "judge_answer_malformed"));
 });
 
 test("model timeout => hold", async () => {
@@ -460,4 +462,73 @@ test("record states how evidence was obtained: guard or injected", async () => {
   assert.equal((await run()).evidenceVia, "guard");
   const fetchSource = async () => ({ finalUrl: SOURCE_URL, status: 200, sha256: "a".repeat(64), fetchedAt: NOW.toISOString(), text: SOURCE_TEXT });
   assert.equal((await run({ fetchSource })).evidenceVia, "injected");
+});
+
+// ---- one bad judge answer ---------------------------------------------------
+
+// Answers honestly except for the quote claim, which gets `bad(honestAnswer)`.
+const badQuoteAnswer = (bad) =>
+  makeModel({ judge: (c, e) => (c.type === "quote" ? bad(honestJudge(c, e)) : honestJudge(c, e)) });
+
+test("a supported answer without source_says fails that claim only; the record is kept", async () => {
+  const model = badQuoteAnswer((a) => ({ ...a, source_says: undefined }));
+  for (const mode of ["shadow", "enforce", "degraded"]) {
+    const r = await run({ model }, { mode });
+    assert.equal(r.verdict, "revise");
+    assert.equal(r.release, mode === "shadow");
+    assert.ok(!r.reasons.includes("verifier_unavailable"), JSON.stringify(r.reasons));
+    assert.deepEqual(r.claims.map((c) => c.verdict), ["supported", "supported", "cannot_check"]);
+    assert.equal(r.claims[2].reason, "judge_answer_malformed");
+    assert.deepEqual(r.claims[2].overrides, ["judge_answer_malformed"]);
+  }
+});
+
+test("claims after a malformed answer are still judged, including non-object answers", async () => {
+  for (const out of [null, "not an object", undefined, { verdict: "maybe" }]) {
+    let judged = 0;
+    const model = makeModel({ judge: (c, e) => (judged++ === 0 ? out : honestJudge(c, e)) });
+    const r = await run({ model });
+    assert.equal(judged, 3);
+    assert.ok(!r.reasons.includes("verifier_unavailable"), JSON.stringify(r.reasons));
+    assert.deepEqual(r.claims.map((c) => c.verdict), ["cannot_check", "supported", "supported"]);
+    assert.equal(r.claims[0].reason, "judge_answer_malformed");
+    assert.equal(r.verdict, "revise");
+    assert.equal(r.release, false);
+  }
+});
+
+test("a failed or timed-out judge call still discards the record", async () => {
+  const failures = [
+    [() => { throw new Error("503 from provider"); }, /model call failed: 503 from provider/, {}],
+    [() => new Promise(() => {}), /model_timeout/, { modelTimeoutMs: 20 }],
+  ];
+  for (const [fail, reason, over] of failures) {
+    let judged = 0;
+    const model = makeModel({ judge: (c, e) => (judged++ === 1 ? fail() : honestJudge(c, e)) });
+    const r = await run({ model, ...over });
+    assert.equal(r.verdict, "hold");
+    assert.equal(r.release, false);
+    assert.equal(r.reasons[0], "verifier_unavailable");
+    assert.match(r.reasons[1], reason);
+    assert.deepEqual(r.claims, []);
+    assert.equal(judged, 2, "no retry and no further claims");
+  }
+});
+
+test("a story whose only claim has a malformed answer is never approved", async () => {
+  const story = { headline: "Council approves $1.5 million road repair contract", writerProvider: "writer-co" };
+  const model = makeModel({
+    claims: () => ({ claims: [claimsFor()[0]] }),
+    judge: (c, e) => ({ ...honestJudge(c, e), source_says: undefined }),
+  });
+  for (const mode of ["enforce", "degraded"]) {
+    const r = await run({ model }, { story, mode });
+    assert.deepEqual(r.claims.map((c) => c.reason), ["judge_answer_malformed"]);
+    assert.deepEqual(r.uncovered, []);
+    assert.equal(r.verdict, "revise");
+    assert.equal(r.release, false);
+  }
+  const last = await run({ model }, { story: { ...story, revision: 2 } });
+  assert.equal(last.verdict, "hold");
+  assert.equal(last.release, false);
 });

@@ -170,11 +170,16 @@ test("any false flag forbids supported; model non-supported verdicts stand", asy
   assert.equal(contradicted.verdict, "contradicted");
 });
 
-test("malformed model answers throw", async () => {
+test("malformed model answers are cannot_check for that claim; a failed call throws", async () => {
   const evidence = `${FILLER} The council voted to approve a road repair contract worth $1,500,000. ${FILLER}`;
   const claim = numberClaim("$1.5 million", "The council approved a $1.5 million road repair contract.");
   for (const out of [{ verdict: "maybe", source_says: "x" }, { verdict: "supported" }, null, { verdict: "supported", source_says: "x", units_ok: "yes" }]) {
-    await assert.rejects(judgeClaim({ claim, evidence, model: async () => out }), VerifyModelError);
+    const r = await judgeClaim({ claim, evidence, model: async () => out });
+    assert.equal(r.verdict, "cannot_check");
+    assert.equal(r.reason, "judge_answer_malformed");
+    assert.equal(r.source_says, "");
+    assert.deepEqual(r.overrides, ["judge_answer_malformed"]);
+    assert.equal(r.askedModel, true);
   }
   await assert.rejects(judgeClaim({ claim, evidence, model: async () => { throw new Error("boom"); } }), VerifyModelError);
 });
@@ -245,4 +250,18 @@ test("trivial source_says on an other/name/allegation claim is cannot_check", as
   }
   const good = await judgeClaim({ claim, evidence, model: liar({}, "The Jackson City Council approved a road repair contract") });
   assert.equal(good.verdict, "supported");
+});
+
+test("omitted source_says keeps an adverse or cannot_check verdict", async () => {
+  const evidence = `${FILLER} The council voted to approve a road repair contract worth $1,500,000. ${FILLER}`;
+  const claim = numberClaim("$1.5 million", "The council approved a $1.5 million road repair contract.");
+  for (const verdict of ["unsupported", "contradicted", "cannot_check"]) {
+    for (const source_says of [undefined, null, 7]) {
+      const r = await judgeClaim({ claim, evidence, model: liar({ verdict, source_says }) });
+      assert.equal(r.verdict, verdict);
+      assert.equal(r.source_says, "");
+      assert.deepEqual(r.overrides, ["judge_omitted_source_says"]);
+      assert.equal(r.askedModel, true);
+    }
+  }
 });
