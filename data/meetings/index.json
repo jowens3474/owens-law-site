@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:01:57.142Z",
+ "updated": "2026-12-25T17:02:54.269Z",
  "meetings": [
   {
    "id": "sw413214",
@@ -6072,6 +6072,382 @@
      "item": "Motion to enter closed session to discuss personnel and litigation matters",
      "outcome": "passed",
      "start": 5267
+    }
+   ]
+  },
+  {
+   "id": "sw396331",
+   "source": "swagit",
+   "body": "Jackson City Council zoning meeting",
+   "title": "Zoning Meeting",
+   "date": "2026-08-17",
+   "duration": 3198,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/396331",
+   "agenda": "https://jacksonms.new.swagit.com/videos/396331/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-25T17:02:19.533Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 7340,
+   "indexed": true,
+   "summary": "The Council approved a conditional use permit for Tommy L. Smith's 7-to-12-resident senior independent living facility at 4825 North State Street after tabling it from July 20. It also approved rezonings at 720 North President Street for a professional office and at 800 East River Place for a 60-unit multifamily conversion of the former YMCA, plus a use permit for an extended-stay hotel at 5075 I-55 North. Item 4339 was tabled at Council President Hartley's request because Ward 5 has no planning board representation, over objections that the delay could expose the city to litigation. The Council also extended special exceptions and use permits for one year.",
+   "topics": [
+    {
+     "title": "Petition 4333: personal care facility, 4825 North State Street",
+     "start": 0,
+     "note": "Staff and the Planning Board recommended approval of a use permit for 7 to 12 non-medical residents; the item had been tabled from July 20."
+    },
+    {
+     "title": "Deputy City Attorney on repeated tabling",
+     "start": 300,
+     "note": "Carrie Johnson said Councilman Stokes had repeatedly requested tablings and that the body must decide zoning actions within time frames."
+    },
+    {
+     "title": "Motion to approve 4333",
+     "start": 420,
+     "note": "The conditional use permit for Tommy L. Smith was moved and seconded; the Planning Board voted 9-1 with no opposition letters."
+    },
+    {
+     "title": "Applicant Tommy Smith presentation",
+     "start": 510,
+     "note": "Smith described a senior independent living community with two meals daily and transportation, not a nursing or assisted living facility."
+    },
+    {
+     "title": "Questions on boarding house distinction and rates",
+     "start": 790,
+     "note": "Staff said transitional houses differ; Smith estimated rates of $1,500 to $3,000 including utilities and food, with double rooms possibly half."
+    },
+    {
+     "title": "Occupancy and site plan review",
+     "start": 930,
+     "note": "Staff said the 7-to-12 threshold requires a use permit and that traffic and occupancy will be reviewed at site plan review."
+    },
+    {
+     "title": "Council support and vote on 4333",
+     "start": 1000,
+     "note": "A councilman supported the project as low-stakes conditional use; the Council voted in favor and asked Smith to contact the neighborhood association."
+    },
+    {
+     "title": "Petition 4336: rezoning 720 North President Street",
+     "start": 1100,
+     "note": "Staff recommended rezoning from R5 to C1 for continued professional office use; the Planning Board voted 8-0."
+    },
+    {
+     "title": "Vote on 4336",
+     "start": 1280,
+     "note": "The ordinance granting Mississippi Business Alliance, Inc. the rezoning was moved, seconded and approved without discussion."
+    },
+    {
+     "title": "Petition 4337: rezoning 800 East River Place",
+     "start": 1320,
+     "note": "Staff recommended rezoning from I-1 to CMU-1 to convert a former recreational center to multifamily units; the Planning Board voted 8-0."
+    },
+    {
+     "title": "Gabriel Prada presentation",
+     "start": 1510,
+     "note": "Prada described 60 units in phase one and 100 later, plus Mississippi's first paddle courts, at the former YMCA site."
+    },
+    {
+     "title": "One Lake and site questions",
+     "start": 1610,
+     "note": "Prada said the project would proceed regardless of One Lake and would benefit from water views if it moves forward."
+    },
+    {
+     "title": "Council discussion and vote on 4337",
+     "start": 1680,
+     "note": "Members supported the investment in Ward 7 and noted the site's blight; the rezoning was approved."
+    },
+    {
+     "title": "Petition 4338: extended-stay hotel, 5075 I-55 North",
+     "start": 1920,
+     "note": "Staff recommended a use permit for Signature Management LLC with annual renewal and adequate security conditions."
+    },
+    {
+     "title": "Applicant questions on hotel conversion",
+     "start": 2160,
+     "note": "Ishley Guerrero said the property operated as a regular hotel and was remodeled with kitchenettes on two sides."
+    },
+    {
+     "title": "Sign ordinance and security conditions",
+     "start": 2280,
+     "note": "Staff said signs will be reviewed at site plan review and that security is a standard extended-stay condition."
+    },
+    {
+     "title": "Vote on 4338",
+     "start": 2390,
+     "note": "The Council approved the use permit with one abstention."
+    },
+    {
+     "title": "Item 4339 tabled over Ward 5 planning board vacancy",
+     "start": 2400,
+     "note": "Hartley moved to table because Ward 5 has no planning board representation; members debated litigation risk and business delay."
+    },
+    {
+     "title": "Vote to table 4339",
+     "start": 3120,
+     "note": "The Council voted to table the item; Hartley said he would seek another zoning meeting before the next regular one."
+    },
+    {
+     "title": "Special exceptions and use permit renewals",
+     "start": 3120,
+     "note": "The Council approved a one-year extension of special exceptions and use permits without discussion."
+    }
+   ],
+   "people": [
+    "Vernon Hartley",
+    "Tommy L. Smith",
+    "Carrie Johnson",
+    "Morgan Stokes",
+    "Gabriel Prada",
+    "Ishley Guerrero",
+    "Travis Crabtree",
+    "Terry Coleman",
+    "Kenneth I. Stokes",
+    "Kevin Parkinson",
+    "Ashby Foote"
+   ],
+   "money": [
+    "$1,500 to $3,000 estimated monthly rate for senior independent living, including utilities and food",
+    "Double rooms could cost half the single-room rate"
+   ],
+   "votes": [
+    {
+     "item": "Conditional use permit for Tommy L. Smith personal care facility at 4825 North State Street (4333)",
+     "outcome": "passed",
+     "start": 1060
+    },
+    {
+     "item": "Rezoning 720 North President Street from R5 to C1 for Mississippi Business Alliance (4336)",
+     "outcome": "passed",
+     "start": 1280
+    },
+    {
+     "item": "Rezoning 800 East River Place from I-1 to CMU-1 for DMG Real Estate Holdings (4337)",
+     "outcome": "passed",
+     "start": 1910
+    },
+    {
+     "item": "Use permit for extended-stay hotel at 5075 I-55 North (4338)",
+     "outcome": "passed",
+     "start": 2390
+    },
+    {
+     "item": "Tabling item 4339 due to Ward 5 planning board vacancy",
+     "outcome": "tabled",
+     "start": 3120
+    },
+    {
+     "item": "One-year extension of special exceptions and use permits",
+     "outcome": "passed",
+     "start": 3180
+    }
+   ]
+  },
+  {
+   "id": "sw396308",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-08-17",
+   "duration": 9936,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/396308",
+   "agenda": "https://jacksonms.new.swagit.com/videos/396308/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-25T17:00:51.821Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 22876,
+   "indexed": true,
+   "summary": "The Finance Committee heard the Planning and Economic Development budget request of $11.7 million, down from $12.6 million, and the Communications and Constituent Services request of $802,797, a 28.2% increase driven by moving PEG and other divisions into the general fund. Council members pressed on a projected $1.15 million shortfall in permit and license revenue, the $907,401 spent on blight removal versus only $12,000 collected, and the $4.9 million general fund contribution to JTRAN's $17.1 million budget. Members also raised concerns about the condition of the leased publications building, the relocation of constituent services out of City Hall, and the lack of a Comcast franchise agreement for PEG. The meeting recessed and reconvened, then adjourned with three members remaining to discuss personnel matters informally.",
+   "topics": [
+    {
+     "title": "Planning and Economic Development outcomes and goals",
+     "start": 62,
+     "note": "Director Angela Brown reported over 2,800 business licenses, 3,000-plus permits, 2,600 new code violations, and about $900,000 spent on blight removal for over 40 properties."
+    },
+    {
+     "title": "Permit and licensing processing times",
+     "start": 293,
+     "note": "Brown said permit processing ranges from 30 days to a year and a new customer success center on the first floor is piloting faster service."
+    },
+    {
+     "title": "Zoning ordinance modernization",
+     "start": 394,
+     "note": "Brown listed updating the aging zoning ordinance as a priority and said the department is partnering with JSU planning programs."
+    },
+    {
+     "title": "Code enforcement and blight elimination",
+     "start": 454,
+     "note": "Brown announced a volunteer code enforcement program and said blight elimination needs about $50 million, while the city invests about $1 million."
+    },
+    {
+     "title": "Housing and JTRAN grant funding",
+     "start": 518,
+     "note": "Brown cited a $2.8 million grant for bus benches and shelters and said HUD funding brings about $5 million into the region."
+    },
+    {
+     "title": "Workforce and economic development programs",
+     "start": 574,
+     "note": "Brown described the 5E programs, including 21 entrepreneurship trainees, five Kiva loans, and 3,300 businesses enrolled in the rewards program."
+    },
+    {
+     "title": "Planning department budget proposal",
+     "start": 769,
+     "note": "Brown presented an $11.7 million budget, later revised to $11.5 million, with $4.4 million for electric and power, about $3 million for JTRAN, and $2 million for salaries."
+    },
+    {
+     "title": "Permit and license revenue shortfall",
+     "start": 906,
+     "note": "Brown reported $1.63 million collected against a $2.78 million budget, a shortfall of about $1.15 million attributed to processing delays and staff changes."
+    },
+    {
+     "title": "JTRAN transit budget",
+     "start": 972,
+     "note": "Brown proposed a $17.1 million transit budget, down from $23 million, with $4.9 million in local general fund funding and $11.2 million in federal grants."
+    },
+    {
+     "title": "Foote questions capital maintenance and bus costs",
+     "start": 1037,
+     "note": "Foote asked for bus purchases to be broken out from maintenance and for federal versus city shares to be shown; Brown said the full bus cost is shown."
+    },
+    {
+     "title": "Street light billing and department placement",
+     "start": 1655,
+     "note": "Foote questioned why street lights sit in Planning, noted about $400,000 a month in energy costs, and suggested moving the line to Public Works."
+    },
+    {
+     "title": "Blight funding and collection rates",
+     "start": 2084,
+     "note": "Foote said $907,401 in blight spending is a Band-Aid and called for millions; Parkinson noted only $12,000 was collected against $900,000 spent."
+    },
+    {
+     "title": "Blight management plan and HUD relationship",
+     "start": 3560,
+     "note": "Members said a roughly 40-page blight management plan is nearly complete and will be handed to the executive branch and HUD; Brown said HUD relations are improving despite paybacks."
+    },
+    {
+     "title": "Bus purchases and fleet questions",
+     "start": 2462,
+     "note": "Staff said four more buses arrive in three to four weeks at about $200,000 city share each, or $800,000, and that the city has not bought buses since 2020."
+    },
+    {
+     "title": "Bus stop shelters and benches",
+     "start": 2822,
+     "note": "Staff said the $2.8 million grant will fund design and placement of benches and shelters over up to three years based on ridership and ADA access."
+    },
+    {
+     "title": "CAO comments on transit alternatives",
+     "start": 3143,
+     "note": "CAO Pieter Teeuwissen cited West Memphis's $2-per-ride door-to-door program and said Jackson should rethink its legacy bus system for the $4.9 million it contributes."
+    },
+    {
+     "title": "Parkinson comments on planning priorities",
+     "start": 4192,
+     "note": "Parkinson called for stop work orders, more surplus property disposal, higher code enforcement collections, and proactive site plan development for grocery stores."
+    },
+    {
+     "title": "Communications and Constituent Services budget",
+     "start": 4996,
+     "note": "Director Nic Lott requested $802,797, a 28.2% increase, saying the rise is structural from moving PEG and other divisions into the general fund, not new programs."
+    },
+    {
+     "title": "Publications building conditions",
+     "start": 5520,
+     "note": "Sheila Sheriff described standing water, electrical outages, raccoons, fleas, and flooding at the leased publications building and said equipment cannot all be plugged in."
+    },
+    {
+     "title": "Constituent services staffing and location",
+     "start": 6930,
+     "note": "Perlene Campbell said she is the only constituent services staffer, requested a full-time employee and a vehicle, and asked to return to City Hall from the Porter Building."
+    },
+    {
+     "title": "PEG network and Comcast franchise",
+     "start": 7302,
+     "note": "Kai Williams said PEG is off air, needs a studio and master control, and has never had a fully operational Comcast franchise agreement for public access funding."
+    },
+    {
+     "title": "311 Action Line",
+     "start": 7855,
+     "note": "Andy Boone reported call volumes have declined since Jackson Water took over water and sewer and requested a functional copier for the Porter Building."
+    },
+    {
+     "title": "Budget structure and staffing changes",
+     "start": 10040,
+     "note": "Lott said non-personnel spending is falling and the increase reflects moving PEG, Action Line, and marketing positions into the department; a new administrative assistant would cost $42,118."
+    },
+    {
+     "title": "Recess and adjournment",
+     "start": 8483,
+     "note": "The committee recessed until 1:45 p.m., reconvened at 1:48 p.m., and adjourned after three members remained to discuss personnel matters informally."
+    }
+   ],
+   "people": [
+    "Kevin Parkinson",
+    "Angela Brown",
+    "Ashby Foote",
+    "Vernon Hartley",
+    "Montyne Clay",
+    "Brian Grizzell",
+    "Lashia Brown-Thomas",
+    "Pieter Teeuwissen",
+    "Nic Lott",
+    "Sheila Sheriff",
+    "Perlene Campbell",
+    "Kai Williams",
+    "Andy Boone",
+    "Brendan Jackson",
+    "Christine Welch",
+    "Drew Martin",
+    "Shanekia Jordan",
+    "Samantha",
+    "Dr. Robbie Smith",
+    "Kether Stamps"
+   ],
+   "money": [
+    "$900,000 spent on blight removal for over 40 properties",
+    "$2.8 million grant for JTRAN bus benches and shelters",
+    "$280,000 in workforce program grants",
+    "$50 million estimated need for blight elimination",
+    "$1 million annual investment in blight elimination",
+    "$5 million brought into the region through HUD funding",
+    "$11.7 million proposed Planning and Economic Development budget, later revised to $11.5 million",
+    "$4.4 million for electric and power in the planning budget",
+    "about $3 million JTRAN appropriation in the planning budget",
+    "$2 million for salaries in the planning budget",
+    "$1.5 million for other budgeted items including demolition",
+    "$442,000 for professional services",
+    "$200,000 contribution to the folk festival",
+    "$230,000 for the OpenGov system",
+    "$2.78 million budgeted for permit and license revenue",
+    "$1.63 million collected in permit and license revenue",
+    "$1.15 million permit and license revenue shortfall",
+    "$17.1 million proposed JTRAN transit budget",
+    "$23 million JTRAN budget last year",
+    "$6.5 million decrease from bus purchases",
+    "$11.2 million in federal grants for JTRAN",
+    "$4.9 million in local general fund funding for JTRAN",
+    "$480,000 in fare revenue",
+    "$400,000 in state funding for JTRAN",
+    "$2 million for two buses, with about $400,000 city share",
+    "$800,000 city share for four additional buses",
+    "$907,401 invested in blight removal",
+    "$12,000 collected against $900,000 spent on code enforcement",
+    "$650,000 demolition allocation",
+    "$800,000 in HUD dollars for demolition cleanup",
+    "$12.6 million Planning and Economic Development budget last year",
+    "$802,797 proposed Communications and Constituent Services budget",
+    "$531,855 in base salaries for 11 positions",
+    "$61,118 for a director salary adjustment and one administrative assistant",
+    "$42,118 for the proposed administrative assistant position",
+    "$110,755 funded through the PEG fund",
+    "$10,000 annual WebCRD support cost",
+    "$400,000 a month in street light energy costs"
+   ],
+   "votes": [
+    {
+     "item": "Motion to recess the Finance Committee meeting until 1:45 p.m.",
+     "outcome": "passed",
+     "start": 8483
     }
    ]
   },
