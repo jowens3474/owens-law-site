@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "jett-jefferson-mississippi-state-transfer-portal",
+    title: "Mississippi State's Jett Jefferson Plans to Enter Transfer Portal",
+    seoTitle: "Mississippi State: Jett Jefferson to enter transfer portal",
+    dek: "The Bulldogs' top cornerback, a PFF top-five cover man this season, intends to enter the portal when it opens Jan. 4, ESPN's Pete Thamel reported.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-25",
+    publishedAt: "2026-12-25T19:38:10.740Z",
+    views: 0,
+    body: [
+      "Mississippi State cornerback Jett Jefferson plans to enter the NCAA transfer portal when it opens on Jan. 4, ESPN's Pete Thamel reported Thursday, a departure that takes one of the Bulldogs' best defenders out of a secondary that already had questions to answer.",
+      "Jefferson is draft eligible and has been projected as a Day 1 or Day 2 pick if he declares, according to Saturday Down South. By entering the portal he keeps both options open: a return to college football somewhere else, or a jump to the NFL.",
+      "The numbers explain the market. Thamel reported Jefferson had 10 pass breakups this season, a total Saturday Down South notes is tied for fourth in the SEC, along with 61 tackles and a forced fumble against LSU. He was rated one of Pro Football Focus's top five cornerbacks in college football.",
+      "His path in Starkville was not a straight line. Jefferson redshirted his first season with the Bulldogs, made 10 tackles in 2025 and then broke out in 2026, per Saturday Down South. That arc is why his name surfaced quickly in transfer speculation at other programs within hours of the report.",
+      "For Mississippi State, the timing is awkward. The Bulldogs finished the season in the bottom half of the SEC in total defense, Saturday Down South reported, and Jefferson was among the players holding that side together. His exit adds another hole to a defensive staff that has been rebuilt this month, with the school announcing the addition of Aaron Fletcher as cornerbacks coach on Dec. 18 and Seth Littrell to the football staff on Dec. 20.",
+      "The portal calendar matters here. Jefferson cannot formally enter until Jan. 4, which leaves Mississippi State roughly ten days to make its case for a return while other programs line up. Because he is draft eligible, the Bulldogs are competing against the NFL as much as against the portal.",
+      "Mississippi State's roster news has been steady through the holiday week. The athletics department's #STATEtoSundays Week 16 preview, published Thursday, counted 24 Bulldog alumni in the NFL as players or staff, including Pro Bowlers Chris Jones, Dak Prescott, Jeffery Simmons, Elgton Jenkins, Logan Cooke and Montez Sweat. Jefferson's decision will shape whether the next group of Bulldogs in that pipeline starts in Starkville or elsewhere.",
+      "What's next: Jefferson's status becomes official when the transfer portal opens on Jan. 4, and Mississippi State's staff, which has already added a cornerbacks coach this month, will spend the days before then trying to keep him in Starkville.",
+    ],
+  },
+  {
     slug: "jackson-data-center-moratorium-100-days-left-no-ordinance",
     title: "Jackson's Data Center Ban Has 100 Days Left. The Ordinance It Was Meant to Buy Is Still Not on an Agenda.",
     dek: "The moratorium expires April 4, 2027. The city attorney told the council in November he needed \"a few free hours\" to finish the replacement rules. No draft has appeared on a council agenda since.",
