@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-25",
+    title: "Morning Brief: Dec 25 · Trustmark Shareholders Vote Jan 15 on Hancock Whitney Merger",
+    dek: "Trustmark shareholders vote January 15 on a merger that would fold Jackson's 137-year-old hometown bank into Gulfport-based Hancock Whitney, at an implied value that has fallen about 23% since the deal was announced.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-25",
+    publishedAt: "2026-12-25T17:51:20.047Z",
+    views: 0,
+    body: [
+      "Trustmark shareholders vote Jan 15 on Hancock Whitney merger: The joint proxy statement Trustmark and Hancock Whitney filed with the SEC on Dec. 14 puts both shareholder votes at 11 a.m. Central on Jan. 15, 2027, held virtually. Trustmark holders get 0.7463 Hancock Whitney shares per share. At Hancock Whitney's $72.38 close on Nov. 11, the last trading day before the deal was announced, that was about $54.02 a share. At the $55.51 close on Dec. 9, the proxy's last practicable date, it was about $41.43. Former Trustmark holders would own roughly 35% of the combined company. Trustmark's headquarters address in the filing is 248 East Capitol Street, Jackson.",
+      "CoreWeave's $6.1 billion Ellisville bet: Gov. Tate Reeves' office announced Dec. 21 that CoreWeave plans a 140-megawatt AI data center at the I-59 South Industrial Site in Ellisville, a multiyear investment of more than $6.1 billion in phases tied to project milestones. The release lists 40 full-time jobs, about 1,100 skilled trades jobs at peak construction, and more than $300 million in local tax revenue over the first 10 years. MDA is providing its Data Center Incentive, a sales and use tax exemption for certified data centers. CoreWeave also pledged $20 million over 10 years under a community benefits agreement. Mississippi Power's Pedro Cherry said large customers should pay their share of the investments required to serve them.",
+      "Jackson's data center ban runs to April 4: The city's moratorium on new data center applications runs to April 4, 2027, and the ordinance meant to replace it has not been written, the Wire reported. The council killed a repeal bid 5-2 on Nov. 17, leaving Saxum's 230-acre Forest Avenue rezoning frozen. The city attorney has been drafting replacement rules since summer. The freeze sits next to the metro's largest power project: Entergy Mississippi's 754-megawatt Traceview plant on West County Line Road in Ridgeland, which MDEQ cleared with a Clean Air Act construction permit on Oct. 14. Entergy's project page puts that investment above $1 billion.",
+      "Entergy's Traceview water permit still a draft: The air permit for Entergy Mississippi's Traceview Advanced Power Station cleared MDEQ on Oct. 14, but the water pretreatment application for the same Ridgeland site, MSP092492, was still at the draft stage as of Oct. 15, MDEQ's enSearch database shows. Two general construction stormwater coverages for the site, MSR109619 and MSR109942, run only to Jan. 31, 2027. Entergy sold $650 million of first mortgage bonds at 5.05% due 2036, a sale that closed March 6, 2026, with the prospectus listing about $644.5 million in net proceeds for Traceview, the Vicksburg plant and storm restoration. The Wire's arithmetic: about $1,404 per customer across 459,000 customers.",
+      "Jackson MSA adds 4,000 jobs over the year: Jackson's metro area carried 304.6 thousand nonfarm jobs in November, up from 300.6 thousand in June and 4,000 more than a year earlier, Bureau of Labor Statistics data show. The metro unemployment rate was 3.3% in October, up from 3.0% in September and August, while the number of employed residents slipped to 269,503 from 271,108. Mississippi's statewide rate was 3.5% in November, down from 3.7% a year earlier. The city's own contracting calendar stays open through the holidays: an addendum to the fire apparatus lease purchase RFP posted Dec. 23, and the microtransit RFP posted Dec. 17.",
+    ],
+  },
+  {
     slug: "mississippi-state-kamario-taylor-7-5-million-who-pays",
     title: "Mississippi State's $7.5 Million for Kamario Taylor: What Is Public, What Is Not",
     seoTitle: "Mississippi State: the money behind Kamario Taylor's deal",
