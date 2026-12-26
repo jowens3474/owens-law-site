@@ -53,10 +53,10 @@ export const GUIDES: Guide[] = [
     label: "Trash pickup: schedule, holidays and rules",
     crossLabel: "Jackson trash pickup: schedule, holidays and rules",
     summary:
-      "Twice-a-week collection rules, the holiday schedule, bulk items, and who to call about a missed pickup.",
+      "Twice-a-week collection rules, the holiday schedule, bulk items, who to call about a missed pickup, and garbage contracts the Wire has reported on.",
     llmsTitle: "Jackson trash pickup",
     llmsSummary:
-      "Twice-a-week collection rules, the holiday schedule, bulk items, and who to call about a missed pickup.",
+      "Twice-a-week collection rules, the holiday schedule, bulk items, who to call about a missed pickup, and garbage contracts the Wire has reported on.",
     checked: TRASH.checked,
     changeFrequency: "weekly",
     priority: 0.8,

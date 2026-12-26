@@ -5,6 +5,13 @@ import { site } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
 import { TRASH, HOLIDAY_NOTES, holidayAnswer, upcomingHolidays } from "@/lib/jackson-trash";
 import { centralToday, formatDay } from "@/lib/central-time";
+import {
+  WASTE_CHECKED,
+  WASTE_CONTRACTS,
+  WASTE_STATUS_LABEL,
+  groupByGovernment,
+  selectWasteCoverage,
+} from "@/lib/waste-contracts";
 import MoreGuides from "@/app/components/MoreGuides";
 import NewsletterSignup from "@/app/components/NewsletterSignup";
 import RelatedCoverage from "@/app/components/RelatedCoverage";
@@ -18,12 +25,12 @@ const PATH = "/trash-pickup";
 // text, which draws it from TRASH.hauler.
 const TITLE = "Jackson, MS Garbage Pickup: Holiday Schedule and Pickup Rules";
 const DEK =
-  "When Jackson collects garbage, what changes around the holidays, what can go to the curb and who to call when a pickup is missed. Taken from the city’s Solid Waste Division.";
+  "When Jackson collects garbage, what changes around the holidays, what can go to the curb, who to call about a missed pickup and garbage contracts the Wire has reported on. Pickup rules are from the city’s Solid Waste Division.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description:
-    "When garbage is picked up in Jackson, Mississippi: the twice-a-week collection rules, holiday changes announced by the city, bulk-item rules and who to call about a missed pickup.",
+    "When garbage is picked up in Jackson, Mississippi: the twice-a-week collection rules, holiday changes announced by the city, bulk-item rules, who to call about a missed pickup and garbage contracts the Wire has reported on.",
   alternates: { canonical: PATH },
   openGraph: {
     type: "website",
@@ -48,10 +55,10 @@ export default function TrashPickupPage() {
   const next = holidays[0];
   const note = HOLIDAY_NOTES[next.date];
   const answer = holidayAnswer(today);
-  const coverage = getAllPosts()
-    .filter((p) => /landfill|garbage|trash|richard.s disposal/i.test(`${p.title} ${p.dek}`))
-    .filter((p) => !p.slug.startsWith("morning-brief"))
-    .slice(0, 5);
+  const posts = getAllPosts();
+  const coverage = selectWasteCoverage(posts, 10);
+  const titles = new Map(posts.map((p) => [p.slug, p.title]));
+  const contractGroups = groupByGovernment(WASTE_CONTRACTS);
 
   const facts = [
     { label: "Collection", value: "Twice a week" },
@@ -73,7 +80,7 @@ export default function TrashPickupPage() {
     name: TITLE,
     description: DEK,
     url: absoluteUrl(PATH),
-    dateModified: TRASH.checked,
+    dateModified: TRASH.checked > WASTE_CHECKED ? TRASH.checked : WASTE_CHECKED,
     isPartOf: { "@id": absoluteUrl("/#org") },
   };
 
@@ -92,6 +99,16 @@ export default function TrashPickupPage() {
           Jackson Trash Pickup: Schedule, Holidays and Rules
         </h1>
         <p className="mt-4 max-w-3xl font-sans text-xl leading-relaxed text-muted">{DEK}</p>
+        <p className="mt-3 font-sans text-sm text-muted">
+          On this page:{" "}
+          <a href="#holidays" className="underline hover:text-crimson">
+            Holiday schedule
+          </a>{" "}
+          ·{" "}
+          <a href="#contracts" className="underline hover:text-crimson">
+            Trash and waste contracts
+          </a>
+        </p>
       </header>
 
       {/* Date-driven answer: a holiday inside the next 14 days, if there is one */}
@@ -339,6 +356,84 @@ export default function TrashPickupPage() {
         </div>
       </section>
 
+      {/* Contracts */}
+      <section className="mt-14" id="contracts">
+        <h2 className={H2}>Trash and Waste Contracts</h2>
+        <p className="max-w-3xl font-sans text-base leading-relaxed">
+          Garbage and waste contracts the Wire has reported on for Jackson and nearby cities,
+          with the stories behind each one. This is not a complete list.
+        </p>
+        {contractGroups.map((group) => (
+          <div key={group.government} className="mt-8">
+            <h3 className="font-serif text-2xl font-black leading-tight">{group.government}</h3>
+            <ul className="mt-3 divide-y divide-rule border-y border-ink">
+              {group.entries.map((c) => (
+                <li key={c.id} className="max-w-3xl space-y-3 py-5 font-sans text-base leading-relaxed">
+                  <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                    <strong className="font-serif text-xl">{c.contractor}</strong>
+                    <span className="border border-rule px-2 text-xs font-semibold uppercase tracking-wider text-muted">
+                      {WASTE_STATUS_LABEL[c.status]}
+                    </span>
+                  </p>
+                  <p className="font-semibold">{c.service}</p>
+                  <p>{c.summary}</p>
+                  {c.dates.length > 0 && (
+                    <ul className="list-disc space-y-1 pl-6">
+                      {c.dates.map((d) => (
+                        <li key={`${d.date} ${d.label}`}>
+                          <strong>{formatDay(d.date)}:</strong> {d.label}
+                          {d.vote && ` Vote: ${d.vote}.`}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {c.money.length > 0 && (
+                    <ul className="space-y-1">
+                      {c.money.map((m) => (
+                        <li key={m.measures}>
+                          <strong className="block">{m.amount}</strong> {m.measures}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {c.cost && <p>{c.cost}</p>}
+                  {c.note && <p>{c.note}</p>}
+                  <div className="space-y-1 text-sm text-muted">
+                    <p>As of {formatDay(c.asOf, { weekday: false })}.</p>
+                    <div>
+                      <p>From the Wire:</p>
+                      <ul className="mt-1 space-y-2">
+                        {c.slugs.map((slug) => (
+                          <li key={slug}>
+                            <Link href={`/article/${slug}`} className="underline hover:text-crimson">
+                              {titles.get(slug)}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                    {c.sources.length > 0 && (
+                      <div>
+                        <p>Official sources:</p>
+                        <ul className="mt-1 space-y-2">
+                          {c.sources.map((s) => (
+                            <li key={s.url}>
+                              <a href={s.url} className="underline hover:text-crimson">
+                                {s.label}
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+
       {/* Coverage */}
       {coverage.length > 0 && (
         <section className="mt-14">
@@ -400,11 +495,12 @@ export default function TrashPickupPage() {
         <a href={TRASH.sources.city311} className="underline hover:text-crimson">
           311
         </a>{" "}
-        pages, last checked {formatDay(TRASH.checked, { weekday: false })}. Holiday dates are
-        the Wire&rsquo;s calculation from the calendar. The Wire did not ask the city or{" "}
-        {TRASH.hauler.name}{" "}
-        to comment for this page. If the city&rsquo;s pages and this one differ, the city is
-        right.
+        pages, last checked {formatDay(TRASH.checked, { weekday: false })}. If the city&rsquo;s
+        pages and this one differ, the city is right. Holiday dates are the Wire&rsquo;s
+        calculation from the calendar. The contracts section is drawn from the Wire&rsquo;s
+        published stories linked with each entry, last compared with them on{" "}
+        {formatDay(WASTE_CHECKED, { weekday: false })}. The Wire did not ask the people,
+        governments or companies named on this page to comment for it.
       </p>
     </div>
   );
