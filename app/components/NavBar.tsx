@@ -82,6 +82,7 @@ export default function NavBar() {
     LAWS,
     PRO,
     { name: "About", href: "/about" },
+    { name: "Blockcraft", href: "/minecraft" },
   ];
   // At xl the scrolled wordmark leads home, so "Home" leaves the row to
   // keep eleven links fitting; below xl the wordmark is hidden, so Home stays.
