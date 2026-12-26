@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-26",
+    title: "Morning Brief: Dec 26 · Entergy's Ridgeland Power Station Permit Runs Out Jan 31",
+    dek: "Entergy Mississippi's construction permits for the Traceview Advanced Power Station in Ridgeland and its Green Acres substation both expire Jan 31, while the company's air permit for the site was issued Oct 14.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-26",
+    publishedAt: "2026-12-26T16:54:24.503Z",
+    views: 0,
+    body: [
+      "Entergy's Ridgeland power permits expire Jan 31: State environmental records show Entergy Mississippi's general construction permits for the Traceview Advanced Power Station and the Green Acres substation both carry an end date of Jan 31, 2027. The Mississippi Department of Environmental Quality's permit database lists the Traceview site at 1972 W County Line Road in Ridgeland, with a mailing address at Entergy's Woodlands, Texas office. MDEQ issued the project's air construction PSD permit, number 1720-00100, on Oct 14, and a pretreatment application, MSP092492, was still at the draft stage as of Oct 15. The records do not show what happens to the project if the construction coverage lapses.",
+      "CoreWeave's $6.1 billion Ellisville deal sets the template: Gov. Tate Reeves' office announced Dec 21 that CoreWeave plans a 140-megawatt AI data center in Ellisville, investing more than $6.1 billion in phases tied to project milestones. The release says the project brings 40 full-time jobs, about 1,100 skilled trades jobs at peak construction, and more than $300 million in local tax revenue over its first 10 years, plus a $20 million community benefits agreement. The Mississippi Development Authority is assisting through its Data Center Incentive, a sales and use tax exemption for certified data centers. Jackson's own data center ban has 100 days left, with no replacement ordinance on an agenda.",
+      "Jackson's microtransit RFP is out with no dollar figure posted: The city posted RFP 20827-020227 for on-demand pilot microtransit services on Dec 17, according to the bid notice on jacksonms.gov. The notice lists an announcement, publish, and opening date of Dec 17 and links a bid document, but the page itself shows no contract value, no route map, and no term length. JTRAN riders got a reminder of the current system's limits this week: 16 WAPT reported all JTRAN service was suspended from 6 p.m. Christmas Eve through Christmas Day and resumed Saturday, with maintenance and refueling scheduled after Thursday's runs ended.",
+      "Canton landfill's new 10-year permit is already in hand: MDEQ records show the Canton Sanitary Landfill at 303 Soldiers Colony Road received a municipal solid waste permit modification on Sept 8 running through Aug 31, 2036, along with renewed water permits MSS058548 and MSP092474 and an air Title V permit issued Sept 23 through Aug 31, 2031. The city of Canton holds the permit. The same database lists a separate Ridgeland site, MS Madison South Rubbish Land Fill LLC at 2950 North County Line Road, whose Class I rubbish permit runs to Nov 30, 2033. MDEQ's public records officer can be reached at (601) 961-5758.",
+      "Metro payrolls are growing while the jobless rate ticks up: Bureau of Labor Statistics data show Jackson MSA nonfarm employment at 304.6 thousand in November, up from 300.6 thousand in June and 303.8 thousand in October. The metro's not-seasonally-adjusted unemployment rate was 3.3 percent in October, up from 3.0 percent in September and August, with 269,503 residents employed that month, down from 271,108 in September. Mississippi's rate was 3.5 percent in November, better than 3.7 percent a year earlier. Meanwhile the city's seven fire apparatus remain unfinanced: the Dec 23 addendum to RFP 94654-011927 for tax-exempt lease purchase financing posted with no rate or award shown.",
+    ],
+  },
+  {
     slug: "jett-jefferson-mississippi-state-transfer-portal",
     title: "Mississippi State's Jett Jefferson Plans to Enter Transfer Portal",
     seoTitle: "Mississippi State: Jett Jefferson to enter transfer portal",
