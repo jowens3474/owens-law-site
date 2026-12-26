@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:02:54.269Z",
+ "updated": "2026-12-26T16:05:39.562Z",
  "meetings": [
   {
    "id": "sw413214",
@@ -6448,6 +6448,447 @@
      "item": "Motion to recess the Finance Committee meeting until 1:45 p.m.",
      "outcome": "passed",
      "start": 8483
+    }
+   ]
+  },
+  {
+   "id": "sw396238",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-08-14",
+   "duration": 10235,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/396238",
+   "agenda": "https://jacksonms.new.swagit.com/videos/396238/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-26T16:00:32.404Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 25388,
+   "indexed": true,
+   "summary": "The Finance Committee heard FY2027 budget presentations from the Jackson-Hinds Library System, Jackson Municipal Airport Authority, Jackson Public Schools, and the Jackson Redevelopment Authority. The library director requested level city funding and warned that without Hinds County matching Jackson's contribution the system faces reserve depletion, staff cuts, and possible branch closures. JPS presented a balanced $401 million budget with major investments in tutoring, technology, pay raises, and facility demolition. JMAA reported flat operating revenue of $26.2 million and a $34 million capital plan heavily dependent on federal grants. JRA requested $443,000 from the city, unchanged from last year, and outlined a new focus on housing, redevelopment, and revenue-generating assets.",
+   "topics": [
+    {
+     "title": "Library system overview and funding request",
+     "start": 61,
+     "note": "Director Jean Williams presented the Jackson-Hinds Library System budget, noting 12 branches, flat revenues, and a request for level city funding."
+    },
+    {
+     "title": "Library per capita funding comparison",
+     "start": 512,
+     "note": "Williams said the system is funded at $18.50 per capita versus a $41 national average and $25-$40 for minimum operations."
+    },
+    {
+     "title": "Library historical financial instability",
+     "start": 610,
+     "note": "Williams said the system exceeded funding in 2014-2016 and could not make payroll in 2019, and Hinds County has cut about $500,000 over a decade."
+    },
+    {
+     "title": "Library funding scenarios and county match",
+     "start": 915,
+     "note": "Williams said without a county match the system would overspend by about $208,000 and risk losing state grants; matching Jackson would restore about 40% from each funder."
+    },
+    {
+     "title": "Library security cost estimate",
+     "start": 1095,
+     "note": "Williams said security at all five city branches would cost almost $350,000 per year."
+    },
+    {
+     "title": "Library sustainability study",
+     "start": 1189,
+     "note": "Williams described a GIS-based population and usage study to guide decisions on which libraries Jackson and Hinds County can sustain."
+    },
+    {
+     "title": "Council discussion on county funding fairness",
+     "start": 1330,
+     "note": "Council members Hartley, Grizzell, and Brown-Thomas questioned why Jackson pays more than Hinds County for five of twelve branches and discussed revisiting the 1986 agreement."
+    },
+    {
+     "title": "Alexander Walker Library donation discussion",
+     "start": 2352,
+     "note": "Williams said the building has severe deficiencies, suspected asbestos, and would cost about $600 per square foot to renovate, calling it millions of dollars."
+    },
+    {
+     "title": "Eudora Welty HUD grant discussion",
+     "start": 2800,
+     "note": "Officials discussed a nearly $4 million HUD grant for a downtown branch with eight years to draw down and three years elapsed, warning the funds could be lost without a plan."
+    },
+    {
+     "title": "Library board vacancies and recognition",
+     "start": 3120,
+     "note": "Williams recognized board members and said the commission has two vacancies."
+    },
+    {
+     "title": "Airport authority overview",
+     "start": 3227,
+     "note": "CEO Rosa Beckett said JMAA receives no city funding, operates Hawkins Field and Jackson-Medgar Wiley Eppley, and has four major airlines with up to 28 daily flights."
+    },
+    {
+     "title": "Airport FY2027 operating budget",
+     "start": 3402,
+     "note": "Interim CFO Jana Green reported $26.2 million operating revenue, $23.9 million operating expenses, and $2.26 million net operating income."
+    },
+    {
+     "title": "Airport revenue and expense detail",
+     "start": 3624,
+     "note": "Green detailed $26,164,820 total revenue including $9.2 million parking and $23,909,337 in expenses."
+    },
+    {
+     "title": "Airport terminal and landing fee rates",
+     "start": 3887,
+     "note": "Green said the terminal rate is $109.70 per square foot after a $2,118,649 airline credit and the landing fee is $5.81 after a $2,227,844 credit."
+    },
+    {
+     "title": "Airport capital plan and water system grant",
+     "start": 4109,
+     "note": "JMAA projected $34,009,124 in capital projects and is seeking a $1 million Department of War grant for its 60-year-old water system."
+    },
+    {
+     "title": "Airport debt and council comments",
+     "start": 4289,
+     "note": "Green reported $15,905,000 outstanding principal and a $2,225,000 annual payment; council members praised airport leadership and discussed a single-terminal concept."
+    },
+    {
+     "title": "JPS budget overview",
+     "start": 4750,
+     "note": "CFO Earl Burke presented a balanced $401 million FY2027 budget for about 16,943 projected students and 3,000 employees."
+    },
+    {
+     "title": "JPS strategic investments",
+     "start": 5129,
+     "note": "Burke highlighted $3.9 million for math tutoring, $2.9 million for smart boards, $7.73 million for technology, and $7.5 million in pay increases."
+    },
+    {
+     "title": "JPS facilities and demolition",
+     "start": 5459,
+     "note": "Burke said JPS is investing $23.3 million in demolition and construction, including a planned $20 million natatorium at Hardy."
+    },
+    {
+     "title": "JPS revenue and expenditure summary",
+     "start": 5580,
+     "note": "Burke reported $135 million local, $131 million state, and about $70 million federal sources, with $10 million of fund balance used to balance the budget."
+    },
+    {
+     "title": "JPS vacant school repurposing",
+     "start": 5981,
+     "note": "Burke said JPS has about 16 vacant facilities, has sold Chastain and Marshall, and Poindexter is under contract; Wingfield remains available."
+    },
+    {
+     "title": "JPS middle school and enrollment discussion",
+     "start": 6392,
+     "note": "Deputy Superintendent William Merritt discussed middle school supports and said enrollment was about 15,800 as of the prior day."
+    },
+    {
+     "title": "JPS attendance policy and facilities concerns",
+     "start": 7193,
+     "note": "Merritt explained the new 66% attendance requirement; council members raised grass cutting, blight, and a road request near Jim Hill."
+    },
+    {
+     "title": "JRA budget request and strategy",
+     "start": 8227,
+     "note": "JRA Director Lawson requested $443,000 from the city, unchanged from last year, and outlined a strategy focused on housing, public land, and partnerships."
+    },
+    {
+     "title": "JRA housing and Union Station progress",
+     "start": 8532,
+     "note": "Lawson said JRA sold nine lots to LaFleur Construction, is negotiating with Amtrak, and will open a Visit Jackson welcome center at Union Station on October 1."
+    },
+    {
+     "title": "JRA revenue and expense plan",
+     "start": 9112,
+     "note": "Lawson said JRA expects $2.25 million in spending, with $1.08 million from property-related revenue and about $300,000 in additional parking and office earning potential."
+    },
+    {
+     "title": "Atmos building demolition funding",
+     "start": 9603,
+     "note": "Lawson said about $3.5 million is tentatively approved to demolish the Atmos building in Ward 5, pending MDA approval."
+    },
+    {
+     "title": "Union Station security and state drop-offs",
+     "start": 9720,
+     "note": "Council members discussed camera coordination with JPD and JTRAN and complaints that state agencies drop unhoused individuals at Union Station."
+    },
+    {
+     "title": "Adjournment and next meeting announcement",
+     "start": 10100,
+     "note": "The chair announced the next meeting on Monday at 10 a.m. for planning, constituent services, communications, and council deliberations, then adjourned."
+    }
+   ],
+   "people": [
+    "Kevin Parkinson",
+    "Jean Williams",
+    "Vernon Hartley",
+    "Brian Grizzell",
+    "Lashia Brown-Thomas",
+    "Rosa Beckett",
+    "Jana Green",
+    "Kimberly Carlisle",
+    "Michael Gator",
+    "Earl Burke",
+    "Barbara Hilliard",
+    "Mitch McGuffey",
+    "William Merritt",
+    "Sandra Robinson",
+    "Lawson",
+    "Lori Greer",
+    "Yolanda Owens",
+    "Burks",
+    "Dion Burks"
+   ],
+   "money": [
+    "$1.5 million endowment for the Jackson-Hinds Library System held at the Community Foundation of Mississippi",
+    "$3.75 million HUD money received for Eudora Welty",
+    "About $500,000 in Hinds County funding cuts to the library system over a decade",
+    "About $208,000 projected library overspend without cuts",
+    "Almost $350,000 per year for security at all five city library branches",
+    "About $600 per square foot estimated to renovate the Alexander Walker Library",
+    "Nearly $4 million HUD grant for a downtown library branch",
+    "$26.2 million JMAA operating revenue for FY2027",
+    "$23.9 million JMAA operating expenses for FY2027",
+    "$2,255,485 JMAA net operating income",
+    "$26,164,820 JMAA total revenue including $9.2 million parking",
+    "$23,909,337 JMAA total expenses",
+    "$2,118,649 airline credit reducing the terminal rate to $109.70 per square foot",
+    "$2,227,844 airline credit reducing the landing fee to $5.81",
+    "$15,905,000 JMAA outstanding debt principal",
+    "$2,225,000 JMAA annual debt payment",
+    "$34,009,124 JMAA projected capital projects",
+    "$1 million Department of War grant sought for the airport water system",
+    "$401 million JPS FY2027 balanced budget",
+    "$3.9 million JPS math high-dosage tutoring",
+    "$2.9 million JPS smart boards",
+    "$7.73 million JPS technology and software",
+    "$7.5 million JPS pay increases",
+    "$3.6 million JPS recruitment and hiring",
+    "$1.606 million JPS professional development",
+    "$4.5 million JPS deferred maintenance",
+    "$23.3 million JPS facility construction and demolition",
+    "About $20 million JPS natatorium at Hardy",
+    "$135 million JPS local revenue",
+    "$131 million JPS state revenue",
+    "About $70 million JPS federal revenue",
+    "About $10 million JPS fund balance used",
+    "$443,000 JRA city funding request",
+    "About $2.25 million JRA total spending",
+    "About $1.08 million JRA property-related revenue",
+    "About $300,000 additional annual JRA parking and office earning potential",
+    "About $3.5 million tentatively approved to demolish the Atmos building",
+    "$550,000 annual cost to operate Union Station",
+    "$1,000 proposed ordinance fine for state agencies dropping people at Union Station"
+   ],
+   "votes": []
+  },
+  {
+   "id": "sw396137",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-08-13",
+   "duration": 14226,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/396137",
+   "agenda": "https://jacksonms.new.swagit.com/videos/396137/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-26T16:02:29.960Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 34202,
+   "indexed": true,
+   "summary": "The Finance Committee heard FY27 general fund budget requests from the Fire Department, Police Department, and Public Works. Fire Chief Thomas requested $1.6 million for 25 additional firefighters to improve the city's ISO rating, which recently worsened from 3 to 4. Police Chief Brackney said the proposed $32.9 million budget is a nearly $5 million cut that would freeze hiring and leave 83 vacancies unfilled, with 221 sworn officers currently. Public Works Director Anderson requested $16.2 million versus the administration's proposed $14.25 million, citing staffing and equipment needs. The council voted to enter closed session to discuss personnel and took no official action there.",
+   "topics": [
+    {
+     "title": "Opening remarks on tight general fund budget",
+     "start": 0,
+     "note": "Chair Parkinson and Mayor Horhn framed the day as a marathon budget hearing with $112 million in general fund resources and urged departments to seek non-general fund grants."
+    },
+    {
+     "title": "Fire Department budget presentation",
+     "start": 387,
+     "note": "Chief Thomas presented the Jackson Fire Department budget, noting 263 positions, aging fleet and facilities, and a request for 25 additional firefighters at approximately $1.6 million."
+    },
+    {
+     "title": "Fire Department overtime and staffing request",
+     "start": 1326,
+     "note": "Chief Thomas requested $1.1 million for overtime and $1.6 million for 25 new firefighters, saying the department needs 60 to 75 more to improve its ISO rating."
+    },
+    {
+     "title": "Council questions on Fire Department line items",
+     "start": 1467,
+     "note": "Council members asked about cell phones, other professional services, and cleaning supplies; Chief Thomas said the department has about 45 cell phones for on-call personnel."
+    },
+    {
+     "title": "Discussion of ISO rating and staffing",
+     "start": 2502,
+     "note": "The council discussed the Mississippi Rating Bureau downgrade from 3 to 4 and Chief Thomas's plan to add 25 firefighters per year toward 75."
+    },
+    {
+     "title": "Fire Department funding priorities and fleet",
+     "start": 1326,
+     "note": "Chief Thomas said fleet management requested a $300,000 increase and building maintenance requested $300,000, with some costs to be covered by federal grants and modernization use tax."
+    },
+    {
+     "title": "Mayor's comments on CCID and ladder truck",
+     "start": 3314,
+     "note": "Mayor Horhn said the city received $2 million from CCID for a communication system and has a $1.3 million CCID request for a replacement ladder truck."
+    },
+    {
+     "title": "Police Department budget presentation",
+     "start": 3726,
+     "note": "Chief Brackney said the proposed $32.9 million FY27 budget is a nearly $5 million cut from FY26 and would freeze hiring and eliminate 83 vacancies."
+    },
+    {
+     "title": "Police Department legacy contracts and big-ticket items",
+     "start": 4053,
+     "note": "Chief Brackney listed legacy contracts including Huntington Bank body cameras at about $360,000, FUSIS at $125,000, Active Solutions cameras at $760,000, and a 911 CAD contract at about $1 million annually."
+    },
+    {
+     "title": "Police staffing and vacancy discussion",
+     "start": 4254,
+     "note": "Chief Brackney said JPD is budgeted for 427 positions but has 83 vacancies, including 51 sworn officers and 32 professional staff, and currently has 221 sworn officers."
+    },
+    {
+     "title": "Police overtime and unfunded services",
+     "start": 4380,
+     "note": "Chief Brackney said JPD overtime was increased to $1.3 million and is about $24,000 over budget, and cited unfunded costs including $435,000 for fire dispatchers and $264,000 for camera connectivity."
+    },
+    {
+     "title": "Animal control funding",
+     "start": 4800,
+     "note": "Chief Brackney said animal control funding was zeroed out after FY24 and JPD is operating the program with three officers and a disposal contract despite no dedicated budget."
+    },
+    {
+     "title": "Police fleet and vehicle repair costs",
+     "start": 4938,
+     "note": "Chief Brackney said JPD has 449 vehicles in possession, 174 operational, faces about $700,000 in repair costs, and paid one provider $90,000 in labor."
+    },
+    {
+     "title": "Council questions on police grants and precincts",
+     "start": 5280,
+     "note": "Dr. Mary McNoggan said JPD has $622,000 in approved grants and $137,000 pending; Chief Brackney discussed precinct needs including $63,000 in modernization funds for Precinct 1."
+    },
+    {
+     "title": "Body camera lease and records management contracts",
+     "start": 6200,
+     "note": "Chief Brackney said body-worn cameras are leased through Huntington Bank and the records management contract ends February 1, with a $2.2 million average budget for replacement."
+    },
+    {
+     "title": "Real-Time Command Center and camera program",
+     "start": 6700,
+     "note": "Chief Brackney discussed the RTCC, 23 undeployed cameras, and a proposal to co-locate the 911 center; Councilman Hartley asked for a report on making the program whole."
+    },
+    {
+     "title": "Business camera tie-in program",
+     "start": 6930,
+     "note": "Council members urged reviving a program allowing businesses to tie cameras into the RTCC; Chief Brackney named Deputy Chief Tyrone Buckley and Captain Jackie Thomas as coordinators."
+    },
+    {
+     "title": "Police recruitment and retention",
+     "start": 7260,
+     "note": "Chief Brackney said JPD has 221 sworn officers, is testing applicants weekly, and is pursuing a regional recruitment strategy and officer wellness programs."
+    },
+    {
+     "title": "Mayor's comments on police budget gap",
+     "start": 10068,
+     "note": "Mayor Horhn said there is a $4 million gap to restore the police budget to FY26 levels and cited a $10 million two-year cost for a program addressing unhoused residents."
+    },
+    {
+     "title": "Public Works budget presentation",
+     "start": 10223,
+     "note": "Director Lorenzo Anderson said Public Works was asked to reduce its budget to $14.25 million from $22 million and is requesting $16.2 million for full staffing and targeted raises."
+    },
+    {
+     "title": "Public Works staffing and equipment needs",
+     "start": 10500,
+     "note": "Anderson requested additional crews for paving, drainage, blight, and traffic, including a $550,000 truck-mounted pavement marking machine and more street sweepers and knuckle boom trucks."
+    },
+    {
+     "title": "Public Works capital projects and blight",
+     "start": 10564,
+     "note": "Anderson said Public Works has over $145 million in capital improvement projects, $34.6 million for 96 miles of roadways, and $1.4 million in blight elimination equipment approved by the council."
+    },
+    {
+     "title": "Council questions on Public Works numbers",
+     "start": 12064,
+     "note": "Council members questioned inconsistencies in the Public Works staffing charts and asked Anderson to verify the document and provide cost comparisons for in-house versus contracted work."
+    },
+    {
+     "title": "Public Works equipment and safety priorities",
+     "start": 12300,
+     "note": "Anderson said the city has one working street sweeper and one vacuum truck, and Councilman Hartley urged prioritizing safety issues such as overgrown vegetation and traffic markings."
+    },
+    {
+     "title": "Closed session on personnel",
+     "start": 14171,
+     "note": "The council voted to go into closed session to discuss personnel; no official action was taken in executive session and the meeting adjourned."
+    }
+   ],
+   "people": [
+    "Kevin Parkinson",
+    "Mayor Horhn",
+    "Chief Thomas",
+    "Councilman Griselle",
+    "Ms. Clay",
+    "Ms. Brown-Thomas",
+    "Mr. Hartley",
+    "Chief Brackney",
+    "Dr. Mary McNoggan",
+    "Jillian Caldwell",
+    "Tanya Nord",
+    "Lorenzo Anderson",
+    "Deputy Chief Tyrone Buckley",
+    "Captain Jackie Thomas",
+    "Michael Thomas",
+    "Cynthia Staphne",
+    "James Caldwell",
+    "Dr. Chia",
+    "Steve Hutton",
+    "Lock Ward",
+    "Captain Abraham Thompson"
+   ],
+   "money": [
+    "$112 million general fund budget",
+    "$1.6 million for 25 additional firefighters",
+    "$1.1 million Fire Department overtime request",
+    "$2 million Fire Department overtime request originally sought",
+    "$300,000 Fire Department fleet management increase",
+    "$300,000 Fire Department building maintenance request",
+    "$2 million CCID communication system",
+    "$1.3 million CCID request for ladder truck",
+    "$32.9 million proposed FY27 Police Department budget",
+    "$27 million Police Department personnel budget",
+    "$1.9 million Police Department supplies and materials",
+    "$1 million annual 911 CAD contract",
+    "$1.5 million body-worn camera contract",
+    "$2.2 million average records management budget",
+    "$360,000 Huntington Bank body camera lease",
+    "$125,000 FUSIS contract",
+    "$760,000 Active Solutions camera contract",
+    "$1.3 million Police Department overtime budget",
+    "$435,000 annual cost for nine fire dispatchers",
+    "$264,000 annual camera connectivity costs",
+    "$35,000 annual cost for privately purchased cameras",
+    "$700,000 Police Department vehicle repair costs",
+    "$90,000 paid to automotive provider for labor",
+    "$800,000 Police Department labor and parts budget",
+    "$63,000 modernization funds for Precinct 1",
+    "$622,000 approved JPD grants",
+    "$137,000 pending JPD grants",
+    "$10 million two-year cost for unhoused program",
+    "$14.25 million proposed Public Works budget",
+    "$22 million FY26 Public Works budget",
+    "$16.2 million Public Works request",
+    "$145 million in Public Works capital improvement projects",
+    "$34.6 million for 96 miles of Jackson roadways",
+    "$1.4 million blight elimination equipment",
+    "$550,000 truck-mounted pavement marking machine",
+    "$300,000 to $400,000 cost to contract downtown pavement marking",
+    "$215,000 each for three side cutters",
+    "$5 million equipment lease purchase proposal"
+   ],
+   "votes": [
+    {
+     "item": "Motion to go into closed session to discuss personnel",
+     "outcome": "passed",
+     "start": 14171
     }
    ]
   },
