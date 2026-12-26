@@ -113,7 +113,7 @@ export default function TrashPickupPage() {
 
       {/* Date-driven answer: a holiday inside the next 14 days, if there is one */}
       {answer && (
-        <section className="mt-8 border-l-4 border-crimson bg-white/40 p-6" id="holiday-answer">
+        <section className="mt-8 border-l-4 border-crimson bg-newsprint/40 p-6" id="holiday-answer">
           <p className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">
             Is trash picked up? Holiday check
           </p>

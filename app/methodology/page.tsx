@@ -1,3 +1,4 @@
+import { preloadArticleFont } from "@/app/components/preloadArticleFont";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
 };
 
 export default function MethodologyPage() {
+  preloadArticleFont();
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
       <header className="border-b border-rule pb-5">

@@ -6,14 +6,71 @@
   --font-sans: var(--font-body), "Libre Franklin", system-ui, sans-serif;
   --font-mono: var(--font-jbmono), ui-monospace, monospace;
 
-  /* Light editorial palette */
-  --color-ink: #111111;
-  --color-muted: #666666;
-  --color-newsprint: #ffffff;
-  --color-paper: #f7f7f7;
-  --color-rule: #d9d9d9;
-  --color-crimson: #a80000;
-  --color-crimson-bright: #cc0000;
+  /* Palette. The values live in raw --jw-* variables below, because
+     "inline" copies a literal into every utility and a dark-mode override of
+     --color-* itself would do nothing. */
+  --color-ink: var(--jw-ink);
+  --color-body: var(--jw-body);
+  --color-muted: var(--jw-muted);
+  --color-newsprint: var(--jw-newsprint);
+  --color-paper: var(--jw-paper);
+  --color-rule: var(--jw-rule);
+  --color-field: var(--jw-field);
+  --color-crimson: var(--jw-crimson);
+  --color-crimson-bright: var(--jw-crimson-bright);
+}
+
+:root {
+  color-scheme: light dark;
+  --jw-newsprint: #ffffff;
+  --jw-paper: #f7f7f7;
+  --jw-ink: #111111;
+  --jw-body: #222222;
+  --jw-muted: #666666;
+  --jw-crimson: #a80000;
+  --jw-crimson-bright: #cc0000;
+  --jw-rule: #d9d9d9;
+  --jw-field: #8c8c8c;
+  --jw-selection: rgba(0, 0, 0, 0.1);
+  --jw-tint-0-a: #f3f3f3;
+  --jw-tint-0-b: #e6e6e6;
+  --jw-tint-1-a: #f5efe9;
+  --jw-tint-1-b: #e8dcd0;
+  --jw-tint-2-a: #eef2f5;
+  --jw-tint-2-b: #d9e2ea;
+  --jw-tint-3-a: #f2efe6;
+  --jw-tint-3-b: #e2dbc6;
+  --jw-tint-4-a: #eef1ee;
+  --jw-tint-4-b: #dbe4db;
+  --jw-tint-5-a: #f1eef2;
+  --jw-tint-5-b: #e2dbe4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --jw-newsprint: #141414;
+    --jw-paper: #1e1e1e;
+    --jw-ink: #ececec;
+    --jw-body: #d6d6d6;
+    --jw-muted: #a6a6a6;
+    --jw-crimson: #ff7a6e;
+    --jw-crimson-bright: #ff9d94;
+    --jw-rule: #3d3d3d;
+    --jw-field: #7a7a7a;
+    --jw-selection: rgba(255, 255, 255, 0.2);
+    --jw-tint-0-a: #1e1e1e;
+    --jw-tint-0-b: #262626;
+    --jw-tint-1-a: #221e1b;
+    --jw-tint-1-b: #2b2520;
+    --jw-tint-2-a: #1b1f23;
+    --jw-tint-2-b: #222a31;
+    --jw-tint-3-a: #211f1a;
+    --jw-tint-3-b: #2a271e;
+    --jw-tint-4-a: #1c201c;
+    --jw-tint-4-b: #242b24;
+    --jw-tint-5-a: #1f1c20;
+    --jw-tint-5-b: #282329;
+  }
 }
 
 html {
@@ -31,7 +88,7 @@ body {
 }
 
 ::selection {
-  background: rgba(0, 0, 0, 0.1);
+  background: var(--jw-selection);
 }
 
 /* One visible focus style for keyboard readers, site-wide. Layered so a
@@ -52,7 +109,7 @@ body {
   font-size: 1.125rem;
   line-height: 1.6;
   margin-bottom: 1.4rem;
-  color: #222222;
+  color: var(--color-body);
   text-wrap: pretty;
 }
 
@@ -136,7 +193,7 @@ body {
   font-size: 1.125rem;
   line-height: 1.6;
   margin-bottom: 1.1rem;
-  color: #222222;
+  color: var(--color-body);
   text-wrap: pretty;
 }
 
@@ -145,4 +202,10 @@ body {
     font-size: 1.25rem;
     line-height: 1.65;
   }
+}
+
+/* Measure: ch is taken from the paragraph's own serif face. */
+.prose-article p,
+.prose-plain p {
+  max-width: 68ch;
 }

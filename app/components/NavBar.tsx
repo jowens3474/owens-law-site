@@ -62,13 +62,25 @@ export default function NavBar() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const links = [
+  const front = [
     { name: "Home", href: "/" },
     ...categories.map((c) => ({ name: c.name, href: `/category/${c.slug}` })),
     { name: "Sports", href: "/sports" },
-    { name: "Pipeline", href: "/pipeline" },
-    { name: "Laws", href: "/laws" },
-    { name: "Pro", href: "/pro" },
+  ];
+  const GUIDES_LINK = { name: "Guides", href: "/guides" };
+  const PIPELINE = { name: "Pipeline", href: "/pipeline" };
+  const LAWS = { name: "Laws", href: "/laws" };
+  const PRO = { name: "Pro", href: "/pro" };
+  // Laptop row: Guides takes About's place (About stays in the menu and the
+  // footer). Phone strip: the sections, then the reference pages. Menu: all.
+  const links = [...front, PIPELINE, LAWS, PRO, GUIDES_LINK];
+  const stripLinks = [...front, GUIDES_LINK, LAWS, PIPELINE];
+  const menuLinks = [
+    ...front,
+    GUIDES_LINK,
+    PIPELINE,
+    LAWS,
+    PRO,
     { name: "About", href: "/about" },
   ];
   // At xl the scrolled wordmark leads home, so "Home" leaves the row to
@@ -139,39 +151,35 @@ export default function NavBar() {
         </div>
 
         {/* Phones and tablets */}
-        <div className="flex items-center justify-between py-1 lg:hidden">
-          {scrolled ? (
-            <Link
-              href="/"
-              aria-label={site.name}
-              className={`inline-block py-2 text-lg ${wordmarkClasses}`}
-            >
-              <Wordmark />
-            </Link>
-          ) : (
-            <span className="font-sans text-sm font-semibold uppercase tracking-wide">
-              Sections
-            </span>
-          )}
-          <div className="flex items-center gap-1">
-            <Link
-              href="/search"
-              className="flex h-10 w-10 items-center justify-center text-ink hover:text-crimson"
-              aria-label="Search the Wire"
-            >
-              <SearchIcon />
-            </Link>
-            <button
-              ref={toggleRef}
-              type="button"
-              onClick={() => setOpen((v) => !v)}
-              aria-expanded={open}
-              aria-controls="mobile-menu"
-              className="min-h-10 border border-ink px-3 font-sans text-sm font-semibold uppercase tracking-wide"
-            >
-              {open ? "Close" : "Menu"}
-            </button>
-          </div>
+        <div className="flex items-stretch lg:hidden">
+          <ul className="flex min-w-0 flex-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {stripLinks.map((l) => {
+              const active = isActive(l.href);
+              return (
+                <li key={l.href} className="shrink-0">
+                  <Link
+                    href={l.href}
+                    aria-current={active ? "page" : undefined}
+                    className={`flex min-h-11 items-center whitespace-nowrap border-b-2 px-3 font-sans text-xs font-semibold uppercase tracking-wide text-ink focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-crimson ${
+                      active ? "border-ink" : "border-transparent"
+                    }`}
+                  >
+                    {l.name}
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+          <button
+            ref={toggleRef}
+            type="button"
+            onClick={() => setOpen((v) => !v)}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            className="min-h-11 shrink-0 border-l border-rule bg-newsprint px-3 font-sans text-xs font-semibold uppercase tracking-wide focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-crimson"
+          >
+            {open ? "Close" : "More"}
+          </button>
         </div>
         {open && (
           <div
@@ -182,7 +190,7 @@ export default function NavBar() {
               <SearchForm id="menu-q" compact />
             </div>
             <ul>
-              {links.map((l) => {
+              {menuLinks.map((l) => {
                 const active = isActive(l.href);
                 return (
                   <li key={l.href}>
@@ -190,7 +198,7 @@ export default function NavBar() {
                       href={l.href}
                       onClick={() => setOpen(false)}
                       aria-current={active ? "page" : undefined}
-                      className={`block border-t border-rule py-3 font-sans text-sm font-semibold uppercase tracking-wide ${
+                      className={`block min-h-11 border-t border-rule py-3 font-sans text-sm font-semibold uppercase tracking-wide ${
                         active ? "text-crimson" : "text-ink"
                       }`}
                     >

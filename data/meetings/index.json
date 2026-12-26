@@ -1,6 +1,164 @@
 {
- "updated": "2026-12-18T16:04:44.621Z",
+ "updated": "2026-12-25T17:02:54.269Z",
  "meetings": [
+  {
+   "id": "sw413214",
+   "source": "swagit",
+   "body": "Jackson City Council zoning meeting",
+   "title": "Zoning Meeting",
+   "date": "2026-12-21",
+   "duration": 2892,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/413214",
+   "agenda": "https://jacksonms.new.swagit.com/videos/413214/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-22T17:23:12.014Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 6719,
+   "indexed": true,
+   "summary": "The Council denied a bar use permit at 975 West Northside Drive after staff noted a May 2026 amendment made the use impermissible, and denied a rezoning to I1 for truck parking at Forest Hill Road. A used car sales use permit at 5454 I-55 North Frontage Road was tabled because the applicant did not appear. The Council approved a use permit for a detached garage living quarters at 4335 Raymond Road, denied a tobacco paraphernalia retail permit at Ridgewood Court Drive, and granted one-year extensions of special exceptions and use permits.",
+   "topics": [
+    {
+     "title": "Call to order and scheduling",
+     "start": 0,
+     "note": "Meeting opened at 2:33 p.m.; staff noted the next zoning meeting falls on the third Monday, January 25."
+    },
+    {
+     "title": "Petition 4332: bar use permit, 975 West Northside Drive",
+     "start": 118,
+     "note": "Staff recommended approval with annual renewal and no exterior amplified sound, but the Planning Board voted 11-0 to deny; a neighbor opposed the bar."
+    },
+    {
+     "title": "Staff explains May 2026 amendment",
+     "start": 409,
+     "note": "Staff said the bar use was permissible when filed but a May 2026 amendment means it is no longer a permissible land use."
+    },
+    {
+     "title": "Council denies bar use permit",
+     "start": 443,
+     "note": "Motion to deny the use permit for a bar lounge tavern in C2 passed; Councilman Stokes had not provided input."
+    },
+    {
+     "title": "Petition 4345: used auto sales, 5454 I-55 North Frontage Road",
+     "start": 516,
+     "note": "Staff recommended approval with annual renewal for Willie Mack's used automobile sales business; Planning Board voted 11-0 to approve."
+    },
+    {
+     "title": "Questions on screening and inventory",
+     "start": 796,
+     "note": "Councilman Parkinson asked about screening rules; staff said screening applies to inoperable vehicles and site plan review, and the applicant leases a suite with room for three cars."
+    },
+    {
+     "title": "Fencing and enforcement discussion",
+     "start": 1139,
+     "note": "Councilman Grizzell raised containers at a scrapyard near Mega Evers and Woodrow Wilson; staff said they would send inspectors and provide regulations to the clerk."
+    },
+    {
+     "title": "Council tables used car permit",
+     "start": 1384,
+     "note": "Councilwoman Clay moved to table because the applicant was absent; the motion passed."
+    },
+    {
+     "title": "Petition 4346: accessory living quarters, 4335 Raymond Road",
+     "start": 1406,
+     "note": "Staff recommended approval for Patrice Jenkins to convert a detached garage into living quarters for family; Planning Board voted 11-0 to approve."
+    },
+    {
+     "title": "Applicant speaks on family housing",
+     "start": 1613,
+     "note": "Patrice Jenkins said the space is for her 23-year-old and 18-year-old sons to save money; she said she would not charge rent."
+    },
+    {
+     "title": "Council approves accessory living quarters",
+     "start": 1880,
+     "note": "The use permit for the converted detached garage passed."
+    },
+    {
+     "title": "Petition 4347: rezoning for truck parking, Forest Hill Road",
+     "start": 1944,
+     "note": "Staff recommended denial of rezoning from C2 to I1 for a truck terminal or parking; Planning Board voted 11-0 to deny."
+    },
+    {
+     "title": "Council denies truck parking rezoning",
+     "start": 2080,
+     "note": "Motion to deny Makai Israel's rezoning passed 6-0; staff said a zoning violation remains and could go to environmental court."
+    },
+    {
+     "title": "Petition 4349: tobacco paraphernalia retail, Ridgewood Court Drive",
+     "start": 2293,
+     "note": "Staff recommended approval with annual renewal for Osama Nasser, but the Planning Board voted 11-0 to deny after a letter of opposition."
+    },
+    {
+     "title": "Council denies tobacco paraphernalia permit",
+     "start": 2504,
+     "note": "Councilman Foote cited the Planning Board denial; Councilman Parkinson explained the applicant opposed his own request to exit a lease."
+    },
+    {
+     "title": "Special exception and use permit renewals",
+     "start": 2805,
+     "note": "The Council granted one-year extensions of special exceptions and use permits by a 4-0 vote."
+    },
+    {
+     "title": "Adjournment",
+     "start": 2860,
+     "note": "With no further zoning items, the meeting adjourned."
+    }
+   ],
+   "people": [
+    "Kenny Ellis",
+    "Prentice Walker",
+    "Katie M. Knight",
+    "Willie Mack",
+    "LaShawn Hearn",
+    "Patrice Jenkins",
+    "Melvin Jenkins",
+    "Makaya Israel",
+    "Jerry Nichols",
+    "Osama Nasser",
+    "Vernon Hartley",
+    "Kenneth I. Stokes",
+    "Kevin Parkinson",
+    "Brian Grizzell",
+    "Ashby Foote",
+    "Montyne Clay",
+    "Lashia Brown-Thomas"
+   ],
+   "money": [
+    "over $1 million for surrounding land owned by Mossy Oaks, mentioned during the 4335 Raymond Road discussion"
+   ],
+   "votes": [
+    {
+     "item": "Deny use permit for bar at 975 West Northside Drive (Petition 4332)",
+     "outcome": "passed",
+     "start": 443
+    },
+    {
+     "item": "Table use permit for used automobile sales at 5454 I-55 North Frontage Road (Petition 4345)",
+     "outcome": "tabled",
+     "start": 1384
+    },
+    {
+     "item": "Approve use permit for accessory living quarters at 4335 Raymond Road (Petition 4346)",
+     "outcome": "passed",
+     "start": 1880
+    },
+    {
+     "item": "Deny rezoning from C2 to I1 for truck parking at Forest Hill Road (Petition 4347)",
+     "outcome": "passed",
+     "start": 2080
+    },
+    {
+     "item": "Deny use permit for tobacco paraphernalia retail at 6392 Ridgewood Court Drive (Petition 4349)",
+     "outcome": "passed",
+     "start": 2504
+    },
+    {
+     "item": "Grant one-year extensions of special exceptions and use permits",
+     "outcome": "passed",
+     "start": 2805
+    }
+   ]
+  },
   {
    "id": "sw412903",
    "source": "swagit",
@@ -2241,6 +2399,1353 @@
    "votes": []
   },
   {
+   "id": "sw405290",
+   "source": "swagit",
+   "body": "Jackson City Council Planning & Economic Development Committee",
+   "title": "Planning & Economic Development",
+   "date": "2026-10-27",
+   "duration": 2878,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/405290",
+   "agenda": "https://jacksonms.new.swagit.com/videos/405290/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-19T15:20:44.506Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 8124,
+   "indexed": true,
+   "summary": "The committee discussed the data center ordinance, with City Attorney Drew Martin saying the six-month moratorium is not in danger of lapsing in the next 30 days and that a draft ordinance is still being finalized. The ordinance would require state and utility review of water, power and environmental impacts, with specifics handled at site plan review and community benefits agreements negotiated later. Javonda Stanton of the Mississippi Housing Partnership presented the Homeward JXN plan to house 300 unsheltered people and 1,100 others over two years, targeting a first encampment closure in early November. The committee also heard that JTRAN remains short of drivers, with about 39 to low 40s of 45 needed daily, and that an RFP for transit service is expected within 120 days. A developer has purchased the old Roses site on Terry Road and is trying to buy the adjacent Food Depot for a grocery store and distribution center, which would require rezoning and site plan review. The committee then entered executive session on litigation and a personnel matter and took no action.",
+   "topics": [
+    {
+     "title": "Call to order and quorum",
+     "start": 0,
+     "note": "Chair Ashby Foote called the Planning and Economic Development Committee to order with a quorum present and Councilman Grizzell participating by phone."
+    },
+    {
+     "title": "Data center ordinance timeline",
+     "start": 0,
+     "note": "Foote noted the six-month data center moratorium set in June is nearing its end and asked for the ordinance status."
+    },
+    {
+     "title": "JTRAN bus service concerns raised",
+     "start": 36,
+     "note": "Foote said Ms. O'Flaherty is discouraged by the lack of buses running and asked staff to address JTRAN status."
+    },
+    {
+     "title": "Moratorium expiration date clarified",
+     "start": 201,
+     "note": "City Attorney Drew Martin said the moratorium took effect later than understood and is not in danger of lapsing in the next 30 days; he will circulate the exact date."
+    },
+    {
+     "title": "Draft ordinance status",
+     "start": 267,
+     "note": "Martin said he missed his internal deadlines but needs only a day or two to finish the draft and send it to the council."
+    },
+    {
+     "title": "Ordinance requirements and state review",
+     "start": 330,
+     "note": "Martin said the ordinance would require MDEQ review, Jackson Water review of water usage, and energy sign-off on power usage, with outside engineering consultation possibly on standby."
+    },
+    {
+     "title": "Ordinance versus site plan review",
+     "start": 386,
+     "note": "Martin said the ordinance is relatively general and that zoning and site plan review will handle sound buffers, setbacks, height and on-site power plants."
+    },
+    {
+     "title": "Public hearings and community input",
+     "start": 445,
+     "note": "Councilman Hartley asked about public hearings; Martin said the council controls the timeline and can hold as many community meetings as it wants."
+    },
+    {
+     "title": "Community benefits agreements",
+     "start": 625,
+     "note": "Martin said the city would negotiate community benefits agreements with any developer, citing contributions to water systems, infrastructure, public safety and parks."
+    },
+    {
+     "title": "Developer interest and revenue potential",
+     "start": 754,
+     "note": "Foote said data centers could generate significant revenue, and Martin said Hinds County economic development officials remain constructive about up to two data centers in Jackson."
+    },
+    {
+     "title": "Homeward JXN introduction",
+     "start": 823,
+     "note": "Javonda Stanton introduced herself as program manager and director of Homeward JXN, the city's plan to address unsheltered homelessness."
+    },
+    {
+     "title": "Homeward JXN goals and strategies",
+     "start": 908,
+     "note": "Stanton said the plan targets 300 people living on the streets or in encampments and 1,100 others falling into homelessness over two years, using outreach, behavioral health, landlord navigation and case management."
+    },
+    {
+     "title": "First encampment closure target",
+     "start": 1192,
+     "note": "Stanton said four candidates, two couples, have been selected and the target date to close the first encampment is the first week in November."
+    },
+    {
+     "title": "Housing inventory and landlord agreements",
+     "start": 1291,
+     "note": "Stanton said no agreements are signed yet but several landlords have agreed to work with the program and six or seven housing options may be offered to the two couples."
+    },
+    {
+     "title": "Case managers and behavioral health",
+     "start": 1414,
+     "note": "Stanton said only two case managers are ready, outreach identifies encampment residents, and Hinds Behavioral Health provides assessments and services."
+    },
+    {
+     "title": "Trust and shelter alternatives",
+     "start": 1556,
+     "note": "Stanton said one couple initially declined housing but reconsidered after repeated outreach; residents were also offered shelter beds but declined."
+    },
+    {
+     "title": "Mississippi Housing Partnership role",
+     "start": 1675,
+     "note": "Tim Collins, executive director of the Mississippi Housing Partnership, said the partnership was approved about two months ago as third-party administrator for Homeward JXN."
+    },
+    {
+     "title": "Pittman Park MOU discussion",
+     "start": 1870,
+     "note": "Hartley said a meeting was held on the Pittman Park MOU with planning, Human and Cultural Services, Collins, Stanton and Pastor Robert Berry to address feeding and drop-offs at the park."
+    },
+    {
+     "title": "JTRAN added as emergency item",
+     "start": 2009,
+     "note": "A motion to add an emergency discussion item on JTRAN was made, seconded and approved by voice vote."
+    },
+    {
+     "title": "Sheila O'Flaherty on JTRAN reliability",
+     "start": 2012,
+     "note": "Ward 5 resident Sheila O'Flaherty said buses are unreliable, the 35-65 route runs every two hours, tracking is inaccurate and she has repeatedly called customer service."
+    },
+    {
+     "title": "Driver shortage and MV Transportation",
+     "start": 2160,
+     "note": "Christine Welch said JTRAN needs 45 drivers daily but averages the low 40s or high 39s, with two retirements and one departure since last Thursday; MV Transportation hires the workforce."
+    },
+    {
+     "title": "City's limited role and RFP plans",
+     "start": 2386,
+     "note": "Martin said the city has limited ability to affect the contractor's driver shortage; Welch said an RFP process is expected within 120 days and microtransit options will be considered."
+    },
+    {
+     "title": "Grocery development on Terry Road",
+     "start": 2564,
+     "note": "Angela Brown said developers Theodore Holloway and Charlotte Reeves purchased the old Roses site and are trying to buy the adjacent Food Depot for a grocery store and distribution center; the area is not zoned for a distribution center."
+    },
+    {
+     "title": "Proactive grocery store recruitment",
+     "start": 2648,
+     "note": "Parkinson urged the city to make sites shovel-ready and proactively recruit local, regional and national grocery chains, noting smaller footprints like Aldi and Dollar General grocery formats."
+    },
+    {
+     "title": "Executive session and adjournment",
+     "start": 2847,
+     "note": "The committee voted to go into closed session for litigation and a personnel matter; afterward the chair said no action was taken and adjourned the meeting."
+    }
+   ],
+   "people": [
+    "Ashby Foote",
+    "Brian Grizzell",
+    "Vernon Hartley",
+    "Kevin Parkinson",
+    "Lashia Brown-Thomas",
+    "Kerry Johnson",
+    "Drew Martin",
+    "Christine Welch",
+    "Sheila O'Flaherty",
+    "Javonda Stanton",
+    "Tim Collins",
+    "Angela Brown",
+    "Kahrna Stimley",
+    "Robert Berry",
+    "Theodore Holloway",
+    "Charlotte Reeves",
+    "Ronald Thomas"
+   ],
+   "money": [],
+   "votes": [
+    {
+     "item": "Motion to add emergency discussion item on JTRAN",
+     "outcome": "passed",
+     "start": 2009
+    },
+    {
+     "item": "Motion to add emergency discussion item on grocery development",
+     "outcome": "passed",
+     "start": 2564
+    },
+    {
+     "item": "Motion to go into closed session for litigation and personnel matter",
+     "outcome": "passed",
+     "start": 2847
+    }
+   ]
+  },
+  {
+   "id": "sw404605",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-10-20",
+   "duration": 6531,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/404605",
+   "agenda": "https://jacksonms.new.swagit.com/videos/404605/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-19T15:21:20.497Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 14649,
+   "indexed": true,
+   "summary": "The Jackson City Council approved a $10.35 million claims docket including a $1.71 million property insurance premium and three $1.04 million hybrid electric transit buses, and accepted a $617,395.04 insurance settlement for fire department garage damage. It introduced ordinances creating a leisure and recreation district at Banner Hall and a vacant property blight reduction program requiring polycarbonate instead of plywood, both set for November 3 votes. The council approved an MOU with Word of Life Christian Fellowship for Pittman Park maintenance and reservations, and authorized a $120,000 engineering task order for the Westbrook Road Bridge. A fire department discussion covered a $207,850 promotional exam cost and a $9.9 million apparatus purchase, with Councilwoman Clay asking for a November 3 vote on the exam funding. Visit Jackson's Ricky Thigpen promoted the November 3 tourism tax referendum, and the mayor announced a $5 million fundraising gap for the HOMER Jackson unhoused program.",
+   "topics": [
+    {
+     "title": "Call to order and invocation",
+     "start": 0,
+     "note": "Pastor Zach Beasley of Pratt Memorial United Methodist Church gave the invocation, followed by the Pledge of Allegiance led by Councilman Foote."
+    },
+    {
+     "title": "Public comment on data center moratorium",
+     "start": 232,
+     "note": "Hart Jefferson, SGA president at Jackson State University, spoke for Mississippi for a Just World urging that any data center moratorium consider students and infrastructure needs."
+    },
+    {
+     "title": "Consent agenda with items 6 and 11 removed",
+     "start": 326,
+     "note": "The council voted on the consent agenda after removing items 6 and 11 for separate discussion."
+    },
+    {
+     "title": "Advantage Business Systems copier rental",
+     "start": 531,
+     "note": "Item 6 was amended to set the contract term as November 1, 2026 through October 31, 2030, then passed 5-0."
+    },
+    {
+     "title": "Lloyds of London insurance settlement",
+     "start": 693,
+     "note": "Item 11 accepted $520,773.48 for property damage and $96,622.56 for content damage at the fire department maintenance garage, with the order substituted to correct the insurer's name to Lloyds of London."
+    },
+    {
+     "title": "Leisure and recreation district at Banner Hall",
+     "start": 767,
+     "note": "Ordinance 14 establishing a leisure and recreation district at 4465 I-55 North was introduced for a November 3 vote; a council member suggested designating areas rather than single buildings."
+    },
+    {
+     "title": "Department code amendment",
+     "start": 886,
+     "note": "Ordinance 15 amending Chapter 2, Article 4 was introduced; the interim CAO said it reflects parks and rec no longer being a department and moves housing and community development under the mayor's office, which Councilwoman Clay questioned."
+    },
+    {
+     "title": "Vacant property blight reduction program",
+     "start": 946,
+     "note": "Ordinance 16 requiring vacant buildings to be secured with half-inch transparent polycarbonate instead of plywood was introduced; Councilman Grizzell said the cost falls on property owners, roughly $100 per panel, with no cost to the city."
+    },
+    {
+     "title": "Pittman Park MOU with Word of Life",
+     "start": 1221,
+     "note": "The council approved an MOU with Word of Life Christian Fellowship for care, maintenance, and pavilion reservations at Pittman Park at no cost to the city; Valerie Clark spoke for the church and requested a coordination meeting."
+    },
+    {
+     "title": "Domestic Violence Awareness Month proclamation",
+     "start": 1663,
+     "note": "Mayor Horne presented the proclamation recognizing October 2026, with remarks from Mississippi Coalition Against Domestic Violence CEO Lanisha Bell."
+    },
+    {
+     "title": "Breast Cancer Awareness Month resolution",
+     "start": 1954,
+     "note": "The council declared October 2026 Breast Cancer Awareness Month and honored Jackson teacher Tamika Battle, who was diagnosed in September 2025 and finished treatment in February 2026."
+    },
+    {
+     "title": "Bailey APAC volleyball team recognition",
+     "start": 2482,
+     "note": "Councilman Parkinson honored the Bailey APAC middle school volleyball team for an 8-1 season and back-to-back championship, with remarks from Principal Ferguson and Coach Anderson."
+    },
+    {
+     "title": "Claims docket",
+     "start": 3057,
+     "note": "The council approved $10,349,522.95 in claims, including $1,713,986.16 for the 2026-2027 property insurance premium and three $1,040,781 payments to Gillig Corporation for hybrid electric transit buses 853, 854, and 855."
+    },
+    {
+     "title": "Payroll, vehicle titles, and lease purchase financing",
+     "start": 3162,
+     "note": "The council approved gross payroll, release of city-owned vehicle titles for online auction by GovDeals, and a JPMorgan Chase lease purchase financing proposal for vehicles and equipment, each 6-0."
+    },
+    {
+     "title": "State Auditor compliance questionnaire and petty cash funds",
+     "start": 3247,
+     "note": "The council approved the 2026 municipal compliance questionnaire and petty cash funds for the Department of Administration and the Municipal Clerk for FY 2026-2027."
+    },
+    {
+     "title": "State of the City event license ratification",
+     "start": 3287,
+     "note": "An order amending the October 6 order for a Jackson Convention Complex event license for the State of the City address passed 4-2."
+    },
+    {
+     "title": "HUD HOME grant reduction",
+     "start": 3347,
+     "note": "The council approved a voluntary grant reduction of up to $2,065,754.92 in HOME Investment Partnership funds; the CFO said it reduces grant allocations and does not draw on the general fund."
+    },
+    {
+     "title": "Zoo produce procurement ratification",
+     "start": 3426,
+     "note": "The council ratified produce procurement from Robinson Produce of Mississippi for the Jackson Zoo; the vote was recorded as 5-1."
+    },
+    {
+     "title": "Area Agency on Aging grant",
+     "start": 3477,
+     "note": "The council authorized a contract with the Central Mississippi Planning and Development District Area Agency on Aging for congregate and home-delivered meals, transportation, and outreach, with matching funds, 6-0."
+    },
+    {
+     "title": "Smith Robertson Museum MOU",
+     "start": 3526,
+     "note": "The council approved an MOU with the Negro and Mississippi Historical Society for a collaborative partnership with the Smith Robertson Museum and Cultural Center; Dr. Clopton spoke about her mother Dr. Jessie Mosley's work."
+    },
+    {
+     "title": "Light Cloud internet services extension",
+     "start": 3698,
+     "note": "The council amended the Light Cloud contract extension from November 1, 2026 to January 1, 2027 and approved it 5-1."
+    },
+    {
+     "title": "UKG ChronoSystems invoice ratification",
+     "start": 3790,
+     "note": "The council ratified timekeeping subscription services and payment of $149,061.40 in invoices; the city attorney said the payment period had passed, and the item passed 4-1."
+    },
+    {
+     "title": "Munis ERP emergency procurement",
+     "start": 4069,
+     "note": "The council ratified an emergency procurement and renewal from Mestrick Solutions to restore the city's Munis ERP system, 5-1."
+    },
+    {
+     "title": "Project Safe Neighborhoods grant",
+     "start": 4129,
+     "note": "The council authorized a DOJ grant application of $33,179; Councilman Foote noted the agenda heading misstated the figure but the order was correct."
+    },
+    {
+     "title": "Waste tire recycling grant and landfill equipment",
+     "start": 4245,
+     "note": "The council authorized an MDEQ waste tire recycling grant application and accepted a Stribbling Equipment bid for a crawler dozer for the rubbish facility."
+    },
+    {
+     "title": "Pest control agreements",
+     "start": 4332,
+     "note": "The council approved seven commercial services agreements with Integrated Pest Control Maintenance for seven Public Works facilities for FY 2027, 6-0."
+    },
+    {
+     "title": "Westbrook Road Bridge engineering task order",
+     "start": 4374,
+     "note": "The council approved a $120,000 task order to Integrated Management Services for preliminary engineering design; Public Works Director Lorenzo Anderson said construction is estimated for late 2027."
+    },
+    {
+     "title": "Kia/Hyundai settlement",
+     "start": 4595,
+     "note": "The council accepted a full and final settlement in City of Jackson v. Kia America; the interim CAO said the net amount to the city is a little under $100,000, passed 6-0."
+    },
+    {
+     "title": "Faircloth Demolition settlement",
+     "start": 4672,
+     "note": "The council authorized payment of a full and final settlement of legal claims by Faircloth Demolition, 6-0."
+    },
+    {
+     "title": "Fire Department promotion exam and apparatus",
+     "start": 4722,
+     "note": "Councilwoman Clay asked for a November 3 vote on $207,850 for firefighter promotional testing and cited $9,898,992 for five Rosenbauer apparatus; Chief Thomas said 70% of fires are caused by the unhoused population."
+    },
+    {
+     "title": "HOMER Jackson unhoused program",
+     "start": 5106,
+     "note": "Mayor Horne said the city committed $3.1 million in HOME ARP funds and has about $5 million total, with another $5 million needed; four people are participating in the pilot."
+    },
+    {
+     "title": "Burned property demolition equipment",
+     "start": 5427,
+     "note": "The mayor estimated $300,000 to buy equipment for the fire department to demolish irreparable burned properties and said the city will seek state help with unhoused individuals being dropped off in Jackson."
+    },
+    {
+     "title": "Visit Jackson tourism tax referendum",
+     "start": 5657,
+     "note": "Dr. Ricky Thigpen and council members urged support for the November 3 referendum raising the tourism tax, unchanged since 1983, which requires a 60% vote; examples given were 10 cents on a $20 cheeseburger and $1 on a $100 hotel room."
+    },
+    {
+     "title": "Vacuum truck condition",
+     "start": 6014,
+     "note": "Public Works Director Lorenzo Anderson said the city has one and a half vacuum trucks, neither fully operational; Councilman Foote criticized a report that a citizen was told there was no money to fix them."
+    },
+    {
+     "title": "Mayor's announcements",
+     "start": 6237,
+     "note": "The mayor announced a November 2 KPI rollout, a comprehensive compensation benchmark analysis, a Monday meeting with the Jackson legislative delegation, and a Saturday Adopt a Block kickoff with grants from $250 to $1,000."
+    }
+   ],
+   "people": [
+    "Zach Beasley",
+    "Councilman Foote",
+    "Hart Jefferson",
+    "Terry Williamson",
+    "Drew Martin",
+    "Councilman Grizzell",
+    "Councilman Parkinson",
+    "Valerie Clark",
+    "Pastor Robert Berry",
+    "Councilman Hartley",
+    "Captain Lonnie",
+    "Lorenzo Anderson",
+    "Councilwoman Clay",
+    "Mayor Horne",
+    "Lanisha Bell",
+    "Tamika Battle",
+    "Principal Ferguson",
+    "Coach Anderson",
+    "Jillian Caldwell",
+    "Karna Stimley",
+    "Dr. Clopton",
+    "Dr. Jessie Mosley",
+    "Sandra Moncure",
+    "Chief Thomas",
+    "Dr. Ricky Thigpen",
+    "Councilman Stokes",
+    "Councilwoman Thomas"
+   ],
+   "money": [
+    "$520,773.48 property damage settlement from Lloyds of London for the fire department maintenance garage",
+    "$96,622.56 content damage settlement from Lloyds of London for the fire department maintenance garage",
+    "about $100 per 30x48 polycarbonate panel for vacant building securing, paid by property owners",
+    "$10,349,522.95 total claims docket",
+    "$1,713,986.16 2026-2027 property insurance premium to Fisher Brown Bottrell Insurance",
+    "$1,040,781 each for hybrid electric transit buses 853, 854, and 855 from Gillig Corporation",
+    "up to $2,065,754.92 voluntary HUD HOME Investment Partnership grant reduction",
+    "$149,061.40 UKG ChronoSystems timekeeping invoices",
+    "$33,179 Project Safe Neighborhoods DOJ grant application",
+    "$120,000 preliminary engineering design task order for the Westbrook Road Bridge",
+    "a little under $100,000 net settlement to the city in City of Jackson v. Kia America",
+    "$9,898,992 for five Rosenbauer apparatus including one pumper and two King Cobra trucks",
+    "$207,850 cost of firefighter promotional testing",
+    "$3.1 million in HOME ARP funds committed to HOMER Jackson",
+    "about $5 million total raised for HOMER Jackson, with another $5 million needed",
+    "about $300,000 estimated for equipment to demolish burned properties",
+    "10 cents extra on a $20 cheeseburger under the tourism tax referendum",
+    "$1 extra on a $100 hotel room under the tourism tax referendum",
+    "$250 to $750 grants for nonprofit cleanup efforts under Adopt a Block",
+    "up to $1,000 grants for neighborhood beautification under Adopt a Block"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda with items 6 and 11 removed",
+     "outcome": "passed",
+     "start": 531
+    },
+    {
+     "item": "Item 6 Advantage Business Systems copier rental as amended",
+     "outcome": "passed",
+     "start": 627
+    },
+    {
+     "item": "Item 11 Lloyds of London insurance settlement as substituted",
+     "outcome": "passed",
+     "start": 767
+    },
+    {
+     "item": "Pittman Park MOU with Word of Life Christian Fellowship",
+     "outcome": "passed",
+     "start": 1663
+    },
+    {
+     "item": "Claims docket of $10,349,522.95",
+     "outcome": "passed",
+     "start": 3162
+    },
+    {
+     "item": "Gross payroll",
+     "outcome": "passed",
+     "start": 3200
+    },
+    {
+     "item": "Release of city-owned vehicle titles for online auction",
+     "outcome": "passed",
+     "start": 3228
+    },
+    {
+     "item": "JPMorgan Chase lease purchase financing",
+     "outcome": "passed",
+     "start": 3247
+    },
+    {
+     "item": "State Auditor municipal compliance questionnaire",
+     "outcome": "passed",
+     "start": 3267
+    },
+    {
+     "item": "Petty cash fund for Department of Administration",
+     "outcome": "passed",
+     "start": 3287
+    },
+    {
+     "item": "State of the City event license ratification",
+     "outcome": "passed",
+     "start": 3307
+    },
+    {
+     "item": "Petty cash fund for Municipal Clerk",
+     "outcome": "passed",
+     "start": 3347
+    },
+    {
+     "item": "HUD HOME grant reduction of up to $2,065,754.92",
+     "outcome": "passed",
+     "start": 3386
+    },
+    {
+     "item": "Zoo produce procurement ratification",
+     "outcome": "passed",
+     "start": 3426
+    },
+    {
+     "item": "Area Agency on Aging grant contract",
+     "outcome": "passed",
+     "start": 3526
+    },
+    {
+     "item": "Smith Robertson Museum MOU",
+     "outcome": "passed",
+     "start": 3698
+    },
+    {
+     "item": "Light Cloud internet services extension as amended to January 1, 2027",
+     "outcome": "passed",
+     "start": 3747
+    },
+    {
+     "item": "UKG ChronoSystems invoice ratification",
+     "outcome": "passed",
+     "start": 4069
+    },
+    {
+     "item": "Munis ERP emergency procurement ratification",
+     "outcome": "passed",
+     "start": 4129
+    },
+    {
+     "item": "Project Safe Neighborhoods grant application",
+     "outcome": "passed",
+     "start": 4189
+    },
+    {
+     "item": "Jackson Police Department coordination with Merit Health Central",
+     "outcome": "passed",
+     "start": 4229
+    },
+    {
+     "item": "MDEQ waste tire recycling grant application",
+     "outcome": "passed",
+     "start": 4308
+    },
+    {
+     "item": "Stribbling Equipment crawler dozer bid",
+     "outcome": "passed",
+     "start": 4332
+    },
+    {
+     "item": "Integrated Pest Control Maintenance agreements",
+     "outcome": "passed",
+     "start": 4374
+    },
+    {
+     "item": "Westbrook Road Bridge engineering task order",
+     "outcome": "passed",
+     "start": 4595
+    },
+    {
+     "item": "Kia America settlement",
+     "outcome": "passed",
+     "start": 4635
+    },
+    {
+     "item": "Faircloth Demolition settlement",
+     "outcome": "passed",
+     "start": 4672
+    }
+   ]
+  },
+  {
+   "id": "sw404294",
+   "source": "swagit",
+   "body": "Jackson City Council zoning meeting",
+   "title": "Zoning Meeting",
+   "date": "2026-10-19",
+   "duration": 5036,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/404294",
+   "agenda": "https://jacksonms.new.swagit.com/videos/404294/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-20T15:32:04.605Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 11358,
+   "indexed": true,
+   "summary": "The Council approved an amendment to a special exception at 621 East Northside Drive to name Peter Teeuwissen as grantee, and approved a use permit for a surface parking lot at 277 East Pearl Street. It reversed the Planning Board's failed motion and approved a rezoning at 350 North Mart Plaza from C-3 to Urban Town Center after a 3-2 vote, despite neighborhood opposition over noise and parking. Two items were remanded to the Planning Board: a bar use permit at 975 West Northside Drive and a tiny-home rezoning at 5356 North State Street. The Council also renewed six special exceptions and use permits for one year and directed JPD to meet with the Fondren North neighborhood about ordinance enforcement.",
+   "topics": [
+    {
+     "title": "Case 3844: Special exception amendment, 621 East Northside Drive",
+     "start": 0,
+     "note": "Staff and Planning Board recommended approval to list Peter Teeuwissen as grantee for the professional office; Council approved after correcting the spelling of his name."
+    },
+    {
+     "title": "Case 4306: Rezoning, 350 North Mart Plaza",
+     "start": 256,
+     "note": "Staff recommended approval from C-3 to Urban Town Center; Planning Board motion to approve failed 2-9, and neighbors opposed over noise and parking."
+    },
+    {
+     "title": "Public opposition to 350 North Mart Plaza rezoning",
+     "start": 696,
+     "note": "Jennifer Bond and Liz Brister spoke against the rezoning, citing noise, parking, and disruption from Taste Bar and Grill."
+    },
+    {
+     "title": "Applicant counsel supports 350 North Mart Plaza rezoning",
+     "start": 976,
+     "note": "Terrence Harris argued the area has changed, parking issues were addressed, and the denial would be arbitrary."
+    },
+    {
+     "title": "Council debate on 350 North Mart Plaza",
+     "start": 1236,
+     "note": "Stokes urged support for young Black business owners; Parkinson and Foote raised parking and permanence concerns; Clay supported giving the business a chance."
+    },
+    {
+     "title": "JPD jurisdiction question raised",
+     "start": 1915,
+     "note": "Jennifer Bond said JPD refers calls to Capitol Police; Council asked Chief Brackney to meet with the neighborhood."
+    },
+    {
+     "title": "Council amends motion to approve 350 North Mart Plaza rezoning",
+     "start": 2533,
+     "note": "Stokes moved to approve the C-3 to UTC rezoning; the amendment passed 3-2 and the item as amended passed 3-2."
+    },
+    {
+     "title": "Case 4332: Bar use permit, 975 West Northside Drive",
+     "start": 2804,
+     "note": "Planning Board recommended denial; Council remanded the item to the Planning Board after Stokes raised concerns about nearby clubs."
+    },
+    {
+     "title": "Case 4341: Surface parking lot, 277 East Pearl Street",
+     "start": 3223,
+     "note": "Staff and Planning Board recommended approval 10-0; Council approved the use permit for a surface parking lot in the C-4 district."
+    },
+    {
+     "title": "Chief Brackney clarifies JPD ordinance enforcement",
+     "start": 3560,
+     "note": "Brackney said JPD covers the whole city and Capitol Police cannot enforce city ordinances; residents should call the non-emergency number."
+    },
+    {
+     "title": "Case 4342: Tiny-home rezoning, 5356 North State Street",
+     "start": 3771,
+     "note": "Staff recommended denial of PUD and approval of R-2A; Planning Board voted 10-0 to deny PUD and 10-0 to approve R-2A."
+    },
+    {
+     "title": "Public opposition to 5356 North State Street rezoning",
+     "start": 4107,
+     "note": "Albert Wilson of Genesis and Light Center opposed the tiny rental homes, citing crime, homelessness, and ongoing economic development."
+    },
+    {
+     "title": "Applicant Tara Sheriff speaks for tiny homes",
+     "start": 4763,
+     "note": "Sheriff said she lives nearby and wants affordable tiny homes; she said a grocery store did not fit the zoning."
+    },
+    {
+     "title": "Council remands 5356 North State Street to Planning Board",
+     "start": 4933,
+     "note": "After confusion over PUD versus R-2A motions, Council voted 5-0 to remand the case to the Planning Board."
+    },
+    {
+     "title": "Special exception and use permit renewals",
+     "start": 4993,
+     "note": "Council approved one-year renewals for six special exceptions and use permits, including Brad Reeves, YANA Club, Osama Nasser, Vishal Patel, Ernest King Jr., and Dr. Selika Sweet."
+    }
+   ],
+   "people": [
+    "Eric Lewis",
+    "Peter Teeuwissen",
+    "Anthony R. Simon",
+    "Kenneth I. Stokes",
+    "Kevin Parkinson",
+    "Clifton Rogers",
+    "Doug Boone",
+    "Jennifer Bond",
+    "Brenda Smith Davis",
+    "Sarah Weisenberger",
+    "Robert Hutchison",
+    "Liz Brister",
+    "Terrence Harris",
+    "Carrie Johnson",
+    "Ashby Foote",
+    "Montyne Clay",
+    "Kenny Ellis",
+    "Prentice Walker",
+    "Dylan Curtis",
+    "Jerry Pierce",
+    "RaShall Brackney",
+    "Tara Sheriff",
+    "Marcus Hall",
+    "Albert Wilson",
+    "Lashia Brown-Thomas"
+   ],
+   "money": [],
+   "votes": [
+    {
+     "item": "Case 3844: Amendment to special exception at 621 East Northside Drive",
+     "outcome": "passed",
+     "start": 256
+    },
+    {
+     "item": "Case 4306: Motion to deny rezoning at 350 North Mart Plaza",
+     "outcome": "unclear",
+     "start": 486
+    },
+    {
+     "item": "Case 4306: Amendment to approve rezoning at 350 North Mart Plaza",
+     "outcome": "passed",
+     "start": 2533
+    },
+    {
+     "item": "Case 4306: Rezoning at 350 North Mart Plaza as amended",
+     "outcome": "passed",
+     "start": 2648
+    },
+    {
+     "item": "Case 4332: Remand bar use permit at 975 West Northside Drive to Planning Board",
+     "outcome": "passed",
+     "start": 3182
+    },
+    {
+     "item": "Case 4341: Use permit for surface parking lot at 277 East Pearl Street",
+     "outcome": "passed",
+     "start": 3400
+    },
+    {
+     "item": "Case 4342: Remand tiny-home rezoning at 5356 North State Street to Planning Board",
+     "outcome": "passed",
+     "start": 4933
+    },
+    {
+     "item": "Special exception and use permit renewals for October 2026",
+     "outcome": "passed",
+     "start": 4993
+    }
+   ]
+  },
+  {
+   "id": "sw403960",
+   "source": "swagit",
+   "body": "Jackson City Council Public Safety & Parks Committee",
+   "title": "Public Safety & Parks Committee Meeting",
+   "date": "2026-10-14",
+   "duration": 2186,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/403960",
+   "agenda": "https://jacksonms.new.swagit.com/videos/403960/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-20T15:33:00.934Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 5627,
+   "indexed": true,
+   "summary": "The Public Safety & Parks Committee discussed park prioritization, with members requesting a phased evaluation of park maintenance, attendance, and condition, and highlighting Battlefield Park as a signature park for Ward 7. The committee also addressed council meeting security, where the police chief proposed a rotating schedule of assigned officers rather than a full-time sergeant-at-arms, and the city attorney said an ordinance could be drafted if the council wants more authority. On Flock cameras, the chief announced the city will not renew its Flock contract, and the city attorney will prepare a public response to constituent emails. The committee went into executive session on personnel matters with no action taken, and disaster preparedness was briefly discussed with the fire chief before being tabled to the next meeting.",
+   "topics": [
+    {
+     "title": "Prioritization of Parks",
+     "start": 0,
+     "note": "Committee reviewed a park inventory document and requested a phased evaluation of maintenance, attendance, and condition, with Battlefield Park named as a signature park for Ward 7."
+    },
+    {
+     "title": "Park partnerships and MOUs",
+     "start": 600,
+     "note": "Members discussed an upcoming MOU with Word of Life Church for Aniva Mae Pittman Park and asked for a list of parks with existing MOUs."
+    },
+    {
+     "title": "Park condition assessment for FY28 budget",
+     "start": 720,
+     "note": "A member requested a condition assessment of park assets by April to inform FY28 budget allocations."
+    },
+    {
+     "title": "Council Meeting Security",
+     "start": 870,
+     "note": "The city attorney and police chief proposed a rotating schedule of assigned officers for council meetings instead of a full-time sergeant-at-arms."
+    },
+    {
+     "title": "Security ordinance discussion",
+     "start": 1200,
+     "note": "The city attorney said an ordinance would be needed for a full-time sergeant-at-arms and agreed to research best practices and AG opinions."
+    },
+    {
+     "title": "Flock Cameras",
+     "start": 1470,
+     "note": "The chief confirmed the city has Flock cameras and announced the city will not renew the Flock contract; the city attorney will prepare a public response to emails."
+    },
+    {
+     "title": "Executive session on personnel matters",
+     "start": 2046,
+     "note": "The committee moved into executive session to discuss personnel matters; no official action was taken."
+    },
+    {
+     "title": "Disaster Preparedness",
+     "start": 2095,
+     "note": "The fire chief said the department is prepared for weather-related disasters and partners with Hinds County EOC; the item was tabled to the next meeting."
+    }
+   ],
+   "people": [
+    "Lashia Brown-Thomas",
+    "Vernon Hartley",
+    "Brian Grizzell",
+    "Ashby Foote",
+    "Montyne Clay",
+    "Kevin Parkinson",
+    "Jason Nabors",
+    "RaShall Brackney",
+    "Drew Martin",
+    "Resean Thomas",
+    "Jackie Watson",
+    "Detective Brown",
+    "Chief Buckley",
+    "Mr. Kitt",
+    "Tony Smith",
+    "Steve Hutton",
+    "Peter",
+    "Sandra Bell",
+    "Mr. Cartwell",
+    "Pam Junior"
+   ],
+   "money": [
+    "$5,000 example for making one park 'miraculous' during FY28 budget discussion"
+   ],
+   "votes": [
+    {
+     "item": "Motion to go into executive session to discuss personnel matters",
+     "outcome": "passed",
+     "start": 2046
+    }
+   ]
+  },
+  {
+   "id": "sw403136",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-10-06",
+   "duration": 6693,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/403136",
+   "agenda": "https://jacksonms.new.swagit.com/videos/403136/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-21T19:39:56.272Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 15476,
+   "indexed": true,
+   "summary": "The council tabled an order to declare three Pearl River parcels surplus and authorize an option sale, after members raised concerns that the $1,000 option and $111,000 purchase price undervalue land that could become far more valuable if a casino or One Lake project proceeds. It approved a $105,000 right-of-way and median maintenance contract with Wescole Services over Councilwoman Clay's objection that the money could fund permanent public works hires, and approved a $4.7 million claims docket and payroll. The council also approved several grant applications, a settlement in Jessica Mason v. City of Jackson, a litter-removal agreement with Coxwell & Associates, and resolutions on dyslexia and domestic violence awareness. Public comment was dominated by residents urging a longer data center moratorium and more community engagement; the interim CAO said a draft ordinance is still being reviewed and public hearings will precede any vote.",
+   "topics": [
+    {
+     "title": "Call to order and announcements",
+     "start": 0,
+     "note": "The president called the meeting to order at 10:03 a.m.; a member announced the State of the City address on October 13 at 4 p.m. at the Jackson Convention Center."
+    },
+    {
+     "title": "Invocation and Pledge of Allegiance",
+     "start": 40,
+     "note": "Pastor Zachary Mullins of Lynch Street CME Church gave the invocation, followed by the Pledge of Allegiance."
+    },
+    {
+     "title": "Public comments: data center moratorium",
+     "start": 181,
+     "note": "Erin Shirley Ory, Logan McClinton, Candace Abdul-Tawwab, and Sydney Armstrong urged the council to extend the data center moratorium, hold public hearings, and disclose water and wastewater terms."
+    },
+    {
+     "title": "Public comments: street conditions near Waste Management",
+     "start": 427,
+     "note": "J.J. Thompson described dangerous street conditions, cave-ins, and lack of lighting near Waste Management on Country Club Drive and asked for city help."
+    },
+    {
+     "title": "Public comments: JPD complaint",
+     "start": 1319,
+     "note": "James Taylor said he had received death threats and had been unable to obtain a police report; the council referred him to JPD staff."
+    },
+    {
+     "title": "Consent agenda",
+     "start": 1417,
+     "note": "The consent agenda, including approval of prior meeting minutes, was enacted by one motion without separate discussion."
+    },
+    {
+     "title": "Solid waste facility disposal fee ordinance",
+     "start": 1457,
+     "note": "The council adopted an ordinance amending landfill disposal fees to use scale-based measurement; one member abstained."
+    },
+    {
+     "title": "Claims docket",
+     "start": 1500,
+     "note": "The council approved a claims docket of $4,729,990.91; the CFO listed the four largest claims, including $870,573 to Richards Disposal and $506,936.72 to MV Contract Transportation."
+    },
+    {
+     "title": "Payroll",
+     "start": 1580,
+     "note": "The council approved gross payroll and payroll deduction claims."
+    },
+    {
+     "title": "Downtown Jackson BID district plan hearing",
+     "start": 1629,
+     "note": "The council set a public hearing for the Downtown Jackson Business Improvement District district plan; the vote was 4-2."
+    },
+    {
+     "title": "Cityworks license renewal with Azteca Systems",
+     "start": 1674,
+     "note": "The council ratified a 12-month renewal of the Cityworks license and maintenance agreement for 311 constituent service requests; the 311 manager said quarterly ward-level reports are provided."
+    },
+    {
+     "title": "State of the City event license agreement",
+     "start": 1859,
+     "note": "The council authorized an event license agreement with the Jackson Convention Complex for the October 13, 2026 State of the City address at no cost to the city."
+    },
+    {
+     "title": "Byrne JAG grant application",
+     "start": 1899,
+     "note": "The council authorized a grant application to the U.S. Department of Justice for the FY2026 Edward Byrne Memorial Justice Assistance Grant requesting $215,111."
+    },
+    {
+     "title": "Crisis response training grant application",
+     "start": 1951,
+     "note": "The council authorized a Bureau of Justice Assistance FY2026 crisis response training grant application requesting $650,000."
+    },
+    {
+     "title": "COSSUP opioid grant ratification",
+     "start": 1991,
+     "note": "The council did not act on ratification of a $1.3 million COSSUP grant application because JPD had withdrawn the item."
+    },
+    {
+     "title": "Jackson Zoo debris removal payment",
+     "start": 2074,
+     "note": "The council ratified a $7,000 payment to Peoples Place Enterprise for tree and limb debris removal at the Jackson Zoo; members discussed keeping the zoo's $1 million budget allocation earmarked."
+    },
+    {
+     "title": "Crime Gun Intelligence Center grant application",
+     "start": 2169,
+     "note": "The council ratified a Bureau of Justice Assistance FY2026 Crime Gun Intelligence Center Integration Initiative grant application requesting $300,000; JPD officials discussed drug activity reporting through 311 and precinct captains."
+    },
+    {
+     "title": "USGS water resources joint funding agreement",
+     "start": 2405,
+     "note": "The council authorized the mayor to execute the FY2027 joint funding agreement with the U.S. Geological Survey for water resources investigations."
+    },
+    {
+     "title": "CivilTech engineering amendment for resurfacing",
+     "start": 2448,
+     "note": "The council approved Amendment No. 1 with CivilTech for construction engineering and inspection on the Beasley Road/NW Industrial Parkway/NW Progress Parkway resurfacing project; Stokes raised county paving concerns."
+    },
+    {
+     "title": "Wescole right-of-way and median maintenance contract",
+     "start": 2520,
+     "note": "The council approved a $105,000 contract with Wescole Services for right-of-way and median maintenance through March 31, 2027, over Clay's objection that the funds could hire permanent public works staff; the vote was 6-1."
+    },
+    {
+     "title": "Airport grant for Chicago O'Hare service",
+     "start": 2892,
+     "note": "The council authorized the Jackson Municipal Airport Authority to accept a U.S. Department of Transportation grant to restore air service between Jackson-Medgar Wiley Evers International Airport and Chicago O'Hare; the vote was 6-1."
+    },
+    {
+     "title": "Jessica Mason settlement",
+     "start": 2940,
+     "note": "The council authorized full and final settlement of all claims in Jessica Mason v. City of Jackson in the U.S. District Court for the Southern District of Mississippi; one member opposed."
+    },
+    {
+     "title": "Coxwell & Associates High Street litter removal agreement",
+     "start": 2980,
+     "note": "The council authorized an agreement with Coxwell & Associates PLLC for litter and debris removal on the High Street corridor; members asked for consistent signage rules for adopt-a-street donors."
+    },
+    {
+     "title": "Pearl River parcels surplus and option sale",
+     "start": 3420,
+     "note": "The council tabled an order declaring three parcels near the Pearl River on Highway 55 surplus and authorizing an option sale for $1,000 with a $111,000 purchase price, citing possible casino or One Lake value and prior Xanadu history."
+    },
+    {
+     "title": "Farish Street precinct and signage resolution",
+     "start": 4822,
+     "note": "The council adopted a resolution supporting reopening the Farish Street police precinct and installing one-way and do-not-enter signs; the police chief suggested a public safety plan rather than a substation."
+    },
+    {
+     "title": "Dyslexia Awareness Month resolution",
+     "start": 5057,
+     "note": "The council adopted a resolution recognizing October as Dyslexia Awareness Month and October 8 as Dyslexia Day."
+    },
+    {
+     "title": "Domestic Violence Awareness Month resolution",
+     "start": 5468,
+     "note": "The council adopted a resolution recognizing October 2026 as Domestic Violence Awareness Month and honored Eva Jones of Butterflies by Grace, Defined by Faith."
+    },
+    {
+     "title": "Privilege tax monthly report",
+     "start": 5823,
+     "note": "The council received the monthly report of privilege taxes required under Section 27-17-501 of the Mississippi Code."
+    },
+    {
+     "title": "Crawford Street and Ludlow Avenue four-way stop",
+     "start": 5878,
+     "note": "Stokes said a promised four-way stop or roundabout at Crawford Street and Ludlow Avenue has not been installed and vehicles repeatedly strike a fourplex."
+    },
+    {
+     "title": "Home repair assistance discussion",
+     "start": 5978,
+     "note": "Stokes asked whether city funds or grants are available to help elderly homeowners with repairs; the interim CAO said planning staff would follow up."
+    },
+    {
+     "title": "North Flag Chapel road repair discussion",
+     "start": 6094,
+     "note": "Clay said the county is willing to contribute $250,000 toward a $1,070,000 repair of Flag Chapel Road from Northside Drive to Clinton Boulevard and asked the city to find the remaining $820,000."
+    },
+    {
+     "title": "Key performance indicators presentation",
+     "start": 6280,
+     "note": "Consultant Michael Thomas presented a Munistats-style KPI reporting process for city departments, with monthly reports to the mayor and baseline data before targets are set."
+    },
+    {
+     "title": "Executive session and adjournment",
+     "start": 6556,
+     "note": "The council entered executive session to discuss a legal matter and reported no official action; the meeting was adjourned after closing comments."
+    }
+   ],
+   "people": [
+    "Zachary Mullins",
+    "Erin Shirley Ory",
+    "J.J. Thompson",
+    "Logan McClinton",
+    "Candace Abdul-Tawwab",
+    "Sydney Armstrong",
+    "Drew Martin",
+    "James Taylor",
+    "Jillian Caldwell",
+    "Andy Boone",
+    "Lorenzo Anderson",
+    "Chief Bratton",
+    "Michael Thomas",
+    "Eva Jones",
+    "Tony Smith",
+    "Robert Walker",
+    "Billy Sims",
+    "Earl Jones",
+    "Councilman Stokes",
+    "Councilwoman Clay",
+    "Councilman Foote",
+    "Councilman Parkinson",
+    "Councilman Grizzell"
+   ],
+   "money": [
+    "$4,729,990.91 claims docket",
+    "$870,573 to Richards Disposal for August 2026 residential waste collection",
+    "$506,936.72 to MV Contract Transportation for July 2026 fixed route monthly fee",
+    "$479,935 to Key Risk Insurance Company for workers' annual premium",
+    "$309,727.88 to Metro Jackson Convention and Visitors Bureau for September 2026 transfer taxes",
+    "$215,111 FY2026 Edward Byrne Memorial Justice Assistance Grant request",
+    "$650,000 FY2026 crisis response training grant request",
+    "$1,300,000 COSSUP grant application",
+    "$7,000 to Peoples Place Enterprise for Jackson Zoo tree and limb debris removal",
+    "$300,000 FY2026 Crime Gun Intelligence Center Integration Initiative grant request",
+    "$105,000 Wescole Services right-of-way and median maintenance contract",
+    "$1,000 option price for Pearl River parcels",
+    "$111,000 purchase price for Pearl River parcels",
+    "$250,000 county contribution toward Flag Chapel Road repair",
+    "$1,070,000 total cost to repair Flag Chapel Road",
+    "$820,000 city share sought for Flag Chapel Road repair",
+    "$1 million budget allocation for the Jackson Zoo"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda",
+     "outcome": "passed",
+     "start": 1417
+    },
+    {
+     "item": "Solid waste facility disposal fee ordinance",
+     "outcome": "passed",
+     "start": 1457
+    },
+    {
+     "item": "Claims docket",
+     "outcome": "passed",
+     "start": 1500
+    },
+    {
+     "item": "Payroll",
+     "outcome": "passed",
+     "start": 1580
+    },
+    {
+     "item": "Downtown Jackson BID district plan public hearing",
+     "outcome": "passed",
+     "start": 1629
+    },
+    {
+     "item": "Cityworks license renewal with Azteca Systems",
+     "outcome": "passed",
+     "start": 1674
+    },
+    {
+     "item": "State of the City event license agreement",
+     "outcome": "passed",
+     "start": 1859
+    },
+    {
+     "item": "Byrne JAG grant application",
+     "outcome": "passed",
+     "start": 1899
+    },
+    {
+     "item": "Crisis response training grant application",
+     "outcome": "passed",
+     "start": 1951
+    },
+    {
+     "item": "COSSUP grant ratification",
+     "outcome": "unclear",
+     "start": 1991
+    },
+    {
+     "item": "Jackson Zoo debris removal payment",
+     "outcome": "passed",
+     "start": 2074
+    },
+    {
+     "item": "Crime Gun Intelligence Center grant application",
+     "outcome": "passed",
+     "start": 2169
+    },
+    {
+     "item": "USGS water resources joint funding agreement",
+     "outcome": "passed",
+     "start": 2405
+    },
+    {
+     "item": "CivilTech engineering amendment",
+     "outcome": "passed",
+     "start": 2448
+    },
+    {
+     "item": "Wescole right-of-way and median maintenance contract",
+     "outcome": "passed",
+     "start": 2520
+    },
+    {
+     "item": "Airport grant for Chicago O'Hare service",
+     "outcome": "passed",
+     "start": 2892
+    },
+    {
+     "item": "Jessica Mason settlement",
+     "outcome": "passed",
+     "start": 2940
+    },
+    {
+     "item": "Coxwell & Associates High Street litter removal agreement",
+     "outcome": "passed",
+     "start": 2980
+    },
+    {
+     "item": "Pearl River parcels surplus and option sale",
+     "outcome": "tabled",
+     "start": 3420
+    },
+    {
+     "item": "Farish Street precinct and signage resolution",
+     "outcome": "passed",
+     "start": 4822
+    },
+    {
+     "item": "Dyslexia Awareness Month resolution",
+     "outcome": "passed",
+     "start": 5057
+    },
+    {
+     "item": "Domestic Violence Awareness Month resolution",
+     "outcome": "passed",
+     "start": 5468
+    },
+    {
+     "item": "Motion to enter executive session",
+     "outcome": "passed",
+     "start": 6556
+    }
+   ]
+  },
+  {
+   "id": "sw402919",
+   "source": "swagit",
+   "body": "Jackson City Council Public Works Committee",
+   "title": "Public Works",
+   "date": "2026-10-05",
+   "duration": 4053,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/402919",
+   "agenda": "https://jacksonms.new.swagit.com/videos/402919/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-21T19:40:59.304Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 9814,
+   "indexed": true,
+   "summary": "The Public Works Committee reviewed the 1% Sales Tax Program, with Director Lorenzo Anderson reporting roughly $195 million in capital projects and Phase 1A complete, 1B about 60% and 1C about 90% done, with Phase 2 design underway under a $550,000 commission allocation. Commission member Pete Perry said the commission has obligated $16 million for Phase 2 construction and that the 2020 $35 million sales tax bond is fully committed, leaving about $4-5 million in modernization bond funds for new projects. Council members pressed for a street prioritization formula and criticized the lack of a rating system, and the item was carried to the next meeting. HR Director Toya Martin reported 24 Public Works vacancies with seven actively recruited, and the committee urged reclassifying vacancies toward engineering and striping positions. The Blight Team's week-one plan began that morning, limited to right-of-ways, lot clearing and open dumps until a roughly $400,000 dozer arrives around December 1.",
+   "topics": [
+    {
+     "title": "1% Sales Tax Program overview",
+     "start": 80,
+     "note": "Anderson said the 1% commission funds roughly $11-12 million per phase; Phase 1A is complete, 1B about 60% and 1C about 90% complete, targeted for year-end pending weather."
+    },
+    {
+     "title": "Phase 2 design and term bids",
+     "start": 208,
+     "note": "The commission approved $550,000 for Phase 2 design with EJES; Anderson said the city may use term bids or the current contractor ADCAMP for nearby streets."
+    },
+    {
+     "title": "Capital projects spreadsheet",
+     "start": 350,
+     "note": "Anderson said the city has about $195 million in capital improvement projects across 1%, CCID, FHWA, MDOT and DEQ funding, including Medgar Evers at $42 million and Woodrow Wilson at $7 million."
+    },
+    {
+     "title": "Bridge closures and detours",
+     "start": 462,
+     "note": "Anderson said detours follow MUTCD standards and run up to about 20-25 minutes, citing a 10-mile, 20-minute detour on Dixon Road; the state's annual inspections trigger closures."
+    },
+    {
+     "title": "Proactive bridge inspection proposal",
+     "start": 685,
+     "note": "Parkinson asked whether the city could assess its own bridges; Anderson cited axle-weight limits as a signal and said funding is the constraint, noting May Street needs $6-7 million."
+    },
+    {
+     "title": "Elton Road schedule",
+     "start": 838,
+     "note": "Brown-Thomas asked about the January pushback; Anderson said design by IMS is due end of October, MDOT review in November and advertising in December, with no risk to the three-year funding deadline."
+    },
+    {
+     "title": "ADCAMP contract and competitive bidding",
+     "start": 946,
+     "note": "Parkinson questioned extending the 2024 ADCAMP contract; City Attorney Terry Williamson said same work at same unit prices is likely safe, while Parkinson called long extensions legally questionable."
+    },
+    {
+     "title": "Old Canton Road funding",
+     "start": 1338,
+     "note": "Foote and Perry discussed the county's roughly $3.5 million CMPDD award against a $10 million estimate; the 1% commission committed $1 million for engineering, and the city wants a hybrid project including signals and sidewalks."
+    },
+    {
+     "title": "St. Andrews Drive county funds",
+     "start": 1619,
+     "note": "Foote said about $96,000 the county offered for resurfacing near St. Andrews Drive should be used before it lapses at year-end."
+    },
+    {
+     "title": "Monument Street status",
+     "start": 1725,
+     "note": "Anderson said the spreadsheet entry was outdated: Monument Street has been advertised, bid and awarded, with the contractor expected to start in mid-to-late October."
+    },
+    {
+     "title": "Bond funds available for new projects",
+     "start": 1850,
+     "note": "Anderson said the $40 million modernization bond has $31 million under contract and about $4-5 million left for bridge clearing; Perry said the 2020 $35 million sales tax bond is fully committed."
+    },
+    {
+     "title": "Phase 2 commission obligations",
+     "start": 2024,
+     "note": "Williamson said the Special Sales Tax Commission has obligated $16 million for Phase 2 construction and $550,000 for engineering, per Perry."
+    },
+    {
+     "title": "History of the sales tax bond",
+     "start": 2119,
+     "note": "Perry said the 2020 $35 million bond paid for Riverside Drive, Medgar Evers Drive and West Capitol Street, and about $5 million left unspent was redirected to empty the account."
+    },
+    {
+     "title": "How streets were selected",
+     "start": 2333,
+     "note": "Perry said Phase 1 streets came from a survey of homeowners associations, with about 62 of 95 responding, and that the commission does not select by ward."
+    },
+    {
+     "title": "Street rating and prioritization debate",
+     "start": 2570,
+     "note": "Clay proposed rating streets and allocating by worst condition; Perry opposed ward-based selection, and the committee asked Anderson to bring a prioritization formula to the next meeting."
+    },
+    {
+     "title": "Phase 2 speed and engineering requirement",
+     "start": 2893,
+     "note": "Anderson said state law requires engineering for work over $150,000 and that only about two to three months of paving weather remain; the committee asked for verification of the $16 million construction figure."
+    },
+    {
+     "title": "Public Works vacancies",
+     "start": 3110,
+     "note": "HR Director Toya Martin reported 24 Public Works vacancies, including bridges and drainage, landfill, fleet and grounds positions, with seven actively recruited."
+    },
+    {
+     "title": "Job listings on city website",
+     "start": 3259,
+     "note": "Brown-Thomas said residents could not find Public Works listings; Martin said jobs are under 'apply for jobs' and can be filtered by department, and agreed to ask IT to simplify."
+    },
+    {
+     "title": "Engineering and support staff",
+     "start": 3424,
+     "note": "Foote raised the loss of engineering staff and institutional knowledge; Interim CAO Drew Martin agreed more engineers are needed and said positions should be posted and recruited."
+    },
+    {
+     "title": "Reclassification and pay retention",
+     "start": 3534,
+     "note": "Anderson said he is working with HR to reclassify vacancies and address pay so staff are not lost to MDOT; Martin said departments can reclassify within budget and larger changes need Council approval."
+    },
+    {
+     "title": "Striping crew shortage",
+     "start": 3694,
+     "note": "A council member said the city has only one person doing road striping and called it a safety priority; Anderson said it is high on his list."
+    },
+    {
+     "title": "Blight Team week one",
+     "start": 3844,
+     "note": "Anderson said the Blight Team's week-one plan started that morning, focusing on right-of-ways, line-of-sight, lot clearing and open dumps until a roughly $400,000 dozer arrives around December 1."
+    },
+    {
+     "title": "State blight reimbursement proposal",
+     "start": 3930,
+     "note": "A council member said the lieutenant governor mentioned a state plan to reimburse the city $1,000 per property cleaned up or demolished."
+    },
+    {
+     "title": "KPIs deferred",
+     "start": 4020,
+     "note": "The committee said Michael Thomas was expected to present the Public Works KPI handout, but the meeting adjourned without that discussion."
+    }
+   ],
+   "people": [
+    "Lorenzo Anderson",
+    "Vernon Hartley",
+    "Brian Grizzell",
+    "Kevin Parkinson",
+    "Lashia Brown-Thomas",
+    "Ashby Foote",
+    "Montyne Clay",
+    "Terry Williamson",
+    "Pete Perry",
+    "Toya Martin",
+    "Drew Martin",
+    "Michael Thomas",
+    "Carwell"
+   ],
+   "money": [
+    "$11-12 million per phase for the 1% Sales Tax Program",
+    "$550,000 approved by the 1% commission for Phase 2 design",
+    "$195 million in total capital improvement projects",
+    "$42 million Medgar Evers resurfacing project",
+    "$7 million Woodrow Wilson project",
+    "$2 million Officer Kessler bridge",
+    "$6-7 million needed for May Street bridge",
+    "$125-150 per ton asphalt pricing",
+    "$117 per ton for Phase 1C",
+    "$100,000-$200,000 mobilization charge",
+    "$3.5 million CMPDD award for Old Canton Road",
+    "$10 million estimated Old Canton Road project",
+    "$1 million 1% sales tax engineering for Old Canton Road",
+    "$96,000 county funds offered for St. Andrews Drive resurfacing",
+    "$40 million modernization bond",
+    "$31 million of modernization bond under contract",
+    "$4-5 million remaining modernization bond funds",
+    "$35 million 2020 sales tax bond",
+    "$4 million per year sales tax revenue paying the bond",
+    "$5 million left in the bond fund redirected to Phase 1B/1C",
+    "$3.5 million originally obligated for Phase 2",
+    "$12-13 million obligated for Phase 2 streets",
+    "$16 million obligated by the commission for Phase 2 construction",
+    "$150,000 engineering threshold under state law",
+    "$45,000 starting pay versus $80,000 at MDOT",
+    "$400,000 dozer for the landfill",
+    "$1,000 per property state blight reimbursement proposal"
+   ],
+   "votes": []
+  },
+  {
    "id": "sw402246",
    "source": "swagit",
    "body": "Jackson City Council special meeting",
@@ -3553,6 +5058,1396 @@
      "item": "FY2027 budget",
      "outcome": "passed",
      "start": 14340
+    }
+   ]
+  },
+  {
+   "id": "sw399923",
+   "source": "swagit",
+   "body": "Jackson City Council special meeting",
+   "title": "Special City Council",
+   "date": "2026-09-03",
+   "duration": 10236,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/399923",
+   "agenda": "https://jacksonms.new.swagit.com/videos/399923/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-22T17:23:45.256Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 24384,
+   "indexed": true,
+   "summary": "The Jackson City Council ratified an emergency surveying procurement for a collapsed sewer line on St. Ann and Laurel streets and authorized an MOU with Jackson State University for off-duty JPD overtime at 2026 home football games, with JSU reimbursing salaries, benefits, fuel and vehicle costs. The council adopted the school district ad valorem levy seeking $96.2 million and the city municipal and library levy at the same millage as last year, with members stressing no tax increase. The FY2026-2027 municipal budget was not adopted; deliberations centered on a roughly $9.5 million gap, Public Works Director Lorenzo Anderson's request for about $2.6 million more than the $14.25 million proposed, and competing priorities of police, fire, paving and blight. Council members pressed for department consolidation, elimination of redundant positions, and raises for lower-paid employees, with a legal deadline of September 15 and further meetings planned.",
+   "topics": [
+    {
+     "title": "Call to order and roll",
+     "start": 0,
+     "note": "President Vernon Hartley called the special meeting to order and confirmed Councilwoman Lashia Brown-Thomas was participating by phone."
+    },
+    {
+     "title": "Emergency surveying procurement ratification",
+     "start": 30,
+     "note": "Council ratified emergency surveying by Baird Engineering for a collapsed sewer line on St. Ann and Laurel streets; Foote confirmed the city remains responsible because the project predates the third-party sewer manager."
+    },
+    {
+     "title": "JSU law enforcement MOU for 2026 home games",
+     "start": 100,
+     "note": "Council approved an MOU for 15 to 25 off-duty JPD officers per game plus six for tailgating, with JSU reimbursing overtime, benefits, fuel and vehicle costs; first game was that Saturday."
+    },
+    {
+     "title": "JSU MOU questions and partner agencies",
+     "start": 180,
+     "note": "Chief RaShall Brackney said the detail uses off-duty officers and does not reduce patrol manpower; JSU Deputy General Counsel Monica Allen said Hinds County Sheriff, Capitol Police, Highway Patrol and JSU Public Safety also cover games."
+    },
+    {
+     "title": "School district ad valorem tax levy",
+     "start": 400,
+     "note": "CAO Pieter Teeuwissen said the district requested $96.2 million, with millage slightly lower than last year; the resolution passed."
+    },
+    {
+     "title": "No tax increase statements",
+     "start": 560,
+     "note": "Members stated neither the school district nor the city is raising taxes this year and that the county has indicated a 1.5 mill increase."
+    },
+    {
+     "title": "City municipal and library tax levy",
+     "start": 660,
+     "note": "The city levy was adopted at the same millage rate as last year; Parkinson cited $23 to $25 million in general fund spending reductions."
+    },
+    {
+     "title": "Budget deliberations open",
+     "start": 780,
+     "note": "Parkinson said the revenue gap narrowed from about $11.5 million to about $9.5 million and identified police, fire and public works as expenditure priorities."
+    },
+    {
+     "title": "Public Works metrics and budget request",
+     "start": 1080,
+     "note": "Lorenzo Anderson reported 6,771 work orders received and 4,399 completed (65%) from July 2025 to July 2026, and asked for $16,858,000 instead of the proposed $14,250,000."
+    },
+    {
+     "title": "Public Works staffing breakdown",
+     "start": 1320,
+     "note": "Anderson listed 8 in traffic, 7 in fleet, 41 in care and maintenance, 18 in solid waste, 15 in paving and 27 in bridges, with parks and recreation at 45 to 55."
+    },
+    {
+     "title": "Personnel spending gap",
+     "start": 1500,
+     "note": "Foote noted FY26 personnel was budgeted at $11.4 million but actuals were about $6 million as of June 30, against a proposed $8.5 million and revised $10.5 million."
+    },
+    {
+     "title": "CAO response to $2.8 million request",
+     "start": 1600,
+     "note": "Teeuwissen said the additional $2.8 million does not exist and asked what goals the money would accomplish, suggesting alternatives such as canceling grass-cutting contracts."
+    },
+    {
+     "title": "Anderson justifies personnel additions",
+     "start": 1770,
+     "note": "Anderson said the roughly $2.6 million would add about 45 people, including taking paving from 15 to 45, and cited blight, potholes, fallen trees and downed traffic lights."
+    },
+    {
+     "title": "911 call volume comparison",
+     "start": 2070,
+     "note": "Chief Brackney reported 681,693 year-to-date 911 calls, which the president characterized as about 8,900 calls a week."
+    },
+    {
+     "title": "Blight removed from Public Works request",
+     "start": 2130,
+     "note": "Hartley directed that blight be taken off the table and the budget examined without it, saying blight funding would be pursued separately through a neighborhood recovery plan."
+    },
+    {
+     "title": "Public safety priority",
+     "start": 2220,
+     "note": "A councilwoman argued crime control and first responders should be the top priority, saying people will not stay if they do not feel safe."
+    },
+    {
+     "title": "Stokes memo on consolidation and police",
+     "start": 2760,
+     "note": "Stokes proposed reducing departments from 11 or more to five, planning for 350 police officers, moving planning divisions under police, and cited $200,000 for housing in planning."
+    },
+    {
+     "title": "Consolidation and redundant positions",
+     "start": 3300,
+     "note": "Foote proposed consolidating IT, communications, HR and constituent services; Teeuwissen said redundant clerical positions should be eliminated and more dollars directed to field staff."
+    },
+    {
+     "title": "Budget deadline and next meetings",
+     "start": 3600,
+     "note": "Parkinson said the budget must pass by September 15 and the council may meet twice on Tuesday; he said the budget would not be adopted that day, citing unseen outside funds and a Munis software glitch."
+    },
+    {
+     "title": "Raises for lower-paid employees",
+     "start": 4260,
+     "note": "Teeuwissen said scenarios are being prepared for raises for employees earning under $40,000, possibly effective in January rather than October."
+    },
+    {
+     "title": "FY26 spending versus revenue",
+     "start": 4800,
+     "note": "CFO Jillian Caldwell reported about $92 million spent and about $100 million collected through August against a $135 million budget, and PERS contributions of about $1 million a month."
+    },
+    {
+     "title": "Planning department budget",
+     "start": 5030,
+     "note": "Planning proposed about $11.7 million versus $13 million last year; after moving a $4.4 million electricity bill to Public Works the general fund portion falls to about $7 million, including $3 million for JTRAN."
+    },
+    {
+     "title": "Code enforcement placement",
+     "start": 5490,
+     "note": "Members debated moving code enforcement to the police department; the planning director said the barriers are in the back-end enforcement process."
+    },
+    {
+     "title": "City Attorney on nuisance enforcement",
+     "start": 5990,
+     "note": "Drew Martin said the office will present a faster legal path for community improvement matters, is working with the Attorney General on two properties under new utility-theft statutes, and can pursue nuisance suits."
+    },
+    {
+     "title": "Legal department budget and court security",
+     "start": 6360,
+     "note": "Martin said the legal department made no new requests beyond freezing positions and forgoing raises; Stokes raised courtroom decorum and Martin agreed to speak with judges and the court administrator."
+    },
+    {
+     "title": "Parking meter contract and adjournment",
+     "start": 6570,
+     "note": "Martin said the office has a roadmap on the parking meter contract and will brief the council in executive session; the meeting adjourned for the holiday weekend."
+    }
+   ],
+   "people": [
+    "Vernon Hartley",
+    "Lashia Brown-Thomas",
+    "Ashby Foote",
+    "Kenneth Stokes",
+    "Brian Grizzell",
+    "Kevin Parkinson",
+    "John Horhn",
+    "Pieter Teeuwissen",
+    "Jillian Caldwell",
+    "Lorenzo Anderson",
+    "RaShall Brackney",
+    "Monica Allen",
+    "Drew Martin",
+    "Brandon Jackson",
+    "Keith",
+    "Kane Ditto",
+    "Von Anderson",
+    "Francine Sutton",
+    "Sylvia"
+   ],
+   "money": [
+    "$96.2 million school district ad valorem tax request for FY2026-2027",
+    "$23 to $25 million in general fund spending reductions cited by Parkinson",
+    "$11.5 million initial budget gap, narrowed to about $9.5 million",
+    "$22 million approved FY2026 Public Works budget",
+    "$14,250,000 proposed Public Works budget, an $8 million cut",
+    "$16,858,000 Public Works request by Director Anderson",
+    "$2.6 million additional Public Works request for about 45 personnel",
+    "$11.4 million FY26 Public Works personnel budget versus about $6 million actuals",
+    "$8.5 million proposed and $10.5 million revised Public Works personnel figures",
+    "$200,000 for housing in the planning department cited by Stokes",
+    "$136 million projected FY26 revenues; $135 million budgeted",
+    "$92 million spent and about $100 million collected through August",
+    "About $1 million per month in PERS employer contributions",
+    "$13 million prior-year planning budget versus $11.7 million proposed",
+    "$4.4 million electricity bill moving from planning to Public Works",
+    "$3 million general fund support for JTRAN transportation",
+    "$4.8 million FY26 planning personnel budget versus $4.1 million proposed"
+   ],
+   "votes": [
+    {
+     "item": "Order ratifying emergency procurement of surveying services from Baird Engineering for the collapsed sewer line on St. Ann and Laurel streets",
+     "outcome": "passed",
+     "start": 30
+    },
+    {
+     "item": "Order authorizing the mayor to enter an MOU with Jackson State University for law enforcement support during 2026 home football games",
+     "outcome": "passed",
+     "start": 100
+    },
+    {
+     "item": "Resolution establishing ad valorem tax levy for the Jackson Municipal Separate School District for FY2026-2027",
+     "outcome": "passed",
+     "start": 400
+    },
+    {
+     "item": "Resolution establishing ad valorem tax levy for the City of Jackson for municipal and library purposes for FY2026-2027",
+     "outcome": "passed",
+     "start": 660
+    },
+    {
+     "item": "Resolution approving and adopting the municipal budget for FY2026-2027",
+     "outcome": "unclear",
+     "start": 780
+    }
+   ]
+  },
+  {
+   "id": "sw399422",
+   "source": "swagit",
+   "body": "Jackson City Council special meeting",
+   "title": "Special City Council",
+   "date": "2026-08-27",
+   "duration": 1452,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/399422",
+   "agenda": "https://jacksonms.new.swagit.com/videos/399422/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-23T17:00:10.283Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 3352,
+   "indexed": true,
+   "summary": "A special council meeting called for a public hearing on the FY 2026-2027 millage and budget lacked a quorum, so no official action could be taken on the three agenda items. Two West Jackson residents, Annie Ricks and Sheikah Epps, urged the city to fund and staff Public Works, citing overgrown streets, drainage problems, and blight. Councilman Foote and CAO Peter Tavison responded, with Tavison citing over $1 million in new equipment and a blight program, and Foote describing a Blight Management and Neighborhood Recovery Master Plan. The meeting adjourned without votes.",
+   "topics": [
+    {
+     "title": "Public hearing opened without quorum",
+     "start": 0,
+     "note": "City Attorney Drew Martin said the millage and budget public hearing was noticed, but no quorum meant no official action could be taken."
+    },
+    {
+     "title": "Annie Ricks on Public Works funding",
+     "start": 43,
+     "note": "West Jackson resident Annie Ricks asked for sustained investment in Public Works, citing street repairs, drainage, and abandoned properties."
+    },
+    {
+     "title": "Councilman Foote response on metrics",
+     "start": 337,
+     "note": "Foote agreed with Ricks and proposed setting monthly Public Works metrics such as potholes filled and miles resurfaced."
+    },
+    {
+     "title": "Sheikah Epps on West Capitol Corridor",
+     "start": 483,
+     "note": "Sheikah Epps described five years of cleanup work and said she lost government funding for six properties because streets were overgrown."
+    },
+    {
+     "title": "Epps requests city help on Alabama Street",
+     "start": 600,
+     "note": "Epps asked for Public Works, Solid Waste, and code enforcement help clearing North Alabama Street and said JPD had done its part."
+    },
+    {
+     "title": "Community cleanup and orchard work",
+     "start": 813,
+     "note": "Epps described partnerships that knocked down 44 properties, created a green space and walking trail, and planted a 28-tree orchard."
+    },
+    {
+     "title": "Council president invites public comment",
+     "start": 990,
+     "note": "The presiding council member said residents were invited because they rarely get to tell the city how money should be spent."
+    },
+    {
+     "title": "Attorney confirms no official action",
+     "start": 1041,
+     "note": "Drew Martin repeated that the council could not take official action without a quorum."
+    },
+    {
+     "title": "Epps identifies Ward 5",
+     "start": 1083,
+     "note": "Epps said she lives in Ward 5, and the presiding member acknowledged the comments."
+    },
+    {
+     "title": "CAO Tavison on blight program",
+     "start": 1126,
+     "note": "CAO Peter Tavison said the administration hears residents and that a blight program began about a year ago but equipment purchases were delayed."
+    },
+    {
+     "title": "New Public Works equipment",
+     "start": 1162,
+     "note": "Tavison said the city now has over $1 million in new equipment and praised crews working in Washington Addition."
+    },
+    {
+     "title": "Budget deficit and hiring",
+     "start": 1205,
+     "note": "Tavison said the city faces a serious budget deficit but is still buying equipment and hiring for Public Works."
+    },
+    {
+     "title": "Blight Management Master Plan",
+     "start": 1236,
+     "note": "The presiding member said a citywide Blight Management and Neighborhood Recovery Master Plan was completed and would be shared with the administration."
+    },
+    {
+     "title": "Washington Addition pilot project",
+     "start": 1287,
+     "note": "The presiding member said the Washington Addition cleanup was only a pilot covering about 20% of needed work."
+    },
+    {
+     "title": "Plan to seek outside funding",
+     "start": 1413,
+     "note": "The presiding member said the blight plan would be shared with directors and used to pursue federal, state, and local partners."
+    },
+    {
+     "title": "Adjournment without quorum",
+     "start": 1450,
+     "note": "The clerk of council said absent members were unavailable, and the meeting was adjourned."
+    }
+   ],
+   "people": [
+    "Drew Martin",
+    "Annie Ricks",
+    "Councilman Foote",
+    "Sheikah Epps",
+    "Peter Tavison",
+    "Zacchaeus Summers"
+   ],
+   "money": [
+    "over $1 million in new Public Works equipment"
+   ],
+   "votes": []
+  },
+  {
+   "id": "sw399124",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-08-25",
+   "duration": 6063,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/399124",
+   "agenda": "https://jacksonms.new.swagit.com/videos/399124/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-23T17:00:26.922Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 14422,
+   "indexed": true,
+   "summary": "The council approved a $7.6 million claims docket and payroll, and voted 5-2 to replace Ice Miller Strategies with Taft, Stettinius and Hollister as the city's federal lobbyists. It approved a resolution of intent to raise the tourist and convention tax by 1% on hotels and 0.5% on restaurants, setting an election, and approved the Vieux Carre TIF plan and development agreement on 5-2 votes. A $220,000 two-year agreement with Mississippi Housing Partnership for the Homeward Jackson tenant-based rental assistance program passed 5-1-1 after extended debate. The council tabled a resolution on millage negotiations with Hinds County over a new jail and a discussion on Timothy White, and heard a presentation on youth violence from the Office of Neighborhood Safety and Engagement.",
+   "topics": [
+    {
+     "title": "Call to order, invocation, Pledge",
+     "start": 0,
+     "note": "Meeting called to order at 6:03 p.m.; Dr. Michael Gibson gave the invocation and Dean Rosenblatt led the Pledge of Allegiance."
+    },
+    {
+     "title": "Public comments: Chateau Apartments",
+     "start": 179,
+     "note": "Sophia Williams of the Party of Socialism and Liberation criticized the city's response to the Grand Chateau Apartments crisis and said landlords have not been held responsible."
+    },
+    {
+     "title": "Public comments: Nostalgia Skate Center",
+     "start": 345,
+     "note": "Tierney Brent asked for a date when the council will vote on the proposed skate center at 540 Raymond Road, tabled at the August 17 zoning meeting."
+    },
+    {
+     "title": "Public comments: youth activities",
+     "start": 504,
+     "note": "Dewana Kors questioned why nightclubs and bars open easily while youth programs face obstacles."
+    },
+    {
+     "title": "Public comments: Georgetown sidewalks and creek",
+     "start": 545,
+     "note": "Geneva Johnson reported snakes, downed trees and a blocked walkway near Town Creek; Councilman Stokes said the city should find money for snake control on the golf course."
+    },
+    {
+     "title": "Consent agenda",
+     "start": 865,
+     "note": "Consent agenda approved by one motion without discussion."
+    },
+    {
+     "title": "Ordinance introductions",
+     "start": 943,
+     "note": "Canine Community Ambassador Program ordinance introduced; the municipal court conduct ordinance was held by Councilman Stokes pending a budget memo."
+    },
+    {
+     "title": "Claims",
+     "start": 1034,
+     "note": "Claims docket of $7,598,695.94 approved; largest items included $1,925,943 to Trustmark for the state tort appropriation and $870,573 to Richards Disposal."
+    },
+    {
+     "title": "Payroll",
+     "start": 1287,
+     "note": "Gross payroll approved."
+    },
+    {
+     "title": "Federal lobbying contract",
+     "start": 1347,
+     "note": "Contract with Taft, Stettinius and Hollister replacing Ice Miller Strategies for Jarred Loadholt and Michael Stroud approved 5-2 after Stokes questioned results."
+    },
+    {
+     "title": "Planning Board appointments",
+     "start": 2006,
+     "note": "Donnell S. Bell and Shante Crockett confirmed to the Planning Board; Stokes asked about his own Ward 4 nominations."
+    },
+    {
+     "title": "William Henry Lanier Day resolution",
+     "start": 2296,
+     "note": "Council adopted a resolution declaring September 6, 2026 William Henry Lanier Day, presented to Lanier High School representatives."
+    },
+    {
+     "title": "Grove Park Pool change order",
+     "start": 2580,
+     "note": "Change order for Sela Aquatics LLC of $16,591.02 for additional work at Grove Park Pool approved."
+    },
+    {
+     "title": "Precinct 4 lease extension",
+     "start": 2633,
+     "note": "Second addendum to the I-55 Management lease for Precinct 4 approved 3-2 over objection that the council had voted to exit the lease."
+    },
+    {
+     "title": "Precinct 1 repairs",
+     "start": 2684,
+     "note": "Repairs at Precinct 1 funded from the Modernization Fund for canopy restoration and interior floor replacement approved."
+    },
+    {
+     "title": "COSSUP grant application",
+     "start": 2723,
+     "note": "Council ratified the police department's $1,300,000 COSSUP grant application; Chief Brackney said grants administrator Dr. Mary McNoggin now oversees compliance."
+    },
+    {
+     "title": "BrassTrax procurement",
+     "start": 2909,
+     "note": "Sole-source agreement with LeadsOnline LLC for a BrassTrax ballistic imaging system approved, contingent on grant funding."
+    },
+    {
+     "title": "Internet service agreements",
+     "start": 2937,
+     "note": "Comcast Business Ethernet agreement approved 5-1; third addendum with LiteCloud through October 1, 2026 approved."
+    },
+    {
+     "title": "Homeward Jackson rental assistance",
+     "start": 2957,
+     "note": "Two-year, $220,000 agreement with Mississippi Housing Partnership for tenant-based rental assistance approved 5-1-1 after debate on homelessness and drug addiction."
+    },
+    {
+     "title": "Monument Street Bridge contract",
+     "start": 3920,
+     "note": "Construction engineering and inspection contract with CivilTech Inc. approved; a member changed their vote to make it 7-0."
+    },
+    {
+     "title": "Museum of Art maintenance",
+     "start": 3960,
+     "note": "Amended order with Upchurch Services LLC for preventive maintenance at the Mississippi Museum of Art approved after discussion of vendor payment timeliness."
+    },
+    {
+     "title": "Tourist and convention tax",
+     "start": 4254,
+     "note": "Resolution of intent to raise the tax 1% on hotels and motels and 0.5% on restaurants, with an election set, approved 7-0."
+    },
+    {
+     "title": "Vieux Carre TIF plan",
+     "start": 4291,
+     "note": "TIF plan for the Vieux Carre redevelopment project approved 5-2 after one resident argued the area does not need a TIF."
+    },
+    {
+     "title": "Vieux Carre development agreement",
+     "start": 4537,
+     "note": "Development and reimbursement agreement authorizing reimbursement from TIF revenue bonds approved 5-2."
+    },
+    {
+     "title": "Water and sewer transition plan",
+     "start": 4560,
+     "note": "Resolution supporting city participation in the final transition plan approved 6-1; City Attorney Drew Martin said the city is at the table with the federal government."
+    },
+    {
+     "title": "Hinds County jail millage negotiations",
+     "start": 4740,
+     "note": "Resolution supporting millage negotiations with Hinds County over a new jail was held; Stokes said the county intends to raise millage 1.5 mills for $2.3 million."
+    },
+    {
+     "title": "Mayes Street area discussion",
+     "start": 5160,
+     "note": "Stokes raised gunfire and the closed Mayes Street bridge, saying businesses are at risk."
+    },
+    {
+     "title": "Office of Neighborhood Safety presentation",
+     "start": 5267,
+     "note": "Director Keisha Coleman reported six homicides under 18 this year, 12 overdoses among school-aged youth, and over 280 children served; she cited Mulan Butler's death at Hinds Detention Center."
+    },
+    {
+     "title": "Timothy White discussion tabled",
+     "start": 5940,
+     "note": "Councilwoman Clay tabled the discussion to the next meeting."
+    },
+    {
+     "title": "Executive session and adjournment",
+     "start": 5981,
+     "note": "Council entered executive session for three litigation matters, took no action, received the monthly financial report and adjourned."
+    }
+   ],
+   "people": [
+    "Dr. Michael Gibson",
+    "Dean Rosenblatt",
+    "Sophia Williams",
+    "Tierney Brent",
+    "Dewana Kors",
+    "Geneva Johnson",
+    "Kenny I. Stokes",
+    "Jillian Caldwell",
+    "Jarred Loadholt",
+    "Michael Stroud",
+    "Donnell S. Bell",
+    "Shante Crockett",
+    "Rochelle Brackney",
+    "Dr. Mary McNoggin",
+    "Angela Brown",
+    "Tina Clay",
+    "Keisha Coleman",
+    "Drew Martin",
+    "Peter Tavis",
+    "Lorenzo Adams",
+    "Anthony Moore",
+    "Mulan Butler",
+    "Cedrus Reed"
+   ],
+   "money": [
+    "$7,598,695.94 claims docket",
+    "$1,925,943 to Trustmark National Bank for State Tort Appropriation FY26",
+    "$870,573 to Richards Disposal for July 2026 residential waste collection",
+    "$855,833.23 to Adcamp for street resurfacing phase 1C",
+    "$628,937.26 to Hemphill Construction for MLK Jr. Drive Bridge pay application No. 2",
+    "$16,591.02 change order for Sela Aquatics at Grove Park Pool",
+    "$115,000 lump sum previously voted to exit the Precinct 4 lease",
+    "$1,300,000 COSSUP grant request to the Department of Justice",
+    "$220,000 two-year agreement with Mississippi Housing Partnership for rental assistance",
+    "$600 million brought to the city during the water crisis, per Michael Stroud",
+    "$2.25 million in FEMA/DHS earmarks for Queens and Midtown storm drainage",
+    "$5.6 million congressional earmark sought for blighted home removal",
+    "up to $100 million per city under the DOJ Model Cities Initiative",
+    "$2.3 million from a proposed 1.5 mill Hinds County millage increase"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda",
+     "outcome": "passed",
+     "start": 865
+    },
+    {
+     "item": "Claims docket",
+     "outcome": "passed",
+     "start": 1034
+    },
+    {
+     "item": "Payroll",
+     "outcome": "passed",
+     "start": 1287
+    },
+    {
+     "item": "Taft lobbying contract",
+     "outcome": "passed",
+     "start": 1347
+    },
+    {
+     "item": "Donnell S. Bell Planning Board appointment",
+     "outcome": "passed",
+     "start": 2006
+    },
+    {
+     "item": "Shante Crockett Planning Board appointment",
+     "outcome": "passed",
+     "start": 2052
+    },
+    {
+     "item": "Sela Aquatics change order",
+     "outcome": "passed",
+     "start": 2580
+    },
+    {
+     "item": "Precinct 4 lease extension",
+     "outcome": "passed",
+     "start": 2633
+    },
+    {
+     "item": "Precinct 1 repairs",
+     "outcome": "passed",
+     "start": 2684
+    },
+    {
+     "item": "COSSUP grant application ratification",
+     "outcome": "passed",
+     "start": 2723
+    },
+    {
+     "item": "LeadsOnline BrassTrax procurement",
+     "outcome": "passed",
+     "start": 2909
+    },
+    {
+     "item": "Comcast Ethernet agreement",
+     "outcome": "passed",
+     "start": 2937
+    },
+    {
+     "item": "LiteCloud third addendum",
+     "outcome": "passed",
+     "start": 2957
+    },
+    {
+     "item": "Mississippi Housing Partnership rental assistance agreement",
+     "outcome": "passed",
+     "start": 2957
+    },
+    {
+     "item": "CivilTech Monument Street Bridge contract",
+     "outcome": "passed",
+     "start": 3920
+    },
+    {
+     "item": "Upchurch Services maintenance order",
+     "outcome": "passed",
+     "start": 3960
+    },
+    {
+     "item": "Tourist and convention tax resolution",
+     "outcome": "passed",
+     "start": 4254
+    },
+    {
+     "item": "Vieux Carre TIF plan",
+     "outcome": "passed",
+     "start": 4291
+    },
+    {
+     "item": "Vieux Carre development and reimbursement agreement",
+     "outcome": "passed",
+     "start": 4537
+    },
+    {
+     "item": "Water and sewer transition plan resolution",
+     "outcome": "passed",
+     "start": 4560
+    },
+    {
+     "item": "Hinds County jail millage negotiations resolution",
+     "outcome": "tabled",
+     "start": 4740
+    },
+    {
+     "item": "Executive session for litigation matters",
+     "outcome": "passed",
+     "start": 5981
+    }
+   ]
+  },
+  {
+   "id": "sw398774",
+   "source": "swagit",
+   "body": "Jackson City Council special meeting",
+   "title": "Special City Council",
+   "date": "2026-08-21",
+   "duration": 4069,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/398774",
+   "agenda": "https://jacksonms.new.swagit.com/videos/398774/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-24T17:00:28.650Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 9687,
+   "indexed": true,
+   "summary": "The Jackson City Council held a special meeting on the FY26-27 budget, focusing on revenue projections and department funding priorities. Council members and the administration discussed interest earnings on city funds, property tax and sales tax forecasts, and a projected $20 million payroll underspend. Public Works Director Lorenzo Anderson presented photos of overgrown roadways and warned that his proposed budget was cut from $22 million to $14 million. Councilman Stokes urged prioritizing police, fire, and public works, and Councilman Foote proposed an action plan to sell underutilized city properties to reduce debt service. No formal votes were taken; the next budget public hearing is scheduled for Thursday evening.",
+   "topics": [
+    {
+     "title": "Call to order and budget deliberations",
+     "start": 1,
+     "note": "Council President Hartley called the special meeting to order at approximately 10:03 a.m. for FY26-27 budget deliberations."
+    },
+    {
+     "title": "Interest earnings projection",
+     "start": 55,
+     "note": "Councilman Parkinson asked for a realistic interest revenue figure; Councilman Foote calculated $2.313 million from $90 million at 2.57%, and CAO Teeuwissen recommended budgeting $1.5 to $1.75 million conservatively."
+    },
+    {
+     "title": "Monthly interest earnings",
+     "start": 452,
+     "note": "Councilman Foote noted the city should be earning about $192,000 per month, or roughly $550,000 for July through September, which was not budgeted for the current year."
+    },
+    {
+     "title": "Property tax revenue line 41.11",
+     "start": 497,
+     "note": "Staff projected $36.5 million for FY27 property tax revenue, higher than the proposed $35 million, with FY26 expected to end near $38 million."
+    },
+    {
+     "title": "State sales tax revenue line 45.15",
+     "start": 632,
+     "note": "The administration projected $27 million for FY27 state sales tax, down from an initial $29.5 million draft, after receiving $25.5 million through August 15."
+    },
+    {
+     "title": "Cash flow management",
+     "start": 753,
+     "note": "CAO Teeuwissen explained that sales tax runs 60 days behind and property tax arrives mainly in the second quarter, and that state law allows short-term loans for cash flow."
+    },
+    {
+     "title": "Payroll spending versus budget",
+     "start": 1004,
+     "note": "Councilman Foote noted the city had spent $68.825 million on payroll against an $88 million budget, a roughly $20 million gap he attributed to unfilled positions."
+    },
+    {
+     "title": "Debate over vacancy savings",
+     "start": 1118,
+     "note": "Councilman Parkinson argued the $88 million payroll figure was never realistic and that conservative revenue projections would free department heads to hire."
+    },
+    {
+     "title": "Grand Gulf special fund ordinance",
+     "start": 1319,
+     "note": "Councilman Foote proposed amending an ordinance that diverts 10% of the $1.5 million Grand Gulf payment into a special fund holding $800,000, so all future money goes to the general fund."
+    },
+    {
+     "title": "Council budget priorities",
+     "start": 1432,
+     "note": "Hartley reported council consensus priorities in order: police department funding for at least 250 officers, public works crews, fire department, and an action plan for excess city properties."
+    },
+    {
+     "title": "Public works conditions presentation",
+     "start": 1584,
+     "note": "Councilman Stokes presented photos of overgrown roadways and blocked stop signs in Ward 7 and other neighborhoods, citing resident complaints and 311 calls."
+    },
+    {
+     "title": "Public Works budget cut",
+     "start": 1813,
+     "note": "Director Lorenzo Anderson said his budget was cut from $22 million to $14 million by finance and administration, and that the department can respond to only 55% to 60% of over 6,000 requests."
+    },
+    {
+     "title": "Parkinson funding proposals",
+     "start": 2040,
+     "note": "Councilman Parkinson said he proposed adding over $3 million to police, over $1.6 million to fire, and $750,000 to public works, and asked what would be cut to fund them."
+    },
+    {
+     "title": "Administration budget reduction explanation",
+     "start": 2122,
+     "note": "CAO Teeuwissen said the administration cut $23 million across all departments to reach $112 million based on prior-year actual spending, and that the city is always hiring by necessity."
+    },
+    {
+     "title": "Millage and county coordination",
+     "start": 2300,
+     "note": "Councilman Stokes urged the city to negotiate with the county and sheriff over a proposed millage increase for the jail, citing a past practice of offsetting increases; the city has advertised a zero mill increase."
+    },
+    {
+     "title": "Vehicle tax impact of millage",
+     "start": 2556,
+     "note": "CAO Teeuwissen noted that Mississippi taxes automobiles as real property, so a millage increase also raises car tag costs."
+    },
+    {
+     "title": "Stokes calls for police, fire, public works funding",
+     "start": 3007,
+     "note": "Councilman Stokes said the budget must fund police above the chief's request, fully fund fire, and fund public works, and suggested merging departments such as planning and constituency services to save money."
+    },
+    {
+     "title": "Zoo funding discussion",
+     "start": 3433,
+     "note": "Stokes asked about a $1 million zoo allocation from the prior budget; staff said a study was done and the city is pursuing grants and plans."
+    },
+    {
+     "title": "Police staffing target debate",
+     "start": 3473,
+     "note": "Stokes said the city cannot afford to cut police to 250 officers and suggested 275 to 350, warning the legislature could merge Capitol Police with JPD."
+    },
+    {
+     "title": "Next budget public hearing",
+     "start": 3619,
+     "note": "Hartley announced the next budget public hearing is scheduled for Thursday evening and offered to schedule additional meetings if needed."
+    },
+    {
+     "title": "General fund debt service",
+     "start": 3706,
+     "note": "CFO Caldwell reported $1.6 million in annual general fund debt service, including $579,000 for the JRA bond ($445,000 principal and $134,000 interest)."
+    },
+    {
+     "title": "Action plan for excess properties",
+     "start": 3840,
+     "note": "Councilman Foote proposed selling underutilized city buildings and properties and applying proceeds to pay down JRA debt, freeing general fund money for police and public works."
+    },
+    {
+     "title": "Closing comments and adjournment",
+     "start": 4032,
+     "note": "Councilman Grizzell said he would send his requests in a memorandum; Hartley noted a city-owned acre on Highway 80 has not been maintained and adjourned the meeting."
+    }
+   ],
+   "people": [
+    "Vernon Hartley",
+    "Kevin Parkinson",
+    "Ashby Foote",
+    "Pieter Teeuwissen",
+    "Jillian Caldwell",
+    "Kenneth Stokes",
+    "Lorenzo Anderson",
+    "Brian Grizzell",
+    "Lashia Brown-Thomas",
+    "Resean Thomas",
+    "Montyne Clay",
+    "John Horhn"
+   ],
+   "money": [
+    "$2.313 million estimated annual interest earnings on $90 million at 2.57%",
+    "$1.5 to $1.75 million recommended conservative interest revenue budget",
+    "$192,000 per month in interest earnings, about $550,000 for July through September",
+    "$36.5 million projected FY27 property tax revenue (line 41.11)",
+    "$27 million projected FY27 state sales tax revenue (line 45.15)",
+    "$25.5 million state sales tax received through August 15",
+    "$68.825 million payroll spent against an $88 million budget",
+    "$1.5 million annual Grand Gulf payment with 10% diverted to a special fund holding $800,000",
+    "$22 million approved FY26 public works budget cut to $14 million proposed",
+    "Over $3 million proposed addition to police, over $1.6 million to fire, $750,000 to public works",
+    "$23 million cut across departments to reach a $112 million budget",
+    "$1.6 million annual general fund debt service, including $579,000 for the JRA bond ($445,000 principal, $134,000 interest)",
+    "$1 million zoo allocation in the prior budget"
+   ],
+   "votes": []
+  },
+  {
+   "id": "sw396720",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-08-19",
+   "duration": 5294,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/396720",
+   "agenda": "https://jacksonms.new.swagit.com/videos/396720/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-24T17:01:08.653Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 13037,
+   "indexed": true,
+   "summary": "The Finance Committee continued FY27 budget deliberations, with Police Chief Brackney presenting three staffing options ranging from $37 million to $32.9 million and warning that the proposed $32.9 million budget would freeze hiring and leave debts unpaid. Council members pressed for 275 sworn officers, questioned police spending and staffing, and discussed revenue projections, asset monetization, and the Grand Gulf and modernization funds. The chair proposed lowering revenue estimates by over $5 million and raising several department budgets, which would require finding about $11.5 million elsewhere. The council voted to enter closed session to discuss personnel and litigation matters.",
+   "topics": [
+    {
+     "title": "Opening remarks and council deliberations",
+     "start": 0,
+     "note": "Chair Parkinson opened the Finance Committee meeting and invited colleagues to share opening thoughts on the budget process."
+    },
+    {
+     "title": "PEG YouTube channel and camera coverage",
+     "start": 86,
+     "note": "A member noted the city's PEG YouTube channel needs additional camera coverage for professional broadcasts."
+    },
+    {
+     "title": "Police budget presentation overview",
+     "start": 311,
+     "note": "Chief Brackney presented a budget intended to meet public safety needs within city budget constraints."
+    },
+    {
+     "title": "Legacy contracts and unfunded obligations",
+     "start": 400,
+     "note": "Brackney cited legacy contracts including Axon, Huntington, Motorola, and PowerDMS, plus unfunded animal control and EOC/911 operations."
+    },
+    {
+     "title": "Three police budget options",
+     "start": 576,
+     "note": "Brackney outlined option one at $37 million with 427 personnel, option two at 265 officers, and option three at 255 officers, noting debts remain fixed."
+    },
+    {
+     "title": "Grants and funding streams",
+     "start": 790,
+     "note": "Brackney described awarded and outstanding grants, including a $1.5 million opioid grant and a $110 million Model Cities application."
+    },
+    {
+     "title": "Cost of equipping an officer",
+     "start": 960,
+     "note": "Brackney said uniforms, weapons, and basic equipment for sworn officers cost about $2.2 million."
+    },
+    {
+     "title": "Request for interagency loan forgiveness",
+     "start": 1083,
+     "note": "Brackney said about $645,000 in JPD debts were paid from the general fund and asked for loan forgiveness."
+    },
+    {
+     "title": "Huntington lease payment and camera buyout",
+     "start": 1117,
+     "note": "CFO Caldwell said a $345,000 Huntington payment is budgeted in FY26 and noted a $1 buyout clause for 131 cameras."
+    },
+    {
+     "title": "Foote questions sworn officer staffing",
+     "start": 1199,
+     "note": "Foote asked about actual sworn and support staffing; Brackney said 221 sworn officers and about 125 support staff against 275 and 152 budgeted."
+    },
+    {
+     "title": "Precinct zones and shift staffing",
+     "start": 1290,
+     "note": "Brackney said the city has four precincts with six zones each and three shifts, but declined to disclose tactical shift numbers publicly."
+    },
+    {
+     "title": "Hartley questions Real-Time Command Center",
+     "start": 1700,
+     "note": "Hartley asked about staffing for the Real-Time Command Center; Brackney said four positions were previously supported and more are being reclassified."
+    },
+    {
+     "title": "Performance indicators and CompStat",
+     "start": 1905,
+     "note": "Hartley requested performance indicators; Brackney said CompStat data is posted weekly and cited legacy records systems as a data limitation."
+    },
+    {
+     "title": "Public questions on police budget options",
+     "start": 2346,
+     "note": "The chair questioned why debt service and other charges were lower under option one, and Brackney clarified option one reflects FY26 while FY27 payments come due."
+    },
+    {
+     "title": "Police spending to date",
+     "start": 2676,
+     "note": "Caldwell reported $28 million spent as of mid-August, including $24.066 million personnel and $1.4 million overtime."
+    },
+    {
+     "title": "City attorney requests executive session",
+     "start": 3022,
+     "note": "City Attorney Drew Martin asked to address the council in executive session on a non-budget matter."
+    },
+    {
+     "title": "Chair's revenue and expenditure proposals",
+     "start": 3059,
+     "note": "The chair proposed lowering six revenue line items by more than $5 million and raising police, fire, public works, legal, and human services budgets, requiring about $11.5 million elsewhere."
+    },
+    {
+     "title": "Proposed $12 minimum wage for 39 employees",
+     "start": 3362,
+     "note": "The chair proposed raising 39 employees earning under $12 an hour to $12, estimated at about $87,000 including benefits."
+    },
+    {
+     "title": "Interest earnings on J.P. Morgan funds",
+     "start": 3607,
+     "note": "Foote said the city could earn about $2 million in interest on roughly $90 million held at J.P. Morgan, versus $78,000 budgeted."
+    },
+    {
+     "title": "Asset monetization discussion",
+     "start": 3746,
+     "note": "Foote and others discussed selling or auctioning city assets to reduce debt service, while the chair questioned whether proceeds should be built into the FY27 budget."
+    },
+    {
+     "title": "Grand Gulf and modernization funds",
+     "start": 4112,
+     "note": "Officials discussed $1.5 million annual Grand Gulf payments, about $800,000 set aside, and $12–$13 million in annual modernization tax revenue with about $4 million in bond payments."
+    },
+    {
+     "title": "JPD auction contract and GovDeals",
+     "start": 4597,
+     "note": "Grizzell criticized the VMS auction contract's 80-20 split after $200,000 recouped; officials said GovDeals returns 100% to the city and more items should be listed."
+    },
+    {
+     "title": "Next steps and closed session vote",
+     "start": 5121,
+     "note": "The chair announced a Friday special council meeting and next week's public hearing, then the council voted to enter closed session on personnel and litigation matters."
+    }
+   ],
+   "people": [
+    "Kevin Parkinson",
+    "Ashby Foote",
+    "Vernon Hartley",
+    "Brian Grizzell",
+    "Lashia Brown-Thomas",
+    "Montyne Clay",
+    "Kenneth Stokes",
+    "RaShall Brackney",
+    "Jillian Caldwell",
+    "Drew Martin",
+    "Pieter Teeuwissen",
+    "Lorenzo Anderson",
+    "Shanekia Jordan",
+    "Tommy Brown",
+    "Pamela Junior"
+   ],
+   "money": [
+    "$32.9 million proposed FY27 police budget",
+    "$37 million police budget option one",
+    "$26 million personnel services under option two",
+    "$25 million personnel services under option three",
+    "$1.5 million opioid addiction grant",
+    "$110 million Model Cities grant application",
+    "$20,000 Project Safe Neighborhoods grant",
+    "$2.2 million to equip sworn officers with uniforms and weapons",
+    "$645,000 in JPD debts paid from the general fund",
+    "$345,000 Huntington lease payment due October 1",
+    "$1 buyout per camera for 131 cameras",
+    "$28 million police spending as of mid-August",
+    "$24.066 million police personnel spending to date",
+    "$1.4 million police overtime to date",
+    "$36,241,409.02 proposed police expenditure",
+    "$400,000 proposed for animal control",
+    "$27 million proposed fire budget",
+    "$15 million proposed public works budget",
+    "$11 million proposed legal budget",
+    "$200,000 proposed for human and cultural services category 650",
+    "$87,000 estimated cost to raise 39 employees to $12 an hour",
+    "$11.5 million in cuts needed to fund proposed adjustments",
+    "$78,000 budgeted interest earnings from J.P. Morgan",
+    "about $2 million potential annual interest on $90 million",
+    "$1.5 million annual Grand Gulf payment",
+    "about $800,000 set aside from Grand Gulf funds",
+    "$160,000 annual transfer to the set-aside fund",
+    "$12 to $13 million annual modernization tax revenue",
+    "about $4 million annual modernization bond payment",
+    "about $37 to $38 million from modernization bond sale",
+    "$5 million reimbursement for advanced engineering costs",
+    "about $32 million appropriated for ditch cleaning and paving",
+    "$35,000 reported from JPD auction",
+    "$40,000 received from city equipment auctions",
+    "$200,000 recouped by VMS before the 80-20 split",
+    "$2 million target from GovDeals next year"
+   ],
+   "votes": [
+    {
+     "item": "Motion to enter closed session to discuss personnel matters",
+     "outcome": "passed",
+     "start": 5121
+    },
+    {
+     "item": "Motion to enter closed session to discuss personnel and litigation matters",
+     "outcome": "passed",
+     "start": 5267
+    }
+   ]
+  },
+  {
+   "id": "sw396331",
+   "source": "swagit",
+   "body": "Jackson City Council zoning meeting",
+   "title": "Zoning Meeting",
+   "date": "2026-08-17",
+   "duration": 3198,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/396331",
+   "agenda": "https://jacksonms.new.swagit.com/videos/396331/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-25T17:02:19.533Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 7340,
+   "indexed": true,
+   "summary": "The Council approved a conditional use permit for Tommy L. Smith's 7-to-12-resident senior independent living facility at 4825 North State Street after tabling it from July 20. It also approved rezonings at 720 North President Street for a professional office and at 800 East River Place for a 60-unit multifamily conversion of the former YMCA, plus a use permit for an extended-stay hotel at 5075 I-55 North. Item 4339 was tabled at Council President Hartley's request because Ward 5 has no planning board representation, over objections that the delay could expose the city to litigation. The Council also extended special exceptions and use permits for one year.",
+   "topics": [
+    {
+     "title": "Petition 4333: personal care facility, 4825 North State Street",
+     "start": 0,
+     "note": "Staff and the Planning Board recommended approval of a use permit for 7 to 12 non-medical residents; the item had been tabled from July 20."
+    },
+    {
+     "title": "Deputy City Attorney on repeated tabling",
+     "start": 300,
+     "note": "Carrie Johnson said Councilman Stokes had repeatedly requested tablings and that the body must decide zoning actions within time frames."
+    },
+    {
+     "title": "Motion to approve 4333",
+     "start": 420,
+     "note": "The conditional use permit for Tommy L. Smith was moved and seconded; the Planning Board voted 9-1 with no opposition letters."
+    },
+    {
+     "title": "Applicant Tommy Smith presentation",
+     "start": 510,
+     "note": "Smith described a senior independent living community with two meals daily and transportation, not a nursing or assisted living facility."
+    },
+    {
+     "title": "Questions on boarding house distinction and rates",
+     "start": 790,
+     "note": "Staff said transitional houses differ; Smith estimated rates of $1,500 to $3,000 including utilities and food, with double rooms possibly half."
+    },
+    {
+     "title": "Occupancy and site plan review",
+     "start": 930,
+     "note": "Staff said the 7-to-12 threshold requires a use permit and that traffic and occupancy will be reviewed at site plan review."
+    },
+    {
+     "title": "Council support and vote on 4333",
+     "start": 1000,
+     "note": "A councilman supported the project as low-stakes conditional use; the Council voted in favor and asked Smith to contact the neighborhood association."
+    },
+    {
+     "title": "Petition 4336: rezoning 720 North President Street",
+     "start": 1100,
+     "note": "Staff recommended rezoning from R5 to C1 for continued professional office use; the Planning Board voted 8-0."
+    },
+    {
+     "title": "Vote on 4336",
+     "start": 1280,
+     "note": "The ordinance granting Mississippi Business Alliance, Inc. the rezoning was moved, seconded and approved without discussion."
+    },
+    {
+     "title": "Petition 4337: rezoning 800 East River Place",
+     "start": 1320,
+     "note": "Staff recommended rezoning from I-1 to CMU-1 to convert a former recreational center to multifamily units; the Planning Board voted 8-0."
+    },
+    {
+     "title": "Gabriel Prada presentation",
+     "start": 1510,
+     "note": "Prada described 60 units in phase one and 100 later, plus Mississippi's first paddle courts, at the former YMCA site."
+    },
+    {
+     "title": "One Lake and site questions",
+     "start": 1610,
+     "note": "Prada said the project would proceed regardless of One Lake and would benefit from water views if it moves forward."
+    },
+    {
+     "title": "Council discussion and vote on 4337",
+     "start": 1680,
+     "note": "Members supported the investment in Ward 7 and noted the site's blight; the rezoning was approved."
+    },
+    {
+     "title": "Petition 4338: extended-stay hotel, 5075 I-55 North",
+     "start": 1920,
+     "note": "Staff recommended a use permit for Signature Management LLC with annual renewal and adequate security conditions."
+    },
+    {
+     "title": "Applicant questions on hotel conversion",
+     "start": 2160,
+     "note": "Ishley Guerrero said the property operated as a regular hotel and was remodeled with kitchenettes on two sides."
+    },
+    {
+     "title": "Sign ordinance and security conditions",
+     "start": 2280,
+     "note": "Staff said signs will be reviewed at site plan review and that security is a standard extended-stay condition."
+    },
+    {
+     "title": "Vote on 4338",
+     "start": 2390,
+     "note": "The Council approved the use permit with one abstention."
+    },
+    {
+     "title": "Item 4339 tabled over Ward 5 planning board vacancy",
+     "start": 2400,
+     "note": "Hartley moved to table because Ward 5 has no planning board representation; members debated litigation risk and business delay."
+    },
+    {
+     "title": "Vote to table 4339",
+     "start": 3120,
+     "note": "The Council voted to table the item; Hartley said he would seek another zoning meeting before the next regular one."
+    },
+    {
+     "title": "Special exceptions and use permit renewals",
+     "start": 3120,
+     "note": "The Council approved a one-year extension of special exceptions and use permits without discussion."
+    }
+   ],
+   "people": [
+    "Vernon Hartley",
+    "Tommy L. Smith",
+    "Carrie Johnson",
+    "Morgan Stokes",
+    "Gabriel Prada",
+    "Ishley Guerrero",
+    "Travis Crabtree",
+    "Terry Coleman",
+    "Kenneth I. Stokes",
+    "Kevin Parkinson",
+    "Ashby Foote"
+   ],
+   "money": [
+    "$1,500 to $3,000 estimated monthly rate for senior independent living, including utilities and food",
+    "Double rooms could cost half the single-room rate"
+   ],
+   "votes": [
+    {
+     "item": "Conditional use permit for Tommy L. Smith personal care facility at 4825 North State Street (4333)",
+     "outcome": "passed",
+     "start": 1060
+    },
+    {
+     "item": "Rezoning 720 North President Street from R5 to C1 for Mississippi Business Alliance (4336)",
+     "outcome": "passed",
+     "start": 1280
+    },
+    {
+     "item": "Rezoning 800 East River Place from I-1 to CMU-1 for DMG Real Estate Holdings (4337)",
+     "outcome": "passed",
+     "start": 1910
+    },
+    {
+     "item": "Use permit for extended-stay hotel at 5075 I-55 North (4338)",
+     "outcome": "passed",
+     "start": 2390
+    },
+    {
+     "item": "Tabling item 4339 due to Ward 5 planning board vacancy",
+     "outcome": "tabled",
+     "start": 3120
+    },
+    {
+     "item": "One-year extension of special exceptions and use permits",
+     "outcome": "passed",
+     "start": 3180
+    }
+   ]
+  },
+  {
+   "id": "sw396308",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-08-17",
+   "duration": 9936,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/396308",
+   "agenda": "https://jacksonms.new.swagit.com/videos/396308/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-25T17:00:51.821Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 22876,
+   "indexed": true,
+   "summary": "The Finance Committee heard the Planning and Economic Development budget request of $11.7 million, down from $12.6 million, and the Communications and Constituent Services request of $802,797, a 28.2% increase driven by moving PEG and other divisions into the general fund. Council members pressed on a projected $1.15 million shortfall in permit and license revenue, the $907,401 spent on blight removal versus only $12,000 collected, and the $4.9 million general fund contribution to JTRAN's $17.1 million budget. Members also raised concerns about the condition of the leased publications building, the relocation of constituent services out of City Hall, and the lack of a Comcast franchise agreement for PEG. The meeting recessed and reconvened, then adjourned with three members remaining to discuss personnel matters informally.",
+   "topics": [
+    {
+     "title": "Planning and Economic Development outcomes and goals",
+     "start": 62,
+     "note": "Director Angela Brown reported over 2,800 business licenses, 3,000-plus permits, 2,600 new code violations, and about $900,000 spent on blight removal for over 40 properties."
+    },
+    {
+     "title": "Permit and licensing processing times",
+     "start": 293,
+     "note": "Brown said permit processing ranges from 30 days to a year and a new customer success center on the first floor is piloting faster service."
+    },
+    {
+     "title": "Zoning ordinance modernization",
+     "start": 394,
+     "note": "Brown listed updating the aging zoning ordinance as a priority and said the department is partnering with JSU planning programs."
+    },
+    {
+     "title": "Code enforcement and blight elimination",
+     "start": 454,
+     "note": "Brown announced a volunteer code enforcement program and said blight elimination needs about $50 million, while the city invests about $1 million."
+    },
+    {
+     "title": "Housing and JTRAN grant funding",
+     "start": 518,
+     "note": "Brown cited a $2.8 million grant for bus benches and shelters and said HUD funding brings about $5 million into the region."
+    },
+    {
+     "title": "Workforce and economic development programs",
+     "start": 574,
+     "note": "Brown described the 5E programs, including 21 entrepreneurship trainees, five Kiva loans, and 3,300 businesses enrolled in the rewards program."
+    },
+    {
+     "title": "Planning department budget proposal",
+     "start": 769,
+     "note": "Brown presented an $11.7 million budget, later revised to $11.5 million, with $4.4 million for electric and power, about $3 million for JTRAN, and $2 million for salaries."
+    },
+    {
+     "title": "Permit and license revenue shortfall",
+     "start": 906,
+     "note": "Brown reported $1.63 million collected against a $2.78 million budget, a shortfall of about $1.15 million attributed to processing delays and staff changes."
+    },
+    {
+     "title": "JTRAN transit budget",
+     "start": 972,
+     "note": "Brown proposed a $17.1 million transit budget, down from $23 million, with $4.9 million in local general fund funding and $11.2 million in federal grants."
+    },
+    {
+     "title": "Foote questions capital maintenance and bus costs",
+     "start": 1037,
+     "note": "Foote asked for bus purchases to be broken out from maintenance and for federal versus city shares to be shown; Brown said the full bus cost is shown."
+    },
+    {
+     "title": "Street light billing and department placement",
+     "start": 1655,
+     "note": "Foote questioned why street lights sit in Planning, noted about $400,000 a month in energy costs, and suggested moving the line to Public Works."
+    },
+    {
+     "title": "Blight funding and collection rates",
+     "start": 2084,
+     "note": "Foote said $907,401 in blight spending is a Band-Aid and called for millions; Parkinson noted only $12,000 was collected against $900,000 spent."
+    },
+    {
+     "title": "Blight management plan and HUD relationship",
+     "start": 3560,
+     "note": "Members said a roughly 40-page blight management plan is nearly complete and will be handed to the executive branch and HUD; Brown said HUD relations are improving despite paybacks."
+    },
+    {
+     "title": "Bus purchases and fleet questions",
+     "start": 2462,
+     "note": "Staff said four more buses arrive in three to four weeks at about $200,000 city share each, or $800,000, and that the city has not bought buses since 2020."
+    },
+    {
+     "title": "Bus stop shelters and benches",
+     "start": 2822,
+     "note": "Staff said the $2.8 million grant will fund design and placement of benches and shelters over up to three years based on ridership and ADA access."
+    },
+    {
+     "title": "CAO comments on transit alternatives",
+     "start": 3143,
+     "note": "CAO Pieter Teeuwissen cited West Memphis's $2-per-ride door-to-door program and said Jackson should rethink its legacy bus system for the $4.9 million it contributes."
+    },
+    {
+     "title": "Parkinson comments on planning priorities",
+     "start": 4192,
+     "note": "Parkinson called for stop work orders, more surplus property disposal, higher code enforcement collections, and proactive site plan development for grocery stores."
+    },
+    {
+     "title": "Communications and Constituent Services budget",
+     "start": 4996,
+     "note": "Director Nic Lott requested $802,797, a 28.2% increase, saying the rise is structural from moving PEG and other divisions into the general fund, not new programs."
+    },
+    {
+     "title": "Publications building conditions",
+     "start": 5520,
+     "note": "Sheila Sheriff described standing water, electrical outages, raccoons, fleas, and flooding at the leased publications building and said equipment cannot all be plugged in."
+    },
+    {
+     "title": "Constituent services staffing and location",
+     "start": 6930,
+     "note": "Perlene Campbell said she is the only constituent services staffer, requested a full-time employee and a vehicle, and asked to return to City Hall from the Porter Building."
+    },
+    {
+     "title": "PEG network and Comcast franchise",
+     "start": 7302,
+     "note": "Kai Williams said PEG is off air, needs a studio and master control, and has never had a fully operational Comcast franchise agreement for public access funding."
+    },
+    {
+     "title": "311 Action Line",
+     "start": 7855,
+     "note": "Andy Boone reported call volumes have declined since Jackson Water took over water and sewer and requested a functional copier for the Porter Building."
+    },
+    {
+     "title": "Budget structure and staffing changes",
+     "start": 10040,
+     "note": "Lott said non-personnel spending is falling and the increase reflects moving PEG, Action Line, and marketing positions into the department; a new administrative assistant would cost $42,118."
+    },
+    {
+     "title": "Recess and adjournment",
+     "start": 8483,
+     "note": "The committee recessed until 1:45 p.m., reconvened at 1:48 p.m., and adjourned after three members remained to discuss personnel matters informally."
+    }
+   ],
+   "people": [
+    "Kevin Parkinson",
+    "Angela Brown",
+    "Ashby Foote",
+    "Vernon Hartley",
+    "Montyne Clay",
+    "Brian Grizzell",
+    "Lashia Brown-Thomas",
+    "Pieter Teeuwissen",
+    "Nic Lott",
+    "Sheila Sheriff",
+    "Perlene Campbell",
+    "Kai Williams",
+    "Andy Boone",
+    "Brendan Jackson",
+    "Christine Welch",
+    "Drew Martin",
+    "Shanekia Jordan",
+    "Samantha",
+    "Dr. Robbie Smith",
+    "Kether Stamps"
+   ],
+   "money": [
+    "$900,000 spent on blight removal for over 40 properties",
+    "$2.8 million grant for JTRAN bus benches and shelters",
+    "$280,000 in workforce program grants",
+    "$50 million estimated need for blight elimination",
+    "$1 million annual investment in blight elimination",
+    "$5 million brought into the region through HUD funding",
+    "$11.7 million proposed Planning and Economic Development budget, later revised to $11.5 million",
+    "$4.4 million for electric and power in the planning budget",
+    "about $3 million JTRAN appropriation in the planning budget",
+    "$2 million for salaries in the planning budget",
+    "$1.5 million for other budgeted items including demolition",
+    "$442,000 for professional services",
+    "$200,000 contribution to the folk festival",
+    "$230,000 for the OpenGov system",
+    "$2.78 million budgeted for permit and license revenue",
+    "$1.63 million collected in permit and license revenue",
+    "$1.15 million permit and license revenue shortfall",
+    "$17.1 million proposed JTRAN transit budget",
+    "$23 million JTRAN budget last year",
+    "$6.5 million decrease from bus purchases",
+    "$11.2 million in federal grants for JTRAN",
+    "$4.9 million in local general fund funding for JTRAN",
+    "$480,000 in fare revenue",
+    "$400,000 in state funding for JTRAN",
+    "$2 million for two buses, with about $400,000 city share",
+    "$800,000 city share for four additional buses",
+    "$907,401 invested in blight removal",
+    "$12,000 collected against $900,000 spent on code enforcement",
+    "$650,000 demolition allocation",
+    "$800,000 in HUD dollars for demolition cleanup",
+    "$12.6 million Planning and Economic Development budget last year",
+    "$802,797 proposed Communications and Constituent Services budget",
+    "$531,855 in base salaries for 11 positions",
+    "$61,118 for a director salary adjustment and one administrative assistant",
+    "$42,118 for the proposed administrative assistant position",
+    "$110,755 funded through the PEG fund",
+    "$10,000 annual WebCRD support cost",
+    "$400,000 a month in street light energy costs"
+   ],
+   "votes": [
+    {
+     "item": "Motion to recess the Finance Committee meeting until 1:45 p.m.",
+     "outcome": "passed",
+     "start": 8483
     }
    ]
   },

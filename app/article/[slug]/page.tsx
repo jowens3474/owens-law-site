@@ -1,3 +1,4 @@
+import { preloadArticleFont } from "@/app/components/preloadArticleFont";
 import { Fragment } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -12,8 +13,19 @@ import {
   isScheduledSlug,
   modifiedDateTime,
   publishedDateTime,
+  todayLocalIso,
 } from "@/lib/posts";
 import { linkify } from "@/lib/linkify";
+import {
+  BRIEF_STORIES_MAX,
+  KEEP_READING_MAX,
+  READ_NEXT_ENABLED,
+  READ_NEXT_PICKS,
+  pickBriefStories,
+  withoutSlugs,
+  pickRelated,
+} from "@/lib/related-picks";
+import TrackedLink from "@/app/components/TrackedLink";
 import { capNotFoundLife } from "@/lib/not-found-cap";
 import { site, categoryByName } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
@@ -25,10 +37,18 @@ import Timeline from "@/app/components/Timeline";
 import CategoryTag from "@/app/components/CategoryTag";
 import ArticleCard from "@/app/components/ArticleCard";
 import NewsletterSignup from "@/app/components/NewsletterSignup";
-import ReadingProgress from "@/app/components/ReadingProgress";
 import ShareBar from "@/app/components/ShareBar";
+import SummaryBox from "@/app/components/SummaryBox";
+import { buildSources } from "@/lib/sources";
+import { SUMMARIES, checkSummaries, summaryFor } from "@/lib/summaries";
 import { extractCitations } from "@/lib/citations";
 import { midSignupAfter } from "@/lib/mid-signup";
+import SocialSignupBar from "@/app/components/SocialSignupBar";
+import {
+  BRIEF_SIGNUP_ENABLED,
+  SOCIAL_BAR_ENABLED,
+  briefSignupAfter,
+} from "@/lib/signup-experiment";
 
 // Rebuilt on every deploy and otherwise served from cache. Each refresh is a
 // billed cache write on Vercel, and the daily automated commits redeploy the
@@ -38,6 +58,7 @@ import { midSignupAfter } from "@/lib/mid-signup";
 export const revalidate = false;
 
 export function generateStaticParams() {
+  checkSummaries(SUMMARIES, (s) => Boolean(getPostBySlug(s)) || isScheduledSlug(s));
   return getAllPosts().map((post) => ({ slug: post.slug }));
 }
 
@@ -127,6 +148,7 @@ export async function generateMetadata({
 export default async function ArticlePage({
   params,
 }: PageProps<"/article/[slug]">) {
+  preloadArticleFont();
   const { slug } = await params;
   const post = getPostBySlug(slug);
   if (!post) {
@@ -135,6 +157,29 @@ export default async function ArticlePage({
   }
 
   const related = getRelatedPosts(post, 3);
+  // Read-next experiment (lib/related-picks.ts); null renders production as is.
+  const today = todayLocalIso();
+  const allPosts = getAllPosts();
+  const isMorningBrief = post.tags?.includes("morning-brief") ?? false;
+  const picks = READ_NEXT_ENABLED
+    ? pickRelated(
+        post,
+        allPosts,
+        isMorningBrief ? BRIEF_STORIES_MAX + KEEP_READING_MAX : READ_NEXT_PICKS,
+        today,
+      )
+    : null;
+  // Briefs list their latest full stories separately; Keep Reading skips those.
+  const briefStories =
+    READ_NEXT_ENABLED && isMorningBrief
+      ? pickBriefStories(post, allPosts, BRIEF_STORIES_MAX, today)
+      : [];
+  // Briefs show no Read-next card, so their list starts at the first pick.
+  const keepReading = picks
+    ? isMorningBrief
+      ? withoutSlugs(picks, briefStories, KEEP_READING_MAX)
+      : picks.slice(1, 1 + KEEP_READING_MAX)
+    : related;
   // Where the compact newsletter box goes in this story, if anywhere.
   const signupAfter = midSignupAfter(post.body);
 
@@ -164,6 +209,13 @@ export default async function ArticlePage({
   };
 
   const brief = isBrief(post);
+  const typeLabel = brief ? "Morning Brief" : post.tags?.includes("explainer") ? "Explainer" : "News";
+  const summary = brief ? null : summaryFor(post.slug);
+  const sources = buildSources(
+    post.body.flatMap((para) => linkify(para).flatMap((s) => (s.href ? [s.href] : []))),
+    extractCitations(post),
+    new URL(absoluteUrl("/")).hostname,
+  );
   // Wide 16:9 first (Google wants >=1200px wide), then square; a real photo
   // replaces both.
   const articleImages = post.image
@@ -207,7 +259,6 @@ export default async function ArticlePage({
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-8">
-      <ReadingProgress targetId="story" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
@@ -226,40 +277,45 @@ export default async function ArticlePage({
 
       <article id="story">
         <header>
-          <h1 className="text-balance font-serif text-4xl font-bold leading-[1.05] tracking-tight text-ink sm:text-5xl md:text-[3.4rem]">
+          <p className="mb-2 font-sans text-xs font-bold uppercase tracking-widest text-crimson">{typeLabel}</p>
+          <h1 className="text-balance font-serif text-3xl font-bold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[3.25rem]">
             {post.title}
           </h1>
           <p className="mt-4 font-sans text-lg leading-relaxed text-muted sm:text-[19px]">
             {post.dek}
           </p>
-          <div className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 border-y border-rule py-4 font-sans text-[13px]">
-            <span className="font-bold">By {post.author}</span>
-            <span className="text-muted">·</span>
-            <span className="text-muted">
-              Edited by{" "}
-              <Link
-                href={site.editor.path}
-                rel="author"
-                className="font-semibold text-ink hover:text-crimson"
-              >
-                {site.editor.name}
-              </Link>
-            </span>
-            <span className="text-muted">·</span>
-            <time dateTime={publishedDateTime(post)} className="text-muted">
-              {formatDate(post.date)}
-            </time>
-            {post.updated && post.updated !== post.date && (
-              <>
-                <span className="text-muted">·</span>
-                <span className="text-muted">
-                  Updated{" "}
-                  <time dateTime={post.updated}>{formatDate(post.updated)}</time>
-                </span>
-              </>
-            )}
-            <span className="text-muted">·</span>
-            <span className="text-muted">{readingTime(post)} min read</span>
+          <div className="mt-5 flex flex-col gap-y-1 border-y border-rule py-4 font-sans text-[13px] sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-2">
+            <div className="flex flex-wrap items-center gap-x-2">
+              <span className="font-bold">By {post.author}</span>
+              <span className="text-muted">·</span>
+              <span className="text-muted">
+                Edited by{" "}
+                <Link
+                  href={site.editor.path}
+                  rel="author"
+                  className="font-semibold text-ink hover:text-crimson"
+                >
+                  {site.editor.name}
+                </Link>
+              </span>
+            </div>
+            <span className="hidden text-muted sm:inline">·</span>
+            <div className="flex flex-wrap items-center gap-x-2">
+              <time dateTime={publishedDateTime(post)} className="text-muted">
+                {formatDate(post.date)}
+              </time>
+              {post.updated && post.updated !== post.date && (
+                <>
+                  <span className="text-muted">·</span>
+                  <span className="text-muted">
+                    Updated{" "}
+                    <time dateTime={post.updated}>{formatDate(post.updated)}</time>
+                  </span>
+                </>
+              )}
+              <span className="text-muted">·</span>
+              <span className="text-muted">{readingTime(post)} min read</span>
+            </div>
           </div>
         </header>
 
@@ -272,6 +328,8 @@ export default async function ArticlePage({
           />
         )}
 
+        {summary && <SummaryBox summary={summary} checkedLabel={formatDate(summary.checked)} />}
+
         {post.tags?.includes("morning-brief") ? (
           <ol className="mt-10 space-y-10">
             {post.body.map((para, i) => {
@@ -280,7 +338,8 @@ export default async function ArticlePage({
                 sep > 0 && sep < 100 ? para.slice(0, sep) : `Item ${i + 1}`;
               const body = sep > 0 && sep < 100 ? para.slice(sep + 2) : para;
               return (
-                <li key={i} className="grid gap-4 sm:grid-cols-[60px_1fr]">
+                <Fragment key={i}>
+                <li className="grid gap-4 sm:grid-cols-[60px_1fr]">
                   <span
                     aria-hidden
                     className="font-serif text-5xl font-bold leading-none text-muted sm:text-6xl"
@@ -302,6 +361,13 @@ export default async function ArticlePage({
                     />
                   )}
                 </li>
+                {BRIEF_SIGNUP_ENABLED &&
+                  i + 1 === briefSignupAfter(post.body.length) && (
+                    <li className="list-none">
+                      <NewsletterSignup variant="inline" placement="brief_middle" />
+                    </li>
+                  )}
+                </Fragment>
               );
             })}
           </ol>
@@ -320,42 +386,93 @@ export default async function ArticlePage({
           </div>
         )}
 
+        {briefStories.length > 0 && (
+          <section className="mt-12 border-t border-ink pt-4">
+            <h2 className="font-sans text-xs font-bold uppercase tracking-widest text-ink">
+              Latest full stories
+            </h2>
+            <ul>
+              {briefStories.map((p) => (
+                <li key={p.slug} className="border-t border-rule py-3 first:border-t-0">
+                  <TrackedLink
+                    href={`/article/${p.slug}`}
+                    placement="brief_stories"
+                    slug={p.slug}
+                    className="headline-link font-serif text-lg font-bold leading-snug"
+                  >
+                    {p.title}
+                  </TrackedLink>
+                  <p className="mt-1 font-sans text-xs uppercase tracking-wider text-muted">
+                    {formatDate(p.date)}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {post.timeline && <Timeline sections={post.timeline} />}
 
-        {(() => {
-          const citations = extractCitations(post);
-          if (citations.length === 0) return null;
-          return (
-            <aside className="mt-8 border-t border-rule pt-4">
-              <p className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">
-                Sources cited in this article
-              </p>
-              <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1 font-sans text-sm text-muted">
-                {citations.map((c, i) => (
-                  <li key={c.name}>
-                    {c.url ? (
-                      <a
-                        href={c.url}
-                        target="_blank"
-                        rel={EXTERNAL_REL}
-                        className="hover:text-crimson"
-                      >
-                        {c.name}
-                      </a>
-                    ) : (
-                      <span>{c.name}</span>
-                    )}
-                    {i < citations.length - 1 && (
-                      <span aria-hidden className="ml-3">
-                        ·
-                      </span>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </aside>
-          );
-        })()}
+        {picks && !isMorningBrief && picks[0] && (
+          <aside aria-label="Read next" className="mt-10 border border-rule p-5">
+            <p className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">
+              Read next
+            </p>
+            <TrackedLink
+              href={`/article/${picks[0].slug}`}
+              placement="read_next"
+              slug={picks[0].slug}
+              className="mt-2 inline-block font-serif text-lg font-bold hover:text-crimson"
+            >
+              {picks[0].title}
+            </TrackedLink>
+            <p className="mt-1 font-sans text-sm text-muted">{picks[0].dek}</p>
+          </aside>
+        )}
+
+        {keepReading.length > 0 && (
+          <section className="mt-10 border border-rule p-6">
+            <h2 className="mb-2 border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink">
+              Keep Reading
+            </h2>
+            <div>
+              {keepReading.map((p) => (
+                <ArticleCard
+                  key={p.slug}
+                  post={p}
+                  variant="row"
+                  placement={picks ? "keep_reading" : undefined}
+                />
+              ))}
+            </div>
+          </section>
+        )}
+
+        {sources.length > 0 && (
+          <aside className="mt-8 border-t border-rule pt-4">
+            <h2 className="font-sans text-xs font-bold uppercase tracking-widest text-crimson">
+              Sources and documents
+            </h2>
+            <ul className="mt-2 space-y-1 font-sans text-sm text-muted">
+              {sources.map((s) => (
+                <li key={s.key}>
+                  {s.href ? (
+                    <a
+                      href={s.href}
+                      target="_blank"
+                      rel={EXTERNAL_REL}
+                      className="break-words underline hover:text-crimson"
+                    >
+                      {s.label}
+                    </a>
+                  ) : (
+                    <span>{s.label}</span>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </aside>
+        )}
 
         {post.note && (
           <p className="mt-8 border-t border-rule pt-4 font-sans text-sm text-muted">
@@ -437,18 +554,8 @@ export default async function ArticlePage({
         <NewsletterSignup variant="block" placement="article-end" />
       </div>
 
-      {related.length > 0 && (
-        <section className="mt-14 border border-rule p-6">
-          <h2 className="mb-2 border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink">
-            Keep Reading
-          </h2>
-          <div>
-            {related.map((p) => (
-              <ArticleCard key={p.slug} post={p} variant="row" />
-            ))}
-          </div>
-        </section>
-      )}
+      {/* Last in the page so its spacer keeps the bar off the final content. */}
+      {SOCIAL_BAR_ENABLED && <SocialSignupBar />}
     </div>
   );
 }

@@ -17,6 +17,13 @@ type Status = "idle" | "pending" | "success" | "error";
 // good sign-up into an error message.
 function reportSignup(placement: string) {
   try {
+    // Remembers on this device that the reader subscribed, so the Facebook
+    // bar (SocialSignupBar) stops asking. Kept apart from the counting below.
+    window.localStorage.setItem("jw_subscribed", "1");
+  } catch {
+    // Storage may be blocked; the sign-up itself still succeeded.
+  }
+  try {
     const w = window as unknown as { dataLayer?: unknown };
     if (!Array.isArray(w.dataLayer)) return;
     const suffix = placement.toLowerCase().replace(/[^a-z0-9]+/g, "_");
@@ -26,7 +33,7 @@ function reportSignup(placement: string) {
   }
 }
 
-function useSubscribe(successMessage: string, placement: string) {
+export function useSubscribe(successMessage: string, placement: string) {
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
   const [email, setEmail] = useState("");

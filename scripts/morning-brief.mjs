@@ -16,6 +16,7 @@ import { pingIndexNow } from "./lib/indexnow.mjs";
 import { MISSION_PROMPT } from "./lib/mission.mjs";
 import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
 import { commitHeld, verifyDraft } from "./lib/verify/desk.mjs";
+import { pushBriefWithRetry } from "./lib/push-brief-retry.mjs";
 
 const POSTS_FILE = "lib/posts.ts";
 // Pages fetch_url read successfully: the source list the verification gate checks.
@@ -551,7 +552,7 @@ ${brief.body.map((p) => `      ${JSON.stringify(p)},`).join("\n")}
   // Pass the message on stdin: headlines contain $ and quotes that a shell
   // would otherwise expand or break on.
   execSync("git commit -F -", { input: commitMsg, stdio: ["pipe", "inherit", "inherit"] });
-  execSync(`git push origin HEAD:main`, { stdio: "inherit" });
+  pushBriefWithRetry({ slug: brief.slug, articleObj, files: [POSTS_FILE, ...verification.files], commitMsg });
 
   await pingIndexNow([
     `https://www.thejacksonwire.com/article/${brief.slug}`,
@@ -562,6 +563,8 @@ ${brief.body.map((p) => `      ${JSON.stringify(p)},`).join("\n")}
 
   console.log(`[brief] Published "${brief.title}".`);
 }
+
+
 
 main().catch((err) => {
   console.error("[brief] FAILED:", err?.message || err);

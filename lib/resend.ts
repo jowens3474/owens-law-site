@@ -112,8 +112,10 @@ export async function getContactStatus(audienceId: string, email: string): Promi
 export async function sendEmailStatus(
   msg: { from: string; to: string | string[]; subject: string; text: string; html?: string },
   idempotencyKey?: string,
+  signal?: AbortSignal,
 ): Promise<{ ok: boolean; status: number }> {
   const r = await call("/emails", {
+    signal,
     method: "POST",
     headers: idempotencyKey ? { "Idempotency-Key": idempotencyKey } : {},
     body: JSON.stringify(msg),

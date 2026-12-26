@@ -20,6 +20,7 @@ export const site = {
   // changes.
   name: "The Jackson Wire",
   shortName: "Jackson Wire",
+  owner: "Jackson Wire Partnership",
   url: "https://www.thejacksonwire.com",
   tagline: "Business, economics, and what is coming next in Jackson.",
   description:

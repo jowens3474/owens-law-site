@@ -66,11 +66,12 @@ export async function POST(req: Request) {
     },
     {
       lookupStatus: getContactStatus,
-      sendWelcome: (to) => {
+      sendWelcome: (to, audienceId, signal) => {
         const { from, subject, html, text } = buildWelcomeEmail();
         return sendEmailStatus(
           { from, to, subject, html, text },
-          welcomeIdempotencyKey(to),
+          welcomeIdempotencyKey(audienceId, to),
+          signal,
         );
       },
     },

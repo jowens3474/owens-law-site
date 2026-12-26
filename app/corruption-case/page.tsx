@@ -372,7 +372,7 @@ export default function CorruptionCasePage() {
                         y1="10"
                         x2="90"
                         y2="90"
-                        stroke="#a80000"
+                        stroke="var(--color-crimson)"
                         strokeWidth="5"
                         strokeLinecap="round"
                       />
@@ -381,12 +381,12 @@ export default function CorruptionCasePage() {
                         y1="10"
                         x2="10"
                         y2="90"
-                        stroke="#a80000"
+                        stroke="var(--color-crimson)"
                         strokeWidth="5"
                         strokeLinecap="round"
                       />
                     </svg>
-                    <span className="absolute bottom-0 left-0 right-0 bg-[#a80000] px-2 py-1 text-center font-sans text-xs font-bold uppercase tracking-widest text-white">
+                    <span className="absolute bottom-0 left-0 right-0 bg-crimson px-2 py-1 text-center font-sans text-xs font-bold uppercase tracking-widest text-newsprint">
                       Pleaded Guilty
                     </span>
                   </>

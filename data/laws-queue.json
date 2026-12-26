@@ -1,55 +1,5 @@
 [
   {
-    "bill": "SB 2322",
-    "hint": "Driver's licenses: licenses must show sex recorded at birth; lawfully present noncitizens can get a license marked as such that expires with lawful presence; out-of-state licenses issued without proof of lawful presence are invalid in Mississippi and officers must cite and refer to ICE; veteran marker; Social Security number linked. Sponsor Sen. Angela Burks Hill. Approved April 8, 2026, effective July 1, 2026. Companion to SB 2114, already explained on the site, and HB 538.",
-    "sources": [
-      "https://policyrisk.com/state-bill/MS-SB2322-2026",
-      "https://www.starherald.net/new-mississippi-laws-aimed-curbing-illegal-immigration-could-face-challenges-aclu-69e03b22eb06b"
-    ],
-    "attempts": 2,
-    "lastError": "entry is too long (936 words; aim for 450 to 800)"
-  },
-  {
-    "bill": "HB 1944",
-    "hint": "Children's Promise Act expansion: raises the cap on tax credits for donations to private schools and other eligible organizations from $18 million to $24 million beginning in 2027 and creates a set-aside for special-purpose schools. The only school choice measure that passed in 2026. Effective Jan. 1, 2026.",
-    "sources": [
-      "https://www.mississippifirst.org/2026-legislative-session-review/",
-      "https://desotocountynews.com/mississippi-news/what-lived-and-died-in-the-2026-mississippi-legislative-session/"
-    ],
-    "attempts": 2,
-    "lastError": "oneSentence must be one sentence of 8 to 30 words; entry is too long (877 words; aim for 450 to 800)"
-  },
-  {
-    "bill": "HB 1622",
-    "hint": "Small Community Hospital Pilot: hospitals in counties with no town over 15,000 people or in the Delta can add services or one new facility within five miles without a certificate of need; up to eight dialysis facilities statewide; geriatric psychiatric unit licenses; Humphreys and Issaquena counties exempt entirely; losing appellants pay fees; apply by June 30, 2027. About 55 hospitals qualify. Sponsor Rep. Sam Creekmore. Approved March 23, 2026. HB 3, already explained on the site, is the companion.",
-    "sources": [
-      "https://policyrisk.com/state-bill/MS-HB1622-2026",
-      "https://desotocountynews.com/mississippi-news/mississippi-governor-signs-law-to-ease-rural-hospital-service-expansions/",
-      "https://ourtupelo.com/governor-signs-bill-for-hospital-improvements-as-lawmakers-work-to-boost-rural-facilities/"
-    ],
-    "attempts": 1,
-    "lastError": "entry is too long (910 words; aim for 450 to 800)"
-  },
-  {
-    "bill": "HB 1224",
-    "hint": "Mississippi Keeping Kids Safe Online Act: social media safety curriculum from the Department of Education, limits on features interactive computer services offer minors. Effective July 1, 2026.",
-    "sources": [
-      "https://magnoliatribune.com/2026/06/29/from-teacher-pay-to-illegal-immigration-new-laws-set-to-take-effect-in-mississippi/"
-    ],
-    "attempts": 1,
-    "lastError": "no publishable entry produced"
-  },
-  {
-    "bill": "HB 538",
-    "hint": "Requires state and local agencies and public colleges to cooperate with federal immigration enforcement and honor ICE detainers; bans sanctuary policies; the attorney general can sue to force compliance. Sponsor Rep. Lee Yancey. Approved April 8, 2026, effective July 1, 2026. Companion to SB 2114, already explained on the site.",
-    "sources": [
-      "https://www.starherald.net/new-mississippi-laws-aimed-curbing-illegal-immigration-could-face-challenges-aclu-69e03b22eb06b",
-      "https://magnoliatribune.com/2026/06/29/from-teacher-pay-to-illegal-immigration-new-laws-set-to-take-effect-in-mississippi/"
-    ],
-    "attempts": 1,
-    "lastError": "entry is too long (862 words; aim for 450 to 800)"
-  },
-  {
     "bill": "HB 1625",
     "hint": "Crypto kiosk rules: operators need a Money Transmission Modernization Act license, cannot call kiosks ATMs, must post fraud warnings. Effective July 1, 2026.",
     "sources": [
@@ -102,5 +52,15 @@
     ],
     "attempts": 2,
     "lastError": "no publishable entry produced"
+  },
+  {
+    "bill": "HB 538",
+    "hint": "Requires state and local agencies and public colleges to cooperate with federal immigration enforcement and honor ICE detainers; bans sanctuary policies; the attorney general can sue to force compliance. Sponsor Rep. Lee Yancey. Approved April 8, 2026, effective July 1, 2026. Companion to SB 2114, already explained on the site.",
+    "sources": [
+      "https://www.starherald.net/new-mississippi-laws-aimed-curbing-illegal-immigration-could-face-challenges-aclu-69e03b22eb06b",
+      "https://magnoliatribune.com/2026/06/29/from-teacher-pay-to-illegal-immigration-new-laws-set-to-take-effect-in-mississippi/"
+    ],
+    "attempts": 2,
+    "lastError": "whatsBehindIt: a paragraph has 5 sentences (limit 4)"
   }
 ]

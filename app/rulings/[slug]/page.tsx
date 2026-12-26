@@ -1,3 +1,4 @@
+import { preloadArticleFont } from "@/app/components/preloadArticleFont";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -16,7 +17,6 @@ import { capNotFoundLife } from "@/lib/not-found-cap";
 import { site } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
 import EntrySection from "@/app/components/EntrySection";
-import ReadingProgress from "@/app/components/ReadingProgress";
 import ShareBar from "@/app/components/ShareBar";
 
 // Rebuilt on every deploy and otherwise served from cache. Each refresh is a
@@ -64,6 +64,7 @@ export async function generateMetadata({
 }
 
 export default async function RulingPage({ params }: PageProps<"/rulings/[slug]">) {
+  preloadArticleFont();
   const { slug } = await params;
   const ruling = getRulingBySlug(slug);
   if (!ruling) {
@@ -103,7 +104,6 @@ export default async function RulingPage({ params }: PageProps<"/rulings/[slug]"
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-8">
-      <ReadingProgress targetId="ruling" />
       {/* Escape "<" so no text in an entry can close the script tag early
           (the Next.js JSON-LD guide). */}
       <script

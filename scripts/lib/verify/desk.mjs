@@ -130,6 +130,10 @@ export async function verifyDraft({ desk, post, fetchedUrls, env = process.env, 
     sources,
     record,
     error,
+    // Why the last verifier call failed (status, error type and code, whether
+    // the provider returned failed_generation, a redacted message). Never the
+    // failed_generation content. Absent when no call failed.
+    ...(usage?.failures > 0 && model?.lastError ? { modelError: model.lastError } : {}),
     usage,
     estUsd,
   };
