@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "entergy-traceview-ridgeland-air-permit-madison-county-power-station",
+    title: "Entergy's Traceview Power Station in Ridgeland Has an Air Permit. Its Water Permit Is Still a Draft.",
+    seoTitle: "Entergy Traceview: air permit issued, water permit pending",
+    dek: "MDEQ records show a PSD air permit issued Oct. 14 for Entergy Mississippi's Traceview Advanced Power Station on County Line Road, with construction coverage running to Jan. 31 and a pretreatment application still in draft.",
+    category: "Development",
+    categories: ["Business","Economy"],
+    tags: ["pipeline","data-centers"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-27",
+    publishedAt: "2026-12-27T18:39:56.370Z",
+    views: 0,
+    body: [
+      "Entergy Mississippi holds a federal-class air permit for a power station on West County Line Road in Ridgeland. The Mississippi Department of Environmental Quality's enSearch Online database lists Air-Construction PSD permit 1720-00100 as issued Oct. 14, 2026, for the Traceview Advanced Power Station, at 1972 W County Line Road, 39157.",
+      "The same MDEQ record shows the project is not finished with permitting. A water pretreatment application, MSP092492, was logged Oct. 15 with the status \"Send Draft Permit to Facility.\" That is the step before a draft reaches public notice, and the database shows no notice yet. The mailing address on the file is 2107 Research Forest Drive, T-LFN-6, The Woodlands, Texas 77380.",
+      "Construction coverage on the site runs on a short clock. General permit MSR109619, first issued Aug. 11, 2025 under the earlier name Madison County Advanced Power Station, was modified May 7, 2026 and again Nov. 16, 2026, and its coverage end date is Jan. 31, 2027. A second general permit, MSR109942, was issued Aug. 24, 2026 and also ends Jan. 31, 2027. A separate Green Acres Substation coverage under MSR109619 carries the same Jan. 31 end date.",
+      "The file also shows a second construction front. An asphalt general permit modification under MSR109942 was marked administratively complete Nov. 6, 2026, with the notation that the notice of intent was reviewed by MDEQ staff. Asphalt coverage at a generating site usually means on-site paving and access work rather than a finished plant.",
+      "Read the dates together and the sequence is tight: air permit in October, pretreatment still in draft in October, two construction general permits expiring the last day of January. The MDEQ database does not show the plant's generating capacity, its cost, or who is paying for it, and it does not name an end user for the power.",
+      "That last gap is the question worth asking. MDEQ's air permit manager for the file is Jeffrey Bland, listed at (601) 961-5112, and the stormwater compliance manager is Sara Beasley at (601) 961-5283. Neither the permit record nor the department's public database identifies the customer the Traceview output is meant to serve, and Entergy has not said so in anything MDEQ has posted.",
+      "What's next: the pretreatment application MSP092492 is the next document to watch. When MDEQ moves it from draft to public notice, the notice carries a comment window and a place to file objections, and the enSearch record for AI 89056 is where the status changes first. The other date is Jan. 31, 2027, when the MSR109619 and MSR109942 construction coverages lapse unless they are extended again; a third modification would be the clearest public signal that site work is continuing into the spring.",
+    ],
+  },
+  {
     slug: "morning-brief-2026-12-27",
     title: "Morning Brief: Dec 27 · Downtown's $10.6 Million Assessment Lands on the Dec 29 Agenda",
     dek: "Downtown property owners approved a 10-year, $10.6 million Business Improvement District by more than 90% of weighted votes, and the Jackson City Council is set to certify the result Dec. 29.",
