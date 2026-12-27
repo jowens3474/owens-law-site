@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-27",
+    title: "Morning Brief: Dec 27 · Downtown's $10.6 Million Assessment Lands on the Dec 29 Agenda",
+    dek: "Downtown property owners approved a 10-year, $10.6 million Business Improvement District by more than 90% of weighted votes, and the Jackson City Council is set to certify the result Dec. 29.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-27",
+    publishedAt: "2026-12-27T17:26:41.870Z",
+    views: 0,
+    body: [
+      "Downtown BID heads to Dec 29 certification: Downtown Jackson property owners voted better than 90% of weighted ballots to reauthorize the Business Improvement District, clearing the way for about $10.6 million in downtown spending through 2036, the Clarion Ledger reported Dec. 17. Ballots were counted Dec. 16 at the Municipal Clerk's Office, and Downtown Jackson Partners President Liz Brister told the Clarion Ledger the final step is certification at the Jackson City Council's Dec. 29 meeting. The district takes effect Jan. 1, 2027. Owners of non-tax-exempt land and buildings downtown pay 11 cents per gross square foot, about $1.06 million a year. Economic development and landscaping and maintenance each get roughly 25% of the budget, public safety and marketing about 15% each.",
+      "Nissan's $651 million Canton expansion adds 548 jobs: Nissan North America will invest $651 million in its Canton assembly plant and add 548 jobs by 2030, the Mississippi Development Authority announced Dec. 11. More than $650 million of that buys equipment for a new family of five frame-based Nissan and INFINITI models, including the all-new Xterra. MDA is assisting with equipment installation, infrastructure and the Mississippi Flexible Tax Incentive program; Madison County and AccelerateMS are also assisting. The announcement does not put a dollar figure on the state and county incentives. Madison County supervisors president Gerald Steen said the board will keep working to make the county ready for what comes next.",
+      "CoreWeave's $6.1 billion Ellisville bet: CoreWeave plans a 140-megawatt AI data center in Ellisville and more than $6.1 billion in phased investment tied to project milestones, MDA announced Dec. 21. The project is expected to create 40 full-time jobs and about 1,100 skilled trades jobs at peak construction, and to generate more than $300 million in local tax revenue in its first 10 years. MDA is assisting through its Data Center Incentive, a sales and use tax exemption for computing and software equipment. CoreWeave also pledged $20 million over 10 years in a community benefits agreement for Jones County. Mississippi Power CEO Pedro Cherry said large customers should pay their share of the investments required to serve them.",
+      "Metro gas falls to $3.02, diesel down 82 cents: The metro average for regular gasoline is $3.02 a gallon, down from $3.33 a month ago, WLBT reported Dec. 26. Diesel is $4.48, down 82 cents since November. The drop saves a driver about $5 on a standard fill, but gas still runs about 50 cents a gallon above this time last year. A trucker WLBT identified only as Craig, who drives a 300-gallon tank, said the relief is real but thin: \"It's still high.\" For operators pricing freight and deliveries into January, the diesel number matters more than the pump price most customers see, and it remains the higher of the two by $1.46 a gallon.",
+      "Fire department wants authority to tear down vacant houses: Jackson firefighters responded to roughly 45 vacant structure fires in November and December, an increase over last year, deputy fire chief Charles Felton told WLBT in a story published Dec. 26. Felton said Chief Resean Thomas and Mayor John Horhn are in the early stages of talks with Stewpot and the American Red Cross about shelter placements, and that the department wants authority to demolish abandoned properties when owners cannot be reached, possibly with its own dozer. A South Jackson resident across from a burned home told WLBT he had not heard of anyone spreading shelter information and wanted flyers citywide. The department's demolition request has no dollar figure attached yet.",
+    ],
+  },
+  {
     slug: "jackson-microtransit-rfp-50-dollar-copy-fee-90-day-bid-lock",
     title: "Jackson's Microtransit RFP Charges $50 for a Paper Copy and Locks Bids for 90 Days",
     seoTitle: "Jackson microtransit RFP: $50 paper copies, 90-day bid lock",
