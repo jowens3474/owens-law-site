@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-scouting-director-jake-sugarman-western-michigan-general-manager",
+    title: "Ole Miss Scouting Director Jake Sugarman Leaves for Western Michigan GM Job",
+    seoTitle: "Ole Miss: Jake Sugarman leaves for Western Michigan GM job",
+    dek: "Sugarman, hired by the Rebels last December, is set to become Western Michigan's general manager and reunite with Brian Kelly. Ole Miss is now rebuilding its personnel department with the portal opening Jan. 4.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-27",
+    publishedAt: "2026-12-27T18:48:31.349Z",
+    views: 0,
+    body: [
+      "Ole Miss director of scouting Jake Sugarman is leaving the Rebels to become the general manager at Western Michigan, a move reported by FootballScoop on Saturday and confirmed to Ole Miss On SI. The hiring has not been announced by Western Michigan, so it remains a reported move rather than a completed one.",
+      "Sugarman, 24, was hired by Ole Miss last December and will become one of the youngest general managers in FBS, according to Ole Miss On SI. The Chanhassen, Minnesota native is set to be Western Michigan's third general manager, following Zach Grant (2021-2022) and Zach Kramme (2026), per the same report.",
+      "The move reunites Sugarman with new Western Michigan head coach Brian Kelly. The two worked together at LSU from July 2024 to June 2025, and Sugarman led scouting and high school relations at UCLA during the 2025 season before landing in Oxford. Saturday Down South noted his earlier stops at UCLA and Arizona State and internships with four NFL organizations.",
+      "The timing matters more than the title. The NCAA transfer portal opens Jan. 4, and Ole Miss is now searching for a scouting director while it also works to fill a general manager vacancy, an offensive coordinator, a quarterbacks coach and a director of recruiting, Ole Miss On SI reported. Saturday Down South reported that general manager Austin Thomas is also reportedly headed to North Carolina.",
+      "That is a lot of turnover in the personnel department for a program that has leaned on roster retention. Ole Miss On SI reported that the Rebels have avoided significant transfer portal departures this cycle, and that players who are moving on to the NFL Draft are still competing in the bowl game. The scouting operation that identifies and evaluates replacements is the part being rebuilt right now.",
+      "It is unclear whether Sugarman's replacement will be an internal or external hire, according to Ole Miss On SI. Earlier this month the Rebels hired Tosh Lupoi as defensive playcaller after Pete Golding made clear he would no longer call the defense, the outlet reported.",
+      "The football staff changes are happening while the season is still going. No. 21 Ole Miss (8-4) plays No. 12 USC in the Las Vegas Bowl on New Year's Eve, and offensive coordinator John David Baker, who was hired at Baylor, will call the offense in that game. Golding said the players were adamant about keeping Baker in the role. \"He was one that was very adamant on finishing what he started the right way for our players,\" Golding said, according to Ole Miss On SI.",
+      "What's next: Ole Miss faces USC in the Las Vegas Bowl on Thursday, Dec. 31, at 2:45 p.m. Central at Allegiant Stadium, with ESPN televising. The portal opens Jan. 4, when the rebuilt personnel staff will be tested for the first time.",
+    ],
+  },
+  {
     slug: "entergy-traceview-ridgeland-air-permit-madison-county-power-station",
     title: "Entergy's Traceview Power Station in Ridgeland Has an Air Permit. Its Water Permit Is Still a Draft.",
     seoTitle: "Entergy Traceview: air permit issued, water permit pending",
