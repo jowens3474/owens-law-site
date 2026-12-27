@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:05:39.562Z",
+ "updated": "2026-12-27T16:49:44.154Z",
  "meetings": [
   {
    "id": "sw413214",
@@ -6889,6 +6889,471 @@
      "item": "Motion to go into closed session to discuss personnel",
      "outcome": "passed",
      "start": 14171
+    }
+   ]
+  },
+  {
+   "id": "sw396042",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-08-12",
+   "duration": 6371,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/396042",
+   "agenda": "https://jacksonms.new.swagit.com/videos/396042/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-27T16:47:22.366Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 14514,
+   "indexed": true,
+   "summary": "The Finance Committee heard the Communications and Constituent Services budget presentation but voted 3-0-1 to postpone it after members found the org chart and personnel figures inconsistent, with staff working under departments other than the ones paying them. The committee then heard Information Technology, where Director Nathan Slater reported a $1.3 million telephone overpayment being pursued for recovery, a $1 million Homeland Security grant, and requests for salary increases and $75,000 for AI hardware and software not in the proposed budget. Members pressed IT on a $46,000 franchise administrator position and on cable companies' unpaid franchise fees, with a contingency contract at 30% under consideration. The committee declined to enter executive session and adjourned.",
+   "topics": [
+    {
+     "title": "Call to order and agenda",
+     "start": 0,
+     "note": "Chair Kevin Parkinson opened the 3:02 p.m. meeting with two presentations scheduled: Information Technology, and Constituent Services and Communications."
+    },
+    {
+     "title": "Communications department structure and vehicles",
+     "start": 49,
+     "note": "Nic Lott presented the department's four divisions; PEG has three vehicles on inventory but only one operable 2005 vehicle."
+    },
+    {
+     "title": "Vehicle surplus and deadline process",
+     "start": 425,
+     "note": "Members and the CAO said vehicles must be declared surplus by council after the garage puts repair costs in writing and internal audit prepares paperwork."
+    },
+    {
+     "title": "Constituent Services staffing and vehicle",
+     "start": 710,
+     "note": "Pearl Campbell is the only Constituent Services employee, uses her personal vehicle, and lost her city vehicle when the Police Department reclaimed it."
+    },
+    {
+     "title": "Personnel services increase explained",
+     "start": 1057,
+     "note": "Budget manager Brandon Jackson said the rise from $498,813 to $729,554 reflects moving PEG, Action Line and marketing into the department plus fringes."
+    },
+    {
+     "title": "Director salary range question",
+     "start": 1432,
+     "note": "Members questioned a proposed $90,000 communications director salary above the current $88,000 maximum; administration has asked for an ordinance to change the range."
+    },
+    {
+     "title": "Org chart and budget alignment concerns",
+     "start": 1587,
+     "note": "Parkinson and Grizzell noted the org chart totals about $531,855 while the proposal is $729,554, and asked for an updated chart with positions, funding sources and vehicles."
+    },
+    {
+     "title": "Constituent Services at council meetings",
+     "start": 1866,
+     "note": "Foote suggested a Constituent Services staffer be stationed near the podium during public comments; Lott said Campbell already attends and follows up."
+    },
+    {
+     "title": "Motion to postpone Communications hearing",
+     "start": 2294,
+     "note": "Grizzell moved to suspend the Communications and Constituent Services hearing until better prepared; the motion carried 3-0-1 with one abstention."
+    },
+    {
+     "title": "Rescheduling and cross-department staffing",
+     "start": 2471,
+     "note": "Members discussed rescheduling for Monday and asked administration to identify other staff billed to one department but working in another."
+    },
+    {
+     "title": "IT FY27 focus areas",
+     "start": 2839,
+     "note": "Nathan Slater outlined cybersecurity, infrastructure modernization, cost reduction, staffing recruitment, facility upgrades and grant pursuit."
+    },
+    {
+     "title": "Cybersecurity and hosted systems",
+     "start": 3024,
+     "note": "Slater said cybersecurity is his top concern and that accounting and municipal systems are hosted and backed up by cloud providers."
+    },
+    {
+     "title": "Duplicate telephone provider payments",
+     "start": 3119,
+     "note": "Slater said the city paid two providers about $30,000 a month each for the same service and is seeking refunds and rebates."
+    },
+    {
+     "title": "IT service delivery and disaster recovery",
+     "start": 3194,
+     "note": "IT supports about 54 locations; a disaster recovery plan and a failover agreement with Jackson State are in progress."
+    },
+    {
+     "title": "Hardware lifecycle and FAA tower compliance",
+     "start": 3427,
+     "note": "Slater described a planned computer refresh of about 150 systems per year and said the city regained FAA compliance on tower beacons."
+    },
+    {
+     "title": "Court system upgrade to Digicon",
+     "start": 3633,
+     "note": "The city is moving to the Digicon court system shared with Capitol Police, which Slater said will automate processes and reduce crashes."
+    },
+    {
+     "title": "Top budget drivers",
+     "start": 3843,
+     "note": "Slater listed Tyler Muniz at $580,000, tower maintenance at $184,000 and UKG time clocks at $154,000 as the top three drivers."
+    },
+    {
+     "title": "Salary increases and personnel budget",
+     "start": 3893,
+     "note": "Slater said IT salaries lag counterparts and an engineer left for private industry; CFO Caldwell said the $1.9 million personnel line already includes some raises."
+    },
+    {
+     "title": "AI investment request",
+     "start": 4086,
+     "note": "Slater requested at least $75,000 for AI hardware and software, which members noted is not reflected in the proposed expenditures budget."
+    },
+    {
+     "title": "Franchise administrator position questioned",
+     "start": 4319,
+     "note": "Grizzell questioned paying about $46,000 plus fringes for a position managing three tower clients; Slater said it also handles amendments and grass-cutting contracts."
+    },
+    {
+     "title": "Telephone overpayment recovery",
+     "start": 4734,
+     "note": "Slater said $1.3 million is owed back to the city; the CAO cautioned it is not money in hand and should not be plugged into the budget."
+    },
+    {
+     "title": "Cable franchise fees and pole issues",
+     "start": 4788,
+     "note": "Hartley raised unpaid cable franchise fees and hanging cables; a contingency contract at 30% to recover fees is being brought forward."
+    },
+    {
+     "title": "Cable franchise revenue figures",
+     "start": 5453,
+     "note": "CFO Caldwell said the city has received about $485,000 in cable franchise fees, with roughly $600,000 to $650,000 expected by year end."
+    },
+    {
+     "title": "Agenda packet public access",
+     "start": 5693,
+     "note": "Parkinson asked whether agenda packets could be shared publicly via a link; IT cited file size and agreed to check for any rules preventing it."
+    },
+    {
+     "title": "IT vehicle count and closing comments",
+     "start": 5809,
+     "note": "Slater said IT is down to about eight vehicles from roughly 19; members urged department heads to propose cuts and reallocations before the September 15 budget deadline."
+    }
+   ],
+   "people": [
+    "Kevin Parkinson",
+    "Lashia Brown-Thomas",
+    "Ashby Foote",
+    "Vernon Hartley",
+    "Brian Grizzell",
+    "Nic Lott",
+    "Kai Williams-Peck",
+    "Pieter Teeuwissen",
+    "Pearl Campbell",
+    "Andy Boone",
+    "Sheila",
+    "Jennifer West",
+    "Robbie Smith",
+    "Brandon Jackson",
+    "Jillian Caldwell",
+    "Nathan Slater",
+    "Brittany Marshall",
+    "Harold Patton",
+    "Sean Winters",
+    "Chelsea",
+    "Shanekia Jordan"
+   ],
+   "money": [
+    "$531,855 total salaries for 11 positions in Communications and Constituent Services",
+    "$498,813 FY26 budgeted and $250,360 actual for Communications and Constituent Services",
+    "$729,554 proposed FY27 personnel services for Communications and Constituent Services",
+    "$90,000 proposed communications director salary versus $88,000 current maximum",
+    "$53,418 FY26 supplies and materials, $7,000.07 actual, $8,334 proposed for Communications",
+    "$30,000 per month paid to each of two telephone providers for the same service",
+    "$1.3 million in telephone overpayments the city is seeking to recover",
+    "$1 million Homeland Security grant awarded to IT",
+    "$580,000 Tyler Muniz financial and administrative system",
+    "$184,000 tower maintenance",
+    "$154,000 UKG time clock system",
+    "$75,000 requested for AI hardware and software",
+    "$46,000 franchise administrator position salary",
+    "$4,250,000 in annual tower rental revenue",
+    "30% contingency fee for a cable franchise fee recovery contractor",
+    "$485,000 in cable franchise fees received, with $156,000 in the most recent quarter",
+    "$600,000 to $650,000 expected cable franchise fees by year end",
+    "$1.9 million proposed IT personnel budget"
+   ],
+   "votes": [
+    {
+     "item": "Motion to postpone the Constituent Services and Communications budget presentation",
+     "outcome": "passed",
+     "start": 2294
+    }
+   ]
+  },
+  {
+   "id": "sw395946",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-08-11",
+   "duration": 7941,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/395946",
+   "agenda": "https://jacksonms.new.swagit.com/videos/395946/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-27T16:48:28.591Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 19738,
+   "indexed": true,
+   "summary": "The Finance Committee heard FY2027 budget presentations from the Grants Division, Human and Cultural Services, the Municipal Clerk, and Human Resources. The Grants Division reported $5.2 million awarded and $21.7 million pending this fiscal year, with a proposed budget of $310,354, and council members pressed for more advance notice on grants requiring city match. Human and Cultural Services detailed needs at senior centers, Smith-Robertson Museum, the zoo, and pools, while the clerk and HR reported staffing shortages and budget reductions. The committee voted 5-0 to enter closed session for personnel matters.",
+   "topics": [
+    {
+     "title": "Grants Division FY2027 budget",
+     "start": 62,
+     "note": "CFO Jillian Caldwell said the proposed budget is $310,354, down $31,433 from the FY2026 adopted $341,787, with personal services at $259,308 and other services at $51,046."
+    },
+    {
+     "title": "Grants Division performance and AI use",
+     "start": 235,
+     "note": "Sandra Bell said the division is about $5 million in the black and reported a 97% success rate in 2026, using AI tools in grant writing and working with a Jackson State AI class."
+    },
+    {
+     "title": "Grant sourcing and consultant support",
+     "start": 678,
+     "note": "Bell said the division searches daily and works with national and local grant consultants, meeting twice a month, and averages about two grant applications per week."
+    },
+    {
+     "title": "Grant awards and pending total",
+     "start": 946,
+     "note": "Mandy Adams reported $5.2 million awarded this fiscal year and $21.7 million pending."
+    },
+    {
+     "title": "Bus grant match obligation",
+     "start": 991,
+     "note": "Councilman Foote cited buses costing $1.1 million each with a 20% city match of over $200,000 per bus, urging clearer disclosure of cash obligations before council votes."
+    },
+    {
+     "title": "AI software needs",
+     "start": 1158,
+     "note": "Bell said staff currently pay for AI software personally and asked for city-provided tools; Hartley and others encouraged submitting the request through proper channels."
+    },
+    {
+     "title": "Grant division workload and dashboard request",
+     "start": 1423,
+     "note": "Bell estimated about 20% of time sourcing grants and 50% writing, with compliance growing; council members requested a public grant-tracking dashboard and letters of support."
+    },
+    {
+     "title": "Administrative costs and grant timing",
+     "start": 1859,
+     "note": "Bell said administrative costs on grants written by the division could support the department, and that most grants allow about six weeks to two months lead time, though some require later ratification."
+    },
+    {
+     "title": "Department grant writing outside Grants Division",
+     "start": 2212,
+     "note": "CAO Pieter Teeuwissen said JPD is the only department securing grants outside the grants team and cited departmental siloing as the biggest obstacle to success."
+    },
+    {
+     "title": "Human and Cultural Services overview",
+     "start": 2472,
+     "note": "Director Pamela Junior presented the department's divisions and staff, covering senior services, family and youth, Jobs for Jacksonians, ADA, arts, museums, recreation, athletics, and the zoo."
+    },
+    {
+     "title": "Senior services and community centers",
+     "start": 2596,
+     "note": "Junior reported monthly counts of 2,200 congregate meals, 2,800 home-delivered meals, and 2,400 transportation trips, and cited aging facilities and HVAC problems as major challenges."
+    },
+    {
+     "title": "Family and youth and Jobs for Jacksonians",
+     "start": 2758,
+     "note": "Junior said the youth program employed 95 students and that Jobs for Jacksonians held a successful expungement program, with another planned in September."
+    },
+    {
+     "title": "ADA compliance and grants",
+     "start": 2877,
+     "note": "Junior said the ADA office is working on departmental self-evaluations and pursuing grants, but matching requirements are a barrier."
+    },
+    {
+     "title": "Arts Center and Smith-Robertson Museum",
+     "start": 2994,
+     "note": "Junior said the Arts Center hosts about 50 exhibitions a year and needs building repairs, while the 1873 Smith-Robertson Museum is undergoing HVAC and roof work and has an elevator that stops when it rains."
+    },
+    {
+     "title": "Recreation, athletics, and pools",
+     "start": 3180,
+     "note": "Junior cited expanded swim lessons, adult basketball leagues, new pickleball courts at Westside Park, and said the city now has four pools that need major attention."
+    },
+    {
+     "title": "Jackson Zoo operations and ZAP MOU",
+     "start": 3392,
+     "note": "Junior said the zoo cares for about 120 animals and has water leaks; an MOU is in legal review to make the Zoo Area Progressive Partnership the zoo's fundraising arm."
+    },
+    {
+     "title": "Grove Park repairs and copper theft",
+     "start": 3600,
+     "note": "Junior said $600,000 in repairs is underway at Grove Park, pickleball and tennis courts are finished, and copper wiring was stolen from the lighting area."
+    },
+    {
+     "title": "Golf course revenue",
+     "start": 3632,
+     "note": "Teeuwissen said golf course revenue is at all-time highs and no significant new investment is requested; Junior said the course brought in $13,000 in one week."
+    },
+    {
+     "title": "Parks inventory request",
+     "start": 4085,
+     "note": "Foote asked for an inventory and rating of the city's roughly 54 parks; Parkinson and Teeuwissen said a broader asset inventory is planned."
+    },
+    {
+     "title": "Human and Cultural Services budget questions",
+     "start": 4471,
+     "note": "Staff said personnel services are down due to retirements and that other services and charges cover contractors, utilities, and the cold winter nights MOU; a $400,000 operating transfer for the CMPDD senior meals match was not budgeted in FY26."
+    },
+    {
+     "title": "Community festivals funding",
+     "start": 4843,
+     "note": "Parkinson proposed raising community events funding to $200,000 and said he would find $150,000 in offsets; Foote said National Folk Festival spending diverted money from local festivals."
+    },
+    {
+     "title": "Planetarium and Thalia Mara Hall",
+     "start": 5029,
+     "note": "Junior said $130,000 must be found for the planetarium and $150,000 for Thalia Mara Hall maintenance and improvements."
+    },
+    {
+     "title": "Zoo budget and water bill",
+     "start": 5429,
+     "note": "Foote asked about zoo expenses; Teeuwissen said the city spends about $1.7 million on the zoo and still owes a water bill, with negotiations planned before September 30."
+    },
+    {
+     "title": "Zoo water leak repairs",
+     "start": 5521,
+     "note": "Teeuwissen said the council authorized $75,000 in emergency spending last year to repair about 10 leaks at the zoo, with one meter still showing high usage."
+    },
+    {
+     "title": "Municipal Clerk operations",
+     "start": 5768,
+     "note": "Angela Harris described elections, bid openings, records, passports, and TSA services, reporting 3,975 TSA enrollments and 1,574 passport applications through July 31."
+    },
+    {
+     "title": "Municipal Clerk revenue and staffing",
+     "start": 6081,
+     "note": "Harris said the office brought in $112,000 through July 31, enough to cover two salaries, and has a staff of four with occasional shortages and TSA system failures."
+    },
+    {
+     "title": "Public records requests",
+     "start": 6190,
+     "note": "Harris said JPD generates the most public records requests and that legal review is a bottleneck; she supported adding a records reviewer in the police department."
+    },
+    {
+     "title": "Election cost planning",
+     "start": 6281,
+     "note": "Parkinson noted election costs spike in election years, citing other services spending of about $50,000 in FY24 versus $650,000 in FY25, and said planning for 2029 is underway."
+    },
+    {
+     "title": "Human Resources budget and staffing",
+     "start": 6566,
+     "note": "Toya Martin said HR has 13 employees including five part-time, lost three employees in six months, and proposed an $829,893 budget, a $285,049 reduction from the prior $1,114,942."
+    },
+    {
+     "title": "HR functions and disciplinary hearings",
+     "start": 6690,
+     "note": "Martin said HR held 47 disciplinary hearings, received eight complaints from police and fire, and rejected two unemployment claims."
+    },
+    {
+     "title": "HR accomplishments and benefits",
+     "start": 6930,
+     "note": "Martin reported onboarding 98 employees, training 227 supervisors and timekeepers, and an upcoming September 1 bid opening for medical, dental, and vision benefits; the employee assistance program costs $38,000 a year."
+    },
+    {
+     "title": "Random drug testing",
+     "start": 7200,
+     "note": "Martin said the city conducted one random drug test this year and one last year."
+    },
+    {
+     "title": "Exit interviews",
+     "start": 7263,
+     "note": "Martin said exit interviews are initiated at the department level and offered to provide Foote a summary by department without names."
+    },
+    {
+     "title": "CDL drivers and public works vacancies",
+     "start": 7463,
+     "note": "Martin said CDL drivers now earn about $21 an hour and are being retained, but ground preservation has eight or nine vacancies."
+    },
+    {
+     "title": "Blight demolition staffing proposal",
+     "start": 7640,
+     "note": "Martin said a new blight demolition program was estimated at $1.2 million and recommended using 11 or 12 existing staff and seven ground preservation vacancies as a pilot."
+    },
+    {
+     "title": "Closed session vote",
+     "start": 7918,
+     "note": "The committee voted 5-0 to enter closed session for personnel matters."
+    }
+   ],
+   "people": [
+    "Kevin Parkinson",
+    "Ashby Foote",
+    "Brian Grizzell",
+    "Vernon Hartley",
+    "Lashia Brown-Thomas",
+    "Jillian Caldwell",
+    "Sandra Bell",
+    "Mandy Adams",
+    "Pieter Teeuwissen",
+    "Pamela Junior",
+    "Angela Harris",
+    "Toya Martin",
+    "Lorenzo Anderson",
+    "Charles Melvin",
+    "Lisa Wilson",
+    "Teresa King",
+    "Steve Hutton",
+    "Candace Ingram",
+    "Ricky Thigpen",
+    "Drew Martin",
+    "Michael Stroud",
+    "Ray Sims",
+    "Gene Bradley",
+    "Cindy Ayers Elliott",
+    "Betsy Bradley",
+    "Deborah Dixon",
+    "Demetrius Taylor",
+    "Carmen",
+    "Davis",
+    "Humphreys",
+    "Angela"
+   ],
+   "money": [
+    "$310,354 FY2027 proposed Grants Division budget",
+    "$31,433 decrease from FY2026 Grants Division budget",
+    "$341,787 FY2026 adopted Grants Division budget",
+    "$259,308 Grants Division personal services",
+    "$51,046 Grants Division other services and charges",
+    "$5 million in the black from grants",
+    "$5.2 million in grants awarded this fiscal year",
+    "$21.7 million in grants pending",
+    "$1.1 million cost per bus",
+    "over $200,000 city match per bus",
+    "$600,000 in repairs at Grove Park",
+    "$13,000 golf course revenue in one week",
+    "$400,000 operating transfers and debt service in Human and Cultural Services",
+    "less than $50,000 proposed for mini-grants",
+    "$200,000 proposed community events funding",
+    "$150,000 offset sought for community events",
+    "$130,000 needed for the planetarium",
+    "$150,000 for Thalia Mara Hall",
+    "$1.7 million spent on the zoo",
+    "$75,000 emergency spending for zoo water leak repairs",
+    "$112,000 Municipal Clerk revenue through July 31",
+    "$41,900 library rental payment",
+    "$50,000 other services spending in FY24 for the clerk",
+    "$650,000 other services spending in FY25 for the clerk",
+    "$829,893 proposed HR budget",
+    "$1,114,942 prior HR budget",
+    "$285,049 HR budget reduction",
+    "$38,000 annual employee assistance program cost",
+    "$21 an hour CDL driver pay",
+    "$1.2 million estimated blight demolition program cost"
+   ],
+   "votes": [
+    {
+     "item": "Motion to enter closed session for personnel matters",
+     "outcome": "passed",
+     "start": 7918
     }
    ]
   },
