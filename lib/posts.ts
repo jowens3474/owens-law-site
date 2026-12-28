@@ -85,6 +85,24 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-28",
+    title: "Morning Brief: Dec 28 · Hinds Borrows $3.5 Million From Its Own E-911 Fund to Make Payroll",
+    dek: "Hinds County supervisors took a $3.5 million internal loan from the county's E-911 fund to cover year-end payroll, with repayment expected to begin in February.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-28",
+    publishedAt: "2026-12-28T21:33:55.158Z",
+    views: 0,
+    body: [
+      "Hinds borrows $3.5 million from its E-911 fund: Supervisors approved the loan from the county's E-911 fund to its general fund at a special meeting Dec. 21 to cover payroll and other year-end expenses, according to the Jackson Association of Neighborhoods' account of the meeting. County officials said they expect to begin repaying the loan with interest in February as tax revenue comes in. The same meeting approved $438,538.70 to AJ Construction Inc. for District 2 paving, $503,201.60 to Comprehensive Correctional Care South for jail medical services, and $226,985.71 to the IRS for a previous year's payroll taxes. The board's next regular meeting is expected Monday, Jan. 4, at the Hinds County Chancery Court Building, 316 S. President St.",
+      "Jackson opens interest-rate bidding on seven fire trucks: The city posted a request for interest rate proposals on tax-exempt lease purchase financing for seven fire apparatus, published Dec. 17, and an addendum published Dec. 23. The bid documents are posted on the city's bid opportunities page. The city's notice does not show the purchase price, the term, or the rate the city will accept, so the cost to taxpayers is not yet public. Lease purchase financing lets the city buy equipment over time without a bond vote, with debt service paid from the general fund. The council meets Tuesday, Dec. 29, at 10 a.m. at Jackson City Hall, 219 S. President St.",
+      "Hinds fire gear bought on a 2026 note: Supervisors approved $780,372 for firefighters' self-contained breathing apparatus, bought from Sunbelt Fire under a state contract using proceeds from a 2026 general obligation note, per the neighborhood association's summary of the Dec. 21 meeting. The board also approved two 2027 Ford Explorers with all-wheel drive from Mac Haik Ford at $46,244 each, $92,488 total, with $60,000 from the civil defense budget and $32,488 from the volunteer fire department budget. Supervisors separately accepted $500,000 from the city of Jackson for the second phase of the St. Andrews paving project in District 1 and awarded AJ Construction a contract to resurface Hinds Parkway using bond money.",
+      "Library branches stay open while funding is worked out: The Jackson Hinds Library System put plans to close five branches on hold after county and library leaders met Dec. 16, the neighborhood association reported. The system's Board of Trustees voted in November to close the Bolden/Moore and Fannie Lou Hamer libraries in Jackson and one branch each in Bolton, Byram and Edwards. Supervisors approved the library system's $121,678.27 payment Dec. 7, and the system confirmed it received its December funding. County officials said an entry on the Dec. 21 claims docket was part of the accounting process. Residents can check branch hours before visiting.",
+      "Jackson MSA adds 4,000 jobs over the year: Total nonfarm jobs in the Jackson metro reached 304.6 thousand in November, up from 300.6 thousand in June and 4,000 above the year-earlier level, Bureau of Labor Statistics data show. The metro's unemployment rate was 3.3 percent in October, up from 3.0 percent in September and August, while Mississippi's rate was 3.5 percent in November, down from 3.7 percent a year earlier. Diesel in Mississippi averaged $4.5339 a gallon, down from $5.2632 a month ago but up from $3.1869 a year ago, according to AAA. The state opened the application period for Education Freedom Tax Credit scholarship organizations, Magnolia Tribune reported.",
+    ],
+  },
+  {
     slug: "ole-miss-scouting-director-jake-sugarman-western-michigan-general-manager",
     title: "Ole Miss Scouting Director Jake Sugarman Leaves for Western Michigan GM Job",
     seoTitle: "Ole Miss: Jake Sugarman leaves for Western Michigan GM job",
