@@ -265,3 +265,13 @@ test("omitted source_says keeps an adverse or cannot_check verdict", async () =>
     }
   }
 });
+
+test("a wrong-typed flag does not erase an adverse verdict", async () => {
+  const evidence = `${FILLER} The council voted to approve a road repair contract worth $1,500,000. ${FILLER}`;
+  const claim = numberClaim("$1.5 million", "The council approved a $1.5 million road repair contract.");
+  for (const verdict of ["unsupported", "contradicted"]) {
+    const r = await judgeClaim({ claim, evidence, model: liar({ verdict, units_ok: "false" }) });
+    assert.equal(r.verdict, verdict);
+    assert.equal(r.flags.units_ok, null);
+  }
+});

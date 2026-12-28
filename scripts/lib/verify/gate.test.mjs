@@ -205,9 +205,10 @@ test("deliberate failure: malformed model JSON => hold", async () => {
     assert.equal(r.release, false);
   }
   const garbageJudge = await run({ model: makeModel({ judge: () => ({ verdict: "yes please" }) }) });
-  assert.equal(garbageJudge.verdict, "revise");
+  assert.equal(garbageJudge.verdict, "hold");
   assert.equal(garbageJudge.release, false);
-  assert.ok(garbageJudge.claims.every((c) => c.verdict === "cannot_check" && c.reason === "judge_answer_malformed"));
+  assert.ok(garbageJudge.reasons.includes("verifier_unavailable"));
+  assert.deepEqual(garbageJudge.claims, []);
 });
 
 test("model timeout => hold", async () => {

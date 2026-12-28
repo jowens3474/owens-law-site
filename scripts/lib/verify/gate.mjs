@@ -109,6 +109,11 @@ async function gather({ story, sources, deps, model }) {
       results.push({ ...meta, ...j, source: src.ref });
     }
   }
+  // One bad answer costs that claim. Nothing but bad answers is a broken judge.
+  const asked = results.filter((r) => r.askedModel);
+  if (asked.length > 1 && asked.every((r) => r.reason === "judge_answer_malformed")) {
+    throw new Error("every judge answer was malformed");
+  }
   const publicSources = fetched.map((f) => {
     const rest = { ...f };
     delete rest.text;

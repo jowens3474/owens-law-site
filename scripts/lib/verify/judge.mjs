@@ -337,9 +337,11 @@ function checkDate(claim, windows) {
 // gave no string for it; judgeClaim decides what that means for the verdict.
 function validateAnswer(out) {
   if (!out || typeof out !== "object" || !VERDICTS.includes(out.verdict)) return null;
-  if (FLAGS.some((f) => out[f] !== undefined && out[f] !== null && typeof out[f] !== "boolean")) return null;
+  const adverse = out.verdict === "contradicted" || out.verdict === "unsupported";
+  const badFlag = FLAGS.some((f) => out[f] !== undefined && out[f] !== null && typeof out[f] !== "boolean");
+  if (badFlag && !adverse) return null;
   return {
-    ...Object.fromEntries(FLAGS.map((f) => [f, out[f] ?? null])),
+    ...Object.fromEntries(FLAGS.map((f) => [f, typeof out[f] === "boolean" ? out[f] : null])),
     source_says: typeof out.source_says === "string" ? out.source_says : null,
     verdict: out.verdict,
     reason: typeof out.reason === "string" ? out.reason : "",
