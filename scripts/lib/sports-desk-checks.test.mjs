@@ -374,6 +374,20 @@ test("draftProblems: a clean draft passes; an invented quote or number is caught
   assert.ok(draftProblems(made, ctx).some((p) => /numbers do not appear in anything you read: 4-1/.test(p)));
 });
 
+test("draftProblems: a draft with no https source it read is held", () => {
+  const sources = goodArticle.sources.map((s) => s.replace("https://", "http://"));
+  const ctx = {
+    today: TODAY,
+    now: MORNING,
+    sourceTexts: [],
+    readUrls: [sources[0]],
+    schedules: [schedule],
+    scheduleUrls: [sources[1]],
+    recentSportsTitles: [],
+  };
+  assert.ok(draftProblems({ ...goodArticle, sources }, ctx).some((p) => /at least one full https address/.test(p)));
+});
+
 test("the headline and search title are held to the number and quote checks too", () => {
   const ctx = {
     today: TODAY,

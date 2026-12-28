@@ -7,6 +7,7 @@
 // (see sports-desk-checks.test.mjs). Nothing here touches the network or disk.
 import { isTipOnlyUrl } from "./sports-tips.mjs";
 import { apDate, weekdayOf, SPORTS, SCHEDULE_SCHOOLS } from "./espn-schedule.mjs";
+import { acceptedSources, NO_SOURCE_PROBLEM } from "./desk-standards.mjs";
 
 // En dash and em dash, written as escapes so this file contains neither.
 const DASHES = /[\u2013\u2014]/;
@@ -493,6 +494,9 @@ export function draftProblems(article, ctx) {
   }
   problems.push(...weekdayMismatches([article.title, article.dek, ...body].join("\n"), ctx.today));
   problems.push(...sourceProblems(article.sources, ctx.readUrls, ctx.scheduleUrls, ctx.officialUrls));
+  // The story publishes its sources as links, so one must be a usable https address.
+  const readHere = [...(ctx.readUrls || []), ...(ctx.scheduleUrls || [])];
+  if (!acceptedSources(article.sources, readHere).length) problems.push(NO_SOURCE_PROBLEM);
   problems.push(...nextGameProblems(article, ctx.schedules, ctx.today, ctx.now));
   problems.push(...staleGameProblems(article, ctx.schedules, ctx.now));
   const twin = similarRecentTitle(article.title, ctx.recentSportsTitles);
