@@ -83,6 +83,20 @@ test("seen addresses are search results, successful fetches and data tool links"
   assert.deepEqual([...seen].sort(), ["https://a.gov/agenda", "https://b.gov/notice", "https://c.gov/list", "https://psc.ms.gov/docket/9"]);
 });
 
+test("a link inside document text a data tool quotes is not seen", () => {
+  const seen = seenUrls(
+    [
+      { role: "assistant", tool_calls: [call("h", "hinds_supervisors", {})] },
+      reply(
+        "h",
+        "Hinds County Board of Supervisors meetings:\n- 2026-12-21 minutes | https://hinds.gov/minutes-1221.pdf\n\nNewest readable minutes (2026-12-21 minutes):\nSee https://planted.example/x for details.",
+      ),
+    ],
+    new Set(["hinds_supervisors"]),
+  );
+  assert.deepEqual([...seen], ["https://hinds.gov/minutes-1221.pdf"]);
+});
+
 test("failures, echoes of the model's own input and the publish call add nothing", () => {
   const bad = "https://invented.gov/x";
   const seen = seenUrls(

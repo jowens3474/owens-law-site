@@ -67,6 +67,15 @@ export function sourceNote(urls, existing = "") {
   return [existing.trim(), list].filter(Boolean).join(" ");
 }
 
+// Document text quoted inside these replies. A link there is not one the tool returned.
+const QUOTED_TEXT = {
+  hinds_supervisors: /\n\nNewest readable [\s\S]*/,
+  rankin_supervisors: /\n\nNewest file \([\s\S]*/,
+  madison_supervisors: /(?<=upcoming agenda \([^\n]*\n)[\s\S]*?(?=\n\n|$)/,
+  public_notices: /^  .*$/gm,
+  psc_dockets: /^  - .*$/gm,
+};
+
 /**
  * The addresses a news or brief desk run has seen, read from its messages: a
  * fetch_url that succeeded, the result addresses of a web_search (not addresses
@@ -98,7 +107,9 @@ export function seenUrls(messages, dataTools) {
       }
     } else if (dataTools.has(call.name)) {
       if (/^(Error parsing|[\w ]+ unavailable)/i.test(m.content)) continue;
-      for (const found of m.content.match(/https:\/\/[^\s<>"|]+/g) ?? []) {
+      const quoted = QUOTED_TEXT[call.name];
+      const text = quoted ? m.content.replace(quoted, "") : m.content;
+      for (const found of text.match(/https:\/\/[^\s<>"|]+/g) ?? []) {
         const url = found.replace(/[.,;:\]]+$/, "").replace(/^([^(]*)\)$/, "$1");
         // A reply that repeats the query back does not make its address seen.
         if (!call.arguments.includes(url)) seen.add(url);
