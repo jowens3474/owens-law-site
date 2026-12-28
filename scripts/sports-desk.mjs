@@ -492,8 +492,10 @@ async function main() {
     typeCheck();
   }
 
-  // DEEPSEEK_BASE_URL is a test hook; production leaves it unset.
-  const client = new OpenAI({ apiKey: process.env.DEEPSEEK_API_KEY, baseURL: process.env.DEEPSEEK_BASE_URL || "https://api.deepseek.com" });
+  // Test hook, honored only for loopback, so the key cannot be sent to another host.
+  const override = process.env.DEEPSEEK_BASE_URL || "";
+  const baseURL = /^http:\/\/127\.0\.0\.1:\d+(\/|$)/.test(override) ? override : "https://api.deepseek.com";
+  const client = new OpenAI({ apiKey: process.env.DEEPSEEK_API_KEY, baseURL });
   const postsContent = readFileSync(POSTS_FILE, "utf8");
   const today = todayLocalIso();
   const recent = recentSportsTitles(postsContent);

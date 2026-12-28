@@ -500,7 +500,13 @@ export const OFF_STRATEGY_PATTERNS = [
     test: (t) => /\b(beats?|routs?|edges|defeats?|falls? to|loses? to)\b/i.test(t) || /\b(wins?|won|lost|loses)\b.*\b\d{1,3}-\d{1,3}\b/i.test(t),
   },
   { kind: "transfer portal news", test: (t) => /\b(portal|transferring|transfers? (?:to|from)|to transfer)\b/i.test(t) },
-  { kind: "recruiting news", test: (t) => /\b(recruit(?:s|ed|ing)?|(?:de)?commit(?:s|ted|ment|ments)?|signees?|signing (?:day|class))\b/i.test(t) },
+  {
+    kind: "recruiting news",
+    test: (t) =>
+      /\b(recruit(?:s|ed|ing)?|(?:de)?commit(?:s|ted|ment|ments)?|signees?|signing (?:day|class))\b/i.test(t) ||
+      /\b(three|four|five|[345])-star\b/i.test(t) ||
+      /\b(lands?|signs?|flips?|adds?)\b.*\b(quarterback|QB|running back|receiver|lineman|linebacker|cornerback|pitcher|guard|prospect)\b/i.test(t),
+  },
   { kind: "a coaching or staff move", test: (t) => (STAFF_ROLE.test(t) || STAFF_ROLE_ABBR.test(t)) && STAFF_MOVE.test(t) },
 ];
 
@@ -533,6 +539,14 @@ export function strategyProblems(article) {
     problems.push(
       `The headline or dek reads as ${kind}, which this desk does not publish unless the story is about Jackson State or the headline states its money or governance angle (a dollar figure, contract, budget, salary, board, legislature, NIL). ${elsewhere}`,
     );
+  }
+  const whatsNext = (Array.isArray(article.body) ? article.body : []).find((p) => /^What['’]s next:/.test(String(p))) || "";
+  const namesGame =
+    Boolean(article.nextGame?.opponent) ||
+    /\b(kickoff|tip-?off|tips off|first pitch)\b/i.test(whatsNext) ||
+    /\b(hosts|visits|faces|plays|travels to) [A-Z]/.test(whatsNext);
+  if (article.sport === "other" && namesGame) {
+    problems.push('A story that names a game cannot use sport "other". Give its real sport, call team_schedule and fill nextGame from it.');
   }
   return problems;
 }

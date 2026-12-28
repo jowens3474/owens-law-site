@@ -48,6 +48,7 @@ test("off-strategy headlines are rejected whatever the angle says", () => {
     "Ole Miss Beats LSU 45-10",
     "Mississippi State Adds Two Commits on Signing Day",
     "Mississippi State Women Preview the SEC Opener",
+    "Ole Miss Lands Five-Star Quarterback",
   ];
   for (const title of off) {
     assert.notEqual(offStrategyKind(title), "", title);
