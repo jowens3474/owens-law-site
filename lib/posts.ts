@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "ole-miss-hires-mack-leftwich-offensive-coordinator",
+    title: "Ole Miss Hires Texas Tech's Mack Leftwich as Offensive Coordinator",
+    seoTitle: "Ole Miss: Mack Leftwich hired as offensive coordinator",
+    dek: "Pete Golding landed the Texas Tech play caller on Monday, two days after the Red Raiders' season ended in the College Football Playoff. Leftwich replaces John David Baker, who left for Baylor.",
+    category: "General News",
+    tags: ["sports-ms-college"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-28",
+    publishedAt: "2026-12-28T23:43:16.809Z",
+    views: 0,
+    body: [
+      "Ole Miss announced Monday that Mack Leftwich is its new offensive coordinator, ending a search that ran through the holidays and into the week of the Las Vegas Bowl. Head coach Pete Golding made the hire official in a release from the athletic department. Leftwich spent the past two seasons as offensive coordinator and quarterbacks coach at Texas Tech.",
+      "\"Mack brings a lot of experience, toughness and a clear understanding of what it takes to be successful at this level,\" Golding said in the release. \"He's a tremendous football coach whose numbers speak for themselves and knows how to develop players, build relationships and get the most out of the guys in his room.\"",
+      "Leftwich replaces John David Baker, who left Oxford for the same job at Baylor. SuperTalk Mississippi reported that Baker will still call plays from the coaches' booth for the Rebels in the Las Vegas Bowl against No. 12 USC. That game is set for Thursday, Dec. 31 at 2:45 p.m. Central on ESPN, per ESPN's schedule and the Ole Miss athletics site.",
+      "The numbers behind the hire are the reason Ole Miss moved quickly. Texas Tech averaged 435.5 yards per game this season and ranked 12th nationally in scoring at 37.4 points per game, according to the school's release. The Red Raiders ranked second nationally with 88 plays of more than 20 yards and fourth with 40 plays of more than 30. In 2025, Leftwich's first season in Lubbock, the offense ranked seventh in the FBS at 39.4 points per game and 10th in total offense at 461.4 yards per game, and Texas Tech won a Big 12 title.",
+      "The path to Oxford ran through Texas. Leftwich was offensive coordinator and quarterbacks coach at Texas State for two seasons, where his 2024 offense averaged 476.9 yards per game, fifth-most in college football. He earned a Broyles Award nomination in 2023. His first coordinator job came in 2022 at Incarnate Word, where quarterback Lindsey Scott Jr. set an FCS record with 60 passing touchdowns and the offense averaged 51.5 points and 581.2 yards per game, the most among all FCS and FBS programs. Before that he coached quarterbacks at Incarnate Word, including Cam Ward, the No. 1 pick in the 2025 NFL Draft.",
+      "Leftwich, 32, inherits an offense losing its quarterback. Trinidad Chambliss is out of eligibility, SuperTalk reported, and Lucedale native Deuce Knight is on the roster. SuperTalk also reported that Leftwich had been linked to Texas State quarterback Brad Jackson. The timing matters: the hire lands during the transfer portal window, with the early signing period already closed, so Leftwich's first job is roster work as much as scheme.",
+      "The move also closes a search that had already missed once. Ole Miss previously pursued Texas State's G.J. Kinne to run its offense, SuperTalk reported, and that effort ended with Kinne staying put. Leftwich is the second coordinator Golding has hired away from a Big 12 program in two cycles, and he arrives from a staff that reached the College Football Playoff in both of his seasons. Texas Tech's season ended Dec. 19 in the first round, a 35-33 loss to Miami.",
+      "What's next: Ole Miss plays No. 12 USC in the Las Vegas Bowl on Thursday, Dec. 31 at 2:45 p.m. Central at Allegiant Stadium, with ESPN televising. Leftwich is expected to take over the offense after the bowl, while Baker calls the plays against the Trojans.",
+    ],
+  },
+  {
     slug: "jackson-fire-promotional-exams-morris-mcdaniel-contract",
     title: "Jackson Will Pay an Outside Firm to Run Fire Promotional Exams. The Council Approved It 7-0 Without a Dollar Figure in the Record.",
     seoTitle: "Jackson: Morris and McDaniel to run fire promotional exams",
