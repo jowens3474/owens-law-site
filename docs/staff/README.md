@@ -10,6 +10,7 @@ Files in this folder:
 - `growth-editor.md`: the growth editor's charter. The role starts once it has data.
 - `business-manager.md`: the business manager's charter, with the prompt for the Cowork task.
 - `backlog.md`: open items the staff tracks. The owner checks them off.
+- `agent-board.md`: how the staff message board works. The board itself is `agent-board/board.md` on the `claude/agent-board` branch.
 
 ## Roster
 
