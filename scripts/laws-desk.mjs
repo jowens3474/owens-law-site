@@ -14,8 +14,9 @@
 //
 // A draft that fails validation gets one revision before it is rejected: the
 // model is shown each failed rule with the numbers measured on its draft and
-// sends one corrected publish_law call, checked by the same validator. If that
-// fails too, the queue item moves to the back as before.
+// sends one corrected publish_law call, checked by the same validator. If only
+// format limits still fail (too many words, a long paragraph or sentence), there
+// is one more such pass. Otherwise the queue item moves to the back as before.
 //
 // The type check is the last gate, and it runs twice. A fresh checkout has no
 // route types (the global PageProps) or next-env.d.ts, so `next typegen`
@@ -43,10 +44,12 @@ const MAX_ITERATIONS = 14;
 // When this few iterations are left, research stops and the model must draft.
 const DRAFT_RESERVE = 3;
 const DRAFT_NOW = "Research is over. Do not search or fetch anything more. Using only the pages you have already fetched above, call publish_law now with the full entry (or report_not_law if it never became law). Where something is unknown, say the Wire could not find it.";
-// The revision pass may spend up to this many model turns getting one usable
-// publish_law call (a declined search or a broken call uses a turn). Only one
-// revised entry is ever checked.
+// Revision may spend up to this many model turns in all (a declined search or a
+// broken call uses a turn), the extra format pass included. At most two revised
+// entries are ever checked.
 const MAX_REVISION_TURNS = 3;
+// The validator errors that are format slips only; these alone earn the extra pass.
+const MECHANICAL = /^(entry is too long \(|\w+: a paragraph has \d+ sentences \(|\w+: a sentence runs over \d+ words \()/;
 const MAX_QUEUE_ATTEMPTS = 3;
 const SITE = "https://www.thejacksonwire.com";
 const DRY_RUN = /^(1|true|yes)$/i.test(process.env.DRY_RUN ?? "");
@@ -640,19 +643,20 @@ function askModel(client, messages, forcePublish) {
 
 const REVISION_REMINDER = "Call publish_law now with the corrected entry. Research is closed for this step.";
 
-// The one revision pass. The first draft failed validate(). The model gets each
-// failed rule with the numbers measured on that draft, in the same conversation,
-// and one corrected publish_law call, which goes through the same validate()
-// with the same list of fetched pages. Research is closed: any other tool call
-// is declined. Returns { law, errors }: law is the corrected entry if it
-// passed, errors is what the second validation found if it did not (empty when
-// the model never produced a call to check, or the call failed).
-async function reviseDraft(client, messages, rejected, lawsSource, fetched) {
+// One revision pass. The draft failed validate(). The model gets each failed
+// rule with the numbers measured on that draft, in the same conversation, and
+// one corrected publish_law call, which goes through the same validate() with
+// the same list of fetched pages. Research is closed: any other tool call is
+// declined. Returns { law, errors }: law is the corrected entry if it passed,
+// errors is what validation found if it did not (empty when the model never
+// produced a call to check, or the call failed). A failed check also returns
+// the candidate and the turns used.
+async function reviseDraft(client, messages, rejected, lawsSource, fetched, maxTurns = MAX_REVISION_TURNS) {
   const request = revisionFeedback(rejected.candidate, rejected.errors);
   console.log(`[laws-desk] revision request sent to the model:\n${request}`);
   messages.push({ role: "user", content: request });
 
-  for (let turn = 1; turn <= MAX_REVISION_TURNS; turn++) {
+  for (let turn = 1; turn <= maxTurns; turn++) {
     let msg;
     try {
       const response = await askModel(client, messages, true);
@@ -695,13 +699,24 @@ async function reviseDraft(client, messages, rejected, lawsSource, fetched) {
     const errors = validate(candidate, lawsSource, fetched);
     if (errors.length) {
       console.log(`[laws-desk] validation 2 (revision): publish_law rejected: ${errors.join("; ")}`);
-      return { law: null, errors };
+      return { law: null, errors, candidate, turns: turn };
     }
     console.log("[laws-desk] validation 2 (revision): passed");
     return { law: candidate, errors: [] };
   }
-  console.log(`[laws-desk] revision: no usable publish_law call in ${MAX_REVISION_TURNS} turns.`);
+  console.log(`[laws-desk] revision: no usable publish_law call in ${maxTurns} turns.`);
   return { law: null, errors: [] };
+}
+
+// The revision, then at most one more if every error left is a format slip and
+// the turn budget is not spent. Straight-line code, so it cannot loop.
+async function reviseWithFormatPass(client, messages, rejected, lawsSource, fetched) {
+  const first = await reviseDraft(client, messages, rejected, lawsSource, fetched);
+  const mechanical = first.errors.length > 0 && first.errors.every((e) => MECHANICAL.test(e));
+  if (!mechanical || first.turns >= MAX_REVISION_TURNS) return first;
+  console.log("[laws-desk] only format limits failed after the revision: one extra pass.");
+  const extra = await reviseDraft(client, messages, first, lawsSource, fetched, MAX_REVISION_TURNS - first.turns);
+  return extra.law || extra.errors.length ? extra : first; // keep the reason if the extra call produced nothing
 }
 
 // The research loop. It never spends its whole budget on research: once only
@@ -856,12 +871,12 @@ async function main() {
   }
   let law = loop.law;
   let lastErrors = loop.lastErrors;
-  const rejected = loop.rejected; // the draft that failed validation, held for the one revision pass
+  const rejected = loop.rejected; // the draft that failed validation, held for revision
 
-  // One revision pass, even when the first draft came on the last research
-  // turn. If the corrected entry fails too, the item is rotated below as before.
+  // Revision runs even when the first draft came on the last research turn. If
+  // the corrected entry fails too, the item is rotated below as before.
   if (!law && rejected) {
-    const revision = await reviseDraft(client, messages, rejected, lawsSource, fetched);
+    const revision = await reviseWithFormatPass(client, messages, rejected, lawsSource, fetched);
     law = revision.law;
     if (revision.errors.length) lastErrors = revision.errors;
   }
@@ -912,7 +927,7 @@ async function main() {
 }
 
 // Exported for the tests. Importing this file does not start a run.
-export { researchLoop, MAX_ITERATIONS, DRAFT_RESERVE, validate, reviseDraft, revisionFeedback, wordCount, cutBudgets, commitLaw, retireQueueItem };
+export { researchLoop, MAX_ITERATIONS, DRAFT_RESERVE, validate, reviseDraft, reviseWithFormatPass, revisionFeedback, wordCount, cutBudgets, commitLaw, retireQueueItem };
 
 if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
   main().catch((err) => {
