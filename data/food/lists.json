@@ -1,0 +1,252 @@
+{
+  "updated": "2026-12-27",
+  "areas": [
+    "Belhaven",
+    "Midtown",
+    "Fondren",
+    "Eastover (The District)",
+    "Downtown",
+    "North Jackson (Banner Hall)",
+    "Ridgeland",
+    "Midtown / North State St",
+    "North Jackson",
+    "West Jackson",
+    "Downtown / Belhaven edge",
+    "Northeast Jackson (Ridgewood Rd)",
+    "Flowood"
+  ],
+  "lists": [
+    {
+      "slug": "coffee",
+      "title": "Top 10 Coffee Shops in Jackson",
+      "seoTitle": "Best Coffee in Jackson, MS",
+      "note": "Jason picked the top four. The other six are starter picks from local guides, and he will add his own notes as he visits.",
+      "entries": [
+        {
+          "rank": 1,
+          "spot": "native-coffee",
+          "knownFor": "Belhaven coffee shop in a former service station; Visit Jackson says Food & Wine named it the best coffee shop in Mississippi.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 2,
+          "spot": "soule-coffee",
+          "knownFor": "Espresso, matcha and bubble tea, with live music on Sundays.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 3,
+          "spot": "the-bean",
+          "knownFor": "Fondren coffeehouse in the former Sneaky Beans space, with a courtyard, trivia and songwriter nights.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 4,
+          "spot": "cups-fondren",
+          "knownFor": "Jackson's first specialty coffee shop and roaster, serving since 1993; known for the Blondie Latte.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 5,
+          "spot": "coffee-prose",
+          "knownFor": "Coffee, books and a drive-thru on North West Street.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 6,
+          "spot": "northshore-eastover",
+          "knownFor": "Cafe of a Midtown Jackson roaster, serving espresso, pour-overs and local beer.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 7,
+          "spot": "just-vanilla-fondren",
+          "knownFor": "Bakery in Duling Hall serving croissants, pastries, drip coffee, lattes and cold brew.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 8,
+          "spot": "just-vanilla-downtown",
+          "knownFor": "Downtown coffee bar at Regions Plaza, opened in 2026 in a space that once held a Cups location.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 9,
+          "spot": "broad-street-baking",
+          "knownFor": "Bakery and cafe in Banner Hall, open since 1998, for coffee with breakfast or pastries.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 10,
+          "spot": "fusion-coffeehouse",
+          "knownFor": "Ridgeland coffeehouse serving locally roasted coffee, biscuits and sandwiches.",
+          "jasonsNote": "",
+          "visited": null
+        }
+      ]
+    },
+    {
+      "slug": "restaurants",
+      "title": "Top 10 Restaurants in Jackson",
+      "seoTitle": "Best Restaurants in Jackson, MS",
+      "entries": [
+        {
+          "rank": 1,
+          "spot": "elvies",
+          "knownFor": "Mississippi French restaurant; kept its MICHELIN Bib Gourmand in the 2026 guide.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 2,
+          "spot": "pulito-osteria",
+          "knownFor": "Handmade pasta and wood-fired pizza; on the MICHELIN Guide Recommended list for 2026.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 3,
+          "spot": "walkers-drive-in",
+          "knownFor": "Long-running Fondren restaurant known for its signature Redfish Anna.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 4,
+          "spot": "the-manship",
+          "knownFor": "Wood-fired meats, seafood and pizzas, with a large whiskey selection.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 5,
+          "spot": "brents-drugs",
+          "knownFor": "Fondren soda fountain and diner since 1946, with shakes and the Apothecary cocktail bar in back.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 6,
+          "spot": "mayflower-cafe",
+          "knownFor": "Downtown landmark opened in 1935, known for Greek-inspired seafood and Comeback Sauce.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 7,
+          "spot": "hal-and-mals",
+          "knownFor": "Restaurant and live music venue in the old GM&O freight depot, known for po-boys and gumbo.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 8,
+          "spot": "saltine",
+          "knownFor": "Fondren oyster bar and Southern seafood restaurant in a former school building.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 9,
+          "spot": "pig-and-pint",
+          "knownFor": "Competition-barbecue restaurant with a craft beer taproom.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 10,
+          "spot": "bullys-soul-food",
+          "knownFor": "Family-run, James Beard Award-winning soul food meat-and-three.",
+          "jasonsNote": "",
+          "visited": null
+        }
+      ]
+    },
+    {
+      "slug": "burgers",
+      "title": "Top 10 Burgers in Jackson",
+      "seoTitle": "Best Burgers in Jackson, MS",
+      "entries": [
+        {
+          "rank": 1,
+          "spot": "stamps-super-burgers",
+          "knownFor": "Family-run since 1986; named the best burger in Mississippi by a USA Today ranking reported by the Clarion Ledger in April 2026.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 2,
+          "spot": "css",
+          "knownFor": "Midtown burger spot since 1978, lunch only, known for named burgers like the Inez and for peanut butter pie.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 3,
+          "spot": "roosters-fondren",
+          "knownFor": "Burgers on jalapeño cheddar buns baked from scratch daily; new local owner in 2026 kept the menu.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 4,
+          "spot": "brents-drugs",
+          "knownFor": "Classic diner burgers, including a patty melt, with housemade shakes and malts.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 5,
+          "spot": "iron-horse-grill",
+          "knownFor": "Downtown grill in a historic former smokehouse, serving charcoal-grilled burgers.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 6,
+          "spot": "hal-and-mals",
+          "knownFor": "Downtown institution serving the Better Burger and the Free Press Veggie Burger.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 7,
+          "spot": "ole-tavern",
+          "knownFor": "Pub known for all-American burgers, live music and trivia.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 8,
+          "spot": "scrooges",
+          "knownFor": "Pub known for the Loaded Scrooge Burger with bacon, mushroom gravy and chili.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 9,
+          "spot": "bulldog-burger-ridgeland",
+          "knownFor": "Ridgeland burger restaurant known for the Bulldog Burger and sweet potato fries.",
+          "jasonsNote": "",
+          "visited": null
+        },
+        {
+          "rank": 10,
+          "spot": "not-just-a-burger",
+          "knownFor": "Locally owned Flowood burger shop, open since 2019.",
+          "jasonsNote": "",
+          "visited": null
+        }
+      ]
+    }
+  ]
+}

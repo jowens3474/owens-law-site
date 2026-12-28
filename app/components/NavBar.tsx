@@ -71,12 +71,16 @@ export default function NavBar() {
   const PIPELINE = { name: "Pipeline", href: "/pipeline" };
   const LAWS = { name: "Laws", href: "/laws" };
   const PRO = { name: "Pro", href: "/pro" };
+  const FOOD = { name: "Food", href: "/food" };
   // Laptop row: Guides takes About's place (About stays in the menu and the
   // footer). Phone strip: the sections, then the reference pages. Menu: all.
+  // Food follows Sports on the phone strip and in the menu only; the laptop
+  // row has no room for it (see the fit note below).
   const links = [...front, PIPELINE, LAWS, PRO, GUIDES_LINK];
-  const stripLinks = [...front, GUIDES_LINK, LAWS, PIPELINE];
+  const stripLinks = [...front, FOOD, GUIDES_LINK, LAWS, PIPELINE];
   const menuLinks = [
     ...front,
+    FOOD,
     GUIDES_LINK,
     PIPELINE,
     LAWS,

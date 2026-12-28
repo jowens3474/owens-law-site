@@ -2,6 +2,7 @@ import { getAllPosts } from "@/lib/posts";
 import { getAllLaws } from "@/lib/laws";
 import { getAllRulings } from "@/lib/rulings";
 import { SPORTS_SECTIONS } from "@/lib/sports";
+import { getLists } from "@/lib/food";
 import { JSU_PATH } from "@/lib/jackson-state";
 import { SENATE_RACE, senateBannerHeadline } from "@/lib/senate-race";
 import { site, categories } from "@/lib/site";
@@ -52,6 +53,13 @@ export async function GET() {
 
   lines.push(
     `Sports: ${SPORTS_SECTIONS.map((s) => `[${s.name}](${absoluteUrl(`/sports/${s.slug}`)})`).join(", ")}`,
+    "",
+  );
+
+  lines.push(
+    `Food: [Best of Jackson](${absoluteUrl("/food")}), top 10 lists of places to eat and drink in and around Jackson: ${getLists()
+      .map((l) => `[${l.title}](${absoluteUrl(`/food/${l.slug}`)})`)
+      .join(", ")}`,
     "",
   );
 

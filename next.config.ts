@@ -36,6 +36,12 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // "Best of Jackson" lives at /food; /best-of is the address people guess.
+      {
+        source: "/best-of",
+        destination: "/food",
+        permanent: true,
+      },
       // Sections renamed when the Wire refocused on business, economics,
       // and development. Old section URLs keep working.
       {

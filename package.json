@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test": "node --test \"lib/**/*.test.mjs\" \"scripts/**/*.test.mjs\"",
-    "typecheck": "next typegen && tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "food:check": "node scripts/food-check.mjs"
   },
   "dependencies": {
     "@next/third-parties": "^16.2.6",

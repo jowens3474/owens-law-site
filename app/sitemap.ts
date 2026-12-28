@@ -4,6 +4,7 @@ import { getAllPosts, isBrief, modifiedDateTime } from "@/lib/posts";
 import { getAllLaws } from "@/lib/laws";
 import { NIL_GUIDE } from "@/lib/nil";
 import { SPORTS_SECTIONS } from "@/lib/sports";
+import { FOOD_UPDATED, getLists } from "@/lib/food";
 import { SENATE_RACE } from "@/lib/senate-race";
 import { getAllRulings } from "@/lib/rulings";
 import { categories } from "@/lib/site";
@@ -116,6 +117,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: latest,
       changeFrequency: "daily" as const,
       priority: 0.7,
+    })),
+    {
+      url: absoluteUrl("/food"),
+      lastModified: new Date(FOOD_UPDATED),
+      changeFrequency: "weekly",
+      priority: 0.6,
+    },
+    ...getLists().map((l) => ({
+      url: absoluteUrl(`/food/${l.slug}`),
+      lastModified: new Date(FOOD_UPDATED),
+      changeFrequency: "weekly" as const,
+      priority: 0.6,
     })),
     // The NIL guide stays out of the sitemap until it has content.
     ...(NIL_GUIDE.sections.length > 0

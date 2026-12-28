@@ -68,6 +68,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/food"
+                  className="font-sans text-sm hover:text-crimson"
+                >
+                  Best of Jackson: Food
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/mississippi-senate-race"
                   className="font-sans text-sm hover:text-crimson"
                 >

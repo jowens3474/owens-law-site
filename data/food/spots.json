@@ -1,0 +1,200 @@
+{
+  "spots": [
+    {
+      "id": "native-coffee",
+      "name": "Native Coffee Co.",
+      "area": "Belhaven",
+      "address": "1800 N State St, Jackson, MS 39202",
+      "status": "open"
+    },
+    {
+      "id": "coffee-prose",
+      "name": "Coffee Prose",
+      "area": "Midtown",
+      "address": "1619 N West St, Jackson, MS 39202",
+      "status": "open"
+    },
+    {
+      "id": "soule-coffee",
+      "name": "Soulé Coffee + Bubble Tea",
+      "area": "Fondren",
+      "address": "2943 Old Canton Rd, Suite E, Jackson, MS 39216",
+      "status": "open"
+    },
+    {
+      "id": "the-bean",
+      "name": "The Bean",
+      "area": "Fondren",
+      "address": "2914 N State St, Jackson, MS 39216",
+      "status": "open"
+    },
+    {
+      "id": "cups-fondren",
+      "name": "Cups Espresso Cafe",
+      "area": "Fondren",
+      "address": "2757 Old Canton Rd, Jackson, MS 39216",
+      "status": "open"
+    },
+    {
+      "id": "northshore-eastover",
+      "name": "Northshore Specialty Coffee",
+      "area": "Eastover (The District)",
+      "address": "120 District Blvd, Jackson, MS 39211",
+      "status": "open"
+    },
+    {
+      "id": "just-vanilla-fondren",
+      "name": "Just Vanilla Bakes",
+      "area": "Fondren",
+      "address": "622 Duling Ave, Jackson, MS 39216",
+      "status": "open"
+    },
+    {
+      "id": "just-vanilla-downtown",
+      "name": "Just Vanilla Coffee Bar",
+      "area": "Downtown",
+      "address": "210 E Capitol St, M110, Jackson, MS 39201",
+      "status": "open"
+    },
+    {
+      "id": "broad-street-baking",
+      "name": "Broad Street Baking Company & Cafe",
+      "area": "North Jackson (Banner Hall)",
+      "address": "4465 I-55 N Frontage Rd, Suite 101, Jackson, MS 39206",
+      "status": "open"
+    },
+    {
+      "id": "fusion-coffeehouse",
+      "name": "Fusion Coffeehouse",
+      "area": "Ridgeland",
+      "address": "1111 Highland Colony Pkwy, Suite A, Ridgeland, MS 39157",
+      "status": "open"
+    },
+    {
+      "id": "elvies",
+      "name": "Elvie's",
+      "area": "Belhaven",
+      "address": "809 Manship St, Jackson, MS 39202",
+      "status": "open"
+    },
+    {
+      "id": "pulito-osteria",
+      "name": "Pulito Osteria",
+      "area": "Belhaven",
+      "address": "800 Manship St, Suite 104, Jackson, MS 39202",
+      "status": "open"
+    },
+    {
+      "id": "walkers-drive-in",
+      "name": "Walker's Drive-In",
+      "area": "Fondren",
+      "address": "3016 N State St, Jackson, MS 39216",
+      "status": "open"
+    },
+    {
+      "id": "the-manship",
+      "name": "The Manship Wood Fired Kitchen",
+      "area": "Midtown / North State St",
+      "address": "1200 N State St, Suite 100, Jackson, MS 39202",
+      "status": "open"
+    },
+    {
+      "id": "brents-drugs",
+      "name": "Brent's Drugs",
+      "area": "Fondren",
+      "address": "655 Duling Ave, Jackson, MS 39216",
+      "status": "open"
+    },
+    {
+      "id": "mayflower-cafe",
+      "name": "Mayflower Cafe",
+      "area": "Downtown",
+      "address": "123 W Capitol St, Jackson, MS 39201",
+      "status": "open"
+    },
+    {
+      "id": "hal-and-mals",
+      "name": "Hal & Mal's",
+      "area": "Downtown",
+      "address": "200 S Commerce St, Jackson, MS 39201",
+      "status": "open"
+    },
+    {
+      "id": "saltine",
+      "name": "Saltine",
+      "area": "Fondren",
+      "address": "622 Duling Ave, Suite 201, Jackson, MS 39216",
+      "status": "open"
+    },
+    {
+      "id": "pig-and-pint",
+      "name": "The Pig & Pint",
+      "area": "Fondren",
+      "address": "3139 N State St, Jackson, MS 39216",
+      "status": "open"
+    },
+    {
+      "id": "bullys-soul-food",
+      "name": "Bully's Soul Food",
+      "area": "North Jackson",
+      "address": "3118 Livingston Rd, Jackson, MS 39213",
+      "status": "open"
+    },
+    {
+      "id": "stamps-super-burgers",
+      "name": "Stamps Super Burgers",
+      "area": "West Jackson",
+      "address": "1801 Dalton St, Jackson, MS 39204",
+      "status": "open"
+    },
+    {
+      "id": "css",
+      "name": "CS's",
+      "area": "Midtown",
+      "address": "1359 N West St, Jackson, MS 39202",
+      "status": "open"
+    },
+    {
+      "id": "roosters-fondren",
+      "name": "Rooster's",
+      "area": "Fondren",
+      "address": "2906 N State St, Jackson, MS 39216",
+      "status": "open"
+    },
+    {
+      "id": "iron-horse-grill",
+      "name": "The Iron Horse Grill",
+      "area": "Downtown",
+      "address": "320 W Pearl St, Jackson, MS 39201",
+      "status": "open"
+    },
+    {
+      "id": "ole-tavern",
+      "name": "Ole Tavern on George Street",
+      "area": "Downtown / Belhaven edge",
+      "address": "416 George St, Jackson, MS 39202",
+      "status": "open"
+    },
+    {
+      "id": "scrooges",
+      "name": "Scrooge's Fine Food & Drinks",
+      "area": "Northeast Jackson (Ridgewood Rd)",
+      "address": "5829 Ridgewood Rd, Jackson, MS 39211",
+      "status": "open"
+    },
+    {
+      "id": "bulldog-burger-ridgeland",
+      "name": "Bulldog Burger Company",
+      "area": "Ridgeland",
+      "address": "879 Lake Harbour Dr, Ridgeland, MS 39157",
+      "status": "open"
+    },
+    {
+      "id": "not-just-a-burger",
+      "name": "Not Just a Burger",
+      "area": "Flowood",
+      "address": "1206 Luckney Rd, Flowood, MS 39232",
+      "status": "open"
+    }
+  ]
+}
