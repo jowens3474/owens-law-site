@@ -99,6 +99,7 @@ const goodArticle = {
   seoTitle: "Ole Miss: Oklahoma game moved to Sunday",
   school: "Ole Miss",
   sport: "football",
+  angle: "governance",
   body: [filler, filler, filler, filler, filler, whatsNext],
   nextGame: { school: "Ole Miss", sport: "football", opponent: "Oklahoma", date: "2026-11-15", time: "noon" },
   sources: ["https://olemisssports.com/news/2026/11/13/football-oklahoma-game-moved", scheduleUrl("Ole Miss", "football")],
