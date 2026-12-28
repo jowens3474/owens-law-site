@@ -74,6 +74,7 @@ const QUOTED_TEXT = {
   madison_supervisors: /(?<=upcoming agenda \([^\n]*\n)[\s\S]*?(?=\n\n|$)/,
   public_notices: /^  .*$/gm,
   psc_dockets: /^  - .*$/gm,
+  get_owens_case_docket: /[\s\S]*/,
 };
 
 /**
@@ -93,7 +94,9 @@ export function seenUrls(messages, dataTools) {
     const call = m.role === "tool" && calls.get(m.tool_call_id);
     if (!call || typeof m.content !== "string") continue;
     if (call.name === "fetch_url") {
-      if (m.content.startsWith("Fetch failed")) continue;
+      // Only the reply to a completed fetch starts "[content type]". A call
+      // that failed or was never run does not count.
+      if (!m.content.startsWith("[")) continue;
       try {
         seen.add(JSON.parse(call.arguments).url);
       } catch {

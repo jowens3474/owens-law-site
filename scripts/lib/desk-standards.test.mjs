@@ -97,6 +97,13 @@ test("a link inside document text a data tool quotes is not seen", () => {
   assert.deepEqual([...seen], ["https://hinds.gov/minutes-1221.pdf"]);
 });
 
+test("a fetch that was never run is not seen", () => {
+  const msg = { role: "assistant", tool_calls: [call("p", "publish_article", {}), call("f", "fetch_url", { url: "https://invented.gov/x" })] };
+  const messages = [];
+  pushRejection(messages, msg, msg.tool_calls[0], "Not published yet.");
+  assert.equal(seenUrls(messages, DATA).size, 0);
+});
+
 test("failures, echoes of the model's own input and the publish call add nothing", () => {
   const bad = "https://invented.gov/x";
   const seen = seenUrls(
