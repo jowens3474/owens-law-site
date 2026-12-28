@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:49:44.154Z",
+ "updated": "2026-12-28T20:35:37.250Z",
  "meetings": [
   {
    "id": "sw413214",
@@ -7356,6 +7356,601 @@
      "start": 7918
     }
    ]
+  },
+  {
+   "id": "sw395781",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-08-11",
+   "duration": 8914,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/395781",
+   "agenda": "https://jacksonms.new.swagit.com/videos/395781/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-28T20:33:31.170Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 19542,
+   "indexed": true,
+   "summary": "The council passed the claims docket after a failed amendment to remove two $1,145,594 hybrid electric buses, and approved payroll. It confirmed appointments to the Capital City Convention Center Commission, Visit Jackson, and the Jackson Municipal Airport Authority, and passed an amended MOU with the Jackson River District Partnership for riverfront park coordination. A resolution to explore data center locations passed 5-2 amid a six-month moratorium, while an order to terminate the MV Transportation contract was moved and seconded but no vote was recorded. Public comments focused on the JTRAN strike and a bus damaging a senior facility's fence.",
+   "topics": [
+    {
+     "title": "Invocation and Pledge",
+     "start": 0,
+     "note": "Reverend Shirley Harrington of Cade Chapel Missionary Baptist Church gave the invocation; Councilman Foote led the Pledge of Allegiance."
+    },
+    {
+     "title": "Public comments: JTRAN strike",
+     "start": 420,
+     "note": "Rashad Gray of the Jackson Federation of Teachers urged the council to support striking JTRAN workers and hold town halls on data centers."
+    },
+    {
+     "title": "Public comments: senior facility fence damage",
+     "start": 641,
+     "note": "Valerie Campbell and Shania Daniels of Kindred Moments Living said a JTRAN bus backed into their fence and asked JTRAN to repair it; they also reported tires dumped in a creek."
+    },
+    {
+     "title": "Public comments: JTRAN riders",
+     "start": 911,
+     "note": "Scott Crawford, Gary Cole of MV Transportation, Ollie Lester, and Lee Cole spoke on the strike; Crawford warned a new contractor would take six to nine months."
+    },
+    {
+     "title": "Consent agenda",
+     "start": 1768,
+     "note": "The consent agenda was moved, seconded, and passed without discussion."
+    },
+    {
+     "title": "Claims docket and largest claims",
+     "start": 1788,
+     "note": "CFO Jillian Caldwell reported the four largest claims, including two $1,145,594 Gillig hybrid electric buses and $870,573 to Richards Disposal."
+    },
+    {
+     "title": "Amendment to remove bus claims",
+     "start": 2413,
+     "note": "Councilman Horhn moved to remove the two bus claims; the amendment failed on a 2-5 vote, and the claims docket then passed."
+    },
+    {
+     "title": "Payroll",
+     "start": 2910,
+     "note": "The gross payroll order was moved, seconded, and passed."
+    },
+    {
+     "title": "Capital City Convention Center Commission appointments",
+     "start": 2940,
+     "note": "Eight appointees and reappointees were confirmed unanimously, including Mindy Malouf, Alan Boykin, Glenda Barner, Andy Nessensen, Jeff Rent, Celine Baird, Mavis James, and Dorothy Thompson."
+    },
+    {
+     "title": "Visit Jackson board appointments",
+     "start": 4021,
+     "note": "Six appointments and reappointments to the Jackson Convention and Visitors Bureau were confirmed, including John Miller, Mindy Malouf, Alan Boykin, Glenda Barner, Andy Nessensen, and Stephen Brown."
+    },
+    {
+     "title": "Airport Authority appointment",
+     "start": 4355,
+     "note": "Bishop Ronnie C. Crudup was confirmed to the Jackson Municipal Airport Authority Board; the mayor cited a pending court matter before Judge Reeves and an RFP for public-private partners."
+    },
+    {
+     "title": "Resolution honoring Rita Brent",
+     "start": 4836,
+     "note": "The council presented a resolution applauding comedian and Emmy winner Rita Brent, who announced a late night show at the Jackson Convention Complex on August 28."
+    },
+    {
+     "title": "Thalia Mara Hall landmark designation",
+     "start": 5455,
+     "note": "A resolution supporting designation of Thalia Mara Hall as a Mississippi landmark passed 6-1."
+    },
+    {
+     "title": "APTA dues",
+     "start": 5568,
+     "note": "Payment of professional association dues for fiscal year 2026-2027 for the American Public Transportation Association was approved."
+    },
+    {
+     "title": "Jackson River District Partnership MOU",
+     "start": 5593,
+     "note": "The council replaced the order with a legal version making the three-year term automatically renewing with 30-day termination notice; Travis Crabtree described a riverfront park with trails and an amphitheater."
+    },
+    {
+     "title": "JPS swimming pool MOU",
+     "start": 6356,
+     "note": "An MOU with Jackson Public Schools for use of a city-owned swimming pool for swim team practices was approved."
+    },
+    {
+     "title": "McNair Davis Planetarium laser variance",
+     "start": 6392,
+     "note": "Submission of a federal laser light show variance application and reports was approved 7-0."
+    },
+    {
+     "title": "Jackson Zoo payment",
+     "start": 6425,
+     "note": "Ratification of payment to Crawford Electric Supply and approval of $408.16 for Jackson Zoo services passed."
+    },
+    {
+     "title": "AngelTrax surveillance renewal",
+     "start": 6485,
+     "note": "A renewal with IVS Inc. d/b/a AngelTrax for hosted server and surveillance software at a cost not to exceed $29,608 for 12 months passed 7-0."
+    },
+    {
+     "title": "Transit Royale app renewal",
+     "start": 6535,
+     "note": "Acceptance of a renewal proposal with 9280-0366 Quebec Inc. d/b/a Transit Royale for a JTRAN mobile app passed 6-0-1."
+    },
+    {
+     "title": "CDBG, ESG, HOME, HOPWA applications",
+     "start": 6593,
+     "note": "Submission of four SF-424 applications for the October 1, 2026 through September 30, 2027 project period was approved."
+    },
+    {
+     "title": "Medgar Evers Library boiler procurement",
+     "start": 6633,
+     "note": "Emergency procurement from Universal Services LLC for a boiler replacement was ratified; the CAO said the roughly $74,000 comes from the Modernization Tax Fund."
+    },
+    {
+     "title": "Mississippi Museum of Art chiller procurement",
+     "start": 6815,
+     "note": "Emergency procurement from Upchurch Services LLC for one chiller at the city-owned museum was ratified 6-1."
+    },
+    {
+     "title": "Elton Road engineering contract",
+     "start": 6903,
+     "note": "A preliminary engineering contract with Integrated Management Services for Elton Road improvements was approved; Public Works said work would be complete next year."
+    },
+    {
+     "title": "Pete Brown Golf Facility software agreement",
+     "start": 7254,
+     "note": "A software-as-a-service agreement with GolfNow LLC was approved; the CAO said there are no plans for golf at Grove Park and no money budgeted for it."
+    },
+    {
+     "title": "2525 Robinson Road payment",
+     "start": 7382,
+     "note": "Payment for August 2026 for the Margaret Alexander Walker Library property was approved; the owner offered to donate the building to the city or library system."
+    },
+    {
+     "title": "Davenport settlement",
+     "start": 7488,
+     "note": "Full and final settlement of Jacqueline and Henrietta Davenport v. City of Jackson, Civil Action No. 21-400, was approved."
+    },
+    {
+     "title": "Data center exploration resolution",
+     "start": 7557,
+     "note": "A resolution expressing intent to explore data center locations passed 5-2; Councilman Stokes cited Hawkins Field and airport land, while Councilman Grizzell noted the six-month moratorium and pending ordinance."
+    },
+    {
+     "title": "MV Transportation contract termination",
+     "start": 7915,
+     "note": "An order to terminate the contract with MV Transportation was moved and seconded, but no vote outcome was recorded."
+    },
+    {
+     "title": "Mayes Street bridge discussion",
+     "start": 7960,
+     "note": "Public Works Director Lorenzo Anderson said replacing the closed Mayes Street bridge would cost $6 to $8 million, with a $300,000 repair option not approved by the state."
+    },
+    {
+     "title": "Convenience store security discussion",
+     "start": 8672,
+     "note": "Councilman Stokes called for enforcement of the ordinance requiring 24-hour convenience stores to provide security after two complaints."
+    },
+    {
+     "title": "Blight master plan update",
+     "start": 8733,
+     "note": "Councilman Hartley said the blight master plan is about 90% complete and will be presented to the administration later."
+    },
+    {
+     "title": "Privilege tax report and adjournment",
+     "start": 8813,
+     "note": "The monthly privilege tax report was distributed; the CAO announced he will attend a National Conference of Bar Examiners board meeting, and the meeting adjourned."
+    }
+   ],
+   "people": [
+    "Vernon Hartley",
+    "Shirley Harrington",
+    "Ashby Foote",
+    "Kenneth I. Stokes",
+    "Brian Grizzell",
+    "Montyne \"Tina\" Clay",
+    "Lashia Brown-Thomas",
+    "Kevin Parkinson",
+    "Jillian Caldwell",
+    "Peter Teeuwissen",
+    "Drew Martin",
+    "Lorenzo Anderson",
+    "Christine Welch",
+    "Rashad Gray",
+    "Valerie Campbell",
+    "Shania Daniels",
+    "Scott Crawford",
+    "Gary Cole",
+    "Ollie Lester",
+    "Lee Cole",
+    "Charlene Priester",
+    "Dorothy Thompson",
+    "Mavis James",
+    "Ricky Thigpen",
+    "Jeff Rent",
+    "Annie Nielsen",
+    "Celine Baird",
+    "Alan Boykin",
+    "Andy Nessensen",
+    "Mindy Malouf",
+    "Stephen Brown",
+    "John Miller",
+    "Glenda Barner",
+    "Bishop Ronnie C. Crudup",
+    "Rita Brent",
+    "Angela Weathersby",
+    "Yolanda Singleton",
+    "Terry Williamson",
+    "Travis Crabtree",
+    "Terrence Richardson",
+    "Ted Fortenberry",
+    "Jack Pickering",
+    "Clay Hayes",
+    "Shanekia Jordan"
+   ],
+   "money": [
+    "$1,145,594 for Gillig hybrid electric bus 851",
+    "$1,145,594 for Gillig hybrid electric bus 852",
+    "$870,573 to Richards Disposal for June 2026 residential waste collection",
+    "$497,760.68 to MV Contract Transportation for June 2026 fixed route monthly fee",
+    "$1,458,263.14 in claims paid from the general fund",
+    "$29,608 not-to-exceed cost for AngelTrax surveillance renewal",
+    "$408.16 for services at the Jackson Zoo",
+    "roughly $74,000 from the Modernization Tax Fund for the Medgar Evers Library boiler",
+    "$6 to $8 million to replace the Mayes Street bridge",
+    "$300,000 proposed temporary repair of the Mayes Street bridge",
+    "$5 million MDOT project for Woodrow Wilson paving",
+    "$2.8 million award for benches and shelters",
+    "$120 million cited as possible Madison County data center revenue",
+    "$700,000 prior convention center deficit reduced to $55,000",
+    "more than $500,000 in revenue since Thalia Mara Hall reopened"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda",
+     "outcome": "passed",
+     "start": 1768
+    },
+    {
+     "item": "Amendment to remove two hybrid electric bus claims",
+     "outcome": "failed",
+     "start": 2413
+    },
+    {
+     "item": "Claims docket",
+     "outcome": "passed",
+     "start": 2850
+    },
+    {
+     "item": "Payroll",
+     "outcome": "passed",
+     "start": 2910
+    },
+    {
+     "item": "Capital City Convention Center Commission appointments",
+     "outcome": "passed",
+     "start": 3890
+    },
+    {
+     "item": "Visit Jackson board appointments",
+     "outcome": "passed",
+     "start": 4280
+    },
+    {
+     "item": "Bishop Ronnie C. Crudup appointment to Airport Authority",
+     "outcome": "passed",
+     "start": 4760
+    },
+    {
+     "item": "Thalia Mara Hall landmark resolution",
+     "outcome": "passed",
+     "start": 5455
+    },
+    {
+     "item": "APTA dues",
+     "outcome": "passed",
+     "start": 5568
+    },
+    {
+     "item": "Jackson River District Partnership MOU as amended",
+     "outcome": "passed",
+     "start": 6310
+    },
+    {
+     "item": "JPS swimming pool MOU",
+     "outcome": "passed",
+     "start": 6356
+    },
+    {
+     "item": "McNair Davis Planetarium laser variance application",
+     "outcome": "passed",
+     "start": 6392
+    },
+    {
+     "item": "Jackson Zoo payment",
+     "outcome": "passed",
+     "start": 6425
+    },
+    {
+     "item": "AngelTrax surveillance renewal",
+     "outcome": "passed",
+     "start": 6485
+    },
+    {
+     "item": "Transit Royale app renewal",
+     "outcome": "passed",
+     "start": 6535
+    },
+    {
+     "item": "CDBG, ESG, HOME, HOPWA applications",
+     "outcome": "passed",
+     "start": 6593
+    },
+    {
+     "item": "Medgar Evers Library boiler procurement",
+     "outcome": "passed",
+     "start": 6633
+    },
+    {
+     "item": "Mississippi Museum of Art chiller procurement",
+     "outcome": "passed",
+     "start": 6815
+    },
+    {
+     "item": "Elton Road engineering contract",
+     "outcome": "passed",
+     "start": 6903
+    },
+    {
+     "item": "Pete Brown Golf Facility software agreement",
+     "outcome": "passed",
+     "start": 7254
+    },
+    {
+     "item": "2525 Robinson Road payment",
+     "outcome": "passed",
+     "start": 7382
+    },
+    {
+     "item": "Davenport settlement",
+     "outcome": "passed",
+     "start": 7488
+    },
+    {
+     "item": "Data center exploration resolution",
+     "outcome": "passed",
+     "start": 7557
+    },
+    {
+     "item": "MV Transportation contract termination",
+     "outcome": "unclear",
+     "start": 7915
+    }
+   ]
+  },
+  {
+   "id": "sw395623",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-08-10",
+   "duration": 6275,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/395623",
+   "agenda": "https://jacksonms.new.swagit.com/videos/395623/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-28T20:34:45.113Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 16142,
+   "indexed": true,
+   "summary": "The Finance Committee heard FY27 budget presentations from the Department of Administration/CFO, the CAO's office, the Mayor's Office, and the City Attorney's Office. The Department of Administration proposed a $4.37 million budget, down from FY26, with roughly $1.3 million in expected savings and about $180,000 per month in interest revenue after moving to JPMorgan Chase. The CAO requested a flat budget and asked that at least one of three unfilled positions be retained; the Mayor's Office proposed about a $120,000 reduction to $811,000. The City Attorney requested roughly $1 million above the finance-recommended $10.39 million, citing unfilled positions and proposed step raises, and discussed outside counsel, tort claims, and software costs. The committee deferred the grants presentation and a proposed closed session to a later meeting and then adjourned.",
+   "topics": [
+    {
+     "title": "Call to order and opening",
+     "start": 1,
+     "note": "Chair Kevin Parkinson opened the Finance Committee meeting at 2:00 p.m. on August 10, 2026, and recognized the Clerk of Council's birthday."
+    },
+    {
+     "title": "Department of Administration budget overview",
+     "start": 107,
+     "note": "CFO Jillian Caldwell presented a proposed $4.37 million budget for the Department of Administration, driven mainly by personnel and the audit contract."
+    },
+    {
+     "title": "Department divisions and staffing",
+     "start": 250,
+     "note": "Caldwell listed seven divisions including Municipal Court Services and said the department has six finance managers plus a liaison."
+    },
+    {
+     "title": "Org chart and vacant positions",
+     "start": 393,
+     "note": "Caldwell named Carmen Jones, Jasmine Coleman and Tiesha Newsome and said several accountant and budget analyst slots are vacant and being filled."
+    },
+    {
+     "title": "Finance restructuring effectiveness",
+     "start": 618,
+     "note": "Hartley asked whether the finance restructuring worked; Caldwell said the prior setup was ineffective and staff are now trained monthly."
+    },
+    {
+     "title": "Controls on money movement",
+     "start": 829,
+     "note": "CAO Pieter Teeuwissen said the city reduced authorized money movers from about 120 people to two per department and began monthly training."
+    },
+    {
+     "title": "Vendor payment process",
+     "start": 954,
+     "note": "Teeuwissen said the vendor portal has improved but remains difficult for small vendors, and staff now assist them directly."
+    },
+    {
+     "title": "Personnel cost multiplier",
+     "start": 1024,
+     "note": "Staff said personnel costs run roughly 18% above salary for FICA, Medicare, PERS and health insurance, with workers' comp and excess risk insurance additional."
+    },
+    {
+     "title": "Vehicle and cell phone assignments",
+     "start": 1217,
+     "note": "Caldwell said the department has five vehicles used as pool vehicles and seven cell phones after an audit cut costs."
+    },
+    {
+     "title": "FY26 savings and vacancies",
+     "start": 1448,
+     "note": "Caldwell said FY26 was budgeted at $6,173,000 but about $3.28 million was spent through June 30, with about $1.3 million in expected annualized savings from unfilled positions."
+    },
+    {
+     "title": "Audit status and funding",
+     "start": 1577,
+     "note": "Caldwell said the FY24 audit is due by the end of the month, FY25 is under contract, and prior-year unused audit funds rolled back into fund balance."
+    },
+    {
+     "title": "Utility account cleanup",
+     "start": 1906,
+     "note": "Caldwell said the department closed unnecessary utility accounts, including a Tisdale Library account still being billed years after the facility closed."
+    },
+    {
+     "title": "Entergy and streetlight costs",
+     "start": 1995,
+     "note": "Foote urged the administration to seek Public Service Commission help reviewing Entergy costs, citing about $400,000 a month for streetlights."
+    },
+    {
+     "title": "Capital outlay and grant reimbursements",
+     "start": 2080,
+     "note": "Caldwell said copiers are now capitalized under a new accounting pronouncement and that staff requested over $10 million in grant reimbursements."
+    },
+    {
+     "title": "Interest revenue",
+     "start": 2220,
+     "note": "Caldwell said interest revenue rose from about $15,000-$17,000 to approximately $180,000 per month after switching to JPMorgan Chase."
+    },
+    {
+     "title": "CAO office budget",
+     "start": 2351,
+     "note": "Teeuwissen requested a flat budget for the two-person CAO office and said he left three vacancies unfilled, asking that at least one be retained."
+    },
+    {
+     "title": "Right-sizing and technology",
+     "start": 2640,
+     "note": "Teeuwissen said the city should use technology and AI to automate clerical work, noting about $2.2 million a year is spent on software."
+    },
+    {
+     "title": "Mayor's Office budget",
+     "start": 3186,
+     "note": "The Mayor's Office proposed reducing its budget by about $120,000 to $811,000, including cuts to the Office of Violence Prevention."
+    },
+    {
+     "title": "Mayor's Office staffing",
+     "start": 3291,
+     "note": "Staff listed included Jamal, Tiara Harding, Breanna Red, Michelle Walker, Charles Dukes, Keisha Coleman, Danny Hollins and Chief of Staff Cathy Northington."
+    },
+    {
+     "title": "City Attorney budget request",
+     "start": 3668,
+     "note": "City Attorney Drew Martin said finance recommended $10,394,989 but he requested about $1 million more, including $686,000-$700,000 for unfilled positions and step raises."
+    },
+    {
+     "title": "Legal software and AI tools",
+     "start": 4080,
+     "note": "Martin described Westlaw CoCounsel, PacerPro estimated at $12,000-$18,000, and iManage estimated at $20,000-$50,000 plus annual fees."
+    },
+    {
+     "title": "Litigation caseload and settlements",
+     "start": 4469,
+     "note": "Martin said the office handles about 130 open cases, down from about 155, and mentioned about $300,000 in settlements received and $30,000-$40,000 coming."
+    },
+    {
+     "title": "Insurance, tort claims and lobbyists",
+     "start": 4773,
+     "note": "Martin said workers' comp, property insurance and the $1.9 million tort claims reserve are largely nondiscretionary, and lobbyists include Taft at $300,000 and Bastillion at $80,000."
+    },
+    {
+     "title": "Outside counsel and lead water case",
+     "start": 4980,
+     "note": "Martin said about $120,000-$129,000 remains owed on annexation counsel and that Jones Walker is defending the lead water exposure case pending in the Fifth Circuit."
+    },
+    {
+     "title": "Public defender contract",
+     "start": 5394,
+     "note": "Martin said the $240,000 Premier Defender contract expires at year end and will likely be rebid, possibly at lower cost."
+    },
+    {
+     "title": "Proposed investigator and public records position",
+     "start": 5880,
+     "note": "Martin proposed repurposing vacant slots for a public records expert and an investigator to pursue blight and nuisance lawsuits."
+    },
+    {
+     "title": "Closed session and adjournment",
+     "start": 6183,
+     "note": "The committee deferred a proposed closed session and the grants presentation to a later meeting and adjourned."
+    }
+   ],
+   "people": [
+    "Kevin Parkinson",
+    "Jillian Caldwell",
+    "Ashby Foote",
+    "Vernon Hartley",
+    "Montyne Clay",
+    "Kenneth Stokes",
+    "Brian Grizzell",
+    "Lashia Brown-Thomas",
+    "Pieter Teeuwissen",
+    "Carmen Jones",
+    "Jasmine Coleman",
+    "Tiesha Newsome",
+    "Sylvia Peavey",
+    "Drew Martin",
+    "Cathy Northington",
+    "Jamal",
+    "Tiara Harding",
+    "Breanna Red",
+    "Michelle Walker",
+    "Charles Dukes",
+    "Keisha Coleman",
+    "Danny Hollins",
+    "Nick Lott",
+    "Chandra Gayton",
+    "Terry Williams",
+    "Tim Howard",
+    "Matt Pouillard",
+    "Jason Avers",
+    "DeKeither Stamps",
+    "Chisholm",
+    "Nathan Slater"
+   ],
+   "money": [
+    "$4.37 million proposed Department of Administration budget",
+    "$6,173,000 FY26 Department of Administration budget",
+    "$3.28 million Department of Administration spent through June 30",
+    "$1.3 million expected annualized Department of Administration savings",
+    "$350,000 excess risk insurance threshold",
+    "$400,000 per month streetlight costs",
+    "over $10 million in grant reimbursements requested",
+    "$180,000 per month interest revenue from JPMorgan Chase",
+    "$2.2 million annual city software spending",
+    "$120,000 reduction in Mayor's Office budget",
+    "$811,000 proposed Mayor's Office budget",
+    "$731,000 current Mayor's Office budget",
+    "$689,000 proposed Mayor's Office proper budget",
+    "$202,000 current Office of Violence Prevention budget",
+    "$122,000 proposed Office of Violence Prevention budget",
+    "$3.1 million HOME funds for CLUTCH",
+    "$10,394,989 finance-recommended City Attorney budget",
+    "$686,000 to $700,000 in unfilled City Attorney positions",
+    "$12,000 to $18,000 estimated PacerPro cost",
+    "$20,000 to $50,000 estimated iManage cost",
+    "$300,000 in settlements received",
+    "$30,000 to $40,000 in settlements on upcoming agenda",
+    "$900,000 workers' comp reserve",
+    "$1.9 million tort claims fund",
+    "$380,000 lobbyist budget",
+    "$300,000 Taft lobbyist amount",
+    "$80,000 Bastillion lobbyist amount",
+    "$120,000 to $129,000 remaining annexation counsel invoices",
+    "$240,000 Premier Defender contract",
+    "$75,000 special legal counsel request",
+    "$200,000 annexation attorneys and experts",
+    "$400,000 federal claims contingency",
+    "$1.9 billion property insurance",
+    "$1.7 billion workers' comp insurance",
+    "$538 finance-proposed data processing line",
+    "$15,000 City Attorney data processing request"
+   ],
+   "votes": []
   },
   {
    "id": "sw393599",
