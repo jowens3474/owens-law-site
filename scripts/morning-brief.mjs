@@ -17,6 +17,7 @@ import { MISSION_PROMPT } from "./lib/mission.mjs";
 import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
 import { commitHeld, verifyDraft } from "./lib/verify/desk.mjs";
 import { pushBriefWithRetry } from "./lib/push-brief-retry.mjs";
+import { featureFor, featurePrompt, readBriefFeatures } from "./lib/brief-features.mjs";
 import {
   SOURCE_LINKS_RULE,
   NO_SOURCE_PROBLEM,
@@ -284,9 +285,21 @@ Process:
 
   console.log(`[brief] today=${today} (${pretty})`);
 
+  // A reader service item the editor assigned for today, if any.
+  let prompt = userPrompt;
+  try {
+    const feature = featureFor(readBriefFeatures(), today);
+    if (feature) {
+      prompt = `${userPrompt}\n\n${featurePrompt(feature)}`;
+      console.log(`[brief] reader service item for today: ${feature.id}`);
+    }
+  } catch (e) {
+    console.log(`::warning::[brief] reader service item skipped: ${e.message}`);
+  }
+
   const messages = [
     { role: "system", content: SYSTEM_PROMPT },
-    { role: "user", content: userPrompt },
+    { role: "user", content: prompt },
   ];
 
   let brief = null;

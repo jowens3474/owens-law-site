@@ -64,6 +64,11 @@ Morning Briefs are excluded from those counts. The brief itself
 (`scripts/morning-brief.mjs`) must carry at least three business, economy, or
 development items and at least one forward-looking item with a date.
 
+To assign the brief a reader service item, add an entry to
+`data/brief-features.json` with its dates, topic, checked facts, sources, and a
+link to a Wire page. On those dates one of the five items is that one. An entry
+that fails the checks in `scripts/lib/brief-features.mjs` is skipped.
+
 ## What counts as a story, in order of value
 
 1. **Ahead of the crowd.** A detail in a filing, agenda, permit, contract,
