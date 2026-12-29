@@ -333,18 +333,16 @@ function checkDate(claim, windows) {
 
 // ---- model answer -----------------------------------------------------------
 
+// null when the answer cannot be read at all. source_says is null when the model
+// gave no string for it; judgeClaim decides what that means for the verdict.
 function validateAnswer(out) {
-  if (!out || typeof out !== "object") throw new VerifyModelError("judge returned malformed output");
-  if (!VERDICTS.includes(out.verdict)) throw new VerifyModelError("judge returned an invalid verdict");
-  if (typeof out.source_says !== "string") throw new VerifyModelError("judge omitted source_says");
-  for (const f of FLAGS) {
-    if (out[f] !== undefined && out[f] !== null && typeof out[f] !== "boolean") {
-      throw new VerifyModelError(`judge returned non-boolean ${f}`);
-    }
-  }
+  if (!out || typeof out !== "object" || !VERDICTS.includes(out.verdict)) return null;
+  const adverse = out.verdict === "contradicted" || out.verdict === "unsupported";
+  const badFlag = FLAGS.some((f) => out[f] !== undefined && out[f] !== null && typeof out[f] !== "boolean");
+  if (badFlag && !adverse) return null;
   return {
-    ...Object.fromEntries(FLAGS.map((f) => [f, out[f] ?? null])),
-    source_says: out.source_says,
+    ...Object.fromEntries(FLAGS.map((f) => [f, typeof out[f] === "boolean" ? out[f] : null])),
+    source_says: typeof out.source_says === "string" ? out.source_says : null,
     verdict: out.verdict,
     reason: typeof out.reason === "string" ? out.reason : "",
   };
@@ -407,11 +405,21 @@ export async function judgeClaim({ claim, evidence, model }) {
       json: true,
     });
   } catch (err) {
-    if (err instanceof VerifyModelError) throw err;
-    throw new VerifyModelError(`judge call failed: ${err?.message}`, { cause: err });
+    // A call that returned something other than an object is a bad answer for
+    // this claim, not a failed call: raw stays undefined.
+    if (!err?.malformedAnswer) {
+      if (err instanceof VerifyModelError) throw err;
+      throw new VerifyModelError(`judge call failed: ${err?.message}`, { cause: err });
+    }
   }
   const answer = validateAnswer(raw);
-  const result = { ...base, verdict: answer.verdict, reason: answer.reason, source_says: answer.source_says, flags: Object.fromEntries(FLAGS.map((f) => [f, answer[f]])), overrides: [], askedModel: true };
+  // A bad answer costs this claim only. "supported" without quoted evidence
+  // never stands; an adverse verdict without it is kept as it is.
+  if (!answer || (answer.source_says === null && answer.verdict === "supported")) {
+    return { ...base, verdict: "cannot_check", reason: "judge_answer_malformed", source_says: "", overrides: ["judge_answer_malformed"], askedModel: true };
+  }
+  const result = { ...base, verdict: answer.verdict, reason: answer.reason, source_says: answer.source_says ?? "", flags: Object.fromEntries(FLAGS.map((f) => [f, answer[f]])), overrides: [], askedModel: true };
+  if (answer.source_says === null) result.overrides.push("judge_omitted_source_says");
   if (answer.verdict !== "supported") return result;
 
   // Paths are read off the sentence; claim.type may only add to them.
