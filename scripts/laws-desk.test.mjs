@@ -6,7 +6,7 @@ import { mkdtempSync, symlinkSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { researchLoop, MAX_ITERATIONS, DRAFT_RESERVE, validate, reviseDraft, reviseWithFormatPass, revisionFeedback, wordCount, cutBudgets } from "./laws-desk.mjs";
+import { researchLoop, MAX_ITERATIONS, DRAFT_RESERVE, validate, reviseDraft, reviseWithFormatPass, revisionFeedback, wordCount, cutBudgets, entryWarnings, warningFeedback } from "./laws-desk.mjs";
 
 const FIELDS = ["whatItDoes", "whyItHappened", "whatsBehindIt", "whatItCosts", "whatChangesForYou", "watchFor"];
 const URLS = ["https://example.com/a", "https://example.com/b"];
@@ -75,10 +75,82 @@ function stubClient(drafts) {
 
 const rejectedFrom = (law) => ({ candidate: law, errors: check(law) });
 
-test("fixtures: the good draft passes and the bad ones fail the length checks", () => {
+// 6 x 36 + 15 = 231 words: short, nothing else wrong.
+const tooShort = () => lawWith(1, 2, 18);
+// Over the word ceiling and nothing else: one more hard failure to send a draft back.
+const badDate = (law) => ({ ...law, effective: "July 2026" });
+
+// An entry of exactly `n` words, in paragraphs inside every sentence limit.
+function lawOfWords(n) {
+  const law = good();
+  const extra = n - wordCount(law);
+  const pad = [];
+  for (let left = extra; left > 0; left -= 40) pad.push(sentence(Math.min(40, left), `pad${left}`));
+  law.jackson = Array.from({ length: Math.ceil(pad.length / 4) }, (_, i) => pad.slice(i * 4, i * 4 + 4).join(" "));
+  assert.equal(wordCount(law), n);
+  return law;
+}
+
+test("fixtures: the good draft passes; only the word ceiling fails, the rest warn", () => {
   assert.deepEqual(check(good()), []);
+  assert.deepEqual(entryWarnings(good()), []);
   assert.ok(check(tooLong()).some((e) => e.startsWith("entry is too long")));
-  assert.ok(check(longParagraph()).some((e) => /a paragraph has 6 sentences/.test(e)));
+  assert.deepEqual(check(longParagraph()), []);
+  assert.ok(entryWarnings(longParagraph()).some((w) => /a paragraph has 6 sentences \(limit 4\)/.test(w)));
+});
+
+test("under 420 words warns; 851 still fails", () => {
+  assert.deepEqual(check(tooShort()), []);
+  assert.deepEqual(entryWarnings(tooShort()), ["entry is too short (231 words; aim for 450 to 800)"]);
+  assert.deepEqual(check(lawOfWords(850)), []);
+  assert.deepEqual(check(lawOfWords(851)), ["entry is too long (851 words; aim for 450 to 800)"]);
+});
+
+test("a long sentence warns", () => {
+  const law = good();
+  law.whatItDoes = [sentence(45, "z")];
+  assert.deepEqual(check(law), []);
+  assert.ok(entryWarnings(law).some((w) => /^whatItDoes: a sentence runs over 40 words/.test(w)));
+});
+
+test("a draft with only warnings publishes on the first attempt, with no revision", async () => {
+  const draft = tooShort();
+  draft.whatsBehindIt = longParagraph().whatsBehindIt;
+  const client = researcher(draft, 1);
+  const result = await researchLoop(client, [], "", new Set(URLS), deps());
+  assert.equal(result.law.slug, "state-sets-new-fee-rule");
+  assert.equal(result.rejected, null);
+  assert.equal(client.calls.length, 1);
+});
+
+test("an unfetched source still fails, warnings or not", () => {
+  const law = tooShort();
+  law.sources = [{ name: "Never read", url: "https://example.com/never-fetched" }, law.sources[0]];
+  assert.deepEqual(check(law), [
+    "sources not fetched with fetch_url, so they cannot be listed: https://example.com/never-fetched",
+    "at least two listed sources must be pages you fetched",
+  ]);
+});
+
+test("warnings ride along on a revision request, marked optional", () => {
+  const law = badDate(longParagraph());
+  const [required, optional] = revisionFeedback(law, check(law)).split("Not required, but worth fixing while you are at it:");
+  assert.match(required, /effective must be an ISO date/);
+  assert.doesNotMatch(required, /limit 4/);
+  assert.match(optional, /whatsBehindIt paragraph 1 has 6 sentences, limit 4/);
+  assert.equal(revisionFeedback(longParagraph(), check(longParagraph())), "");
+});
+
+test("feedback: one line for a short entry, one for long paragraphs and sentences", () => {
+  const longer = "Feedback for next time: Great job. Next one, make it longer.";
+  const format = "Feedback for next time: Great job. Next one, keep paragraphs to 4 sentences and sentences under 40 words.";
+  assert.deepEqual(warningFeedback([]), []);
+  assert.deepEqual(warningFeedback(entryWarnings(tooShort())), [longer]);
+  assert.deepEqual(warningFeedback(entryWarnings(longParagraph())), [format]);
+  const both = tooShort();
+  both.whatsBehindIt = longParagraph().whatsBehindIt;
+  both.whatItDoes = [sentence(45, "z")];
+  assert.deepEqual(warningFeedback(entryWarnings(both)), [longer, format]);
 });
 
 test("revision feedback gives per-section word budgets for an over-long draft", () => {
@@ -103,11 +175,11 @@ test("the retry fixes it: a shorter draft is accepted", async () => {
 });
 
 test("the retry gives up after one rewrite: a second bad draft is not retried again", async () => {
-  const client = stubClient([longParagraph(), good()]);
+  const client = stubClient([tooLong(), good()]);
   const result = await reviseDraft(client, [], rejectedFrom(tooLong()), "", fetched);
   assert.equal(client.calls.length, 1, "only one rewrite is requested");
   assert.equal(result.law, null);
-  assert.ok(result.errors.some((e) => /a paragraph has 6 sentences/.test(e)));
+  assert.ok(result.errors.some((e) => e.startsWith("entry is too long")));
 });
 
 test("the checks still apply after the retry: a rewrite that is still too long is rejected", async () => {
@@ -117,29 +189,35 @@ test("the checks still apply after the retry: a rewrite that is still too long i
   assert.ok(result.errors.some((e) => e.startsWith("entry is too long")));
 });
 
-test("the checks still apply after the retry: a long sentence is rejected", async () => {
-  const bad = good();
-  bad.whatItDoes = [sentence(45, "z")];
-  const client = stubClient([bad]);
-  const result = await reviseDraft(client, [], rejectedFrom(longParagraph()), "", fetched);
-  assert.equal(result.law, null);
-  assert.ok(result.errors.some((e) => /a sentence runs over 40 words/.test(e)));
+test("after the retry, a rewrite with only a long sentence is accepted", async () => {
+  const rewrite = good();
+  rewrite.whatItDoes = [sentence(45, "z")];
+  const client = stubClient([rewrite]);
+  const result = await reviseDraft(client, [], rejectedFrom(tooLong()), "", fetched);
+  assert.deepEqual(result.errors, []);
+  assert.equal(result.law.slug, "state-sets-new-fee-rule");
 });
 
-test("format pass: only a long paragraph after the revision gets one more pass, which is accepted", async () => {
-  const client = stubClient([longParagraph(), good()]);
+test("format pass: only the word ceiling after the revision gets one more pass, which is accepted", async () => {
+  const client = stubClient([tooLong(), good()]);
   const messages = [];
   const result = await reviseWithFormatPass(client, messages, rejectedFrom(tooLong()), "", fetched);
   assert.equal(client.calls.length, 2);
   assert.deepEqual(result.errors, []);
   assert.equal(result.law.slug, "state-sets-new-fee-rule");
   const requests = messages.filter((m) => m.role === "user");
-  assert.match(requests[1].content, /whatsBehindIt paragraph 1 has 6 sentences, limit 4/);
+  assert.match(requests[1].content, /Total words 879, limit 850/);
+});
+
+test("format pass: a rewrite with only warnings gets no extra pass", async () => {
+  const client = stubClient([longParagraph(), good()]);
+  const result = await reviseWithFormatPass(client, [], rejectedFrom(tooLong()), "", fetched);
+  assert.equal(client.calls.length, 1);
+  assert.deepEqual(result.errors, []);
 });
 
 test("format pass: a format error plus any other error gets no extra pass", async () => {
-  const mixed = longParagraph();
-  mixed.effective = "July 2026";
+  const mixed = badDate(tooLong());
   const client = stubClient([mixed, good()]);
   const result = await reviseWithFormatPass(client, [], rejectedFrom(tooLong()), "", fetched);
   assert.equal(client.calls.length, 1);
@@ -148,11 +226,11 @@ test("format pass: a format error plus any other error gets no extra pass", asyn
 });
 
 test("format pass: an extra pass that still fails is rejected, with no third revision", async () => {
-  const client = stubClient([longParagraph(), longParagraph(), good()]);
+  const client = stubClient([tooLong(), tooLong(), good()]);
   const result = await reviseWithFormatPass(client, [], rejectedFrom(tooLong()), "", fetched);
   assert.equal(client.calls.length, 2);
   assert.equal(result.law, null);
-  assert.deepEqual(result.errors, check(longParagraph()));
+  assert.deepEqual(result.errors, check(tooLong()));
 });
 
 test("cut budgets: every budget is at most the current count and a multiple of 5", () => {
@@ -188,9 +266,8 @@ test("the too-long request aims for 450 to 700; the too-short one keeps 450 to 8
   const short = good();
   short.whatItDoes = [sentence(45, "s").split(" ").slice(0, 12).join(" ") + "."];
   short.whyItHappened = short.whatsBehindIt = short.whatItCosts = short.whatChangesForYou = short.watchFor = short.whatItDoes;
-  const errs = check(short);
-  assert.ok(errs.some((e) => e.startsWith("entry is too short")));
-  assert.match(revisionFeedback(short, errs), /aim for 450 to 800\)/);
+  assert.ok(entryWarnings(short).some((w) => w.startsWith("entry is too short")));
+  assert.match(revisionFeedback(badDate(short), check(badDate(short))), /usual minimum 420 \(aim for 450 to 800\)/);
 });
 
 test("the entry-point guard starts a run when launched through a symlink", (t) => {

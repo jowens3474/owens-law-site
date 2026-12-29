@@ -20,6 +20,7 @@ import {
   staleGameProblems,
   sourceProblems,
   structureProblems,
+  draftWarnings,
   draftProblems,
 } from "./sports-desk-checks.mjs";
 
@@ -354,8 +355,47 @@ test("structure: length, What's next, dashes, betting, school and sport", () => 
   const early = { ...goodArticle, body: [whatsNext, ...goodArticle.body.slice(0, 5)] };
   assert.ok(structureProblems(early).some((p) => /last two paragraphs/.test(p)));
   const short = { ...goodArticle, body: [filler, filler, filler, filler, whatsNext] };
-  assert.ok(structureProblems(short).some((p) => /words/.test(p)));
+  assert.deepEqual(structureProblems(short), []);
+  assert.ok(draftWarnings(short).some((w) => /^The body is \d+ words, short of the usual minimum of 400/.test(w)));
+  assert.deepEqual(draftWarnings(goodArticle), []);
   assert.ok(structureProblems({ ...goodArticle, school: "Alabama" }).some((p) => /school must be one of/.test(p)));
+});
+
+// The good article's paragraphs other than What's next, then filler to exactly `n` words.
+function articleOfWords(n) {
+  const count = (body) => body.join(" ").split(/\s+/).filter(Boolean).length;
+  const body = ["Plain words.", "Plain words.", "Plain words.", "Plain words.", whatsNext];
+  body[0] = Array(n - count(body) + 2).fill("word").join(" ");
+  assert.equal(count(body), n);
+  return { ...goodArticle, body };
+}
+
+test("structure: under 400 words warns, over 750 still fails", () => {
+  assert.deepEqual(structureProblems(articleOfWords(399)), []);
+  assert.equal(draftWarnings(articleOfWords(399)).length, 1);
+  assert.deepEqual(draftWarnings(articleOfWords(400)), []);
+  assert.deepEqual(structureProblems(articleOfWords(750)), []);
+  assert.ok(structureProblems(articleOfWords(751)).some((p) => /751 words, over the limit/.test(p)));
+  assert.deepEqual(draftWarnings(articleOfWords(751)), []);
+});
+
+test("draftProblems: a short draft with nothing else wrong is publishable; a bad quote still fails it", () => {
+  const short = { ...goodArticle, body: [filler, filler, filler, filler, whatsNext] };
+  const ctx = {
+    today: TODAY,
+    now: MORNING,
+    sourceTexts: ["The SEC announced the game will be played Sunday at noon."],
+    readUrls: ["https://olemisssports.com/news/2026/11/13/football-oklahoma-game-moved"],
+    schedules: [schedule],
+    scheduleUrls: [schedule.url],
+    recentSportsTitles: [],
+  };
+  assert.equal(draftWarnings(short).length, 1);
+  assert.deepEqual(draftProblems(short, ctx), []);
+  const invented = { ...short, body: ['"We are thrilled to play on Sunday," the coach said.', ...short.body.slice(1)] };
+  const problems = draftProblems(invented, ctx);
+  assert.equal(problems.length, 1);
+  assert.match(problems[0], /does not appear word for word/);
 });
 
 test("draftProblems: a clean draft passes; an invented quote or number is caught", () => {
