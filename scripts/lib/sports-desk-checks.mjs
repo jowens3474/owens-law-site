@@ -7,6 +7,7 @@
 // (see sports-desk-checks.test.mjs). Nothing here touches the network or disk.
 import { isTipOnlyUrl } from "./sports-tips.mjs";
 import { apDate, weekdayOf, SPORTS, SCHEDULE_SCHOOLS } from "./espn-schedule.mjs";
+import { acceptedSources, NO_SOURCE_PROBLEM } from "./desk-standards.mjs";
 
 // En dash and em dash, written as escapes so this file contains neither.
 const DASHES = /[\u2013\u2014]/;
@@ -474,10 +475,86 @@ export function structureProblems(article) {
   return problems;
 }
 
+// The publisher's sports strategy: Jackson State first; Ole Miss and
+// Mississippi State only where a story meets money, business, education or
+// governance. The model names the angle; the headline patterns below do not
+// take its word for it.
+export const ANGLES = ["money", "business", "education", "governance", "jsu"];
+
+const JSU_NAMES = /\b(Jackson State|JSU)\b/i;
+const SEC_NAMES = /\b(Ole Miss|Rebels|Mississippi State|Hail State)\b/i;
+
+// A headline carrying one of these is an institutional story, not sports churn.
+const MONEY_OR_GOVERNANCE =
+  /\$\s?\d|\b(millions?|billions?|contracts?|buyout|budgets?|salar(?:y|ies)|revenue|funding|bonds?|tax(?:es)?|board|trustees|IHL|legislature|legislative|lawmakers|congress|senate|law|lawsuit|judge|ruling|supreme court|audit|NIL)\b/i;
+
+const STAFF_ROLE = /\b(coach(?:es|ing)?|coordinators?|assistants?|directors?|analysts?|staff)\b/i;
+const STAFF_ROLE_ABBR = /\b(OC|DC|GM|AD)\b/; // case matters for these
+const STAFF_MOVE =
+  /\b(hires?|hired|hiring|leaves?|leaving|departs?|departing|departures?|exits?|stays?|joins?|joining|targets?|search|fires?|fired|firing|resigns?|retires?|names?|named|lands?|adds?|promot(?:es?|ed)|replac(?:es?|ed|ing)|steps down)\b/i;
+
+export const OFF_STRATEGY_PATTERNS = [
+  { kind: "a game preview or recap", test: (t) => /\b(preview|recap|what to watch|takes? on|to face|faces?|face[- ]off)\b/i.test(t) },
+  {
+    kind: "a game result",
+    test: (t) => /\b(beats?|routs?|edges|defeats?|falls? to|loses? to)\b/i.test(t) || /\b(wins?|won|lost|loses)\b.*\b\d{1,3}-\d{1,3}\b/i.test(t),
+  },
+  { kind: "transfer portal news", test: (t) => /\b(portal|transferring|transfers? (?:to|from)|to transfer)\b/i.test(t) },
+  {
+    kind: "recruiting news",
+    test: (t) =>
+      /\b(recruit(?:s|ed|ing)?|(?:de)?commit(?:s|ted|ment|ments)?|signees?|signing (?:day|class))\b/i.test(t) ||
+      /\b(three|four|five|[345])-star\b/i.test(t) ||
+      /\b(lands?|signs?|flips?|adds?)\b.*\b(quarterback|QB|running back|receiver|lineman|linebacker|cornerback|pitcher|guard|prospect)\b/i.test(t),
+  },
+  { kind: "a coaching or staff move", test: (t) => (STAFF_ROLE.test(t) || STAFF_ROLE_ABBR.test(t)) && STAFF_MOVE.test(t) },
+];
+
+/**
+ * The kind of off-strategy story a headline (and dek) reads as, or "". A
+ * Jackson State headline, or one with a money or governance signal, passes.
+ */
+export function offStrategyKind(title, dek = "") {
+  const head = String(title ?? "");
+  if (MONEY_OR_GOVERNANCE.test(head)) return "";
+  if (JSU_NAMES.test(head) && !SEC_NAMES.test(head)) return "";
+  const hit = OFF_STRATEGY_PATTERNS.find((p) => [head, String(dek ?? "")].some((t) => p.test(t)));
+  return hit ? hit.kind : "";
+}
+
+/** Topic problems: a missing or wrong angle, or an off-strategy headline. */
+export function strategyProblems(article) {
+  const problems = [];
+  const elsewhere = "Otherwise pick a different story, or if none qualifies reply with exactly NO_ARTICLE.";
+  const title = String(article.title ?? "");
+  if (!ANGLES.includes(article.angle)) {
+    problems.push(`angle must be one of: ${ANGLES.join(", ")}. Give the one this story really has. ${elsewhere}`);
+  } else if (article.angle === "jsu" && (article.school !== "Jackson State" || (SEC_NAMES.test(title) && !JSU_NAMES.test(title)))) {
+    problems.push(
+      `angle "jsu" is only for Jackson State stories. An Ole Miss, Mississippi State or other school's story needs a real money, business, education or governance angle. ${elsewhere}`,
+    );
+  }
+  const kind = offStrategyKind(title, article.dek);
+  if (kind) {
+    problems.push(
+      `The headline or dek reads as ${kind}, which this desk does not publish unless the story is about Jackson State or the headline states its money or governance angle (a dollar figure, contract, budget, salary, board, legislature, NIL). ${elsewhere}`,
+    );
+  }
+  const whatsNext = (Array.isArray(article.body) ? article.body : []).find((p) => /^What['’]s next:/.test(String(p))) || "";
+  const namesGame =
+    Boolean(article.nextGame?.opponent) ||
+    /\b(kickoff|tip-?off|tips off|first pitch)\b/i.test(whatsNext) ||
+    /\b(hosts|visits|faces|plays|travels to) [A-Z]/.test(whatsNext);
+  if (article.sport === "other" && namesGame) {
+    problems.push('A story that names a game cannot use sport "other". Give its real sport, call team_schedule and fill nextGame from it.');
+  }
+  return problems;
+}
+
 /** Every problem with a draft, given what the desk read this run. */
 export function draftProblems(article, ctx) {
   const body = Array.isArray(article.body) ? article.body : [];
-  const problems = [...structureProblems(article)];
+  const problems = [...structureProblems(article), ...strategyProblems(article)];
   // The headline and search title are the most visible claims, so they are
   // held to the same quote and number rules as the body.
   for (const q of unmatchedQuotes([article.title, article.dek, ...body], ctx.sourceTexts)) {
@@ -493,6 +570,9 @@ export function draftProblems(article, ctx) {
   }
   problems.push(...weekdayMismatches([article.title, article.dek, ...body].join("\n"), ctx.today));
   problems.push(...sourceProblems(article.sources, ctx.readUrls, ctx.scheduleUrls, ctx.officialUrls));
+  // The story publishes its sources as links, so one must be a usable https address.
+  const readHere = [...(ctx.readUrls || []), ...(ctx.scheduleUrls || [])];
+  if (!acceptedSources(article.sources, readHere).length) problems.push(NO_SOURCE_PROBLEM);
   problems.push(...nextGameProblems(article, ctx.schedules, ctx.today, ctx.now));
   problems.push(...staleGameProblems(article, ctx.schedules, ctx.now));
   const twin = similarRecentTitle(article.title, ctx.recentSportsTitles);

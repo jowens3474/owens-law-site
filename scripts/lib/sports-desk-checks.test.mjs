@@ -99,6 +99,7 @@ const goodArticle = {
   seoTitle: "Ole Miss: Oklahoma game moved to Sunday",
   school: "Ole Miss",
   sport: "football",
+  angle: "governance",
   body: [filler, filler, filler, filler, filler, whatsNext],
   nextGame: { school: "Ole Miss", sport: "football", opponent: "Oklahoma", date: "2026-11-15", time: "noon" },
   sources: ["https://olemisssports.com/news/2026/11/13/football-oklahoma-game-moved", scheduleUrl("Ole Miss", "football")],
@@ -372,6 +373,20 @@ test("draftProblems: a clean draft passes; an invented quote or number is caught
   assert.ok(draftProblems(invented, ctx).some((p) => /does not appear word for word/.test(p)));
   const made = { ...goodArticle, body: ["Ole Miss is 4-1 at home this season.", ...goodArticle.body.slice(1)] };
   assert.ok(draftProblems(made, ctx).some((p) => /numbers do not appear in anything you read: 4-1/.test(p)));
+});
+
+test("draftProblems: a draft with no https source it read is held", () => {
+  const sources = goodArticle.sources.map((s) => s.replace("https://", "http://"));
+  const ctx = {
+    today: TODAY,
+    now: MORNING,
+    sourceTexts: [],
+    readUrls: [sources[0]],
+    schedules: [schedule],
+    scheduleUrls: [sources[1]],
+    recentSportsTitles: [],
+  };
+  assert.ok(draftProblems({ ...goodArticle, sources }, ctx).some((p) => /at least one full https address/.test(p)));
 });
 
 test("the headline and search title are held to the number and quote checks too", () => {

@@ -17,8 +17,19 @@ import { MISSION_PROMPT } from "./lib/mission.mjs";
 import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
 import { commitHeld, verifyDraft } from "./lib/verify/desk.mjs";
 import { pushBriefWithRetry } from "./lib/push-brief-retry.mjs";
+import {
+  SOURCE_LINKS_RULE,
+  NO_SOURCE_PROBLEM,
+  acceptedSources,
+  seenUrls,
+  sourceNote,
+  pushRejection,
+} from "./lib/desk-standards.mjs";
 
 const POSTS_FILE = "lib/posts.ts";
+// Tools whose reply links count as sources (besides web_search and fetch_url).
+const LINK_TOOLS = new Set([...DATA_TOOL_NAMES, "get_owens_case_docket"]);
+const MAX_SOURCE_REVISIONS = 2;
 // Pages fetch_url read successfully: the source list the verification gate checks.
 const fetchedUrls = [];
 
@@ -95,7 +106,10 @@ OUTPUT
 - Dek: ONE sentence summarizing the biggest item. Do not repeat as the first item.
 - Body: 5 paragraphs, one per item. Each starts with a fact-dense lead sentence.
 - Category: "General News"
-- Tags: ["morning-brief"]`;
+- Tags: ["morning-brief"]
+- If the tool answers with problems, fix them and call publish_brief again with the full brief.
+
+${SOURCE_LINKS_RULE}`;
 
 const TOOLS = [
   {
@@ -202,8 +216,15 @@ const TOOLS = [
             description:
               "Exactly five strings, one per item, in news-weight order. Each string MUST start with a 3-9 word headline phrase (no terminal period) followed by ': ' and then a 70-130 word body paragraph. Example: 'Saxum rezoning vote looms: The Planning Board reconvenes Tuesday at 5 p.m. ...'",
           },
+          sources: {
+            type: "array",
+            items: { type: "string" },
+            minItems: 1,
+            description:
+              "Full https addresses of the sources the brief relies on, primary first, exactly as a tool returned or you opened them. Published under the brief as links.",
+          },
         },
-        required: ["slug", "title", "dek", "body"],
+        required: ["slug", "title", "dek", "body", "sources"],
       },
     },
   },
@@ -270,12 +291,14 @@ Process:
 
   let brief = null;
   let iteration = 0;
+  let sourceRevisions = 0;
   const MAX_ITERATIONS = 14;
   // DeepSeek keeps researching if allowed. From this iteration on, tell it
   // to publish with what it has; on the final iteration, force the call.
   const WRAP_UP_AT = 11;
 
-  while (iteration++ < MAX_ITERATIONS && !brief) {
+  // A draft sent back for its sources earns one more turn.
+  while (iteration++ < MAX_ITERATIONS + sourceRevisions && !brief) {
     console.log(`[brief] iteration ${iteration}: calling DeepSeek...`);
 
     if (iteration === WRAP_UP_AT) {
@@ -286,7 +309,7 @@ Process:
           "Research time is over. Using only the material gathered above, call publish_brief now with the five strongest items you can support. Do not call any other tool.",
       });
     }
-    const isFinal = iteration === MAX_ITERATIONS;
+    const isFinal = iteration >= MAX_ITERATIONS;
 
     const response = await client.chat.completions.create({
       model: "deepseek-chat",
@@ -324,7 +347,23 @@ Process:
         }
       }
     }
-    if (brief) break;
+    if (brief) {
+      const sources = acceptedSources(brief.sources, seenUrls(messages, LINK_TOOLS));
+      if (sources.length) {
+        brief.sources = sources;
+        break;
+      }
+      console.log("[brief] draft has no acceptable source address.");
+      if (sourceRevisions >= MAX_SOURCE_REVISIONS) {
+        console.error("[brief] Still no acceptable source address; not published.");
+        process.exit(1);
+      }
+      sourceRevisions++;
+      const call = msg.tool_calls.find((tc) => tc.function.name === "publish_brief");
+      pushRejection(messages, msg, call, `Not published yet. ${NO_SOURCE_PROBLEM} Call publish_brief again with the full brief.`);
+      brief = null;
+      continue;
+    }
     if (publishParseError) continue;
 
     // Push the full assistant message (OpenAI format).
@@ -509,6 +548,7 @@ Process:
     body: [
 ${brief.body.map((p) => `      ${JSON.stringify(p)},`).join("\n")}
     ],
+    note: ${JSON.stringify(sourceNote(brief.sources))},
   },
 `;
 
