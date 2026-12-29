@@ -11,7 +11,7 @@ export const TRASH = {
   checked: "2026-11-25",
   // ISO date this page's content last changed; move it forward whenever the
   // page's facts or text change. Feeds the machine-readable last-modified date.
-  updated: "2026-12-18",
+  updated: "2026-12-29",
   hauler: {
     name: "Richard’s Disposal",
     phone: "769-333-4222",
@@ -103,12 +103,18 @@ export const HOLIDAY_NOTES: Record<string, HolidayNote> = {
   },
   "2027-01-01": {
     text: [
-      "The city had not announced a New Year’s Day 2027 collection schedule when the Wire checked on Dec. 18.",
-      "The city’s standing rule: collection days do not change unless your day falls on or after one of five holidays, New Year’s Day among them. If it does, your garbage is collected on your following collection day.",
+      "The city had not posted a New Year’s Day 2027 collection schedule on its website when the Wire checked on Dec. 29.",
+      "New Year’s Eve, Thursday, Dec. 31, is not one of the five holidays in the city’s rule. Under that rule, Thursday pickup stays on schedule.",
+      "New Year’s Day, Friday, Jan. 1, is one of the five. The city’s standing rule: if your collection day falls on or after the holiday, your garbage is collected on the following collection day. The rule does not name a date.",
+      "For Christmas, which also fell on a Friday, the city moved the Friday route to Tuesday, Dec. 29, and kept Saturday and Monday pickups on schedule. If it does the same this week, Friday routes would be collected Tuesday, Jan. 5, and Saturday, Jan. 2, pickup would stay on schedule. The city has not said so.",
     ],
-    checked: "2026-12-18",
+    checked: "2026-12-29",
     sources: [
       { label: "City of Jackson, garbage collection schedule", url: "https://jacksonms.gov/government/city-departments/public-works-department/solid-waste-division/garbage-collection-schedule/" },
+      {
+        label: "City of Jackson, Christmas garbage collection schedule",
+        url: "https://jacksonms.gov/department-of-communications/#:~:text=Christmas%20Holiday%20Garbage%20Collection%20Schedule",
+      },
     ],
   },
 };
