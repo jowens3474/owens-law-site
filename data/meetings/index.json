@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:35:37.250Z",
+ "updated": "2026-12-29T17:42:27.280Z",
  "meetings": [
   {
    "id": "sw413214",
@@ -7949,6 +7949,334 @@
     "$1.7 billion workers' comp insurance",
     "$538 finance-proposed data processing line",
     "$15,000 City Attorney data processing request"
+   ],
+   "votes": []
+  },
+  {
+   "id": "sw395580",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-08-10",
+   "duration": 3466,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/395580",
+   "agenda": "https://jacksonms.new.swagit.com/videos/395580/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-29T17:40:44.186Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 7618,
+   "indexed": true,
+   "summary": "The Finance Committee opened FY27 budget hearings with the administration's proposed $112.9 million general fund budget, down 16.8% from the $135.7 million FY26 adopted budget because $11 million in one-time money is not repeated. CFO Jillian Caldwell reported FY24 and FY25 deficits of about $4.5 million and $12.9 million covered from reserves, and said personnel is 69.6% of spending while police and fire are 51.7%. Council members questioned revenue projections, including $37.5 million in current realty taxes and a 200% jump in rail car taxes, with Montyne Clay urging a more conservative total near $102-106 million. The committee also discussed the opioid settlement fund, which holds about $508,000, with Parkinson urging that funds be reserved for abatement rather than general use. No votes were taken.",
+   "topics": [
+    {
+     "title": "Budget season schedule and process",
+     "start": 0,
+     "note": "Parkinson laid out the timeline: study sessions this week, council deliberations next week, public hearing the week after, and FY27 budget passage before the September 15 statutory deadline."
+    },
+    {
+     "title": "CAO overview of FY27 budget",
+     "start": 122,
+     "note": "CAO Teeuwissen said the proposed budget centers on $112 million in general fund revenue and contrasted conditions with a year ago, citing Thalia Mara Hall reopening and the Davis McNair Planetarium."
+    },
+    {
+     "title": "Budget at a glance: $112.9 million balanced",
+     "start": 480,
+     "note": "CFO Caldwell presented a balanced $112.9 million general fund budget, 16.8% smaller than the $135.7 million FY26 adopted budget, with revenue and expenditure equal."
+    },
+    {
+     "title": "General fund vs. total budget distinction",
+     "start": 545,
+     "note": "Parkinson and the CAO clarified that the $112.9 million figure is the general fund only; the full budget including obligated outside funds is closer to $300 million."
+    },
+    {
+     "title": "Five-year revenue and deficit trend",
+     "start": 634,
+     "note": "Revenue peaked above $118 million in FY23 and declined; deficits of about $4.5 million in FY24 and $12.9 million in FY25 were covered by fund balance."
+    },
+    {
+     "title": "Revenue mix concentration",
+     "start": 695,
+     "note": "Property tax and state sales tax are about 88.8% of collections, with property tax alone at 60%; all other local sources combined are under 4%."
+    },
+    {
+     "title": "Removal of one-time revenue",
+     "start": 750,
+     "note": "The $7.75 million applied fund balance and $3.2 million in operating transfers drop to zero in FY27, accounting for most of the 16.8% revenue decline."
+    },
+    {
+     "title": "Spending by department and category",
+     "start": 807,
+     "note": "Police and fire total $58.4 million, or 51.7% of the budget; personnel is 69.6% and personnel plus services and charges is nearly 86% of spending."
+    },
+    {
+     "title": "Department cuts",
+     "start": 925,
+     "note": "Constituent services and fire are flat to modestly up; public works, IT, municipal clerk, administration and general government absorbed reductions of 25 to 35%."
+    },
+    {
+     "title": "Bonded debt profile",
+     "start": 1004,
+     "note": "Total outstanding bonded debt is $142.5 million with $20 million in payments due in FY27; maturities run to 2044 and only general obligation bonds are general fund obligations."
+    },
+    {
+     "title": "Employees Benefit Fund",
+     "start": 1047,
+     "note": "FY25 health plan costs were $19.1 million and FY26 annualizes to about $20.3 million, a 6.6% increase; the city match rose to 83% from 77%."
+    },
+    {
+     "title": "Opioid settlement fund balance",
+     "start": 1117,
+     "note": "The city has received about $693,000 since FY23, spent roughly $118,000 on relocation and $67,000 on a JPD transport van, leaving about $508,000; about $90,000 is on tomorrow's agenda."
+    },
+    {
+     "title": "Budget risks identified",
+     "start": 1182,
+     "note": "Caldwell flagged revenue concentration, exhausted one-time cushion, a history of spending over collections, and personnel at 70% of spending as key risks."
+    },
+    {
+     "title": "Mayor on deficits and priorities",
+     "start": 1322,
+     "note": "Mayor Horhn said the administration found $7 million and $13 million deficits in FY24 and FY25 and trimmed $23-24 million; blight, public safety and public works remain priorities."
+    },
+    {
+     "title": "Resizing Jackson and economic development",
+     "start": 1685,
+     "note": "Horhn said the city covers 113 square miles built for 205,000 people with 144,000 residents, and called for consolidating economic development organizations to speak with one voice."
+    },
+    {
+     "title": "Pay raises and attrition discussion",
+     "start": 2069,
+     "note": "The CAO said salary adjustments are possible in FY27 and FY28 through attrition and efficiency savings, suggesting lower-paid employees first in FY27 and higher-paid in FY28."
+    },
+    {
+     "title": "Realty tax projection questioned",
+     "start": 2394,
+     "note": "Parkinson noted the budget projects $37.5 million in current realty taxes though FY23-25 collections never exceeded $36.5 million; Budget Manager Brandon Jackson said figures come from county assessments finalized in late August."
+    },
+    {
+     "title": "Delinquent and rail car tax projections",
+     "start": 2519,
+     "note": "Delinquent personal taxes are projected at $218,000 against recent collections of $35,000 to $72,000; rail car taxes show a nearly 200% increase whose cause staff could not explain."
+    },
+    {
+     "title": "Clay urges conservative revenue total",
+     "start": 2789,
+     "note": "Clay said the city is closer to $100 million than $112 million and suggested budgeting closer to $102-106 million to avoid mid-year amendments."
+    },
+    {
+     "title": "Opioid funds use debated",
+     "start": 3010,
+     "note": "Parkinson urged that opioid settlement money be reserved for abatement rather than general fund items; the administration said the funds are held separately and agreed with the spirit of the request."
+    },
+    {
+     "title": "Adjournment",
+     "start": 3455,
+     "note": "Parkinson adjourned the 9 a.m. meeting, noting further meetings at 2 and 4 p.m."
+    }
+   ],
+   "people": [
+    "Kevin Parkinson",
+    "Vernon Hartley",
+    "Montyne Clay",
+    "Brian Grizzell",
+    "Lashia Brown-Thomas",
+    "John Horhn",
+    "Pieter Teeuwissen",
+    "Jillian Caldwell",
+    "Brandon Jackson",
+    "Michael Thomas",
+    "Onetta Whitley",
+    "Reverend Moore",
+    "Peyton Prosper",
+    "Debra Ellis",
+    "Keisha Coleman"
+   ],
+   "money": [
+    "$112.9 million proposed FY27 general fund budget",
+    "$135.7 million FY26 adopted general fund budget",
+    "$11 million one-time money in FY26 not repeated in FY27",
+    "$17.4 million spent over collections in FY24 and FY25",
+    "$4.5 million FY24 deficit covered by fund balance",
+    "$12.9 million FY25 deficit covered by fund balance",
+    "$7.75 million applied fund balance removed from FY27 revenue",
+    "$3.2 million operating transfers removed from FY27 revenue",
+    "$58.4 million police and fire spending, 51.7% of the budget",
+    "$1.9 million annual transfer to the claims fund",
+    "$142.5 million total outstanding bonded debt",
+    "$20 million bond payments due in FY27",
+    "$19.1 million FY25 Employees Benefit Fund costs",
+    "$15.2 million FY26 Employees Benefit Fund costs through nine months, annualizing to about $20.3 million",
+    "$693,000 opioid settlement proceeds received since FY23",
+    "$118,000 opioid funds spent on facility relocation",
+    "$67,000 opioid funds spent on a JPD transport van",
+    "$508,000 current opioid settlement fund balance",
+    "$90,000 opioid funds on tomorrow's City Council agenda",
+    "$37.5 million projected current realty taxes in FY27",
+    "$36.5 million maximum realty taxes collected in FY23-25",
+    "$218,000 projected delinquent personal taxes",
+    "$30,000 in new furniture canceled last year",
+    "$12 million police, fire and planning budget additions in FY23",
+    "$6 million removed from Gulfport's FY26 budget"
+   ],
+   "votes": []
+  },
+  {
+   "id": "sw395457",
+   "source": "swagit",
+   "body": "Jackson City Council Planning & Economic Development Committee",
+   "title": "Planning & Economic Development",
+   "date": "2026-08-06",
+   "duration": 4288,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/395457",
+   "agenda": "https://jacksonms.new.swagit.com/videos/395457/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-29T17:41:49.877Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 11784,
+   "indexed": true,
+   "summary": "The committee discussed Councilman Stokes's proposal to move code enforcement from Planning to JPD, but took no vote and kept the item in committee; the Planning Director and Police Chief were asked to identify overlapping functions and ordinances to revise. The committee reviewed blight data: nearly 3,000 new cases and over 6,000 active cases this year, 40 properties cleared for over $900,000, and only about $12,000 collected in revenue. Director Angela Brown outlined the CLUTCH program to house about 300 unsheltered individuals, with a community meeting on September 1 and implementation planning on September 15. The committee also discussed deteriorating apartment complexes, including Addison Place, where about 45 residents lack water and the owner reportedly owes over $300,000 to Jackson Water.",
+   "topics": [
+    {
+     "title": "Proposal to move code enforcement to JPD",
+     "start": 0,
+     "note": "Councilman Stokes's ordinance was discussed without a vote; members opposed dissolving Planning, and the item was kept in committee for further review."
+    },
+    {
+     "title": "Chief Brackney on code enforcement overlap",
+     "start": 420,
+     "note": "Chief Brackney said some code enforcement functions could fit under JPD but opposed moving all of Planning and Economic Development."
+    },
+    {
+     "title": "Request for overlap and ordinance list",
+     "start": 600,
+     "note": "The committee asked Director Brown and Chief Brackney to identify overlapping functions and city ordinances needing revision within a month."
+    },
+    {
+     "title": "State law and funding for blight",
+     "start": 712,
+     "note": "Members said state statutes and funding are the main obstacles to faster code enforcement and urged lobbying the legislature."
+    },
+    {
+     "title": "Blight case numbers and spending",
+     "start": 925,
+     "note": "Director Brown reported almost 3,000 new cases, over 6,000 active cases, 40 properties cleared for over $900,000, and about $12,000 collected."
+    },
+    {
+     "title": "Cost of demolitions",
+     "start": 1074,
+     "note": "Residential demolitions average about $17,000 to $20,000, while commercial properties can range from six figures to $1 million."
+    },
+    {
+     "title": "Need for large-scale blight funding",
+     "start": 1141,
+     "note": "The chair cited Gary, Indiana's $80 million blight program and said Jackson must seek state and federal funding."
+    },
+    {
+     "title": "Collection of liens and fees",
+     "start": 1320,
+     "note": "Members noted liens are rarely collected and discussed stronger fees and legal options to recover demolition costs."
+    },
+    {
+     "title": "Code enforcement staffing and volunteer program",
+     "start": 1443,
+     "note": "Director Brown said there are 12 officers and three supervisors, and cited the volunteer code enforcement program as a capacity boost."
+    },
+    {
+     "title": "Blight cleanup equipment and coordination",
+     "start": 1511,
+     "note": "Ms. Graves said equipment is arriving, James Caldwell will coordinate with Public Works, and crews will work each ward monthly."
+    },
+    {
+     "title": "HUD application draft",
+     "start": 1895,
+     "note": "The chair said a first draft HUD application is due next week to pursue federal blight funding."
+    },
+    {
+     "title": "Unhoused encampments and CLUTCH program",
+     "start": 2031,
+     "note": "Director Brown said CLUTCH will rapidly house about 300 individuals for a year with rental assistance and case management."
+    },
+    {
+     "title": "CLUTCH timeline and contract status",
+     "start": 2288,
+     "note": "A community meeting is set for September 1 and implementation planning for September 15; the contract still needs the mayor's signature."
+    },
+    {
+     "title": "CLUTCH housing model and enforcement",
+     "start": 2327,
+     "note": "The model uses market-rate rentals with landlord incentives and stronger enforcement against sleeping and feeding at encampments."
+    },
+    {
+     "title": "Misinformation about CLUTCH cost",
+     "start": 2780,
+     "note": "Councilman Parkins said claims that CLUTCH is paid $10 million are false and that most funding goes to housing and services."
+    },
+    {
+     "title": "Vacant property registration updates",
+     "start": 3048,
+     "note": "Samantha described separating commercial and residential fees, raising both, requiring bonds, and using affidavits to remove squatters."
+    },
+    {
+     "title": "Apartment complex mapping and grading",
+     "start": 3167,
+     "note": "Code enforcement is mapping every apartment complex and grading conditions to prioritize enforcement and environmental court."
+    },
+    {
+     "title": "Addison Place water outage",
+     "start": 3277,
+     "note": "Robert Brunson said about 45 residents lack water, the owner owes over $300,000 to Jackson Water, and a court date is set for August 25."
+    },
+    {
+     "title": "Legal limits on quick apartment remedies",
+     "start": 3475,
+     "note": "CAO Peter Tablinson said courts cannot provide quick resolutions and suggested exploring bonds for out-of-state owners."
+    },
+    {
+     "title": "Short-term relief for Addison Place residents",
+     "start": 3680,
+     "note": "Councilman Parkins asked whether churches or Shower Power could provide showers and laundry while the water dispute continues."
+    },
+    {
+     "title": "Housing stock and large apartment complexes",
+     "start": 4010,
+     "note": "Councilman Parkins questioned permitting large apartment complexes and said the city needs more manageable housing stock."
+    },
+    {
+     "title": "Private equity property ownership",
+     "start": 4083,
+     "note": "The chair asked staff to identify private equity-owned residential properties and pursue owners for code violations."
+    }
+   ],
+   "people": [
+    "Councilman Stokes",
+    "Mr. Brunson",
+    "Angela Brown",
+    "Mr. Carginson",
+    "Mr. Hartley",
+    "Chief Brackney",
+    "Ms. Brown-Thomas",
+    "Councilman Parkins",
+    "Ms. Graves",
+    "James Caldwell",
+    "Mr. Anderson",
+    "Samantha",
+    "Maurice Mayberry",
+    "Robert Brunson",
+    "Peter Tablinson",
+    "Mr. Foote"
+   ],
+   "money": [
+    "$12,000 collected in code enforcement revenue this year",
+    "$900,000 spent to clear or demolish 40 properties this year",
+    "$1 million planned for additional commercial and residential demolitions",
+    "$17,000 to $20,000 average cost to demolish a house",
+    "$400,000 to $1 million estimated cost to demolish the Ellis Avenue commercial property",
+    "$80 million blight program in Gary, Indiana cited as an example",
+    "$10 million false claim about CLUTCH payment",
+    "over $300,000 owed to Jackson Water by Addison Place",
+    "$500,000 hypothetical bond for out-of-state property owners"
    ],
    "votes": []
   },
