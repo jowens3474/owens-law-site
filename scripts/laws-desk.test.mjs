@@ -6,7 +6,7 @@ import { mkdtempSync, symlinkSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { researchLoop, MAX_ITERATIONS, DRAFT_RESERVE, validate, reviseDraft, revisionFeedback, wordCount, cutBudgets } from "./laws-desk.mjs";
+import { researchLoop, MAX_ITERATIONS, DRAFT_RESERVE, validate, reviseDraft, reviseWithFormatPass, revisionFeedback, wordCount, cutBudgets } from "./laws-desk.mjs";
 
 const FIELDS = ["whatItDoes", "whyItHappened", "whatsBehindIt", "whatItCosts", "whatChangesForYou", "watchFor"];
 const URLS = ["https://example.com/a", "https://example.com/b"];
@@ -124,6 +124,35 @@ test("the checks still apply after the retry: a long sentence is rejected", asyn
   const result = await reviseDraft(client, [], rejectedFrom(longParagraph()), "", fetched);
   assert.equal(result.law, null);
   assert.ok(result.errors.some((e) => /a sentence runs over 40 words/.test(e)));
+});
+
+test("format pass: only a long paragraph after the revision gets one more pass, which is accepted", async () => {
+  const client = stubClient([longParagraph(), good()]);
+  const messages = [];
+  const result = await reviseWithFormatPass(client, messages, rejectedFrom(tooLong()), "", fetched);
+  assert.equal(client.calls.length, 2);
+  assert.deepEqual(result.errors, []);
+  assert.equal(result.law.slug, "state-sets-new-fee-rule");
+  const requests = messages.filter((m) => m.role === "user");
+  assert.match(requests[1].content, /whatsBehindIt paragraph 1 has 6 sentences, limit 4/);
+});
+
+test("format pass: a format error plus any other error gets no extra pass", async () => {
+  const mixed = longParagraph();
+  mixed.effective = "July 2026";
+  const client = stubClient([mixed, good()]);
+  const result = await reviseWithFormatPass(client, [], rejectedFrom(tooLong()), "", fetched);
+  assert.equal(client.calls.length, 1);
+  assert.equal(result.law, null);
+  assert.deepEqual(result.errors, check(mixed));
+});
+
+test("format pass: an extra pass that still fails is rejected, with no third revision", async () => {
+  const client = stubClient([longParagraph(), longParagraph(), good()]);
+  const result = await reviseWithFormatPass(client, [], rejectedFrom(tooLong()), "", fetched);
+  assert.equal(client.calls.length, 2);
+  assert.equal(result.law, null);
+  assert.deepEqual(result.errors, check(longParagraph()));
 });
 
 test("cut budgets: every budget is at most the current count and a multiple of 5", () => {
