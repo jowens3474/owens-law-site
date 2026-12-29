@@ -17,7 +17,8 @@
 // betting language, length and the What's next paragraph, and no repeat of a
 // recent story, a listed angle and a headline that is not off strategy.
 // A draft with problems goes back to the model once or twice;
-// one that still fails is not published.
+// one that still fails is not published. A short body is only a warning: the
+// story publishes and the run log says so.
 //
 // DRY_RUN=1 does everything except write, commit and push: the draft and its
 // check results are printed (and added to the run summary on GitHub).
@@ -54,8 +55,8 @@ import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
 import { readAssignments, writeAssignments, pickAssignment, applyOutcome } from "./lib/assignments.mjs";
 import { buildSportsHeadlines } from "../lib/sports-feeds.mjs";
 import { teamSchedule, SCHEDULE_SCHOOLS, SPORTS, weekdayOf } from "./lib/espn-schedule.mjs";
-import { draftProblems, STORY_SCHOOLS, STORY_SPORTS, ANGLES } from "./lib/sports-desk-checks.mjs";
-import { acceptedSources, sourceNote } from "./lib/desk-standards.mjs";
+import { draftProblems, draftWarnings, STORY_SCHOOLS, STORY_SPORTS, ANGLES } from "./lib/sports-desk-checks.mjs";
+import { acceptedSources, sourceNote, reportWarnings, LONGER_FEEDBACK } from "./lib/desk-standards.mjs";
 import { recentPressConferences, pressConferenceTranscript, readSavedTranscripts, mergeSavedPressers } from "./lib/press-conferences.mjs";
 import { gatherTips, formatTips, isTipOnlyUrl, screenSearchResults } from "./lib/sports-tips.mjs";
 import { SCOUT_SYSTEM_PROMPT, scoutUserPrompt, parseScoutIdeas, formatIdeas, tipLabels } from "./lib/sports-scout.mjs";
@@ -650,6 +651,8 @@ async function main() {
           log(`draft ${revisions} has ${problems.length} problem(s); asking for a revision.`);
           for (const p of problems) log(`  - ${p}`);
           content = `Not published yet. Fix every problem below, then call publish_sports_article again with the full corrected article:\n${problems.map((p) => `- ${p}`).join("\n")}`;
+          const warnings = draftWarnings(args);
+          if (warnings.length) content += `\n\nNot required, but worth fixing while you are at it:\n${warnings.map((w) => `- ${w}`).join("\n")}`;
         } else {
           rejected = true;
           content = "Not published.";
@@ -784,6 +787,7 @@ async function main() {
 
   if (DRY_RUN) {
     summarize(draftSummary(article, [], usage, "Sports desk dry run: this draft would publish"));
+    reportWarnings("sports-desk", draftWarnings(article), [LONGER_FEEDBACK]);
     return;
   }
 
@@ -838,6 +842,7 @@ async function main() {
     "https://www.thejacksonwire.com/sitemap.xml",
   ]);
   summarize(draftSummary(article, [], usage, "Sports desk: published"));
+  reportWarnings("sports-desk", draftWarnings(article), [LONGER_FEEDBACK]);
   log(`Published "${article.title}".`);
 }
 

@@ -15,8 +15,9 @@
 // A draft that fails validation gets one revision before it is rejected: the
 // model is shown each failed rule with the numbers measured on its draft and
 // sends one corrected publish_law call, checked by the same validator. If only
-// format limits still fail (too many words, a long paragraph or sentence), there
-// is one more such pass. Otherwise the queue item moves to the back as before.
+// the word ceiling still fails, there is one more such pass. Otherwise the queue
+// item moves to the back as before. A short entry, a long paragraph or a long
+// sentence is only a warning: the entry publishes and the run log says so.
 //
 // The type check is the last gate, and it runs twice. A fresh checkout has no
 // route types (the global PageProps) or next-env.d.ts, so `next typegen`
@@ -36,6 +37,7 @@ import { pingIndexNow } from "./lib/indexnow.mjs";
 import { MISSION_PROMPT } from "./lib/mission.mjs";
 import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
 import { pushBriefWithRetry } from "./lib/push-brief-retry.mjs";
+import { reportWarnings, LONGER_FEEDBACK, FORMAT_FEEDBACK } from "./lib/desk-standards.mjs";
 
 const LAWS_FILE = "lib/laws.ts";
 const QUEUE_FILE = "data/laws-queue.json";
@@ -48,8 +50,8 @@ const DRAFT_NOW = "Research is over. Do not search or fetch anything more. Using
 // broken call uses a turn), the extra format pass included. At most two revised
 // entries are ever checked.
 const MAX_REVISION_TURNS = 3;
-// The validator errors that are format slips only; these alone earn the extra pass.
-const MECHANICAL = /^(entry is too long \(|\w+: a paragraph has \d+ sentences \(|\w+: a sentence runs over \d+ words \()/;
+// The validator error that is a format slip only; it alone earns the extra pass.
+const MECHANICAL = /^entry is too long \(/;
 const MAX_QUEUE_ATTEMPTS = 3;
 const SITE = "https://www.thejacksonwire.com";
 const DRY_RUN = /^(1|true|yes)$/i.test(process.env.DRY_RUN ?? "");
@@ -111,12 +113,12 @@ STRUCTURE (each section is an array of 1 to 3 short paragraphs)
 - sources: every page you used, each with a name and the exact URL you fetched. Put the most official one first.
 - note: a reporting note in the Wire's voice, without a label: what was read, what could not be read, where sources disagree, what the Wire did not do (for example, it did not contact the sponsor).
 
-LENGTH (the desk counts words and rejects an entry outside its limits)
-- Target about 600 to 700 words in all. The range is 450 to 800 words, and the desk rejects anything over 850 or under 420, so aim for the middle of the range and not for the ceiling. The mission does not raise this limit: cut background to fit a reader step.
+LENGTH (the desk counts words)
+- Target about 600 to 700 words in all. The range is 450 to 800 words, and the desk rejects anything over 850, so aim for the middle of the range and not for the ceiling. An entry under 420 is noted but still publishes. The mission does not raise this limit: cut background to fit a reader step.
 - The count is oneSentence plus every paragraph of whatItDoes, whyItHappened, whatsBehindIt, whatItCosts, whatChangesForYou, jackson and watchFor. The title, sources and note are not counted.
 - Plan about 100 words each for whatItDoes, whyItHappened, whatsBehindIt, whatItCosts, whatChangesForYou and watchFor, and under 60 for jackson. Add up your total before you submit. If it is over 700, cut.
 - Cut background first: history, earlier versions of the bill, procedure (committee stages, readings), side details, a second example where one will do. Cut reader-facing facts last: what the law does, the amounts, the dates, who pays, and what changes for a household; keep the sponsor and the vote count.
-- Hard sentence limits, checked by the desk on every paragraph: at most 4 sentences in a paragraph, and at most 40 words in a sentence (aim for 25 or fewer). A paragraph that runs long is split into two paragraphs, or cut, and a long sentence is split in two. Example of a paragraph inside every limit, 3 sentences and 36 words: "Sen. Hill wrote the bill. The Legislative Budget Office estimated it will cost the state $2 million a year. Lawmakers passed it 98 to 20 in the House and 36 to 14 in the Senate."
+- Sentence limits, checked by the desk on every paragraph: at most 4 sentences in a paragraph, and at most 40 words in a sentence (aim for 25 or fewer). Going over is noted and does not stop publication, but stay inside them. A paragraph that runs long is split into two paragraphs, or cut, and a long sentence is split in two. Example of a paragraph inside every limit, 3 sentences and 36 words: "Sen. Hill wrote the bill. The Legislative Budget Office estimated it will cost the state $2 million a year. Lawmakers passed it 98 to 20 in the House and 36 to 14 in the Senate."
 - Budget the words section by section and count as you write. A section of 100 words is two paragraphs of about 50 words each, or one paragraph of 4 sentences of 25 words. An entry that comes to 800 words or more is already too long: cut it before you submit, because a draft that is over 850 words is sent back and the rewrite has to come out under the same limit.
 
 Call publish_law exactly once, when the research is done.`;
@@ -250,9 +252,35 @@ function wordCount(law) {
   return parts.join(" ").split(/\s+/).filter(Boolean).length;
 }
 
+// What is worth saying about an entry that does not stop it publishing: a short
+// total, a long paragraph or a long sentence.
+function entryWarnings(law) {
+  const warnings = [];
+  const words = wordCount(law);
+  if (words < 420) warnings.push(`entry is too short (${words} words; aim for 450 to 800)`);
+  for (const key of [...PARAGRAPH_FIELDS, "jackson"]) {
+    for (const p of Array.isArray(law[key]) ? law[key] : []) {
+      if (typeof p !== "string") continue;
+      const sentences = splitSentences(p);
+      if (sentences.length > 4) warnings.push(`${key}: a paragraph has ${sentences.length} sentences (limit 4)`);
+      const long = sentences.find((x) => x.split(/\s+/).length > 40);
+      if (long) warnings.push(`${key}: a sentence runs over 40 words ("${long.slice(0, 50)}...")`);
+    }
+  }
+  return warnings;
+}
+
+// The feedback lines for a published entry's warnings, each at most once.
+function warningFeedback(warnings) {
+  const short = warnings.some((w) => w.startsWith("entry is too short"));
+  const format = warnings.some((w) => !w.startsWith("entry is too short"));
+  return [...(short ? [LONGER_FEEDBACK] : []), ...(format ? [FORMAT_FEEDBACK] : [])];
+}
+
 // Returns a list of problems; an empty list means the entry can publish.
 // Everything here is a hard rule: nothing publishes with a problem left.
-// Its numbers are mirrored in LIMITS for the revision feedback; change both together.
+// Advisory rules are in entryWarnings() and never stop an entry.
+// The numbers in both are mirrored in LIMITS for the revision feedback; change them together.
 function validate(law, lawsSource, fetched) {
   const errors = [];
   const iso = /^\d{4}-\d{2}-\d{2}$/;
@@ -292,17 +320,7 @@ function validate(law, lawsSource, fetched) {
     if (read < 2) errors.push("at least two listed sources must be pages you fetched");
   }
   const words = wordCount(law);
-  if (words < 420) errors.push(`entry is too short (${words} words; aim for 450 to 800)`);
   if (words > 850) errors.push(`entry is too long (${words} words; aim for 450 to 800)`);
-  for (const key of [...PARAGRAPH_FIELDS, "jackson"]) {
-    for (const p of law[key] ?? []) {
-      if (typeof p !== "string") continue;
-      const sentences = splitSentences(p);
-      if (sentences.length > 4) errors.push(`${key}: a paragraph has ${sentences.length} sentences (limit 4)`);
-      const long = sentences.find((x) => x.split(/\s+/).length > 40);
-      if (long) errors.push(`${key}: a sentence runs over 40 words ("${long.slice(0, 50)}...")`);
-    }
-  }
   const allText = JSON.stringify(law);
   if (/[*#`]{2}|\n- /.test(allText)) errors.push("no markdown in the text");
   if (HAS_DASH.test(allText)) errors.push("no em or en dashes; write ranges as '5 to 15'");
@@ -315,9 +333,10 @@ function validate(law, lawsSource, fetched) {
 // only judge of what publishes; nothing here loosens it.
 
 // The numbers quoted back to the model. The limits mirror the ones inside
-// validate(), so change them together. The aim figures (aimMinWords,
-// aimMaxWords, aimWords, oneSentenceAim) are targets from the prompt, not
-// limits that validate() enforces.
+// validate() and entryWarnings(), so change them together. minWords,
+// paragraphSentences and sentenceWords are advisory (warnings only). The aim
+// figures (aimMinWords, aimMaxWords, aimWords, oneSentenceAim) are targets from
+// the prompt, not limits that validate() enforces.
 const LIMITS = {
   minWords: 420,
   aimMinWords: 450,
@@ -393,7 +412,7 @@ const FEEDBACK_RULES = [
       const aim = error.startsWith("entry is too long") ? `aim for ${LIMITS.aimMinWords} to ${LIMITS.aimWords}` : `aim for ${LIMITS.aimMinWords} to ${LIMITS.aimMaxWords}`;
       return error.startsWith("entry is too long")
         ? `Total words ${fmt(total)}, limit ${LIMITS.maxWords} (${aim}): cut ${fmt(total - LIMITS.aimWords)} or more words, to reach about ${LIMITS.aimWords}, mostly background. Aim for ${LIMITS.aimWords}, not ${LIMITS.aimMaxWords}: a rewrite usually lands well above its target and is checked against the same limit. ${now}${budgetLine(law)}`
-        : `Total words ${fmt(total)}, minimum ${LIMITS.minWords} (${aim}): add ${fmt(LIMITS.aimMinWords - total)} or more words, using only facts from pages you fetched. ${now}`;
+        : `Total words ${fmt(total)}, usual minimum ${LIMITS.minWords} (${aim}): add ${fmt(LIMITS.aimMinWords - total)} or more words, using only facts from pages you fetched. ${now}`;
     },
   },
   {
@@ -491,17 +510,21 @@ const REVISION_TERMS = [
 // revision pass. No problems, no message.
 function revisionFeedback(law, errors) {
   if (!errors.length) return "";
-  let lines;
-  try {
-    lines = failedRuleLines(law, errors);
-  } catch {
-    lines = errors; // measuring the draft must never block the revision itself
-  }
+  const measured = (list) => {
+    try {
+      return failedRuleLines(law, list);
+    } catch {
+      return list; // measuring the draft must never block the revision itself
+    }
+  };
+  const lines = measured(errors);
+  const warnings = measured(entryWarnings(law));
   return [
     "Not published. The desk checked your draft against its rules. These failed, with the numbers measured on your draft:",
     ...lines.map((line, i) => `${i + 1}. ${line}`),
     "",
     ...REVISION_TERMS,
+    ...(warnings.length ? ["", "Not required, but worth fixing while you are at it:", ...warnings.map((line) => `- ${line}`)] : []),
   ].join("\n");
 }
 
@@ -917,6 +940,8 @@ async function main() {
 
   if (DRY_RUN) {
     console.log("[laws-desk] DRY_RUN set; not committing.");
+    const warnings = entryWarnings(law);
+    reportWarnings("laws-desk", warnings, warningFeedback(warnings));
     return;
   }
 
@@ -924,10 +949,12 @@ async function main() {
   commitLaw(law, entry, queuePick);
   await pingIndexNow([`${SITE}/laws/${law.slug}`, `${SITE}/laws`, `${SITE}/sitemap.xml`]);
   console.log(`[laws-desk] Published ${law.bill}.`);
+  const warnings = entryWarnings(law);
+  reportWarnings("laws-desk", warnings, warningFeedback(warnings));
 }
 
 // Exported for the tests. Importing this file does not start a run.
-export { researchLoop, MAX_ITERATIONS, DRAFT_RESERVE, validate, reviseDraft, reviseWithFormatPass, revisionFeedback, wordCount, cutBudgets, commitLaw, retireQueueItem };
+export { researchLoop, MAX_ITERATIONS, DRAFT_RESERVE, validate, entryWarnings, warningFeedback, reviseDraft, reviseWithFormatPass, revisionFeedback, wordCount, cutBudgets, commitLaw, retireQueueItem };
 
 if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
   main().catch((err) => {

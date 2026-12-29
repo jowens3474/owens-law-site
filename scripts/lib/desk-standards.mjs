@@ -2,12 +2,32 @@
 // sources it relies on. Desks publish those addresses in the story's note, which
 // the article page turns into links. Shared here so the desks cannot drift
 // apart, and so it can be tested without importing a desk script (those run
-// main() the moment they are imported).
+// main() the moment they are imported). The report for warnings that do not
+// stop a story lives here for the same reason.
 //
 // An address is published only if it is https and a research tool returned or
 // opened it in this run, so a made-up link cannot reach a reader.
 
+import { appendFileSync } from "node:fs";
+
 export const MAX_NOTE_SOURCES = 8;
+
+export const LONGER_FEEDBACK = "Feedback for next time: Great job. Next one, make it longer.";
+export const FORMAT_FEEDBACK = "Feedback for next time: Great job. Next one, keep paragraphs to 4 sentences and sentences under 40 words.";
+
+/** Log a published story's warnings and feedback, and add them to the run summary. */
+export function reportWarnings(label, warnings, feedback) {
+  if (!warnings.length) return;
+  const lines = [...warnings.map((w) => `warning (published anyway): ${w}`), ...feedback];
+  for (const line of lines) console.log(`[${label}] ${line}`);
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    try {
+      appendFileSync(process.env.GITHUB_STEP_SUMMARY, ["## Warnings (published anyway)", "", ...lines.map((l) => `- ${l}`), ""].join("\n") + "\n");
+    } catch {
+      /* the summary is a convenience */
+    }
+  }
+}
 
 export const SOURCE_LINKS_RULE = `SOURCE LINKS, required
 - List in sources the full https address of every primary source the story relies on (agency page, document, filing, agenda, court record, dataset), primary sources first, then any news reports used.
