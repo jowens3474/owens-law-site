@@ -10,6 +10,7 @@ import { getAllRulings } from "@/lib/rulings";
 import { categories } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
 import { GUIDES } from "@/lib/guides";
+import { lastModified } from "@/lib/last-modified";
 import { JSU_PATH } from "@/lib/jackson-state";
 
 // Refresh at most daily; deploys rebuild it sooner. Each refresh is a billed
@@ -20,9 +21,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
   const latest = posts[0] ? new Date(posts[0].date) : new Date();
   const rulings = getAllRulings();
-  const guideChecks = GUIDES.flatMap((g) => (g.checked ? [g.checked] : [])).sort();
-  const latestGuideCheck = guideChecks.length
-    ? new Date(guideChecks[guideChecks.length - 1])
+  const guideDates = GUIDES.flatMap((g) =>
+    g.checked ? [lastModified({ checked: g.checked, updated: g.updated })] : [],
+  ).sort();
+  const latestGuideChange = guideDates.length
+    ? new Date(guideDates[guideDates.length - 1])
     : latest;
 
   const staticPages: MetadataRoute.Sitemap = [
@@ -77,14 +80,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     {
       url: absoluteUrl("/guides"),
-      lastModified: latestGuideCheck,
+      lastModified: latestGuideChange,
       changeFrequency: "weekly",
       priority: 0.6,
     },
     ...GUIDES.map((g) => ({
       url: absoluteUrl(g.href),
       // A guide with no checked date reads its source itself (see lib/guides.ts).
-      lastModified: g.checked ? new Date(g.checked) : new Date(),
+      lastModified: g.checked
+        ? new Date(lastModified({ checked: g.checked, updated: g.updated }))
+        : new Date(),
       changeFrequency: g.changeFrequency,
       priority: g.priority,
     })),

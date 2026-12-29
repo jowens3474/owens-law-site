@@ -5,6 +5,7 @@ import { site } from "@/lib/site";
 import { absoluteUrl } from "@/lib/markdown";
 import { TRASH, HOLIDAY_NOTES, holidayAnswer, upcomingHolidays } from "@/lib/jackson-trash";
 import { centralToday, formatDay } from "@/lib/central-time";
+import { lastModified } from "@/lib/last-modified";
 import MoreGuides from "@/app/components/MoreGuides";
 import NewsletterSignup from "@/app/components/NewsletterSignup";
 import RelatedCoverage from "@/app/components/RelatedCoverage";
@@ -73,7 +74,7 @@ export default function TrashPickupPage() {
     name: TITLE,
     description: DEK,
     url: absoluteUrl(PATH),
-    dateModified: TRASH.checked,
+    dateModified: lastModified(TRASH),
     isPartOf: { "@id": absoluteUrl("/#org") },
   };
 

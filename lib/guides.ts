@@ -36,6 +36,9 @@ export interface Guide {
   // for a page that reads its source itself. Such a page sets `liveNote`, one
   // sentence saying how fresh its reading is, in place of a checked date.
   checked: string | null;
+  // ISO date the page's content last changed, for machine-readable
+  // last-modified values only. Readers are shown `checked`.
+  updated?: string;
   liveNote?: string;
   changeFrequency: "hourly" | "daily" | "weekly" | "monthly";
   priority: number;
@@ -71,6 +74,7 @@ export const GUIDES: Guide[] = [
     llmsSummary:
       "Twice-a-week collection rules, the holiday schedule, bulk items, and who to call about a missed pickup.",
     checked: TRASH.checked,
+    updated: TRASH.updated,
     changeFrequency: "weekly",
     priority: 0.8,
   },
@@ -116,6 +120,7 @@ export const GUIDES: Guide[] = [
     llmsSummary:
       "The district's 2026-27 calendar, school board members and meetings, how to sign up to speak, the superintendent, salary scales, enrollment steps and contacts.",
     checked: JPS.checked,
+    updated: JPS.updated,
     changeFrequency: "weekly",
     priority: 0.8,
   },
@@ -131,6 +136,7 @@ export const GUIDES: Guide[] = [
     llmsSummary:
       "Homicides in Jackson, Mississippi, for each year since 2015, with each count attributed to its source (WLBT, the Clarion Ledger, the FBI, and police figures as reported by news outlets), the 2026 count as of a stated date, and rates per 100,000 residents computed by the Wire from WLBT's counts and Census estimates.",
     checked: HOMICIDES.checked,
+    updated: HOMICIDES.updated,
     changeFrequency: "monthly",
     priority: 0.8,
   },

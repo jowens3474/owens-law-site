@@ -185,6 +185,9 @@ const FBI_NO_DATA: Figure = { value: "No data", missing: true, cites: [FBI] };
 export const HOMICIDES = {
   // The day these facts were last compared with the sources.
   checked: "2026-11-25",
+  // ISO date this page's content last changed; move it forward whenever the
+  // page's facts or text change. Feeds the machine-readable last-modified date.
+  updated: "2026-12-12",
   sources: URLS,
 
   // The newest year-to-date counts the Wire found. This is a dated snapshot,
@@ -392,8 +395,14 @@ export const YEARS: YearRow[] = [
   },
 ];
 
-// The page title, with the year of the running count and the date it is
-// current through (`asOf` already formatted, e.g. "Nov. 18").
-export function homicidesTitle(year: number, asOf: string): string {
-  return `Jackson, MS Homicides ${year}: Count as of ${asOf}, With Sources`;
+// The search title: the running count for its year and the date it is current
+// through (`asOf` already formatted, e.g. "Nov. 18").
+export function homicidesTitle(year: number, total: number, asOf: string): string {
+  return `Jackson, MS Homicides ${year}: ${total} as of ${asOf}, by Year`;
+}
+
+// The search description. The first year is the oldest row of the table.
+export function homicidesDescription(year: number, total: number, asOf: string): string {
+  const since = Math.min(...YEARS.map((r) => r.year));
+  return `${total} homicides in Jackson, Mississippi in ${year} as of ${asOf}. Totals for every year since ${since}, the source of each count and rates per 100,000.`;
 }

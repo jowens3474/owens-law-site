@@ -9,6 +9,9 @@ import { daysBetween } from "./central-time.ts";
 export const TRASH = {
   // The day these facts were last compared with the city's pages.
   checked: "2026-11-25",
+  // ISO date this page's content last changed; move it forward whenever the
+  // page's facts or text change. Feeds the machine-readable last-modified date.
+  updated: "2026-12-18",
   hauler: {
     name: "Richard’s Disposal",
     phone: "769-333-4222",

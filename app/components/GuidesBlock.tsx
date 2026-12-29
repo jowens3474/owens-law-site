@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { GUIDES } from "@/lib/guides";
 
-const FEATURED_COUNT = 3;
+const FEATURED_COUNT = 6;
 
-// Homepage block: the first three standing guides as cards, then a link to
+// Homepage block: the first six standing guides as cards, then a link to
 // the full /guides index.
 export default function GuidesBlock() {
   const guides = GUIDES.slice(0, FEATURED_COUNT);
@@ -13,7 +13,7 @@ export default function GuidesBlock() {
       <h2 className="mb-5 border-b border-ink pb-1 font-sans text-xs font-bold uppercase tracking-widest text-ink">
         Jackson guides
       </h2>
-      <ul className="grid gap-4 sm:grid-cols-3">
+      <ul className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
         {guides.map((g) => (
           <li key={g.href} className="border border-rule bg-paper p-4">
             <Link
