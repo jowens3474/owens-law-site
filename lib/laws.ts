@@ -66,6 +66,61 @@ export interface Law {
 
 export const LAWS: Law[] = [
   {
+    slug: "outdoor-stewardship-fund-board-expense-cap",
+    bill: "HB 1941",
+    title: "Mississippi caps what its outdoor stewardship fund can spend on board expenses",
+    session: "2026 Regular Session",
+    becameLaw: "signed",
+    signedOn: "2026-04-08",
+    effective: "2026-07-01",
+    topics: ["Environment and outdoors","Taxes and budget"],
+    oneSentence: "Mississippi now lets its outdoor stewardship fund spend up to 2% on board expenses, capped at $300,000 a year.",
+    whatItDoes: [
+      "HB 1941 changes one sentence in state law about the Mississippi Outdoor Stewardship Trust Fund. That fund pays for trails, parks, wetlands and wildlife habitat. The board that runs it may now use up to 2% of the fund's money for its own expenses, but never more than $300,000 in a fiscal year.",
+      "The old rule let the board and the Department of Finance and Administration use up to 3% of the fund, with no dollar cap. The bill as sent to the governor says the money covers the board's \"actual expenses\" in carrying out its duties.",
+      "The bill also keeps an existing rule: any unspent, unappropriated money above $20 million at the end of a fiscal year goes back to the State General Fund. The law took effect July 1, 2026.",
+    ],
+    whyItHappened: [
+      "The bill's own title says its purpose is to revise how much of the fund may be used to defray the board's expenses. The Legislature's bill history lists no statement of intent beyond that.",
+      "The Sportsmen's Alliance, which tracked the session, described the bill as ensuring the board \"has the necessary resources to manage conservation projects across the state.\" The Wire could not find a fiscal note or a news report explaining the specific problem lawmakers were fixing.",
+    ],
+    whatsBehindIt: [
+      "Reps. Trey Lamar and C. Scott Bounds, both Republicans, filed the bill in the House Ways and Means Committee. It passed the House 118 to 0 on February 25, 2026, with three members absent or not voting.",
+      "The Senate rewrote it. On March 11, 2026, senators passed their version 33 to 16, with one absent and two voting present. That version would have let the board spend up to 3% with no dollar cap.",
+      "The House declined to agree, and a conference committee was named. A conference committee is a small group of House and Senate members who settle the differences between the two versions. The final report kept the 2% rate and added the $300,000 cap. Both chambers then adopted it without a single no vote: 118 to 0 in the House and 52 to 0 in the Senate.",
+    ],
+    whatItCosts: [
+      "The Wire could not find a fiscal note for this bill. The Legislature's bill history links to one, but the link returned an error when the Wire tried to open it.",
+      "The cap is the number that matters to a household: the board can spend no more than $300,000 of the fund's money on itself in any fiscal year. At the old 3% rate, a fund holding $20 million could have put $600,000 toward expenses.",
+      "The bill does not raise a tax or a fee. The money comes out of the trust fund, which the bill says consists of money appropriated by the Legislature. The Wire could not find a published figure for how much the fund holds today.",
+    ],
+    whatChangesForYou: [
+      "Most households will notice nothing directly. The change is about how much of a conservation fund pays for the board's own costs rather than for projects.",
+      "The projects the fund pays for are the ones you would see: state park trails, county and city parks, wetland restoration, and land bought to protect drinking water or wildlife habitat. The bill says land may not be taken by eminent domain, which is the government's power to force a sale.",
+      "Groups that want money must apply to the board. A county, city, state agency or nonprofit that gets a grant normally has two years to spend it, or it must explain why and may have to return the money. The Wire found no application deadline in the bill.",
+    ],
+    watchFor: [
+      "The cap applies starting with the fiscal year that began July 1, 2026, so the first test is the board's spending in that year.",
+      "The bill requires annual independent audits of fund spending, sent to the governor, lieutenant governor, speaker and several committee chairs. Those audits are where the expense cap would show up.",
+      "The Wire found no lawsuit over this bill. The Legislature's site lists 2026 extraordinary sessions, and the Wire could not find this bill on any of their calendars.",
+    ],
+    sources: [
+      { name: "Mississippi Legislature, HB 1941 bill history and status (2026 Regular Session)", url: "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1941.xml" },
+      { name: "Mississippi Legislature, HB 1941 as sent to the governor", url: "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1900-1999/HB1941SG.htm" },
+      { name: "Mississippi Legislature, HB 1941 as introduced", url: "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1900-1999/HB1941IN.htm" },
+      { name: "Mississippi Legislature, Senate Committee Amendment No. 1 to HB 1941", url: "https://billstatus.ls.state.ms.us/documents/2026/html/sam/HB1941_S_Cmte_Amend_01.htm" },
+      { name: "Mississippi Legislature, Conference Report No. 2 on HB 1941", url: "https://billstatus.ls.state.ms.us/documents/2026/html/cr/HB1941CR_2.htm" },
+      { name: "Mississippi Legislature, House vote on HB 1941, February 25, 2026", url: "https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0510009.pdf" },
+      { name: "Mississippi Legislature, Senate vote on HB 1941, March 11, 2026", url: "https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0650009.pdf" },
+      { name: "Mississippi Legislature, House vote on conference report, March 30, 2026", url: "https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0840017.pdf" },
+      { name: "Mississippi Legislature, Senate vote on conference report, March 30, 2026", url: "https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0840036.pdf" },
+      { name: "Sportsmen's Alliance, Mississippi Legislative Session 2026", url: "https://sportsmensalliance.org/news/mississippi-legislative-session-2026/" },
+    ],
+    author: "Jackson Wire Staff",
+    date: "2026-12-29",
+    note: "The Wire read the bill's full legislative history, the introduced text, the Senate committee amendment, both conference reports, the version sent to the governor, and all four roll call votes, plus the Sportsmen's Alliance session recap. The editor's note described this bill as authorizing general obligation bonds for the trust fund. That was true of the introduced version, which would have allowed up to $1 million in bonds, issued no later than July 1, 2030. The Senate committee amendment kept the bond section, and the final conference report struck it. The enrolled law contains no bond authority. The Wire could not open the fiscal note linked from the bill history, and web search was unavailable this run, so no news coverage of the bill was read. The Wire did not contact the sponsor or the Outdoor Stewardship board.",
+  },
+  {
     slug: "virtual-currency-kiosk-consumer-protection-act",
     bill: "HB 1625",
     title: "Mississippi licenses crypto kiosks, bans calling them ATMs and requires fraud warnings",
