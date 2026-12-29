@@ -85,6 +85,28 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "jackson-council-dec-29-agenda-downtown-bid-reauthorization-tyler-invoices",
+    title: "Jackson's Dec. 29 Agenda: $242,484 in Tyler Technologies Invoices, a Downtown BID Reauthorization, and No Ambulance Item",
+    dek: "The revised agenda for the Dec. 29 council meeting ratifies two Tyler Technologies invoices totaling $242,484.25 and reauthorizes the downtown business improvement district. The Pafford ambulance contract is not on it.",
+    category: "Business",
+    categories: ["Economy"],
+    tags: ["pipeline"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-29",
+    publishedAt: "2026-12-29T21:00:47.833Z",
+    views: 0,
+    body: [
+      "Jackson's city council meets at 10:00 am on Dec. 29 with a revised agenda that ratifies two Tyler Technologies invoices totaling $242,484.25 and reauthorizes the Downtown Jackson Business Improvement District. Neither item carries a dollar figure for the district, and the agenda packet does not show one.",
+      "The two Tyler items are separate votes. Item 23 ratifies use and approves payment of $100,681.41 against invoice #CI100-00335268 for Tyler systems management support covering Dec. 28, 2026 through Dec. 27, 2027. Item 24 ratifies use and approves $141,802.84 against invoice #CU00-00323389 for \"various components of the City of Jackson's Enterprise System.\" Both are sponsored by Slater and Horhn, per the revised agenda posted at jacksonms.gov.",
+      "The word \"ratify\" is doing real work in both. The council is being asked to approve money already committed, not to authorize a purchase in advance. The agenda does not state when the invoices were incurred, what the enterprise system components are, or whether the spending was inside an existing contract. The Clerk of Council, at 601-960-2322, is the office that holds the supporting documents.",
+      "Item 20, sponsored by Harris and Horhn, is an order establishing the reauthorization of the Downtown Jackson Business Improvement District. A BID is a defined area in which property owners pay an added assessment for services inside the district. The Dec. 29 agenda gives no assessment rate, no budget, and no term. The Wire's Dec. 29 brief describes a separate 10-year, $10.6 million downtown assessment set for certification the same day; the agenda text does not tie the two together, and readers should not assume they are the same instrument.",
+      "Two other money items stand out on the regular agenda. Item 27 authorizes buying asphalt from Hinds County in an additional amount not to exceed $100,000.00 for pothole repairs and road maintenance inside the city, and item 31 ratifies a separate asphalt procurement from the county and authorizes payment. Item 34 authorizes a legal services agreement with Jones Walker LLP to negotiate and draft an option agreement for leasing city-owned real property for gaming and entertainment facilities. No fee is stated for that engagement.",
+      "The consent agenda moves as a single vote with no separate discussion unless a member pulls an item. It includes an order authorizing the mayor to execute contract No. 310501 (25-26) with the Central Mississippi Planning and Development District to update the city's hazard mitigation plan, and an order accepting the lowest and best bid of MS Fruit & Vegetable Co. LLC, with Robertson Produce of Mississippi LLC as alternate, for a 12-month contract to supply fresh produce for the Jackson Zoo. Neither order states an amount.",
+      "What is not on the agenda is the ambulance contract. The revised Dec. 29 agenda contains no item naming Pafford, no EMS district ordinance, and no ambulance funding plan. The Wire's Dec. 15 report covered the Pafford bid and the EMS district meant to help pay for it; since then no posted council agenda has carried either. The city's bid portal shows no ambulance solicitation among the notices posted since Nov. 29, and the meeting archive returns no passage matching \"Pafford ambulance.\"",
+      "What's next: the council's Finance Committee meets at 11:00 am on Dec. 30, the next posted opportunity for a dollar figure to attach to any of this. Watch whether the Tyler ratification items are pulled for discussion, and whether the BID reauthorization arrives with an assessment rate attached. On the ambulance question, the thing to check is the agenda itself: the city posts council and committee agendas at jacksonms.gov, and the Clerk of Council at 601-960-2322 can say what supporting documents exist. Until an item appears, what residents will pay for ambulance service is not on the public record.",
+    ],
+  },
+  {
     slug: "morning-brief-2026-12-29",
     title: "Morning Brief: Dec 29 · Downtown Assessment Certified Today; Data Center Rules Slip to January",
     dek: "The council is set to certify a 10-year, $10.6 million downtown assessment today, while the city's chief administrative officer says a draft data center ordinance will reach council members next week.",
