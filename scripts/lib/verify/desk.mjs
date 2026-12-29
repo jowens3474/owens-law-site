@@ -17,6 +17,7 @@
 import { execSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { pushBriefWithRetry } from "../push-brief-retry.mjs";
 import { createChatModel, DEFAULT_VERIFY_MODEL } from "./chat-model.mjs";
 import { createFileStore } from "./file-store.mjs";
 import { runGate } from "./gate.mjs";
@@ -171,6 +172,8 @@ export async function verifyDraft({ desk, post, fetchedUrls, env = process.env, 
 export function commitHeld({ files, label }) {
   if (!files.length) return;
   execSync(`git add ${files.map((f) => JSON.stringify(f)).join(" ")}`, { stdio: "inherit" });
-  execSync("git commit -F -", { input: `Verification: held a ${label} draft for editorial review`, stdio: ["pipe", "inherit", "inherit"] });
-  execSync("git push origin HEAD:main", { stdio: "inherit" });
+  const commitMsg = `Verification: held a ${label} draft for editorial review`;
+  execSync("git commit -F -", { input: commitMsg, stdio: ["pipe", "inherit", "inherit"] });
+  // No story to splice: a rejected push only carries these files to the new main.
+  pushBriefWithRetry({ label: "verify", files, commitMsg });
 }

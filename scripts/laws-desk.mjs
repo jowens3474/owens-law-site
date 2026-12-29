@@ -34,9 +34,11 @@ import { webSearch } from "./lib/search.mjs";
 import { pingIndexNow } from "./lib/indexnow.mjs";
 import { MISSION_PROMPT } from "./lib/mission.mjs";
 import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
+import { pushBriefWithRetry } from "./lib/push-brief-retry.mjs";
 
 const LAWS_FILE = "lib/laws.ts";
 const QUEUE_FILE = "data/laws-queue.json";
+const LAWS_MARKER = /export const LAWS: Law\[\] = \[\n/;
 const MAX_ITERATIONS = 14;
 // When this few iterations are left, research stops and the model must draft.
 const DRAFT_RESERVE = 3;
@@ -519,31 +521,62 @@ function pickFromQueue(lawsSource) {
   return { entry: queue[idx], idx, queue };
 }
 
-function gitCommit(files, message) {
+// `retry` says how to redo this commit if another desk pushed first: the
+// pushBriefWithRetry options beyond the commit message.
+function gitCommit(files, message, retry) {
   execSync('git config user.name "Jackson Wire Autopilot"', { stdio: "inherit" });
   execSync('git config user.email "autopilot@thejacksonwire.com"', { stdio: "inherit" });
   execSync(`git add ${files.join(" ")}`, { stdio: "inherit" });
   execSync("git commit -F -", { input: message, stdio: ["pipe", "inherit", "inherit"] });
-  execSync("git push origin HEAD:main", { stdio: "inherit" });
+  pushBriefWithRetry({ label: "laws-desk", commitMsg: message, ...retry });
+}
+
+// Applies `change` to this run's item in the queue as it is on disk now (after
+// a rejected push, main's copy). Returns the paths written.
+function reapplyQueue(entry, change) {
+  const queue = readQueue();
+  const idx = queue.findIndex((q) => q.bill === entry.bill && q.hint === entry.hint);
+  if (idx === -1) return [];
+  change(queue, idx);
+  writeQueue(queue);
+  return [QUEUE_FILE];
+}
+
+function commitLaw(law, entry, queuePick) {
+  gitCommit(queuePick ? [LAWS_FILE, QUEUE_FILE] : [LAWS_FILE], `What Passed: ${law.bill}: ${law.title}`, {
+    slug: law.slug,
+    articleObj: entry,
+    storyFile: LAWS_FILE,
+    marker: LAWS_MARKER,
+    files: [LAWS_FILE],
+    rebuild: () => {
+      // The same bill under a different slug is still a duplicate.
+      if (readFileSync(LAWS_FILE, "utf8").split(`bill: ${JSON.stringify(law.bill)}`).length > 2) {
+        throw new Error(`${law.bill} is already on main; stopping without publishing it twice.`);
+      }
+      return queuePick ? reapplyQueue(queuePick.entry, (queue, i) => queue.splice(i, 1)) : [];
+    },
+  });
 }
 
 // After a failed run, move the queue item back (or drop it after enough
 // tries) and commit, so one stubborn bill never blocks the rest.
 function retireQueueItem(queuePick, why, { drop = false } = {}) {
   if (!queuePick) return;
-  const { queue, idx } = queuePick;
-  const [item] = queue.splice(idx, 1);
-  const attempts = (item.attempts ?? 0) + 1;
-  let message;
-  if (drop || attempts >= MAX_QUEUE_ATTEMPTS) {
-    message = `Laws desk: dropped ${item.bill || "an unnumbered item"} from the queue (${why})`;
-  } else {
-    queue.push({ ...item, attempts, lastError: why.slice(0, 200) });
-    message = `Laws desk: ${item.bill || "an unnumbered item"} moved to the back of the queue (${why.slice(0, 80)})`;
-  }
+  const { queue, idx, entry } = queuePick;
+  const item = queue[idx];
+  const dropped = drop || (item.attempts ?? 0) + 1 >= MAX_QUEUE_ATTEMPTS;
+  const retire = (q, i) => {
+    const [current] = q.splice(i, 1);
+    if (!dropped) q.push({ ...current, attempts: (current.attempts ?? 0) + 1, lastError: why.slice(0, 200) });
+  };
+  const message = dropped
+    ? `Laws desk: dropped ${item.bill || "an unnumbered item"} from the queue (${why})`
+    : `Laws desk: ${item.bill || "an unnumbered item"} moved to the back of the queue (${why.slice(0, 80)})`;
+  retire(queue, idx);
   writeQueue(queue);
   console.log(`[laws-desk] ${message}`);
-  if (!DRY_RUN) gitCommit([QUEUE_FILE], message);
+  if (!DRY_RUN) gitCommit([QUEUE_FILE], message, { files: [], rebuild: () => reapplyQueue(entry, retire) });
 }
 
 function toTs(law, today) {
@@ -841,7 +874,7 @@ async function main() {
   }
 
   const entry = toTs(law, today);
-  const updated = lawsSource.replace(/export const LAWS: Law\[\] = \[\n/, (m) => m + entry);
+  const updated = lawsSource.replace(LAWS_MARKER, (m) => m + entry);
   if (updated === lawsSource) {
     console.error("[laws-desk] Could not find the LAWS array marker in lib/laws.ts.");
     process.exit(1);
@@ -862,11 +895,9 @@ async function main() {
     process.exit(1);
   }
 
-  const files = [LAWS_FILE];
   if (queuePick) {
     queuePick.queue.splice(queuePick.idx, 1);
     writeQueue(queuePick.queue);
-    files.push(QUEUE_FILE);
   }
 
   if (DRY_RUN) {
@@ -875,13 +906,13 @@ async function main() {
   }
 
   console.log("[laws-desk] Committing & pushing to main...");
-  gitCommit(files, `What Passed: ${law.bill}: ${law.title}`);
+  commitLaw(law, entry, queuePick);
   await pingIndexNow([`${SITE}/laws/${law.slug}`, `${SITE}/laws`, `${SITE}/sitemap.xml`]);
   console.log(`[laws-desk] Published ${law.bill}.`);
 }
 
 // Exported for the tests. Importing this file does not start a run.
-export { researchLoop, MAX_ITERATIONS, DRAFT_RESERVE, validate, reviseDraft, revisionFeedback, wordCount, cutBudgets };
+export { researchLoop, MAX_ITERATIONS, DRAFT_RESERVE, validate, reviseDraft, revisionFeedback, wordCount, cutBudgets, commitLaw, retireQueueItem };
 
 if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
   main().catch((err) => {

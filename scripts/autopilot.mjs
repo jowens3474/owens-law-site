@@ -26,7 +26,9 @@ import {
   assignmentPrompt,
   applyOutcome,
   describeOutcome,
+  reapplyOutcome,
 } from "./lib/assignments.mjs";
+import { pushBriefWithRetry } from "./lib/push-brief-retry.mjs";
 import { checkSeoTitle, SEO_TITLE_MAX } from "./lib/seo-title.mjs";
 import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
 import { commitHeld, verifyDraft } from "./lib/verify/desk.mjs";
@@ -767,7 +769,15 @@ ${article.body.map((p) => `      ${JSON.stringify(p)},`).join("\n")}
   // Pass the message on stdin: headlines contain $ and quotes that a shell
   // would otherwise expand or break on.
   execSync("git commit -F -", { input: commitMsg, stdio: ["pipe", "inherit", "inherit"] });
-  execSync(`git push origin HEAD:main`, { stdio: "inherit" });
+  // If another desk pushed first, rebuild this story on the new main.
+  pushBriefWithRetry({
+    label: "autopilot",
+    slug: article.slug,
+    articleObj,
+    files: [POSTS_FILE, ...verification.files],
+    commitMsg,
+    rebuild: () => (assignment ? reapplyOutcome(assignment.id, article.assignmentOutcome) : []),
+  });
 
   await pingIndexNow([
     `https://www.thejacksonwire.com/article/${article.slug}`,

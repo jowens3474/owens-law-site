@@ -87,6 +87,15 @@ export function writeAssignments(items, file = ASSIGNMENTS_FILE) {
   writeFileSync(file, JSON.stringify(items, null, 2) + "\n");
 }
 
+// After a rejected push: apply this run's outcome to the list as main has it
+// now. Returns the paths written; none if the item is no longer on the list.
+export function reapplyOutcome(id, rawOutcome, file = ASSIGNMENTS_FILE) {
+  const { items } = readAssignments(file);
+  if (!items.some((a) => a?.id === id)) return [];
+  writeAssignments(applyOutcome(items, id, rawOutcome).items, file);
+  return [file];
+}
+
 // The first usable item, or null when there is nothing to work.
 export function pickAssignment(items) {
   if (!Array.isArray(items)) return null;
