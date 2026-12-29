@@ -202,6 +202,14 @@ test("an off-strategy draft is sent back, and the model can then skip the day", 
   assert.equal(posts(), before);
 });
 
+test("a short draft with a real problem is sent back with the length note marked optional", async () => {
+  const draft = { title: "Ole Miss Beats LSU 45-10", school: "Ole Miss", body: ["x"] };
+  const { requests } = await runDesk((n) => (n === 1 ? submit(draft) : say("NO_ARTICLE")));
+  const [required, optional] = requests[1].messages.at(-1).content.split("Not required, but worth fixing while you are at it:");
+  assert.doesNotMatch(required, /short of the usual minimum/);
+  assert.match(optional, /1 words, short of the usual minimum of 400/);
+});
+
 test("an off-strategy draft that is never fixed is not published", async () => {
   const before = posts();
   const draft = { title: "Ole Miss Beats LSU 45-10", school: "Ole Miss", body: ["x"] };

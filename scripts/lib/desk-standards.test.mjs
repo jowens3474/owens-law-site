@@ -2,7 +2,10 @@
 // Run: node --test scripts/lib/desk-standards.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { MAX_NOTE_SOURCES, acceptedSources, sourceNote, seenUrls, pushRejection } from "./desk-standards.mjs";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { MAX_NOTE_SOURCES, acceptedSources, sourceNote, seenUrls, pushRejection, reportWarnings, LONGER_FEEDBACK } from "./desk-standards.mjs";
 import { linkify } from "../../lib/linkify.ts";
 
 const AGENDA = "https://www.jacksonms.gov/agenda/1.pdf";
@@ -139,4 +142,27 @@ test("a rejection answers every tool call in the message", () => {
   assert.deepEqual(messages.slice(1).map((m) => m.tool_call_id), ["a", "b"]);
   assert.equal(messages[2].content, "fix it");
   assert.notEqual(messages[1].content, "fix it");
+});
+
+test("warnings are logged, followed once by the feedback line, and added to the run summary", (t) => {
+  const dir = mkdtempSync(join(tmpdir(), "desk-warn-"));
+  const file = join(dir, "summary.md");
+  const before = process.env.GITHUB_STEP_SUMMARY;
+  process.env.GITHUB_STEP_SUMMARY = file;
+  const log = t.mock.method(console, "log", () => {});
+  try {
+    reportWarnings("sports-desk", [], [LONGER_FEEDBACK]);
+    assert.equal(log.mock.callCount(), 0);
+    reportWarnings("sports-desk", ["first", "second"], [LONGER_FEEDBACK]);
+    assert.deepEqual(log.mock.calls.map((c) => c.arguments[0]), [
+      "[sports-desk] warning (published anyway): first",
+      "[sports-desk] warning (published anyway): second",
+      "[sports-desk] Feedback for next time: Great job. Next one, make it longer.",
+    ]);
+    assert.match(readFileSync(file, "utf8"), /## Warnings \(published anyway\)\n\n- warning \(published anyway\): first\n[\s\S]*- Feedback for next time/);
+  } finally {
+    if (before === undefined) delete process.env.GITHUB_STEP_SUMMARY;
+    else process.env.GITHUB_STEP_SUMMARY = before;
+    rmSync(dir, { recursive: true, force: true });
+  }
 });

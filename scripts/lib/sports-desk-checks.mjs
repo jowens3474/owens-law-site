@@ -445,6 +445,13 @@ export function sourceProblems(sources, readUrls, scheduleUrls = [], officialUrl
   return problems;
 }
 
+/** What is worth saying about a draft that does not stop it publishing: a short body. */
+export function draftWarnings(article) {
+  const body = Array.isArray(article.body) ? article.body.map((p) => String(p ?? "").trim()) : [];
+  const words = wordCount(body);
+  return words < 400 ? [`The body is ${words} words, short of the usual minimum of 400; aim for 450 to 650.`] : [];
+}
+
 /** Shape and house-style problems: lengths, the What's next paragraph, dashes, betting, school and sport. */
 export function structureProblems(article) {
   const problems = [];
@@ -458,7 +465,7 @@ export function structureProblems(article) {
   if (body.length < 5 || body.length > 8) problems.push(`The body has ${body.length} paragraphs; use 5 to 8.`);
   if (body.some((p) => !p)) problems.push("A body paragraph is empty.");
   const words = wordCount(body);
-  if (words < 400 || words > 750) problems.push(`The body is ${words} words; aim for 450 to 650 and stay between 400 and 750.`);
+  if (words > 750) problems.push(`The body is ${words} words, over the limit; aim for 450 to 650 and never more than 750.`);
   const wn = body.map((p, i) => (/^What['’]s next:/.test(p) ? i : -1)).filter((i) => i >= 0);
   if (wn.length !== 1) problems.push(`Exactly one paragraph must begin with "What's next:" (found ${wn.length}).`);
   else if (wn[0] < body.length - 2) problems.push("The What's next paragraph must be one of the last two paragraphs.");
