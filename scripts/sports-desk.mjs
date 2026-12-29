@@ -54,6 +54,7 @@ import { readAssignments, writeAssignments, pickAssignment, applyOutcome } from 
 import { buildSportsHeadlines } from "../lib/sports-feeds.mjs";
 import { teamSchedule, SCHEDULE_SCHOOLS, SPORTS, weekdayOf } from "./lib/espn-schedule.mjs";
 import { draftProblems, STORY_SCHOOLS, STORY_SPORTS } from "./lib/sports-desk-checks.mjs";
+import { acceptedSources, sourceNote } from "./lib/desk-standards.mjs";
 import { recentPressConferences, pressConferenceTranscript, readSavedTranscripts, mergeSavedPressers } from "./lib/press-conferences.mjs";
 import { gatherTips, formatTips, isTipOnlyUrl, screenSearchResults } from "./lib/sports-tips.mjs";
 import { SCOUT_SYSTEM_PROMPT, scoutUserPrompt, parseScoutIdeas, formatIdeas, tipLabels } from "./lib/sports-scout.mjs";
@@ -261,7 +262,7 @@ const TOOLS = [
             type: "array",
             items: { type: "string" },
             minItems: 2,
-            description: "URLs you opened and relied on: fetch_url pages and, if used, the team_schedule source URL.",
+            description: "Full https URLs you opened and relied on: fetch_url pages and, if used, the team_schedule source URL. Primary sources first; they are published under the story as links.",
           },
           assignmentOutcome: {
             type: "string",
@@ -421,6 +422,7 @@ function postObject(article, today, seoTitle) {
     body: [
 ${article.body.map((p) => `      ${JSON.stringify(String(p).trim())},`).join("\n")}
     ],
+    note: ${JSON.stringify(sourceNote(article.sources))},
   },
 `;
 }
@@ -628,7 +630,8 @@ async function main() {
         });
         lastProblems = problems;
         if (problems.length === 0) {
-          article = args;
+          // Only addresses this run read are published (the checks require one).
+          article = { ...args, sources: acceptedSources(args.sources, [...readUrls, ...schedules.map((s) => s.url)]) };
           content = "Article accepted.";
         } else if (revisions < MAX_REVISIONS) {
           revisions++;

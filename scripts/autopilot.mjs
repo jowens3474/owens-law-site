@@ -32,8 +32,19 @@ import { pushBriefWithRetry } from "./lib/push-brief-retry.mjs";
 import { checkSeoTitle, SEO_TITLE_MAX } from "./lib/seo-title.mjs";
 import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
 import { commitHeld, verifyDraft } from "./lib/verify/desk.mjs";
+import {
+  SOURCE_LINKS_RULE,
+  NO_SOURCE_PROBLEM,
+  acceptedSources,
+  seenUrls,
+  sourceNote,
+  pushRejection,
+} from "./lib/desk-standards.mjs";
 
 const POSTS_FILE = "lib/posts.ts";
+// Tools whose reply links count as sources (besides web_search and fetch_url).
+const LINK_TOOLS = new Set([...DATA_TOOL_NAMES, "get_owens_case_docket"]);
+const MAX_SOURCE_REVISIONS = 2;
 // Pages fetch_url read successfully: the source list the verification gate checks.
 const fetchedUrls = [];
 const CATEGORIES = [
@@ -163,7 +174,10 @@ TOPIC SELECTION
 
 OUTPUT
 - After research, call publish_article exactly ONCE with the final article.
-- Do not narrate your process. Go straight from research to publishing.`;
+- Do not narrate your process. Go straight from research to publishing.
+- If the tool answers with problems, fix them and call publish_article again with the full article.
+
+${SOURCE_LINKS_RULE}`;
 
 // --- Tool definitions (OpenAI format) ----------------------------------------
 
@@ -296,6 +310,13 @@ const TOOLS = [
             description:
               "Article paragraphs as plain strings. 5 to 8 paragraphs of 1 to 4 short sentences, about 450 to 650 words in all and never more than 750; the last one or two form the What's next section; exactly one paragraph (the first of those) begins with the words \"What's next:\". Curly quotes where appropriate. No markdown.",
           },
+          sources: {
+            type: "array",
+            items: { type: "string" },
+            minItems: 1,
+            description:
+              "Full https addresses of the sources the article relies on, primary first, exactly as a tool returned or you opened them. Published under the article as links.",
+          },
           assignmentOutcome: {
             type: "string",
             description:
@@ -311,6 +332,7 @@ const TOOLS = [
           "categories",
           "tags",
           "body",
+          "sources",
         ],
       },
     },
@@ -425,12 +447,14 @@ Use date "${today}". Pick a category from: ${CATEGORIES.join(", ")}.${assignment
 
   let article = null;
   let iteration = 0;
+  let sourceRevisions = 0;
   const MAX_ITERATIONS = 16;
   // DeepSeek keeps researching if allowed. After this many iterations, tell
   // it to write with what it has; on the final iteration, force the call.
   const WRAP_UP_AT = 12;
 
-  while (iteration++ < MAX_ITERATIONS && !article) {
+  // A draft sent back for its sources earns one more turn.
+  while (iteration++ < MAX_ITERATIONS + sourceRevisions && !article) {
     console.log(`[autopilot] iteration ${iteration}: calling DeepSeek...`);
 
     if (iteration === WRAP_UP_AT) {
@@ -444,7 +468,7 @@ Use date "${today}". Pick a category from: ${CATEGORIES.join(", ")}.${assignment
             : ""),
       });
     }
-    const isFinal = iteration === MAX_ITERATIONS;
+    const isFinal = iteration >= MAX_ITERATIONS;
 
     const response = await client.chat.completions.create({
       model: "deepseek-chat",
@@ -482,7 +506,23 @@ Use date "${today}". Pick a category from: ${CATEGORIES.join(", ")}.${assignment
         }
       }
     }
-    if (article) break;
+    if (article) {
+      const sources = acceptedSources(article.sources, seenUrls(messages, LINK_TOOLS));
+      if (sources.length) {
+        article.sources = sources;
+        break;
+      }
+      console.log("[autopilot] draft has no acceptable source address.");
+      if (sourceRevisions >= MAX_SOURCE_REVISIONS) {
+        console.error("[autopilot] Still no acceptable source address; not published.");
+        process.exit(1);
+      }
+      sourceRevisions++;
+      const call = msg.tool_calls.find((tc) => tc.function.name === "publish_article");
+      pushRejection(messages, msg, call, `Not published yet. ${NO_SOURCE_PROBLEM} Call publish_article again with the full article.`);
+      article = null;
+      continue;
+    }
     if (publishParseError) continue;
 
     // Push the full assistant message (OpenAI format).
@@ -701,6 +741,7 @@ Use date "${today}". Pick a category from: ${CATEGORIES.join(", ")}.${assignment
     body: [
 ${article.body.map((p) => `      ${JSON.stringify(p)},`).join("\n")}
     ],
+    note: ${JSON.stringify(sourceNote(article.sources))},
   },
 `;
 
