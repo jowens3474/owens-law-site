@@ -66,6 +66,61 @@ export interface Law {
 
 export const LAWS: Law[] = [
   {
+    slug: "wireless-voting-equipment-ban",
+    bill: "HB 858",
+    title: "Mississippi bars voting scanners that can go wireless during an election",
+    session: "2026 Regular Session",
+    becameLaw: "signed",
+    signedOn: "2026-03-20",
+    effective: "2026-07-01",
+    topics: ["Elections","Technology"],
+    oneSentence: "Mississippi now bars optical mark reading voting equipment that can establish a wireless connection while it is in use during an election.",
+    whatItDoes: [
+      "The bill adds a new rule to Section 23-15-507 of the Mississippi Code, the list of conditions voting equipment must meet before a county may buy or use it. Starting July 1, 2026, that equipment cannot be capable of establishing wireless connections when in use during an election.",
+      "Optical mark reading equipment, called OMR, is the gear that reads marks voters make on paper ballots. The bill adds the wireless limit as item (k) on the existing list of requirements.",
+      "The ban has a carve-out. The bill says it does not prohibit wireless hardware inside the voting system, as long as that hardware cannot be used during the election.",
+    ],
+    whyItHappened: [
+      "The bill itself does not explain the problem it targets. Its title says only that it would prohibit OMR voting equipment from being capable of establishing wireless connections during an election.",
+      "The same wireless limit already applied to equipment bought with state grant money. Section 23-15-533.2, which the bill brings forward unchanged, says machines bought through the Mississippi Voting Modernization Grant Program cannot have wireless remote connections.",
+      "The Wire could not find a news report, a fiscal note or a sponsor statement explaining what prompted the bill this session.",
+    ],
+    whatsBehindIt: [
+      "Rep. Sanford, whose first name the legislative record the Wire read does not show, filed the bill, and it went to the House Apportionment and Elections Committee and then the Senate Elections Committee.",
+      "The House passed it 116 to 1 on February 4, 2026, with Rep. Scott the only no vote, according to the official House vote record. The Senate passed it 52 to 0 on March 10, 2026, on a motion by Sen. England.",
+      "The Wire found no organized support or opposition, no lobbyist spending and no debate over the bill in the pages it read. Gov. Tate Reeves approved it on March 20, 2026, according to the Legislature's bill history.",
+    ],
+    whatItCosts: [
+      "The Legislature's bill history links a fiscal note for the bill, but the Wire could not open that file. The Wire could not find a published estimate of what the rule costs the state.",
+      "The bill itself appropriates no money. It leaves the Voting Modernization Grant Program, which reimburses counties for voting systems, as it was.",
+      "The Wire could not find a figure for what a county would pay to replace equipment that does not meet the new rule, or which counties, if any, would have to replace anything.",
+    ],
+    whatChangesForYou: [
+      "For most voters, the ballot and the polling place stay the same. The rule governs which machines a county may buy and use, not how a voter marks a ballot.",
+      "The change falls on county election officials, who must make sure any OMR equipment they acquire or use meets the new condition. The Wire could not find a county-by-county list of equipment affected.",
+      "The bill sets no fine and no criminal penalty. The rule sits inside the list of conditions equipment must meet to be acquired or used under this chapter of state law.",
+    ],
+    watchFor: [
+      "The rule took effect July 1, 2026, so it applies to elections held after that date, including the 2026 general election.",
+      "The Wire found no lawsuit challenging the bill and no agency rulemaking scheduled to carry it out. The bill directs no state agency to write new rules.",
+      "The Legislature's bill history shows no later amendment to the wireless condition as of the date the Wire read it.",
+    ],
+    sources: [
+      { name: "Mississippi Legislature, HB 858 bill history and status, 2026 Regular Session", url: "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB0858.xml" },
+      { name: "HB 858 as sent to the governor (full text)", url: "https://billstatus.ls.state.ms.us/documents/2026/html/HB/0800-0899/HB0858SG.htm" },
+      { name: "HB 858 as introduced (full text)", url: "https://billstatus.ls.state.ms.us/documents/2026/html/HB/0800-0899/HB0858IN.htm" },
+      { name: "HB 858 as passed the House (full text)", url: "https://billstatus.ls.state.ms.us/documents/2026/html/HB/0800-0899/HB0858PS.htm" },
+      { name: "Mississippi House of Representatives vote record on HB 858, February 4, 2026", url: "https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0300013.pdf" },
+      { name: "Mississippi State Senate vote record on HB 858, March 10, 2026", url: "https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0640009.pdf" },
+      { name: "Ballotpedia News, Mississippi legislators enact citizenship checks for voter list maintenance, seven other election-related bills, April 20, 2026", url: "https://news.ballotpedia.org/2026/04/20/mississippi-legislators-enact-citizenship-checks-for-voter-list-maintenance-seven-other-election-related-bills/" },
+      { name: "Mississippi Legislature home page (measure search portal)", url: "https://legislature.ms.gov/" },
+      { name: "Office of Gov. Tate Reeves, newsroom", url: "https://www.governorreeves.ms.gov/news/" },
+    ],
+    author: "Jackson Wire Staff",
+    date: "2026-12-30",
+    note: "The Wire read the bill history, the introduced, House-passed and governor's versions of the text, and both roll-call records, plus Ballotpedia's April 20, 2026 summary of the session's election bills. Web search was unavailable this run, so the Wire could not pull news coverage from Mississippi Today, Magnolia Tribune, WLBT or other outlets, and it could not open the fiscal note file linked from the bill history. The Wire did not contact Rep. Sanford, the committees or the governor's office. The bill history shows the governor approved the bill on March 20, 2026, and the text sets a July 1, 2026 effective date. The vote counts come from the official records, not from news reports.",
+  },
+  {
     slug: "outdoor-stewardship-fund-board-expense-cap",
     bill: "HB 1941",
     title: "Mississippi caps what its outdoor stewardship fund can spend on board expenses",
