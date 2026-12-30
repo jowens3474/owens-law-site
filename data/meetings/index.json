@@ -1,6 +1,350 @@
 {
- "updated": "2026-12-29T17:42:27.280Z",
+ "updated": "2026-12-30T17:29:57.889Z",
  "meetings": [
+  {
+   "id": "sw413393",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-12-29",
+   "duration": 9540,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/413393",
+   "agenda": "https://jacksonms.new.swagit.com/videos/413393/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-30T17:26:10.819Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 21886,
+   "indexed": true,
+   "summary": "The council heard public comment urging an extension of the data center moratorium and opposition to a street renaming, and the CAO said a draft data center ordinance would be delivered in early January with the moratorium remaining in effect until April. The council tabled the kratom/synthetic drug ordinance and the vacant building ordinance, and approved claims, payroll, the Downtown BID reauthorization, and several IT, engineering, and lighting contracts. It approved a legal services agreement with Jones Walker for a gaming lease option agreement and a water transition services agreement with AJA-Waggoner, with the court funding up to $400,000. The council also heard a presentation on the City Plaza sports complex at the old Jackson Square site, which would involve JRA bonds of up to $6 million and a TIF-like contribution agreement, with a public hearing set for February 9.",
+   "topics": [
+    {
+     "title": "Invocation and Pledge",
+     "start": 0,
+     "note": "Minister Dorothy Davis of New Hope M.B. Church gave the invocation, followed by the Pledge of Allegiance."
+    },
+    {
+     "title": "Public comment: data center moratorium",
+     "start": 150,
+     "note": "Monica McDuffie and Candace Abdul-Tawwab urged extending the data center moratorium and demanded public health, water, power, and job answers."
+    },
+    {
+     "title": "Public comment: street renaming",
+     "start": 570,
+     "note": "Anthony Moore, Jaha Cummings, and Wanda Evers opposed renaming Martin Luther King Jr. Drive as Kolen Wiley Drive and asked to protect the Evers/Freedom Corner corridor."
+    },
+    {
+     "title": "Public comment: censure and city services",
+     "start": 824,
+     "note": "Dwight Litgo criticized the censure of Councilman Stokes and raised concerns about crime, water bills, and streetlights."
+    },
+    {
+     "title": "Data center ordinance update",
+     "start": 1015,
+     "note": "CAO Drew Martin said a draft ordinance would be delivered the first week of January, with use permits, setbacks, sound studies, water and power review, decommissioning, and bonding requirements; the moratorium remains until April."
+    },
+    {
+     "title": "Public comment: kratom ordinance",
+     "start": 1455,
+     "note": "Sheldon Bradshaw, Natalie Reynolds, and Mac Hadow urged the council to ban synthetic products but not natural kratom, citing federal science and a January 7 state Senate hearing."
+    },
+    {
+     "title": "Public comment: Evers heritage and UNESCO",
+     "start": 2054,
+     "note": "Jaha Cummings described the Evers Home National Monument's potential UNESCO World Heritage designation and asked the council to defer the honorary renaming."
+    },
+    {
+     "title": "Public hearing procedure discussion",
+     "start": 2286,
+     "note": "Councilwoman Clay asked for clarity on public hearing rules for street renaming; the CAO said the renaming request had been withdrawn."
+    },
+    {
+     "title": "Consent agenda",
+     "start": 2520,
+     "note": "The consent agenda passed after items 5, 15, 26, 31, and 33 were pulled for separate consideration."
+    },
+    {
+     "title": "Ordinance introduction: Kolen Wiley Drive",
+     "start": 2609,
+     "note": "The honorary renaming of Martin Luther King Jr. Drive from Freedom Corner to Woodrow Wilson Drive as Kolen Wiley Drive was introduced, not voted on."
+    },
+    {
+     "title": "Ordinance introduction: railroad quiet zone",
+     "start": 2659,
+     "note": "Councilman Grizzell introduced a 24-hour railroad quiet zone from Methodist Farm Road to Medgar Evers Boulevard; Councilman Stokes said federal and Hinds County steps are required."
+    },
+    {
+     "title": "Kratom and synthetic drug ordinance tabled",
+     "start": 2947,
+     "note": "The ordinance prohibiting synthetic cocaine, designated synthetic products, and kratom was tabled after Councilman Stokes called for a public hearing on smokehouses."
+    },
+    {
+     "title": "Vacant building ordinance tabled",
+     "start": 3060,
+     "note": "Councilman Grizzell moved to table the vacant building polycarbonate blight reduction ordinance; the motion passed."
+    },
+    {
+     "title": "Claims",
+     "start": 3100,
+     "note": "Claims of $5,406,616.34 were approved 6-0-1 after CFO Julian Cardwell listed the four largest claims and Councilman Foote raised MV Transportation service concerns."
+    },
+    {
+     "title": "Payroll",
+     "start": 3607,
+     "note": "Gross payroll including payroll deduction claims number 35449 was approved 7-0."
+    },
+    {
+     "title": "Downtown Jackson BID reauthorization",
+     "start": 3656,
+     "note": "The Downtown Jackson Business Improvement District reauthorization was approved 6-1 after Councilman Parkinson said over 95 percent of downtown businesses voted to continue it."
+    },
+    {
+     "title": "Southern Actuarial Services GASB 75 report",
+     "start": 4214,
+     "note": "Payment to Southern Actuarial Services Company for the GASB 75 report for fiscal year 2024-2025 was approved 5-1."
+    },
+    {
+     "title": "Medgar Evers Reloaded citizenship awards",
+     "start": 4397,
+     "note": "The mayor presented citizenship awards to James Brumfield, Byron Brumfield, DeVessa Simmons, Latasha Barnes, and Willie Baker."
+    },
+    {
+     "title": "President's List proclamation",
+     "start": 4688,
+     "note": "Javon Bruce was recognized for a 4.0 grade point average at Hinds Community College for Fall 2026."
+    },
+    {
+     "title": "Merrill Tenney McKewen proclamation",
+     "start": 4898,
+     "note": "The mayor proclaimed December 29 Merrill McKewen Day, honoring her 15 years leading Habitat for Humanity Mississippi Capital Area and its 675th home."
+    },
+    {
+     "title": "Resolution honoring Aziatikk Black",
+     "start": 5462,
+     "note": "Councilman Stokes presented an Award of Excellence to Aziatikk Black for his music and community work."
+    },
+    {
+     "title": "Professional Wiring and Installation agreement",
+     "start": 5729,
+     "note": "The block-of-time agreement for IT and network infrastructure services was approved 6-1."
+    },
+    {
+     "title": "Tyler Technologies payments",
+     "start": 5792,
+     "note": "The council approved $100,681.41 for Tyler Systems Management Services support 5-1-1 and $141,802.84 for enterprise system components 5-2."
+    },
+    {
+     "title": "Metrix Solutions firewall procurement",
+     "start": 5846,
+     "note": "Emergency procurement of a firewall from Metrix Solutions was approved 5-2 despite process concerns."
+    },
+    {
+     "title": "Asphalt purchase from Hinds County",
+     "start": 5938,
+     "note": "An additional amount not to exceed $100,000 for asphalt for pothole repairs and road maintenance was approved 7-0."
+    },
+    {
+     "title": "IMS Engineers supplemental agreement",
+     "start": 5998,
+     "note": "Supplemental agreement No. 1 for the Medgar and Myrlie Evers Home sidewalk project was approved 7-0 with no change in compensation."
+    },
+    {
+     "title": "PATH Company lighting audit",
+     "start": 6033,
+     "note": "The project development agreement for an investment-grade energy audit of streetlights and park lighting was approved 6-1 after questions about the RFP and Intergy."
+    },
+    {
+     "title": "MDOT traffic signal timing agreement",
+     "start": 6300,
+     "note": "The memorandum of agreement with the Mississippi Transportation Commission for traffic signal timing review was approved 7-0; the Big Fix project is described as $400 million."
+    },
+    {
+     "title": "AJA-Waggoner water transition services",
+     "start": 6840,
+     "note": "The master professional services agreement and task order with AJA-Waggoner Engineering for water and wastewater transition services was approved 7-0; the court set aside $400,000."
+    },
+    {
+     "title": "Jones Walker gaming lease agreement",
+     "start": 7200,
+     "note": "The legal services agreement with Jones Walker LLP for an option agreement for gaming and entertainment facilities was approved 5-2, with a not-to-exceed of $40,000."
+    },
+    {
+     "title": "MLK Birthday Celebration resolution",
+     "start": 7440,
+     "note": "The resolution supporting the 2027 Reverend Dr. Martin Luther King Jr. Birthday Celebration was approved."
+    },
+    {
+     "title": "City Plaza project presentation",
+     "start": 7620,
+     "note": "Developers presented the City Plaza sports complex at the old Jackson Square site; JRA bonds of up to $6 million and a TIF-like contribution agreement are planned, with a public hearing February 9."
+    },
+    {
+     "title": "Illegal campaign signs",
+     "start": 8704,
+     "note": "Councilman Grizzell and the president called for enforcement of campaign sign removal; the penalty was stated as $100 plus $5 per sign."
+    },
+    {
+     "title": "Smith-Wills contract update",
+     "start": 8880,
+     "note": "Councilman Foote sought an update on the Smith-Wills Stadium contract; the CFO said a $25,000 payment was expected, and the city attorney said litigation over the property is ongoing."
+    },
+    {
+     "title": "Executive session",
+     "start": 9401,
+     "note": "The council entered closed session for attorney-client privileged matters and reported no action taken."
+    }
+   ],
+   "people": [
+    "Dorothy Davis",
+    "Monica McDuffie",
+    "Candace Abdul-Tawwab",
+    "Anthony Moore",
+    "Dwight Litgo",
+    "Drew Martin",
+    "Kenneth I. Stokes",
+    "Grizzell",
+    "Sheldon Bradshaw",
+    "Natalie Reynolds",
+    "Mac Hadow",
+    "Jaha Cummings",
+    "Wanda Evers",
+    "Julian Cardwell",
+    "Lorenzo Anderson",
+    "Javon Bruce",
+    "Merrill Tenney McKewen",
+    "Aziatikk Black",
+    "Trey Harrison",
+    "Carla McCullough",
+    "Eric Dampier",
+    "Juanita Doty",
+    "Terrence Richardson",
+    "Tim Bennett",
+    "Thomas Price",
+    "Callie Van Landingham",
+    "Amy James",
+    "Bridget Steed",
+    "Robin Weeks",
+    "Shirley Coleman",
+    "Sakia Black"
+   ],
+   "money": [
+    "$5,406,616.34 total claims approved",
+    "$915,117.48 Ad Camp Inc. infrastructure improvements",
+    "$588,371.56 Ceasefire Business Solutions IT infrastructure and network modernization",
+    "$483,441.89 MV Contract Transportation November 2026 fixed route monthly fee",
+    "$401,622.53 Intergy November 2026 street lights",
+    "$100,681.41 Tyler Technologies systems management services support",
+    "$141,802.84 Tyler Technologies enterprise system components",
+    "$100,000 additional asphalt purchase from Hinds County",
+    "$40,000 not-to-exceed Jones Walker legal services agreement",
+    "$400,000 court-set-aside fund for water transition services",
+    "$6 million not-to-exceed JRA bonds for City Plaza",
+    "$2.7 million Eric Dampier personal investment in City Plaza",
+    "$400 million MDOT Big Fix interstate project",
+    "$25,000 Smith-Wills annual payment",
+    "$135,000 per year VA parking revenue at Smith-Wills",
+    "$100 plus $5 per sign campaign sign penalty",
+    "$29 million Leonard Court development",
+    "$13 million raised by Habitat for Humanity Mississippi Capital Area"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda",
+     "outcome": "passed",
+     "start": 2520
+    },
+    {
+     "item": "Kratom and synthetic drug ordinance",
+     "outcome": "tabled",
+     "start": 2947
+    },
+    {
+     "item": "Vacant building ordinance",
+     "outcome": "tabled",
+     "start": 3060
+    },
+    {
+     "item": "Claims",
+     "outcome": "passed",
+     "start": 3100
+    },
+    {
+     "item": "Payroll",
+     "outcome": "passed",
+     "start": 3607
+    },
+    {
+     "item": "Downtown Jackson BID reauthorization",
+     "outcome": "passed",
+     "start": 3656
+    },
+    {
+     "item": "Southern Actuarial Services GASB 75 report payment",
+     "outcome": "passed",
+     "start": 4214
+    },
+    {
+     "item": "Professional Wiring and Installation agreement",
+     "outcome": "passed",
+     "start": 5729
+    },
+    {
+     "item": "Tyler Technologies $100,681.41 payment",
+     "outcome": "passed",
+     "start": 5792
+    },
+    {
+     "item": "Tyler Technologies $141,802.84 payment",
+     "outcome": "passed",
+     "start": 5846
+    },
+    {
+     "item": "Metrix Solutions firewall procurement",
+     "outcome": "passed",
+     "start": 5846
+    },
+    {
+     "item": "Asphalt purchase from Hinds County",
+     "outcome": "passed",
+     "start": 5938
+    },
+    {
+     "item": "IMS Engineers supplemental agreement",
+     "outcome": "passed",
+     "start": 5998
+    },
+    {
+     "item": "PATH Company lighting audit agreement",
+     "outcome": "passed",
+     "start": 6033
+    },
+    {
+     "item": "MDOT traffic signal timing agreement",
+     "outcome": "passed",
+     "start": 6300
+    },
+    {
+     "item": "AJA-Waggoner water transition services agreement",
+     "outcome": "passed",
+     "start": 6840
+    },
+    {
+     "item": "Jones Walker gaming lease legal services agreement",
+     "outcome": "passed",
+     "start": 7200
+    },
+    {
+     "item": "MLK Birthday Celebration resolution",
+     "outcome": "passed",
+     "start": 7440
+    },
+    {
+     "item": "Executive session",
+     "outcome": "passed",
+     "start": 9401
+    }
+   ]
+  },
   {
    "id": "sw413214",
    "source": "swagit",
@@ -8279,6 +8623,344 @@
     "$500,000 hypothetical bond for out-of-state property owners"
    ],
    "votes": []
+  },
+  {
+   "id": "sw394773",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-07-28",
+   "duration": 10619,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/394773",
+   "agenda": "https://jacksonms.new.swagit.com/videos/394773/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-30T17:28:15.972Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 23850,
+   "indexed": true,
+   "summary": "The council honored retiring meteorologist David Hartman and the late Dr. James Clinton Smith, then confirmed Louis Clifford IV as a municipal judge. It moved the department reorganization ordinance to the Planning and Development Committee and failed a budget amendment on a 3-4 vote after debate over whether a revenue shortfall requires action. The council approved a resolution setting a public hearing for the Vieux Carre TIF plan, accepted the Monument Street Bridge bid, and approved a $500,000 emergency payment to JRA for the planetarium exhibit. Several items, including the cybersecurity grant and the AngelTrax renewal, were tabled or held for Friday's reconvened meeting.",
+   "topics": [
+    {
+     "title": "Invocation and Pledge",
+     "start": 0,
+     "note": "Reverend J.J. Thompson of Alternative Ministries gave the invocation and Vice President Parkinson led the Pledge of Allegiance."
+    },
+    {
+     "title": "Resolution honoring David Hartman",
+     "start": 220,
+     "note": "The council presented a resolution celebrating 16 WAPT Chief Meteorologist David Hartman on his retirement after 40 years."
+    },
+    {
+     "title": "Resolution honoring Dr. James Clinton Smith",
+     "start": 779,
+     "note": "The council honored the late Dr. James Clinton Smith, and the mayor's proclamation named August 7, 2026, Dr. James Clinton Smith Day."
+    },
+    {
+     "title": "Public comments",
+     "start": 1266,
+     "note": "Residents spoke on mental health and custody concerns, Fondren neighborhood conditions, the JTRAN strike, and calls for a civil rights harm registry and lobbyist vetting."
+    },
+    {
+     "title": "Consent agenda additions",
+     "start": 2383,
+     "note": "The council voted to move items 32, 39, 41, 42, 43, and 44 to consent after removing 33, 35, and 38 for separate consideration."
+    },
+    {
+     "title": "Consent agenda approval",
+     "start": 2985,
+     "note": "The consent agenda passed by one motion with no separate discussion."
+    },
+    {
+     "title": "Ordinance amending Chapter 46",
+     "start": 3067,
+     "note": "The council passed an ordinance reducing municipal court judges from seven to five and establishing a presiding judge and court administrator structure."
+    },
+    {
+     "title": "Ordinance amending Chapter 2 departments",
+     "start": 3360,
+     "note": "The council moved the department reorganization ordinance to the Planning and Development Committee for further review."
+    },
+    {
+     "title": "Claims",
+     "start": 3865,
+     "note": "Claims passed; the largest were $221,739.75 to Waste Management, $110,957 to JRA, $94,357.50 to Hemphill Construction, and $88,848.35 to the state treasurer."
+    },
+    {
+     "title": "Payroll",
+     "start": 4675,
+     "note": "The gross payroll order passed."
+    },
+    {
+     "title": "Louis Clifford IV municipal judge confirmation",
+     "start": 4700,
+     "note": "The council confirmed the mayor's appointment of Louis Clifford IV as a municipal judge after questioning on firmness and fairness."
+    },
+    {
+     "title": "Downtown Jackson BID assessment",
+     "start": 4628,
+     "note": "The amended assessment order for tax year 2026 passed, with one abstention, correcting a clerical error."
+    },
+    {
+     "title": "LeFleur East BID assessment",
+     "start": 4966,
+     "note": "The 2026 assessment order for the LeFleur East Business Improvement District passed."
+    },
+    {
+     "title": "Motor vehicle ad valorem assessment schedule",
+     "start": 5021,
+     "note": "The council adopted the Department of Revenue's uniform assessment schedule for 2026-2027, with a hearing set to begin July 31, 2026."
+    },
+    {
+     "title": "Systems Consultants Associates amendment",
+     "start": 5060,
+     "note": "The first amendment for FY2026-2027 budget and performance consulting passed 4-1."
+    },
+    {
+     "title": "Workers' compensation renewal",
+     "start": 5120,
+     "note": "The council approved renewal of workers' compensation coverage with Carolina Casualty through the Evans Agency for August 1, 2026 to August 1, 2027."
+    },
+    {
+     "title": "CWA Local 3511 agreement",
+     "start": 5160,
+     "note": "The order authorizing the mayor to execute the agreement with CWA Local 3511 passed with one abstention."
+    },
+    {
+     "title": "Police vehicle upfitting",
+     "start": 5220,
+     "note": "The council accepted Southern Connection's bid to upfit eight Dodge Durango patrol vehicles for JPD, with Chief Brackney saying they will go to patrol, not command."
+    },
+    {
+     "title": "McNair-Davis Planetarium agreement",
+     "start": 5340,
+     "note": "The joint operations agreement with the Mississippi Museum of Art passed 5-1, with a $250,000 initial payment and $130,000 annual management fee."
+    },
+    {
+     "title": "FY2026 Homeland Security cybersecurity grant",
+     "start": 5734,
+     "note": "The council accepted the $1,002,150 grant for IT cybersecurity infrastructure after debate over why it was a ratification; it passed with one abstention."
+    },
+    {
+     "title": "Doing Business with the City event invoice",
+     "start": 6479,
+     "note": "The council ratified procurement and payment of the outstanding balance on invoice #158965 to the Jackson Convention Complex after staff explained an unbudgeted AV charge."
+    },
+    {
+     "title": "Shaw Road Bridge agreements",
+     "start": 6681,
+     "note": "The council approved the Myriad Engineering inspection agreement and accepted Hemphill Construction's bid for the Shaw Road Bridge Rehabilitation Project."
+    },
+    {
+     "title": "Lead-sheathed cable litigation counsel",
+     "start": 7116,
+     "note": "The council authorized contracts with Eaves Law Firm and Priester Law Firm to represent the city in litigation over lead-sheathed telecommunications cables."
+    },
+    {
+     "title": "FY2025-2026 budget amendment",
+     "start": 7200,
+     "note": "The budget amendment failed 3-4 after debate over whether a revenue shortfall required reducing appropriations; a later motion to reconsider was withdrawn."
+    },
+    {
+     "title": "Cooling stations MOU",
+     "start": 7300,
+     "note": "The council ratified the MSDH memorandum of understanding for cooling stations, with members praising Councilwoman Clay's efforts to assist residents."
+    },
+    {
+     "title": "Vieux Carre TIF resolution",
+     "start": 8640,
+     "note": "The council passed a resolution setting a public hearing for the Vieux Carre redevelopment TIF plan, described as a project up to $28 million with city TIF not to exceed $1.3 million."
+    },
+    {
+     "title": "Monument Street Bridge bid",
+     "start": 9120,
+     "note": "The council accepted Joe McGee Construction's $1.22 million bid for the Monument Street Bridge Replacement Project, under the $1.3 million MPO amount, subject to MDOT concurrence."
+    },
+    {
+     "title": "Emergency planetarium payment",
+     "start": 9420,
+     "note": "The council added and passed an emergency $500,000 payment to JRA for the space station exhibit at the Russell C. Davis Planetarium to meet a HUD timeliness requirement."
+    }
+   ],
+   "people": [
+    "J.J. Thompson",
+    "Kenny Stokes",
+    "Parkinson",
+    "David Hartman",
+    "Diane Hartman",
+    "James Clinton Smith",
+    "John Horne",
+    "Shante Wallace",
+    "Celicia Ketching",
+    "Steve Williams",
+    "Alfonzo Burns",
+    "Leland Peterson",
+    "G.K. Harvard",
+    "Isaac Lindsay",
+    "Kathy Lockett",
+    "Marvin Hunter",
+    "Steve Gray",
+    "Sandra Monk",
+    "Chelsea Tchaikovsky",
+    "Peter Tavison",
+    "Jillian Caldwell",
+    "Louis Clifford IV",
+    "Angela Brown",
+    "Michael Davis",
+    "Terry Williamson",
+    "Nathan Slater",
+    "Lorenzo Anderson",
+    "Christiana Sugg",
+    "Carrie Johnson",
+    "Tina Clay",
+    "Brown-Thomas",
+    "Grizzell",
+    "Foote",
+    "Hartley"
+   ],
+   "money": [
+    "$1,045.60 emergency elevator repair by Schindler at 1785 Highway 80 West",
+    "$85,961.10 PFAS BASF settlement payment to the City of Jackson",
+    "$204,986.79 PFAS Tyco settlement payment to the City of Jackson",
+    "$10,000 ExxonMobil Pipeline Community Grant",
+    "$1,644.57 SSL certificate purchase from ConvergeOne",
+    "$1,002,150 FY2026 Homeland Security cybersecurity grant",
+    "$29,608 AngelTrax hosted server and surveillance software renewal",
+    "$221,739.75 Waste Management claim for June 2026 residential services",
+    "$110,957 Jackson Redevelopment Authority annual city allocation",
+    "$94,357.50 Hemphill Construction Beasley Road Bridge payment",
+    "$88,848.35 state treasurer assessment for June 2026",
+    "$250,000 initial planetarium payment and $130,000 annual management fee to Mississippi Museum of Art",
+    "$1.3 million city TIF contribution cap for Vieux Carre redevelopment",
+    "$27 million to $28 million Vieux Carre project cost",
+    "$1.3 million MPO amount and $1.22 million Joe McGee bid for Monument Street Bridge",
+    "$500,000 emergency payment to JRA for the planetarium space station exhibit",
+    "$6,844.60 Central Mississippi Growth Foundation grant for Doing Business with the City event",
+    "$22 million projected revenue shortfall in the FY2025-2026 budget amendment",
+    "$135 million budgeted general fund revenue versus $93 million actuals"
+   ],
+   "votes": [
+    {
+     "item": "Motion to add items 32, 39, 41, 42, 43, and 44 to consent agenda",
+     "outcome": "passed",
+     "start": 2934
+    },
+    {
+     "item": "Consent agenda",
+     "outcome": "passed",
+     "start": 2985
+    },
+    {
+     "item": "Ordinance amending Chapter 46 municipal court judges",
+     "outcome": "passed",
+     "start": 3307
+    },
+    {
+     "item": "Claims",
+     "outcome": "passed",
+     "start": 4675
+    },
+    {
+     "item": "Payroll",
+     "outcome": "passed",
+     "start": 4700
+    },
+    {
+     "item": "Confirmation of Louis Clifford IV as municipal judge",
+     "outcome": "passed",
+     "start": 4590
+    },
+    {
+     "item": "Downtown Jackson BID assessment for tax year 2026",
+     "outcome": "passed",
+     "start": 4920
+    },
+    {
+     "item": "LeFleur East BID assessment for 2026",
+     "outcome": "passed",
+     "start": 4980
+    },
+    {
+     "item": "Motor vehicle ad valorem assessment schedule",
+     "outcome": "passed",
+     "start": 5040
+    },
+    {
+     "item": "Systems Consultants Associates first amendment",
+     "outcome": "passed",
+     "start": 5100
+    },
+    {
+     "item": "Workers' compensation renewal",
+     "outcome": "passed",
+     "start": 5140
+    },
+    {
+     "item": "CWA Local 3511 agreement",
+     "outcome": "passed",
+     "start": 5180
+    },
+    {
+     "item": "Southern Connection bid for eight Dodge Durango upfits",
+     "outcome": "passed",
+     "start": 5340
+    },
+    {
+     "item": "Mississippi Museum of Art planetarium joint operations agreement",
+     "outcome": "passed",
+     "start": 5700
+    },
+    {
+     "item": "FY2026 Homeland Security cybersecurity grant",
+     "outcome": "passed",
+     "start": 6420
+    },
+    {
+     "item": "Doing Business with the City invoice ratification",
+     "outcome": "passed",
+     "start": 6660
+    },
+    {
+     "item": "Shaw Road Bridge inspection agreement",
+     "outcome": "passed",
+     "start": 6690
+    },
+    {
+     "item": "Hemphill Construction bid for Shaw Road Bridge",
+     "outcome": "passed",
+     "start": 6960
+    },
+    {
+     "item": "Lead-sheathed cable litigation counsel contracts",
+     "outcome": "passed",
+     "start": 7140
+    },
+    {
+     "item": "FY2025-2026 municipal budget amendment",
+     "outcome": "failed",
+     "start": 7260
+    },
+    {
+     "item": "Cooling stations MOU with MSDH",
+     "outcome": "passed",
+     "start": 7380
+    },
+    {
+     "item": "Vieux Carre TIF resolution",
+     "outcome": "passed",
+     "start": 9100
+    },
+    {
+     "item": "Joe McGee bid for Monument Street Bridge",
+     "outcome": "passed",
+     "start": 9360
+    },
+    {
+     "item": "Emergency $500,000 JRA planetarium payment",
+     "outcome": "passed",
+     "start": 9860
+    }
+   ]
   },
   {
    "id": "sw393599",
