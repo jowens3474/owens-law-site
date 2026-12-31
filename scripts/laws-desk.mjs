@@ -38,6 +38,7 @@ import { MISSION_PROMPT } from "./lib/mission.mjs";
 import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
 import { pushBriefWithRetry } from "./lib/push-brief-retry.mjs";
 import { reportWarnings, LONGER_FEEDBACK, FORMAT_FEEDBACK } from "./lib/desk-standards.mjs";
+import { recordsOnlyProblems } from "./lib/records-only.mjs";
 
 const LAWS_FILE = "lib/laws.ts";
 const QUEUE_FILE = "data/laws-queue.json";
@@ -324,6 +325,7 @@ function validate(law, lawsSource, fetched) {
   const allText = JSON.stringify(law);
   if (/[*#`]{2}|\n- /.test(allText)) errors.push("no markdown in the text");
   if (HAS_DASH.test(allText)) errors.push("no em or en dashes; write ranges as '5 to 15'");
+  errors.push(...recordsOnlyProblems({ title: law.title, dek: law.oneSentence }));
   return errors;
 }
 

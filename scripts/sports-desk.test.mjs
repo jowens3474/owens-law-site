@@ -13,6 +13,7 @@ import { tmpdir } from "node:os";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, resolve, join } from "node:path";
 import { ANGLES, offStrategyKind, strategyProblems, draftProblems, STORY_SCHOOLS } from "./lib/sports-desk-checks.mjs";
+import { RECORDS_ONLY_RULE } from "./lib/records-only.mjs";
 
 const story = (over) => ({ title: "Jackson State Sets Its Athletics Budget", dek: "", school: "Jackson State", angle: "money", ...over });
 
@@ -191,6 +192,12 @@ test("NO_ARTICLE exits 0 and publishes nothing; the writer was told the strategy
   const publish = tools.find((t) => t.function.name === "publish_sports_article").function.parameters;
   assert.ok(publish.required.includes("angle"));
   assert.deepEqual(publish.properties.angle.enum, ANGLES);
+});
+
+test("the writer's instructions carry the records-only rule", async () => {
+  const { code, out, requests } = await runDesk(() => say("NO_ARTICLE"));
+  assert.equal(code, 0, out);
+  assert.ok(requests[0].messages[0].content.includes(RECORDS_ONLY_RULE));
 });
 
 test("an off-strategy draft is sent back, and the model can then skip the day", async () => {
