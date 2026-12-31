@@ -1,6 +1,193 @@
 {
- "updated": "2026-12-30T17:29:57.889Z",
+ "updated": "2026-12-31T17:42:20.256Z",
  "meetings": [
+  {
+   "id": "sw413411",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-12-30",
+   "duration": 3728,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/413411",
+   "agenda": "https://jacksonms.new.swagit.com/videos/413411/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-31T17:41:14.388Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 9219,
+   "indexed": true,
+   "summary": "The Finance Committee reviewed October-November actuals, with general fund revenue at 12.34% and expenditures at 15.24% of budget after 16.67% of the fiscal year. CFO Jillian Caldwell reported that code 408 capital funds still are not transferring due to a technical issue, and that October-only entries for sanitation and JTRAN leave the reports incomplete. Members pressed on JTRAN's driver shortage and falling fare revenue, uncollected public utility franchise fees, and missing garbage pickup fee entries, though staff said about $2.8 million has been received. The committee agreed to revisit revenue and expenditure amendments after the first quarter and to meet monthly; no votes were taken.",
+   "topics": [
+    {
+     "title": "Call to order and report format",
+     "start": 0,
+     "note": "Chair Kevin Parkinson opened the 11:01 a.m. meeting and praised CFO Jillian Caldwell for reformatting the monthly reports and sending them a day early."
+    },
+    {
+     "title": "October-November actuals overview",
+     "start": 54,
+     "note": "Parkinson noted the city is 16.67% through the fiscal year, with general fund revenue at 12.34% and expenditures at 15.24%."
+    },
+    {
+     "title": "Code 408 capital funds not transferring",
+     "start": 104,
+     "note": "Caldwell confirmed the technical error preventing code 408 funds from reaching city bank accounts continues, with no October or November actuals."
+    },
+    {
+     "title": "Sanitation other services and charges",
+     "start": 169,
+     "note": "Of $13.5 million budgeted, just over $1 million was reported, which Caldwell said covers October only; Parkinson asked staff to check invoice timeliness with Public Works."
+    },
+    {
+     "title": "JTRAN expenditures and federal reimbursement",
+     "start": 337,
+     "note": "About $900,000 in JTRAN expenditures appeared for October only; Caldwell said federal grant disbursements paused at the end of September and resume around mid-December."
+    },
+    {
+     "title": "Realty taxes and zoning permits",
+     "start": 498,
+     "note": "Realty taxes collected about $4 million of a $36 million budget, which Caldwell said is expected this early; zoning permits were at 26%, which Parkinson called a positive sign."
+    },
+    {
+     "title": "State sales tax collections",
+     "start": 627,
+     "note": "State sales tax was at 18% of budget, which Parkinson said could mean nearly $2 million in additional revenue if the trend continues."
+    },
+    {
+     "title": "Modernization tax and $31 million balance",
+     "start": 739,
+     "note": "Caldwell said modernization tax is paid twice yearly, in January and July, and the $31 million balance reflects prior unspent funds; CAO Drew Martin said a large share will go to roads, elevators, and Woodrow Wilson matching money."
+    },
+    {
+     "title": "Interest earnings and 'repos' line",
+     "start": 989,
+     "note": "Members questioned the interest earned on investments and repos lines; Caldwell said the city holds roughly low $70 million at 2.57% interest, and Foote asked that 'repos' be relabeled."
+    },
+    {
+     "title": "Federal public safety grant",
+     "start": 1184,
+     "note": "Staff said the award date was December 11 with 45 days to complete documentation; Martin said an internal compliance office and outside assistance will administer the grant, which has eight allowable expenditure categories."
+    },
+    {
+     "title": "JTRAN fare revenue and driver shortage",
+     "start": 1355,
+     "note": "JTRAN fare revenue was at 6.56% of the $400,000 budget; Foote raised serious concerns about untrained drivers, unreliable service, and the system failing customers."
+    },
+    {
+     "title": "Public utility franchise fees",
+     "start": 1481,
+     "note": "Staff said several lump-sum payments are expected this fiscal year followed by a regular schedule; Caldwell reported a $1.8 million Entergy tranche received that will appear in December actuals."
+    },
+    {
+     "title": "Tower rentals revenue",
+     "start": 1765,
+     "note": "Tower rentals were budgeted at $4 million and trending up; staff said leases have been or will be renegotiated at higher rates."
+    },
+    {
+     "title": "Street lighting budget misclassification",
+     "start": 1814,
+     "note": "About $400,000 in street lighting spending showed no budget because the budget sits under Public Works other services and charges; staff said the budget line needs to be moved."
+    },
+    {
+     "title": "Golf course revenue and Pete Brown Golf Course",
+     "start": 1947,
+     "note": "Green fees were at 31% and electric cart rentals at 53% of budget; members credited credit card machines and manager Steve Hutton, and asked that 'Sonny Guy' be corrected to Pete Brown Golf Course."
+    },
+    {
+     "title": "Little J Rail Trail grant",
+     "start": 2120,
+     "note": "A $97,000 MDOT reimbursement line was identified as the Little J Rail Trail multi-use path; members debated safety and lighting along the trail."
+    },
+    {
+     "title": "Garbage pickup fees not reflected",
+     "start": 2409,
+     "note": "No garbage pickup fee revenue appeared for October or November; staff said about $2.8 million has been received, including roughly $1.375 million for October paid December 8."
+    },
+    {
+     "title": "Legal department insurance premiums",
+     "start": 2514,
+     "note": "Legal had spent a third of its annual budget in two months, driven by about $2.5 million in annual insurance premiums paid in October."
+    },
+    {
+     "title": "No budget amendments yet",
+     "start": 2614,
+     "note": "Caldwell said amending revenue or expenditures two months in would be premature and recommended revisiting after the first quarter and property tax receipts."
+    },
+    {
+     "title": "Zoo and public works cost concerns",
+     "start": 2687,
+     "note": "Martin flagged JTRAN and the zoo as costly; members discussed zoo water leaks, a $400,000 dozer, and a requested $300,000 chipping and grinding contract."
+    },
+    {
+     "title": "Thalia Mara Hall restroom",
+     "start": 2899,
+     "note": "Foote said a ground-floor restroom at the arts center has been broken for three years and must be fixed before the IBC ballet in June."
+    },
+    {
+     "title": "Landfill charges and payment collection",
+     "start": 3075,
+     "note": "Landfill charges were at 9% of a $50,000 projection; members noted the landfill lacks credit card machines, as did the golf courses and zoo previously."
+    },
+    {
+     "title": "Invoice processing and inventory",
+     "start": 3327,
+     "note": "Martin said memos will set an expectation that invoices enter Munis within 48 hours and never more than a week; members pressed for obsolete inventory reporting and an internal audit update."
+    },
+    {
+     "title": "Vendor invoice portal",
+     "start": 3528,
+     "note": "Staff directed vendors to the vendor self-service portal and the invoices help email, saying paper invoices are the main source of lost or delayed payments."
+    },
+    {
+     "title": "January meeting topics and adjournment",
+     "start": 3673,
+     "note": "Parkinson listed first-quarter actuals, internal audits, and the GSB 75 report as potential January topics and hoped for the FY24 audit presentation; the meeting adjourned."
+    }
+   ],
+   "people": [
+    "Kevin Parkinson",
+    "Jillian Caldwell",
+    "Ashby Foote",
+    "Lashia Brown-Thomas",
+    "Drew Martin",
+    "Lorenzo Anderson",
+    "Montyne Clay",
+    "Vernon Hartley",
+    "Brian Grizzell",
+    "Shanekia Jordan",
+    "Steve Hutton",
+    "Ernie Rogers",
+    "Shonda Franklin",
+    "RaShall Brackney",
+    "John Horhn"
+   ],
+   "money": [
+    "$13.5 million budgeted for sanitation other services and charges, with just over $1 million reported for October",
+    "$12.5 million budgeted for JTRAN, with close to $900,000 in October expenditures",
+    "About $36 million budgeted for realty taxes, with a hair under $4 million collected",
+    "Nearly $2 million in potential additional state sales tax revenue if the 18% trend continues",
+    "$31 million current balance in the modernization tax account, with $12 to $13 million expected this year",
+    "A big chunk of modernization funds, possibly $15 million to $20 million, for Woodrow Wilson matching money",
+    "$6,000 budgeted interest on investments, with $3.01 earned",
+    "$1.5 million budgeted for interest earned on repos",
+    "Roughly low $70 million in city bank accounts earning 2.57% interest",
+    "$400,000 budgeted for JTRAN fare revenue, with $26,249 collected",
+    "$1.8 million Entergy tranche received for public utility franchise fees",
+    "$4 million budgeted for tower rentals",
+    "$400,000 in street lighting spending with no budget line",
+    "$42,000 budgeted for golf green fees, with $22,000 collected",
+    "$97,000 MDOT reimbursement line for the Little J Rail Trail",
+    "About $2.8 million in garbage pickup fees received, including roughly $1.375 million for October paid December 8",
+    "A little over $1.3 million in November garbage pickup fees not yet sent to the city",
+    "About $2.5 million in annual insurance premiums paid in October",
+    "$400,000 for a dozer out of the landfill",
+    "$300,000 requested for a chipping and grinding contract",
+    "$20 million spent fixing up the planetarium",
+    "$14.8 million budgeted for garbage pickup fees plus $318,000 for Presidential Hills",
+    "$50,000 projected for landfill charges, with 9% collected"
+   ],
+   "votes": []
+  },
   {
    "id": "sw413393",
    "source": "swagit",
@@ -8961,6 +9148,153 @@
      "start": 9860
     }
    ]
+  },
+  {
+   "id": "sw394497",
+   "source": "swagit",
+   "body": "Jackson City Council Finance Committee",
+   "title": "Finance",
+   "date": "2026-07-27",
+   "duration": 2256,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/394497",
+   "agenda": "https://jacksonms.new.swagit.com/videos/394497/agenda",
+   "captions": "transcribed",
+   "fetched": "2026-12-31T17:41:54.334Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 5084,
+   "indexed": true,
+   "summary": "The Finance Committee reviewed the proposed amended FY2026 general fund budget that would reduce revenues and expenditures from roughly $135-136 million to about $112-113 million, codifying conservative spending already in place. CFO Jillian Caldwell and Budget Manager Brandon Jackson said the amendment is required under state law because the adopted budget exceeded anticipated revenues, and no layoffs are involved. Council members, led by Ashby Foote, asked for actuals through June 30 and a breakdown of the roughly $22 million in unspent budget, including $4.6 million in operating transfers and payroll savings. The committee took no vote; the amendment is set for the full Council meeting the next day.",
+   "topics": [
+    {
+     "title": "Call to order and statutory shortfall",
+     "start": 0,
+     "note": "Chair Kevin Parkinson cited Mississippi Code Section 21-35-25 requiring the Council to address an expected revenue shortfall by the July meeting."
+    },
+    {
+     "title": "Purpose of amended budget",
+     "start": 103,
+     "note": "Parkinson said the amendment codifies conservative spending department heads already followed and will be voted on at tomorrow's Council meeting."
+    },
+    {
+     "title": "CAO clarifies statutory deficit",
+     "start": 237,
+     "note": "CAO Pieter Teeuwissen said the city does have a statutory deficit because the adopted budget exceeded revenues, and the action aligns the budget on paper."
+    },
+    {
+     "title": "CFO explains revised budget",
+     "start": 329,
+     "note": "Jillian Caldwell said the revised FY2026 budget reflects amendments the Council already approved during the year."
+    },
+    {
+     "title": "No layoffs in amendment",
+     "start": 422,
+     "note": "Caldwell said the amendment involves no layoffs, only continued spending freezes and conservative budgeting."
+    },
+    {
+     "title": "Budget manager describes process",
+     "start": 462,
+     "note": "Brandon Jackson said meetings with department heads began in February to right-size expenses to actual revenues."
+    },
+    {
+     "title": "Clarifying new vs. prior amendments",
+     "start": 619,
+     "note": "Foote questioned whether the amendments were new; Caldwell said prior amendments were voted on but the reductions to $112 million are new."
+    },
+    {
+     "title": "Realty tax revenue reduction",
+     "start": 691,
+     "note": "Current realty taxes would drop from $37,544,158 to $37,044,158, a reduction of about $500,000."
+    },
+    {
+     "title": "Request for actuals",
+     "start": 921,
+     "note": "Council members asked for actuals through June 30 and projections for the final two months before voting."
+    },
+    {
+     "title": "Expense side of the budget",
+     "start": 1047,
+     "note": "Foote asked where expenses were cut; Parkinson said general fund revenues and expenditures both fall from about $135-136 million to $112-113 million."
+    },
+    {
+     "title": "Administration personnel example",
+     "start": 1140,
+     "note": "Parkinson said administration personnel services were budgeted near $5 million and proposed at $3.3 million."
+    },
+    {
+     "title": "CFO to provide actuals",
+     "start": 1315,
+     "note": "Caldwell agreed to provide actuals; Teeuwissen noted the city has 45 days to pay bills, so actuals carry some variance."
+    },
+    {
+     "title": "Operating transfers reduction",
+     "start": 1507,
+     "note": "Foote asked about a $4,634,742 reduction in operating transfers; staff said it largely reflects parks and rec, the zoo, and J-Tran."
+    },
+    {
+     "title": "Request for $22 million breakdown",
+     "start": 1606,
+     "note": "Foote asked for a list of the roughly $22 million not spent, including payroll and operating transfers."
+    },
+    {
+     "title": "Payroll comparison requested",
+     "start": 1702,
+     "note": "Foote requested total city payroll budgeted versus paid, by department if possible."
+    },
+    {
+     "title": "Debt service review",
+     "start": 1825,
+     "note": "Foote asked for a breakdown of debt service paid from the general fund, including convention center and JRA categories."
+    },
+    {
+     "title": "Revenue line items",
+     "start": 1864,
+     "note": "Current realty taxes listed at $37,044,158 and current personal taxes at $20,735,000 in the revised budget."
+    },
+    {
+     "title": "Delinquent tax interest and damages",
+     "start": 2055,
+     "note": "Budget lists $450,000 in interest on delinquent taxes and $315,000 in damages on delinquent taxes."
+    },
+    {
+     "title": "Ad valorem tax on automobiles",
+     "start": 2158,
+     "note": "Foote asked whether the $6,543,000 ad valorem automobile line is tag revenue; staff confirmed it is for tags, not car sales tax."
+    },
+    {
+     "title": "Car dealership sales tax concern",
+     "start": 2206,
+     "note": "Foote said car dealerships leaving Jackson shift sales tax to Madison and Rankin counties."
+    },
+    {
+     "title": "Adjournment",
+     "start": 2266,
+     "note": "With no further questions, Parkinson adjourned the Finance Committee meeting."
+    }
+   ],
+   "people": [
+    "Kevin Parkinson",
+    "Tina Clay",
+    "Ashby Foote",
+    "Jillian Caldwell",
+    "Pieter Teeuwissen",
+    "Brandon Jackson",
+    "Vernon Hartley",
+    "Lashia Brown-Thomas",
+    "Brian Grizzell"
+   ],
+   "money": [
+    "$37,044,158 proposed current realty taxes, down from $37,544,158",
+    "$20,735,000 current personal taxes",
+    "$6,543,000 ad valorem tax on automobiles",
+    "$450,000 interest on delinquent taxes",
+    "$315,000 damages on delinquent taxes",
+    "$4,634,742 reduction in operating transfers",
+    "about $5 million budgeted for administration personnel services, proposed at $3.3 million",
+    "roughly $22 million in budgeted expenditures not spent",
+    "general fund revenues and expenditures reduced from about $135-136 million to $112-113 million"
+   ],
+   "votes": []
   },
   {
    "id": "sw393599",
