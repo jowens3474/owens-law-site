@@ -17,6 +17,7 @@ export const RECORDS_ONLY_BODIES = [
       /\bHinds\s+County\s+EDA\b/i,
       /\bHCEDA\b/i,
       /\bHinds\s+County['\u2019]s\s+economic\s+development\s+authority\b/i,
+      /\bEconomic\s+Development\s+Authority\s+of\s+Hinds\s+County\b/i,
     ],
   },
 ];
@@ -30,12 +31,26 @@ const HEADING_MAX_WORDS = 12;
 
 const text = (v) => (typeof v === "string" ? v : "");
 
-// How many times a listed body is named in a string.
+const matches = (body, value) =>
+  body.patterns.reduce((n, p) => n + (value.match(new RegExp(p.source, `${p.flags}g`))?.length ?? 0), 0);
+
+// How many times a listed body is named in a string. "Long Name (SHORT)" is one
+// mention, so the parenthetical is dropped when the long name is there too.
 function mentions(body, value) {
-  return body.patterns.reduce(
-    (n, p) => n + (text(value).match(new RegExp(p.source, `${p.flags}g`))?.length ?? 0),
-    0,
-  );
+  const raw = text(value);
+  const stripped = raw.replace(new RegExp(`\\(\\s*${body.short}\\s*\\)`, "gi"), " ");
+  const hasLongName = matches(body, stripped.replace(new RegExp(`\\b${body.short}\\b`, "gi"), " ")) > 0;
+  return matches(body, hasLongName ? stripped : raw);
+}
+
+// A heuristic for a paragraph about the body's own action: its name directly
+// followed by an action verb. It misses other wordings; the prompt rule is the
+// main control.
+const ACTION_VERBS = "voted|votes|approved|approves|adopted|authorized|meets|met|will\\s+meet|will\\s+vote|said";
+
+function reportsAction(body, value) {
+  const between = `(?:\\s*\\(\\s*${body.short}\\s*\\))?(?:(?:['\\u2019]s)?\\s+board)?`;
+  return body.patterns.some((p) => new RegExp(`(?:${p.source})${between}\\s+(?:${ACTION_VERBS})\\b`, p.flags).test(value));
 }
 
 // The "Short headline phrase" of a Morning Brief item, or "".
@@ -47,7 +62,7 @@ function headingOf(paragraph) {
 }
 
 const problem = (body, what) =>
-  `records-only policy: ${what} the ${body.name}; the Wire posts that body's agendas and minutes as records only, so choose a different story or remove the item`;
+  `records-only policy: ${what} the ${body.name}; the Wire posts that body's agendas and minutes as records only, so choose a different story or replace the item with a different one, keeping the same number of items`;
 
 /**
  * Problems with a draft under the records-only policy; empty when it is fine.
@@ -67,6 +82,8 @@ export function recordsOnlyProblems({ title, dek, seoTitle, body, isBrief = fals
         problems.push(problem(listed, `the heading of paragraph ${i + 1} names`));
       } else if (isBrief && counts[i] >= 2) {
         problems.push(problem(listed, `item ${i + 1} is about`));
+      } else if (reportsAction(listed, p)) {
+        problems.push(problem(listed, `paragraph ${i + 1} reports an action of`));
       }
     });
     if (!isBrief && counts[0]) problems.push(problem(listed, "the first paragraph names"));

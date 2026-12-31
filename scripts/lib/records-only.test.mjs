@@ -52,7 +52,41 @@ test("other bodies and general words do not match", () => {
 test("the topic helper names the body and says what to do", () => {
   const p = recordsOnlyTopicProblem("HCEDA budget vote");
   assert.match(p, /^records-only policy: the topic names the Hinds County Economic Development Authority;/);
-  assert.match(p, /records only, so choose a different story or remove the item$/);
+  assert.match(p, /records only, so choose a different story or replace the item with a different one, keeping the same number of items$/);
+});
+
+test("a paragraph reporting the body's own action is a problem", () => {
+  const item = `Port lease approved: The ${NAME} board voted Tuesday to lease the site.`;
+  for (const isBrief of [true, false]) {
+    const problems = recordsOnlyProblems({ body: [OTHER, item], isBrief });
+    assert.equal(problems.length, 1);
+    assert.match(problems[0], /paragraph 2 reports an action of/);
+  }
+  for (const s of [
+    "HCEDA approved the lease.",
+    "HCEDA's board will meet Monday.",
+    `The ${NAME} (HCEDA) said it is ready.`,
+    "The Hinds County EDA board will vote soon.",
+  ]) {
+    assert.equal(recordsOnlyProblems({ body: [OTHER, s] }).length, 1, s);
+  }
+});
+
+test("a payment to the body is not an action of the body", () => {
+  const item = `Supervisors meet Monday: The agenda lists a payment to the ${NAME}.`;
+  for (const isBrief of [true, false]) {
+    assert.deepEqual(recordsOnlyProblems({ body: [OTHER, item], isBrief }), []);
+  }
+});
+
+test("the full name with its short name in parentheses is one mention", () => {
+  const item = `Port lease: The county agenda lists a payment to the ${NAME} (HCEDA).`;
+  assert.deepEqual(recordsOnlyProblems({ body: [item], isBrief: true }), []);
+});
+
+test("the reversed form of the name matches only for Hinds County", () => {
+  assert.ok(recordsOnlyTopicProblem("Economic  Development Authority of Hinds County"));
+  assert.equal(recordsOnlyTopicProblem("Economic Development Authority of Madison County"), "");
 });
 
 test("headline, summary line and search title are checked", () => {

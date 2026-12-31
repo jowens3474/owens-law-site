@@ -53,6 +53,7 @@ import { pingIndexNow } from "./lib/indexnow.mjs";
 import { checkSeoTitle, SEO_TITLE_MAX } from "./lib/seo-title.mjs";
 import { wellFormedMessages } from "./lib/well-formed-messages.mjs";
 import { readAssignments, writeAssignments, pickAssignment, applyOutcome } from "./lib/assignments.mjs";
+import { RECORDS_ONLY_RULE } from "./lib/records-only.mjs";
 import { buildSportsHeadlines } from "../lib/sports-feeds.mjs";
 import { teamSchedule, SCHEDULE_SCHOOLS, SPORTS, weekdayOf } from "./lib/espn-schedule.mjs";
 import { draftProblems, draftWarnings, STORY_SCHOOLS, STORY_SPORTS, ANGLES } from "./lib/sports-desk-checks.mjs";
@@ -147,7 +148,9 @@ OUTPUT
 - Call publish_sports_article once with the article, the school and sport it is about, nextGame when the What's next names a game, and sources: the URLs you opened and relied on. List at least two, including at least one official source (a school, conference, the NCAA or the team_schedule source) or established news outlet, and at least one page you read with fetch_url.
 - If the tool answers with problems, fix every one and call publish_sports_article again with the full corrected article. If the problem is that the story does not fit the beat, pick a story that does or reply NO_ARTICLE; do not relabel or reword it to get it through.
 - If nothing qualifies, or nothing new can be verified today, reply with the exact text NO_ARTICLE and nothing else.
-- Do not narrate your process.`;
+- Do not narrate your process.
+
+${RECORDS_ONLY_RULE}`;
 
 const TOOLS = [
   {
