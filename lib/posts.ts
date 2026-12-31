@@ -85,6 +85,25 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2026-12-31",
+    title: "Morning Brief: Dec 31 · $38.5M City Plaza Heads for a Public Hearing",
+    dek: "A proposed $38.5 million sports venue at the old City Plaza site in South Jackson is headed to a public hearing, while the city's data center rules slip to January and the New Year's trash schedule still isn't posted.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2026-12-31",
+    publishedAt: "2026-12-31T14:21:42.377Z",
+    views: 0,
+    body: [
+      "$38.5M City Plaza heads for public hearing: The Clarion-Ledger reported Wednesday that Jackson will consider a public hearing for a proposed $38.5 million sports venue, and WLBT reported Tuesday that developers describe the project as turning a defunct shopping center into a sports destination. WLBT put the figure at $40 million. The two outlets' numbers differ by $1.5 million, and neither report read for this brief names the hearing date, the financing source, or who would pay the debt. The Clarion-Ledger's front page lists the item as \"$38.5M City Plaza project in South Jackson could get public hearing.\"",
+      "Data center rules slip into January: A draft ordinance governing data centers in Jackson is expected to reach City Council members next week, Chief Administrative Officer Drew Martin told the council Monday, WLBT reported. Martin said the draft would require permits above a power threshold, limit larger facilities to industrial districts, set minimum distances from homes and schools, require sound studies before occupancy, and require Entergy analysis plus a city review of power demand. The council's six-month moratorium runs until April 4 because of what WLBT described as a clerical error. Councilwoman Tina Clay questioned why data center applicants would face more disclosure than a gas station.",
+      "Fire apparatus financing draws an addendum: The city posted an addendum Dec. 23 to RFP 94654-011927, tax-exempt lease purchase financing for seven fire apparatus, on its bid opportunities page. The original solicitation, posted Dec. 17, sought interest rate proposals for the same seven trucks. A lease purchase is a financing arrangement in which the city makes installment payments instead of buying outright, and the bid page does not show the principal, the term, or the rate the city will pay. The addendum page lists a Dec. 23 bid opening date, the same day it was published.",
+      "New Year's trash pickup still unposted: When the Wire checked on Dec. 29, the city had not posted a New Year's Day 2027 garbage collection schedule. The city's standing rule says collection days do not change during the holidays unless a day falls on or after one of five holidays, and New Year's Day is one of the five. New Year's Eve is not, so Thursday, Dec. 31 pickup stays on schedule. For a day on or after the holiday, the page says garbage is collected on the following collection day, naming no date. For Christmas, the city moved the Friday route to Tuesday, Dec. 29. To confirm a pickup, the page lists Richard's Disposal at 769-333-4222. The Wire's guide: https://www.thejacksonwire.com/trash-pickup",
+      "Jackson MSA jobless rate falls to 3.2 percent: Bureau of Labor Statistics data put the Jackson metro unemployment rate at 3.2 percent in November, down from 3.3 percent in October and 3.8 percent in June. Metro employment stood at 271,210, and total nonfarm jobs reached 304.6 thousand, the highest in the six months shown. Mississippi's statewide rate was 3.5 percent, down from 3.7 percent a year earlier. The metro rate has now run below the state's for the period shown, a reversal of the pattern that has defined Jackson's recovery.",
+    ],
+    note: "Sources: https://jacksonms.gov/government/city-departments/public-works-department/solid-waste-division/garbage-collection-schedule/; https://jacksonms.gov/department-of-communications/; https://jacksonms.gov/bid-opportunity/addendum-rfp94654-011927-tax-exempt-lease-purchase-financing-for-seven-7-fire-apparatus/; https://jacksonms.gov/bid-opportunity/rfp-94610-011927-lease-purchase-financing-interest-rate-proposal-fire-apparatus/; https://jacksonms.gov/agendameeting/regular-city-council-meeting-agenda-12-29-2026-revised/; https://jacksonms.gov/agendameeting/finance-committee-meeting-agenda-12-30-2026-2/; https://www.wlbt.com/2026/12/29/draft-data-center-ordinance-expected-be-given-council-members-next-week-cao-says/; https://www.clarionledger.com/news/",
+  },
+  {
     slug: "jackson-new-years-trash-pickup-2027-no-schedule-posted",
     title: "Jackson Has Not Posted a New Year's Trash Schedule. Its Own Rule Says Friday Routes Move, and It Does Not Say Where.",
     seoTitle: "Jackson trash: no New Year's schedule posted for Jan. 1",
