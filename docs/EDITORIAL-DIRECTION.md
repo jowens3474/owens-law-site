@@ -44,6 +44,19 @@ fact, length, or punctuation rules:
   strongest case, state options without telling readers or officials what to
   do, and keep the Wire's own analysis labeled.
 
+### Records-only bodies
+
+Under the publisher's records-only policy, the Wire posts the agendas and
+minutes of the bodies below as records only. No desk writes a story, a Morning
+Brief item or a summary about their meetings, votes or actions. Another public
+body's record that names one of them may be reported as that body's action,
+naming it once and never in a headline, summary line or brief item heading.
+
+- Hinds County Economic Development Authority (HCEDA)
+
+To add a body, add it with its name patterns to `RECORDS_ONLY_BODIES` in
+`scripts/lib/records-only.mjs` and to this list.
+
 ## Beat weights
 
 - About three of every four articles are **Business**, **Economy**, or

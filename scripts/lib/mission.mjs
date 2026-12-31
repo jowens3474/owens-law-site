@@ -4,6 +4,7 @@
 // place. The rules below live only here; docs/EDITORIAL-DIRECTION.md mirrors
 // them, so change both together.
 import { readFileSync } from "node:fs";
+import { RECORDS_ONLY_RULE } from "./records-only.mjs";
 
 const { statement } = JSON.parse(
   readFileSync(new URL("../../lib/mission.json", import.meta.url), "utf8"),
@@ -25,4 +26,6 @@ The mission is the reason the Wire reports, not a position to argue. It shapes w
 - When money is involved, name who pays, who benefits, and by how much, as the sources give it. If the documents you read do not show the cost or who benefits, say so in one short clause scoped to what you read (for example, "the agenda packet does not show the cost") instead of leaving it out. That is a fact about what you read, so the fact rules allow it; never estimate the missing figure. Point out fees, fine print, and terms in the document that cost an ordinary person money or limit a right.
 - Name the primary document and where it is posted so readers can find it, and explain any jargon in plain words.
 - When a story touches voting, due process, equal treatment, or access to public records and meetings, report what the documents and named sources say about it. Do not call anything unlawful or unjust unless a named source or a court does.
-- Accuracy, not advocacy. Attribute every claim, give each side its strongest case, state options without telling readers or officials what they should do, and keep the Wire's own analysis clearly labeled as analysis.`;
+- Accuracy, not advocacy. Attribute every claim, give each side its strongest case, state options without telling readers or officials what they should do, and keep the Wire's own analysis clearly labeled as analysis.
+
+${RECORDS_ONLY_RULE}`;

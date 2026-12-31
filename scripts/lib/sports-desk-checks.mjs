@@ -8,6 +8,7 @@
 import { isTipOnlyUrl } from "./sports-tips.mjs";
 import { apDate, weekdayOf, SPORTS, SCHEDULE_SCHOOLS } from "./espn-schedule.mjs";
 import { acceptedSources, NO_SOURCE_PROBLEM } from "./desk-standards.mjs";
+import { recordsOnlyProblems } from "./records-only.mjs";
 
 // En dash and em dash, written as escapes so this file contains neither.
 const DASHES = /[\u2013\u2014]/;
@@ -561,7 +562,7 @@ export function strategyProblems(article) {
 /** Every problem with a draft, given what the desk read this run. */
 export function draftProblems(article, ctx) {
   const body = Array.isArray(article.body) ? article.body : [];
-  const problems = [...structureProblems(article), ...strategyProblems(article)];
+  const problems = [...structureProblems(article), ...strategyProblems(article), ...recordsOnlyProblems(article)];
   // The headline and search title are the most visible claims, so they are
   // held to the same quote and number rules as the body.
   for (const q of unmatchedQuotes([article.title, article.dek, ...body], ctx.sourceTexts)) {

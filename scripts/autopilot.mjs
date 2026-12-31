@@ -40,6 +40,7 @@ import {
   sourceNote,
   pushRejection,
 } from "./lib/desk-standards.mjs";
+import { recordsOnlyProblems, recordsOnlyTopicProblem } from "./lib/records-only.mjs";
 
 const POSTS_FILE = "lib/posts.ts";
 // Tools whose reply links count as sources (besides web_search and fetch_url).
@@ -421,7 +422,12 @@ async function main() {
   if (assignmentProblem) {
     console.error(`[autopilot] Assignment list ignored: ${assignmentProblem}`);
   }
-  const assignment = pickAssignment(assignmentItems);
+  const picked = pickAssignment(assignmentItems);
+  // An assignment about a records-only body is never shown to the model. It is
+  // recorded as skipped when this run publishes.
+  const blocked = picked && recordsOnlyTopicProblem(`${picked.topic}\n${picked.angle ?? ""}`);
+  if (blocked) console.log(`[autopilot] Assignment ${picked.id} skipped: ${blocked}`);
+  const assignment = blocked ? null : picked;
   const assignmentBlock = assignment
     ? `\n\n${assignmentPrompt(assignment)}`
     : "";
@@ -508,18 +514,25 @@ Use date "${today}". Pick a category from: ${CATEGORIES.join(", ")}.${assignment
     }
     if (article) {
       const sources = acceptedSources(article.sources, seenUrls(messages, LINK_TOOLS));
-      if (sources.length) {
+      const policy = recordsOnlyProblems(article);
+      if (sources.length && !policy.length) {
         article.sources = sources;
         break;
       }
-      console.log("[autopilot] draft has no acceptable source address.");
+      if (!sources.length) console.log("[autopilot] draft has no acceptable source address.");
+      for (const p of policy) console.log(`[autopilot] ${p}`);
       if (sourceRevisions >= MAX_SOURCE_REVISIONS) {
-        console.error("[autopilot] Still no acceptable source address; not published.");
+        console.error(
+          policy.length
+            ? "[autopilot] Still breaks the records-only policy; not published."
+            : "[autopilot] Still no acceptable source address; not published.",
+        );
         process.exit(1);
       }
       sourceRevisions++;
       const call = msg.tool_calls.find((tc) => tc.function.name === "publish_article");
-      pushRejection(messages, msg, call, `Not published yet. ${NO_SOURCE_PROBLEM} Call publish_article again with the full article.`);
+      const problems = [...(sources.length ? [] : [NO_SOURCE_PROBLEM]), ...policy];
+      pushRejection(messages, msg, call, `Not published yet. ${problems.join(" ")} Call publish_article again with the full article.`);
       article = null;
       continue;
     }
@@ -786,13 +799,10 @@ ${article.body.map((p) => `      ${JSON.stringify(p)},`).join("\n")}
   // that publishes nothing leaves the list alone.
   const filesToCommit = [POSTS_FILE, ...verification.files];
   let commitMsg = `Autopilot: ${article.title}`;
-  if (assignment) {
-    const result = applyOutcome(
-      assignmentItems,
-      assignment.id,
-      article.assignmentOutcome,
-    );
-    const note = describeOutcome(assignment.id, result);
+  const outcome = blocked ? "skipped: records-only policy" : article.assignmentOutcome;
+  if (picked) {
+    const result = applyOutcome(assignmentItems, picked.id, outcome);
+    const note = describeOutcome(picked.id, result);
     writeAssignments(result.items, ASSIGNMENTS_FILE);
     filesToCommit.push(ASSIGNMENTS_FILE);
     commitMsg += `\n\n${note}`;
@@ -817,7 +827,7 @@ ${article.body.map((p) => `      ${JSON.stringify(p)},`).join("\n")}
     articleObj,
     files: [POSTS_FILE, ...verification.files],
     commitMsg,
-    rebuild: () => (assignment ? reapplyOutcome(assignment.id, article.assignmentOutcome) : []),
+    rebuild: () => (picked ? reapplyOutcome(picked.id, outcome) : []),
   });
 
   await pingIndexNow([

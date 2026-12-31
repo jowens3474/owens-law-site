@@ -26,6 +26,7 @@ import {
   sourceNote,
   pushRejection,
 } from "./lib/desk-standards.mjs";
+import { recordsOnlyProblems } from "./lib/records-only.mjs";
 
 const POSTS_FILE = "lib/posts.ts";
 // Tools whose reply links count as sources (besides web_search and fetch_url).
@@ -362,18 +363,26 @@ Process:
     }
     if (brief) {
       const sources = acceptedSources(brief.sources, seenUrls(messages, LINK_TOOLS));
-      if (sources.length) {
+      const { title, dek, body } = brief;
+      const policy = recordsOnlyProblems({ title, dek, body, isBrief: true });
+      if (sources.length && !policy.length) {
         brief.sources = sources;
         break;
       }
-      console.log("[brief] draft has no acceptable source address.");
+      if (!sources.length) console.log("[brief] draft has no acceptable source address.");
+      for (const p of policy) console.log(`[brief] ${p}`);
       if (sourceRevisions >= MAX_SOURCE_REVISIONS) {
-        console.error("[brief] Still no acceptable source address; not published.");
+        console.error(
+          policy.length
+            ? "[brief] Still breaks the records-only policy; not published."
+            : "[brief] Still no acceptable source address; not published.",
+        );
         process.exit(1);
       }
       sourceRevisions++;
       const call = msg.tool_calls.find((tc) => tc.function.name === "publish_brief");
-      pushRejection(messages, msg, call, `Not published yet. ${NO_SOURCE_PROBLEM} Call publish_brief again with the full brief.`);
+      const problems = [...(sources.length ? [] : [NO_SOURCE_PROBLEM]), ...policy];
+      pushRejection(messages, msg, call, `Not published yet. ${problems.join(" ")} Call publish_brief again with the full brief.`);
       brief = null;
       continue;
     }
