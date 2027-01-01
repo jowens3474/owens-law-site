@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:42:20.256Z",
+ "updated": "2027-01-01T17:57:21.423Z",
  "meetings": [
   {
    "id": "sw413411",
@@ -9297,6 +9297,169 @@
    "votes": []
   },
   {
+   "id": "sw393912",
+   "source": "swagit",
+   "body": "Jackson City Council zoning meeting",
+   "title": "Zoning Meeting",
+   "date": "2026-07-20",
+   "duration": 1390,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/393912",
+   "agenda": "https://jacksonms.new.swagit.com/videos/393912/agenda",
+   "captions": "transcribed",
+   "fetched": "2027-01-01T17:54:19.754Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 3278,
+   "indexed": true,
+   "summary": "The Jackson City Council tabled two Ward 3 use permit cases (4332 and 4333) at Councilman Stokes's request to continue community discussions. It approved a rezoning at 4860 N. State St. for a law office and a rezoning at 2909 Oak Forest Dr. for One Voice's adaptive reuse of a former school into a community mixed-use building, a project estimated at $10 million. A motion to remove the WMIW, LLC community recreation center renewal from the annual special exception and use permit list failed, and the full renewal list then passed 4-2.",
+   "topics": [
+    {
+     "title": "Call to order and introductions",
+     "start": 0,
+     "note": "The regular zoning meeting for July 20, 2026 was called to order; no introductions were made."
+    },
+    {
+     "title": "Case 4332 tabled",
+     "start": 0,
+     "note": "Case 4332, a bar use permit at 975 W. Northside Dr., was tabled at Councilman Stokes's request to continue talks with the community."
+    },
+    {
+     "title": "Case 4333 tabled",
+     "start": 0,
+     "note": "Case 4333, a personal care facility use permit at 4825 N. State St., was tabled along with 4332; legal said tabling was acceptable."
+    },
+    {
+     "title": "Case 4334 staff presentation",
+     "start": 49,
+     "note": "Planner Eric Lewis presented the request to rezone 4860 N. State St. from R-1 to C-1A for a professional law office; staff and Planning Board recommended approval."
+    },
+    {
+     "title": "Case 4334 applicant comment",
+     "start": 237,
+     "note": "Applicant James L. Henley, Jr. thanked the council for the opportunity to operate a business in Jackson; no one spoke in opposition."
+    },
+    {
+     "title": "Case 4334 council discussion",
+     "start": 277,
+     "note": "Councilman Foote asked for the basis of the rezoning; Lewis cited two decades of commercial rezoning along the State Street corridor and adaptive reuse of houses."
+    },
+    {
+     "title": "Case 4334 vote",
+     "start": 379,
+     "note": "The rezoning of 4860 N. State St. to C-1A for a law office passed on a voice vote with no opposition."
+    },
+    {
+     "title": "Case 4335 staff presentation",
+     "start": 379,
+     "note": "Planner Eric Lewis presented the request to rezone 2909 Oak Forest Dr. from SUD to CMU-1 for adaptive reuse of a former school; staff and Planning Board recommended approval."
+    },
+    {
+     "title": "Case 4335 applicant presentation",
+     "start": 552,
+     "note": "Jhai Keeton of One Voice said the group bought the former school from Jackson Public Schools in December 2025 with a $1 million Hewlett Packard Foundation grant."
+    },
+    {
+     "title": "Case 4335 project phases",
+     "start": 636,
+     "note": "Keeton described phase one (auditorium, shared kitchen, food hall, clinic), phase two (workforce development), and phase three (emergency shelters with up to 200 beds) on 10 acres."
+    },
+    {
+     "title": "Case 4335 project cost",
+     "start": 748,
+     "note": "Keeton said the total project cost is about $10 million and fundraising for the remainder would begin within 30 to 60 days."
+    },
+    {
+     "title": "Case 4335 council comments",
+     "start": 748,
+     "note": "Council members praised the project; one suggested Dawson Elementary as another candidate, and Foote called it a model for grassroots economic growth."
+    },
+    {
+     "title": "Case 4335 vote",
+     "start": 873,
+     "note": "The rezoning of 2909 Oak Forest Dr. to CMU-1 passed on a voice vote with no opposition."
+    },
+    {
+     "title": "Special exception and use permit renewals",
+     "start": 873,
+     "note": "The annual order extending special exceptions and use permits for one year was moved and seconded."
+    },
+    {
+     "title": "Motion to remove C-UP-4130",
+     "start": 873,
+     "note": "Councilwoman Clay moved to remove C-UP-4130, WMIW, LLC's community recreation center renewal at 3883/3885 Metro Dr., for further study."
+    },
+    {
+     "title": "Discussion of C-UP-4130",
+     "start": 938,
+     "note": "Clay cited 230 acres and a possible data center; Lewis said the parcel is 0.85 acres, the site is a bingo hall renewed since 2021, and no complaints were received."
+    },
+    {
+     "title": "Amendment vote",
+     "start": 1316,
+     "note": "The motion to remove C-UP-4130 from the renewal list failed on a voice vote."
+    },
+    {
+     "title": "Renewal list vote",
+     "start": 1375,
+     "note": "The full list of special exception and use permit renewals for July 2026 passed 4-2."
+    },
+    {
+     "title": "Adjournment",
+     "start": 1375,
+     "note": "With no further business, the meeting was adjourned."
+    }
+   ],
+   "people": [
+    "Vernon Hartley",
+    "Kenneth I. Stokes",
+    "Ashby Foote",
+    "Montyne \"Tina\" Clay",
+    "Eric Lewis",
+    "James L. Henley, Jr.",
+    "Jhai Keeton",
+    "Nsombi Albright",
+    "Kenny Ellis",
+    "Tommy L. Smith",
+    "Sam Astrahan"
+   ],
+   "money": [
+    "$1 million Hewlett Packard Foundation grant to One Voice to acquire the former school from Jackson Public Schools and fund phase one",
+    "$10 million estimated total cost of the One Voice adaptive reuse project at 2909 Oak Forest Dr."
+   ],
+   "votes": [
+    {
+     "item": "Tabling of Case 4332 (bar use permit, 975 W. Northside Dr.)",
+     "outcome": "tabled",
+     "start": 0
+    },
+    {
+     "item": "Tabling of Case 4333 (personal care facility use permit, 4825 N. State St.)",
+     "outcome": "tabled",
+     "start": 0
+    },
+    {
+     "item": "Case 4334 rezoning of 4860 N. State St. from R-1 to C-1A for a law office",
+     "outcome": "passed",
+     "start": 379
+    },
+    {
+     "item": "Case 4335 rezoning of 2909 Oak Forest Dr. from SUD to CMU-1 for adaptive reuse of former school",
+     "outcome": "passed",
+     "start": 873
+    },
+    {
+     "item": "Motion to remove C-UP-4130 (WMIW, LLC community recreation center) from the renewal list",
+     "outcome": "failed",
+     "start": 1316
+    },
+    {
+     "item": "Order granting extension of special exceptions and use permits for one year (July 2026)",
+     "outcome": "passed",
+     "start": 1375
+    }
+   ]
+  },
+  {
    "id": "sw393599",
    "source": "swagit",
    "body": "Jackson City Council Finance Committee",
@@ -9404,6 +9567,392 @@
     "$90 million in city funds on deposit at Chase bank"
    ],
    "votes": []
+  },
+  {
+   "id": "sw393419",
+   "source": "swagit",
+   "body": "Jackson City Council",
+   "title": "City Council",
+   "date": "2026-07-14",
+   "duration": 10633,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/393419",
+   "agenda": "https://jacksonms.new.swagit.com/videos/393419/agenda",
+   "captions": "transcribed",
+   "fetched": "2027-01-01T17:54:38.182Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 23988,
+   "indexed": true,
+   "summary": "The council passed a temporary moratorium on data center development, amended to exempt land adjacent to Jackson-Medgar Wiley Evers International Airport, after a failed attempt to shorten it to 60 days. Vernon Hartley was elected council president and Kevin Parkinson vice president. The council approved a $9 million Clutch Consulting contract for unsheltered services by a 4-3 vote, authorized a DOJ grant application of up to $300 million, and tabled the Soul2Go catering termination and the construction bid items 38-46 and 48. Claims of $6,309,674.89 and payroll were approved, and Sergeant Perry Martin Sr. was honored by resolution.",
+   "topics": [
+    {
+     "title": "Call to order and invocation",
+     "start": 0,
+     "note": "President Brian Grizzell called the meeting to order; Dr. Samuel L. Thompson gave the invocation and Councilman Hartley led the Pledge of Allegiance."
+    },
+    {
+     "title": "Public comment on data center moratorium",
+     "start": 270,
+     "note": "Stephen Castile, Sabir Abdul-Hawk, and Robert Ireland spoke for and against the proposed data center moratorium, citing farm impacts, water and power concerns, and projected tax revenue."
+    },
+    {
+     "title": "Public comment on homelessness and youth",
+     "start": 720,
+     "note": "Megan Dorothy Stewart urged the council to include local workforce models and accountability measures in the Clutch Consulting contract for the unhoused population."
+    },
+    {
+     "title": "Public comment on small business and resurfacing",
+     "start": 1140,
+     "note": "Joseph Winters of Kelley Road Builders asked the council to consider local small businesses when voting on resurfacing packages."
+    },
+    {
+     "title": "Public comment on Ward 3 conditions",
+     "start": 1440,
+     "note": "Valerie Berry described deplorable conditions around Walton Elementary School and asked for help with Vernon Addition streets, drainage, and the May Street Bridge."
+    },
+    {
+     "title": "Public comment on trash and code enforcement",
+     "start": 1800,
+     "note": "Luke McClinton complained about trash pickup, code enforcement follow-up, and poor responsiveness to resident concerns."
+    },
+    {
+     "title": "Public comment on JTRAN strike",
+     "start": 2040,
+     "note": "Charles Torrance Jr. of ATU Local 1208 said MV Transportation brought in out-of-town replacement drivers and asked the council to support a fair contract."
+    },
+    {
+     "title": "Consent agenda",
+     "start": 2360,
+     "note": "The consent agenda passed by one motion without separate discussion."
+    },
+    {
+     "title": "Introduction: municipal court ordinance",
+     "start": 2380,
+     "note": "City Attorney Drew Martin introduced an ordinance resetting municipal judges to five with a presiding judge; the mayor plans to appoint Lily Bass, Kevin Bass, Torrin Buchanan, Jeff Reynolds, and Lewis Clifford IV."
+    },
+    {
+     "title": "Introduction: departments ordinance",
+     "start": 2730,
+     "note": "Councilman Stokes introduced an ordinance amending Chapter 2, Article 4 to shift community improvement and related functions under the police department; it will return on the next agenda."
+    },
+    {
+     "title": "Data center moratorium adoption",
+     "start": 2950,
+     "note": "The council passed a temporary data center moratorium as amended; an amendment exempting land adjacent to Jackson-Medgar Wiley Evers International Airport passed 7-0, and a 60-day amendment failed."
+    },
+    {
+     "title": "Election of council president and vice president",
+     "start": 4400,
+     "note": "Vernon Hartley was elected council president and Kevin Parkinson was elected vice president; Parkinson abstained on his own vote."
+    },
+    {
+     "title": "Resolution honoring Sgt. Perry Martin Sr.",
+     "start": 4800,
+     "note": "The council adopted a resolution honoring retired Jackson Police Sergeant Perry Martin Sr. as an outstanding citizen and community servant."
+    },
+    {
+     "title": "Claims and payroll",
+     "start": 5340,
+     "note": "The council approved claims of $6,309,674.89, including Motorola Solutions $1,161,742.74 and Richard's Disposal payments of $870,573 each, and approved payroll 7-0."
+    },
+    {
+     "title": "Master lease reimbursement resolution",
+     "start": 5600,
+     "note": "The council approved a resolution declaring intent to reimburse itself from a master lease purchase agreement for Public Works and Fire Department equipment, 7-0."
+    },
+    {
+     "title": "JPD detention facility emergency contract",
+     "start": 5660,
+     "note": "The council ratified an emergency contract for security, surveillance, communication, and access control systems at the JPD detention facility, 7-0."
+    },
+    {
+     "title": "DOJ Model Cities grant application",
+     "start": 5760,
+     "note": "The council authorized submission of a Department of Justice FY26 Model Cities Initiative grant application requesting up to $300 million, 7-0."
+    },
+    {
+     "title": "JPD sergeant promotional assessment",
+     "start": 5780,
+     "note": "The council authorized an agreement with the Law Enforcement Strategy and Leadership Institute for sergeant promotional assessment services, 5-0 with two abstentions."
+    },
+    {
+     "title": "Soul2Go catering contract termination",
+     "start": 5870,
+     "note": "The order to terminate the Soul2Go catering contract was tabled pending executive session discussion; after executive session it died for lack of a second."
+    },
+    {
+     "title": "FEMA grant and Fire Academy payment",
+     "start": 5980,
+     "note": "The council ratified a FEMA FY2027 grant application requesting $1,622,295.50, 6-1, and approved $2,640 to the Mississippi State Fire Academy, 7-0."
+    },
+    {
+     "title": "Smith Robertson Museum emergency repairs",
+     "start": 6120,
+     "note": "The council ratified a CCD Architects agreement for emergency roof and HVAC repairs at Smith Robertson Museum, 7-0, with discussion of using the Infrastructure Modernization Fund."
+    },
+    {
+     "title": "Atmos Energy donation",
+     "start": 6420,
+     "note": "The council accepted an $8,929.30 donation from Atmos Energy for the annual Easter egg hunt, 7-0."
+    },
+    {
+     "title": "Planetarium change order and grants",
+     "start": 6480,
+     "note": "The council approved change order No. 5 with Fountain Construction extending the planetarium project by 82 days, 7-0, and ratified a Certified Local Government grant application for Belhaven, 7-0."
+    },
+    {
+     "title": "SAMHSA grant and Clutch Consulting contract",
+     "start": 6720,
+     "note": "The council authorized a SAMHSA STREETS grant application and approved the Clutch Consulting Group agreement for unsheltered services by a 4-3 vote after debate over funding and state responsibility."
+    },
+    {
+     "title": "ESRI renewal and ESG transfer",
+     "start": 7680,
+     "note": "The council approved the ESRI GIS software renewal and authorized transfer of 2025 ESG funds for Solid Ground Housing Initiative consulting services, 4-3."
+    },
+    {
+     "title": "Museum maintenance and MS4 contract",
+     "start": 7920,
+     "note": "The council approved an Upchurch Services preventive maintenance agreement for the Mississippi Museum of Art, 6-1, and a Cornerstone Engineering MS4 permit support agreement, 4-1 with two abstentions."
+    },
+    {
+     "title": "Urban forestry, vehicle auction, and change orders",
+     "start": 8160,
+     "note": "The council approved a Shady Arbor PLLC urban forestry contract, authorized GovDeals vehicle title releases, and approved change orders for Thalia Mara Hall and Neel-Schaffer street resurfacing."
+    },
+    {
+     "title": "Construction bids tabled",
+     "start": 8880,
+     "note": "Items 38-46 and 48 for construction bids were tabled after Public Works Director Lorenzo Anderson warned of paving delays; item 47 was pulled."
+    },
+    {
+     "title": "Discussion items and Resource Bank presentation",
+     "start": 9240,
+     "note": "Parking meter, Lanier Avenue, environmental engineering, and grants discussions were held; Dr. Erica Thompson presented the Magnolia Medical Foundation Community Resource Bank at 3311 Terry Road."
+    },
+    {
+     "title": "Executive session and adjournment",
+     "start": 10200,
+     "note": "The council entered executive session for personnel matters and pending litigation, took no official action, and adjourned after brief closing comments."
+    }
+   ],
+   "people": [
+    "Brian Grizzell",
+    "Vernon Hartley",
+    "Kevin Parkinson",
+    "Kenneth I. Stokes",
+    "Ashby Foote",
+    "Montyne \"Tina\" Clay",
+    "Lashia Brown-Thomas",
+    "John Horhn",
+    "Drew Martin",
+    "Peter Teeuwissen",
+    "Jillian Caldwell",
+    "Lorenzo Anderson",
+    "Pamela Junior",
+    "Angela Brown",
+    "RaShall Brackney",
+    "Resean Thomas",
+    "Shanekia Jordan",
+    "Dr. Samuel L. Thompson",
+    "Stephen Castile",
+    "Sabir Abdul-Hawk",
+    "Megan Dorothy Stewart",
+    "Robert Ireland",
+    "Joseph Winters",
+    "Valerie Berry",
+    "Luke McClinton",
+    "Charles Torrance Jr.",
+    "Dr. Erica Thompson",
+    "Terry Williamson",
+    "Megan Bennett",
+    "Perry Martin Sr.",
+    "Yolanda Martin"
+   ],
+   "money": [
+    "$6,309,674.89 municipal docket of claims",
+    "$1,161,742.74 Motorola Solutions fire alerting system",
+    "$870,573 Richard's Disposal April 2026 service fee",
+    "$870,573 Richard's Disposal May 2026 service fee",
+    "$494,391.61 MV Contract Transportation May 2026 fixed route services",
+    "$300 million DOJ FY26 Model Cities Initiative grant request",
+    "$1,622,295.50 FEMA FY2027 grant application",
+    "$2,640 Mississippi State Fire Academy past professional services",
+    "$82,500 CCD Architects emergency roof and HVAC repairs at Smith Robertson Museum",
+    "$8,929.30 Atmos Energy donation for Easter egg hunt",
+    "$16,243,676 planetarium renovation project cost cited in change order discussion",
+    "$3 million SAMHSA STREETS grant amount discussed",
+    "$9 million to $10 million Clutch Consulting Group contract for unsheltered services",
+    "$27,000 ESRI GIS software renewal",
+    "$1,104,000 Thalia Mara Hall chiller replacement contract total",
+    "$8,400 final change order for Thalia Mara Hall chiller project",
+    "$20 million budget reduction discussed for FY2027",
+    "$5 billion projected ad valorem tax revenue over 30 years from two Madison County data centers",
+    "$1.17 billion projected tax revenue in first 10 years from Madison County data centers",
+    "$300 million loan Madison County used to attract data centers"
+   ],
+   "votes": [
+    {
+     "item": "Consent agenda",
+     "outcome": "passed",
+     "start": 2360
+    },
+    {
+     "item": "Data center moratorium amendment exempting airport-adjacent land",
+     "outcome": "passed",
+     "start": 6660
+    },
+    {
+     "item": "Data center moratorium amendment shortening term to 60 days",
+     "outcome": "failed",
+     "start": 6780
+    },
+    {
+     "item": "Data center moratorium as amended",
+     "outcome": "passed",
+     "start": 6840
+    },
+    {
+     "item": "Election of Vernon Hartley as council president",
+     "outcome": "passed",
+     "start": 4440
+    },
+    {
+     "item": "Election of Kevin Parkinson as council vice president",
+     "outcome": "passed",
+     "start": 4560
+    },
+    {
+     "item": "Resolution honoring Sgt. Perry Martin Sr.",
+     "outcome": "passed",
+     "start": 4800
+    },
+    {
+     "item": "Claims of $6,309,674.89",
+     "outcome": "passed",
+     "start": 5340
+    },
+    {
+     "item": "Payroll",
+     "outcome": "passed",
+     "start": 5580
+    },
+    {
+     "item": "Master lease reimbursement resolution",
+     "outcome": "passed",
+     "start": 5600
+    },
+    {
+     "item": "JPD detention facility emergency contract",
+     "outcome": "passed",
+     "start": 5660
+    },
+    {
+     "item": "DOJ Model Cities grant application up to $300 million",
+     "outcome": "passed",
+     "start": 5760
+    },
+    {
+     "item": "JPD sergeant promotional assessment agreement",
+     "outcome": "passed",
+     "start": 5780
+    },
+    {
+     "item": "Soul2Go catering contract termination",
+     "outcome": "tabled",
+     "start": 5870
+    },
+    {
+     "item": "FEMA FY2027 grant application $1,622,295.50",
+     "outcome": "passed",
+     "start": 5980
+    },
+    {
+     "item": "Mississippi State Fire Academy payment $2,640",
+     "outcome": "passed",
+     "start": 6120
+    },
+    {
+     "item": "CCD Architects Smith Robertson Museum emergency repairs",
+     "outcome": "passed",
+     "start": 6420
+    },
+    {
+     "item": "Atmos Energy donation $8,929.30",
+     "outcome": "passed",
+     "start": 6420
+    },
+    {
+     "item": "Planetarium change order No. 5",
+     "outcome": "passed",
+     "start": 6480
+    },
+    {
+     "item": "Belhaven Certified Local Government grant application",
+     "outcome": "passed",
+     "start": 6720
+    },
+    {
+     "item": "SAMHSA STREETS grant application",
+     "outcome": "passed",
+     "start": 6720
+    },
+    {
+     "item": "Clutch Consulting Group unsheltered services agreement",
+     "outcome": "passed",
+     "start": 7680
+    },
+    {
+     "item": "ESRI GIS software renewal",
+     "outcome": "passed",
+     "start": 7680
+    },
+    {
+     "item": "ESG fund transfer for Solid Ground Housing Initiative",
+     "outcome": "passed",
+     "start": 7920
+    },
+    {
+     "item": "Upchurch Services museum maintenance agreement",
+     "outcome": "passed",
+     "start": 7920
+    },
+    {
+     "item": "Cornerstone Engineering MS4 permit support agreement",
+     "outcome": "passed",
+     "start": 8160
+    },
+    {
+     "item": "Shady Arbor PLLC urban forestry contract",
+     "outcome": "passed",
+     "start": 8160
+    },
+    {
+     "item": "GovDeals vehicle title release",
+     "outcome": "passed",
+     "start": 8160
+    },
+    {
+     "item": "Thalia Mara Hall chiller change order and final payment",
+     "outcome": "passed",
+     "start": 8880
+    },
+    {
+     "item": "Neel-Schaffer street resurfacing amendment",
+     "outcome": "passed",
+     "start": 8880
+    },
+    {
+     "item": "Construction bid items 38-46 and 48",
+     "outcome": "tabled",
+     "start": 9240
+    },
+    {
+     "item": "Soul2Go catering contract termination after executive session",
+     "outcome": "failed",
+     "start": 10200
+    }
+   ]
   }
  ]
 }
