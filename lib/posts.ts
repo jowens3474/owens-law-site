@@ -85,6 +85,25 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2027-01-01",
+    title: "Morning Brief: Jan 1 · Jackson's $9.5M Fire Truck Financing Comes Due Jan 19",
+    dek: "Jackson's $9,486,138.15 lease-purchase for seven fire apparatus closes to bidders Jan. 19, the first of three city solicitations with deadlines in the next five weeks.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2027-01-01",
+    publishedAt: "2027-01-01T14:51:22.925Z",
+    views: 0,
+    body: [
+      "Jackson's $9.5M fire truck financing closes Jan 19: The city's legal notice for RFP 94654-011927 asks banks and leasing companies for tax-exempt, fixed-rate lease-purchase financing of approximately $9,486,138.15 for seven fire apparatus bought through the state's NASPO ValuePoint contract. Proposals are due Tuesday, Jan. 19, 2027 at 3:30 p.m. Central to the Municipal Clerk's Office, 219 South President Street, or jacksonmsbids.com. The RFP caps the rate at 11 percent, requires quotes at seven and ten years, and bars variable rates. It also states the lease is not a general obligation and the city's taxing power is not pledged. Questions go to Purchasing Manager Monica Oliver at 601-960-1028.",
+      "Jackson's 2026 homicide rate tops 50-city list again: WLBT's year-end analysis ranks Jackson first among 50 major and similarly sized cities for the sixth straight year, at 66.57 killings per 100,000, with 95 homicides in 2026, up from 75 in 2025. St. Louis is second at 38.83. Jackson police handled 81 cases and Capitol Police 14. Chief RaShall Brackney told WLBT the ranking ignores resources: her department is budgeted for a maximum of 220 officers, with eight to nine homicide detectives. The department reports a 79 percent solve rate; WLBT's case-by-case records show about 66 percent, and the station has asked for an explanation.",
+      "Income tax rate falls to 3.75 percent today: Mississippi's rate on taxable income above $10,000 drops from 4 percent to 3.75 percent for the 2027 tax year under House Bill 1, the 2025 Build Up Mississippi Act, WLBT reported. The first $10,000 stays untaxed, and the same law schedules 3.5 percent in 2028, 3.25 percent in 2029 and 3 percent in 2030. Other changes effective Jan. 1 include a homestead exemption for honorably discharged veterans at age 85, down from 90, and new grant reporting and audit requirements for organizations receiving legislative appropriations. The 2026 return filed this spring still uses the 2026 rate.",
+      "Ridgeland connector hearing set for Jan 7: The city, MDOT and the Federal Highway Administration will host a public hearing on the Highland Commerce Drive Connector from 4 p.m. to 6 p.m. on Jan. 7 at Ridgeland City Hall, WAPT reported. MDOT describes a proposed 2.6-mile roadway with a multi-use path running from Highland Colony Parkway at Cole Road to Lake Harbour Drive Extension at New Pointe Drive. Residents may come and go, view plans and exhibits, talk with the project team and submit comments. The hearing is the public's only scheduled chance to weigh in before the design advances; no cost estimate appears in the notice.",
+      "Vacant-building fires push a demolition request: Jackson firefighters responded to roughly 45 vacant structure fires in November and December, an increase over last year, Deputy Fire Chief Charles Felton told WLBT. The department wants authority to tear down abandoned properties itself, including possibly buying its own dozer, when owners cannot be reached. Chief Resean Thomas and Mayor John Horhn are also talking with Stewpot and the American Red Cross about shelter placements. The city council has asked the Legislature for $6 million for blight elimination, up from an earlier $3.4 million request, and the 2027 session convenes Jan. 5.",
+    ],
+    note: "Sources: https://jacksonms.gov/wp-content/uploads/2026/12/combinepdf-2026-12-17T102337.578.pdf; https://jacksonms.gov/bid-opportunity/addendum-rfp94654-011927-tax-exempt-lease-purchase-financing-for-seven-7-fire-apparatus/; https://www.wlbt.com/2027/01/01/wlbt-analysis-finds-jacksons-homicide-rate-highest-among-major-similar-cities-sixth-straight-year/; https://www.wlbt.com/2027/01/01/mississippi-tax-changes-other-measures-take-effect-jan-1/; https://www.wapt.com/article/public-hearing-for-proposed-ridgeland-roadway-next-week/74824921; https://www.wlbt.com/2026/12/27/jackson-fire-officials-work-shelter-outreach-seek-demolition-authority-vacant-structure-fires-rise; https://billstatus.ls.state.ms.us/htms/timetable2027.pdf",
+  },
+  {
     slug: "morning-brief-2026-12-31",
     title: "Morning Brief: Dec 31 · $38.5M City Plaza Heads for a Public Hearing",
     dek: "A proposed $38.5 million sports venue at the old City Plaza site in South Jackson is headed to a public hearing, while the city's data center rules slip to January and the New Year's trash schedule still isn't posted.",
