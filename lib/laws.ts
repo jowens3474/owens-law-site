@@ -66,6 +66,66 @@ export interface Law {
 
 export const LAWS: Law[] = [
   {
+    slug: "mississippi-math-act-literacy-graduation-requirements",
+    bill: "SB 2294",
+    title: "Mississippi Math Act adds math coaches, reading help and new diploma rules",
+    officialTitle: "Mississippi Math Act",
+    session: "2026 Regular Session",
+    becameLaw: "signed",
+    signedOn: "2026-04-08",
+    effective: "2026-07-01",
+    effectiveNote: "The financial literacy, civics and reading specialist requirements begin in the 2027-2028 school year, and the computer science credit starts with ninth graders in 2029-2030.",
+    topics: ["Schools"],
+    oneSentence: "Mississippi now pays for math coaches and math screening in early grades, extends reading help through eighth grade, and adds new diploma requirements.",
+    whatItDoes: [
+      "The biggest change is math. The law creates the Mississippi Math Act and a program called Moving Mathematics in Mississippi, or M3, inside the state Department of Education. It expands math coaching for teachers in kindergarten through 12th grade, with priority in grades 2 through 6, according to a Mississippi First summary of the conference report.",
+      "Schools must screen every kindergarten through fifth grade student in math at least three times a year. A student who scores below grade level gets an Individualized Math Plan, a written plan for extra help, and parents are notified. A new algebra-readiness score on the fifth grade state math test guides middle school placement, but the law says it cannot be used alone to hold a student back.",
+      "The law also extends the state's reading push into grades 4 through 8. Students with a reading deficiency get an Individual Reading Plan within 30 days, and schools must notify parents within 10 days.",
+    ],
+    whyItHappened: [
+      "Mississippi's reading gains came from a 2013 law that focused on kindergarten through third grade. Lawmakers said the help faded after that. Sen. Dennis DeBar, the Senate Education Committee chairman, told the Senate on April 1 that proficiency was declining in grades four through eight, the Mississippi Free Press reported.",
+      "The math numbers are weaker still. Just 38% of Mississippi fourth graders and 22% of eighth graders scored at or above proficient in math on the 2024 national test, according to The 74. Sen. Nicole Boyd, an Oxford Republican, said eighth grade math was the trouble spot.",
+    ],
+    whatsBehindIt: [
+      "The bill started as a narrower measure sponsored by Sen. Chris Johnson, a Hattiesburg Republican, with Sen. Sarita Simmons as co-sponsor. The House Education Committee replaced its language, and the final version folded in pieces of several bills that had died, including Boyd's math bill and a financial literacy bill.",
+      "It passed with no recorded opposition. The Senate voted 52 to 0 on February 5, the House 122 to 0 on February 19, and both chambers adopted the conference report 52 to 0 and 121 to 0 on April 1, according to the bill tracking site Delilah. Gov. Tate Reeves signed it April 8.",
+      "One fight was over an eighth grade reading gate, a test students would have had to pass to move up. The Senate version had it and the conference report removed it. Rep. Rob Roberson, the House Education Committee chairman, told the House that holding a child back in eighth grade means \"you're probably going to lose that child.\"",
+    ],
+    whatItCosts: [
+      "Lawmakers put money behind it. House Bill 1940, an appropriations bill, set aside $3,480,000 for the Mississippi Math Act and $9,000,000 for the reading expansion for the year ending June 30, 2027. It also included $120,600 to add financial literacy to grades 6 through 8.",
+      "The state Department of Education put the math figure at $3.45 million and said the Legislature continued a $5 million yearly math appropriation and $15 million a year for the kindergarten through third grade reading law, the Gazebo Gazette reported.",
+      "The Wire could not find a fiscal note estimating the long-term cost, or any cost or fee that falls on a household. The money comes from the State General Fund, so the state pays.",
+    ],
+    whatChangesForYou: [
+      "If you have a child in kindergarten through fifth grade, expect math screening three times this school year. If your child scores below grade level, you should get a notice and a written math plan. Ask your school for the plan and for the fifth grade algebra-readiness score.",
+      "If you have a child in grades 4 through 8 who is behind in reading, you should be notified within 10 days and get a reading plan within 30 days. The notice must be in your home language.",
+      "For diplomas, the J.P. Wilemon Jr. Financial Literacy Act requires students graduating in 2032 and later to earn a half credit in personal finance. Starting with ninth graders in 2029-2030, students need one computer science credit, which must cover emerging technology such as artificial intelligence. Civics will be taught inside existing history and government courses starting in 2027-2028.",
+    ],
+    jackson: [
+      "The Wire found no Jackson-specific provision in the law.",
+    ],
+    watchFor: [
+      "The law told the Department of Education to set the fifth grade algebra-readiness cut score by December 1, 2026. The Wire could not read the department's page to confirm the number, so ask your school district.",
+      "The department must file its first annual report on the math program in 2027. It must also publish a public dashboard with district-level results.",
+      "In the 2027-2028 school year, the reading specialist requirement, the middle school financial literacy lessons, the civics standards and the eighth grade reading remediation rule all begin.",
+    ],
+    sources: [
+      { name: "Mississippi Legislature, House Bill 1940 as passed the House (appropriations)", url: "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1900-1999/HB1940PS.htm" },
+      { name: "Mississippi First, SB 2294 conference report summary", url: "https://www.mississippifirst.org/wp-content/uploads/2026/02/SB2294_ConfReport_Summary.pdf" },
+      { name: "Mississippi First, 2026 legislative session review", url: "https://www.mississippifirst.org/2026-legislative-session-review" },
+      { name: "Mississippi Free Press, New Mississippi Law Aims to Improve Reading, Math, Financial Literacy, Computer Science and Civics", url: "https://www.mississippifreepress.org?p=357957" },
+      { name: "The 74, Mississippi Lawmakers Push Plan For a Math Miracle", url: "https://www.the74million.org/article/mississippi-lawmakers-push-plan-for-a-math-miracle" },
+      { name: "Gazebo Gazette, New Initiatives to Strengthen Student Achievement Being Implemented Statewide", url: "https://thegazebogazette.com/2026/07/new-initiatives-to-strengthen-student-achievement-being-implemented-statewide" },
+      { name: "Magnolia Tribune, From teacher pay to illegal immigration: New laws set to take effect in Mississippi", url: "https://magnoliatribune.com/2026/06/29/from-teacher-pay-to-illegal-immigration-new-laws-set-to-take-effect-in-mississippi/" },
+      { name: "Magnolia Tribune, Mississippi receives high marks for instilling financial literacy in high schoolers", url: "https://magnoliatribune.com/2026/12/11/mississippi-receives-high-marks-for-instilling-financial-literacy-in-high-schoolers" },
+      { name: "Delilah, Mississippi SB 2294 bill page with vote history", url: "https://delilahusa.com/bills/9240006521" },
+      { name: "Progress Learning, Mississippi SB 2294: Understanding the New Math, Literacy, and Graduation Mandates", url: "https://progresslearning.com/news-blog/mississippi-sb-2294-new-mandates" },
+    ],
+    author: "Jackson Wire Staff",
+    date: "2027-01-01",
+    note: "The Wire read the bill's conference report summary, the appropriations bill that funds it, and news coverage from the Mississippi Free Press, The 74, Magnolia Tribune and the Gazebo Gazette. The Legislature's own bill status page and the Department of Education's July 2026 board item both refused our requests, so the vote counts and the algebra-readiness cut score come from a bill tracking site and a news account rather than the official record. The Wire did not contact the sponsor or the department. Progress Learning sells intervention software to schools, so its breakdown was used only for dates and requirements that match the other sources.",
+  },
+  {
     slug: "wireless-voting-equipment-ban",
     bill: "HB 858",
     title: "Mississippi bars voting scanners that can go wireless during an election",
