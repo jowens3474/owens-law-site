@@ -168,6 +168,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/jackson-state-football-schedule"
+                  className="font-sans text-sm hover:text-crimson"
+                >
+                  JSU Football Schedule
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/explainers"
                   className="font-sans text-sm hover:text-crimson"
                 >

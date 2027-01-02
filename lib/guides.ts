@@ -4,6 +4,7 @@
 // read it, so a new guide is added here once.
 
 import { TRASH } from "./jackson-trash";
+import { JSU_FOOTBALL } from "./jackson-state-football";
 import { COUNCIL } from "./jackson-council";
 import { JPS } from "./jackson-schools";
 import { HOMICIDES } from "./jackson-homicides";
@@ -14,6 +15,7 @@ export const GUIDE_GROUPS = [
   "City services",
   "Government and schools",
   "Public safety data",
+  "Sports",
 ] as const;
 
 export type GuideGroup = (typeof GUIDE_GROUPS)[number];
@@ -153,6 +155,22 @@ export const GUIDES: Guide[] = [
       "What happened in Jackson's 2021 and 2022 freezes, how to protect pipes, what to do if pressure drops or a boil notice is issued, and where official updates appear.",
     checked: WATER_SERVICE.checked,
     changeFrequency: "monthly",
+    priority: 0.8,
+  },
+  {
+    href: "/jackson-state-football-schedule",
+    group: "Sports",
+    footerLabel: "JSU Football Schedule",
+    label: "Jackson State football schedule 2027",
+    crossLabel: "Jackson State football schedule 2027",
+    summary:
+      "The 2027 Tigers schedule with dates, opponents and sites, plus times, TV and results as JSU announces them.",
+    llmsTitle: "Jackson State football schedule 2027",
+    llmsSummary:
+      "Jackson State's 2027 football games with dates, opponents, home, away and neutral sites, ticket contacts, and times, TV and results as JSU announces them.",
+    checked: JSU_FOOTBALL.lastChecked,
+    updated: JSU_FOOTBALL.updated,
+    changeFrequency: "weekly",
     priority: 0.8,
   },
 ];

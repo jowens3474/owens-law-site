@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
   getSportsPosts,
@@ -74,6 +75,16 @@ export default async function SportsSectionPage({
         </h1>
         <p className="mt-2 max-w-2xl font-sans text-lg text-muted">{sec.blurb}</p>
         <SportsTabs current={sec.slug} />
+        {sec.slug === "ms-college" && (
+          <p className="mt-3 font-sans text-sm">
+            <Link
+              href="/jackson-state-football-schedule"
+              className="font-bold text-crimson hover:text-crimson-bright"
+            >
+              Jackson State football schedule 2027
+            </Link>
+          </p>
+        )}
       </header>
 
       <div className="mt-8 grid gap-12 lg:grid-cols-3">
