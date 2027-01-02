@@ -56,6 +56,13 @@ export default function SportsPage() {
           >
             Jackson State University coverage
           </Link>
+          {" · "}
+          <Link
+            href="/jackson-state-football-schedule"
+            className="font-bold text-crimson hover:text-crimson-bright"
+          >
+            Jackson State football schedule 2027
+          </Link>
         </p>
       </header>
 

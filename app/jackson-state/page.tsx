@@ -74,6 +74,14 @@ export default function JacksonStatePage() {
         <p className="mt-4 max-w-3xl font-sans text-xl leading-relaxed text-muted">
           {DEK}
         </p>
+        <p className="mt-3 font-sans text-sm">
+          <Link
+            href="/jackson-state-football-schedule"
+            className="font-bold text-crimson hover:text-crimson-bright"
+          >
+            Jackson State football schedule 2027
+          </Link>
+        </p>
       </header>
 
       <section className="mt-8 max-w-3xl">

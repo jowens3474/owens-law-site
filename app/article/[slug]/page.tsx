@@ -32,6 +32,7 @@ import { absoluteUrl } from "@/lib/markdown";
 import { SPORTS_SECTIONS } from "@/lib/sports";
 import { SENATE_RACE, SENATE_TAG } from "@/lib/senate-race";
 import { JSU_PATH, isJsuPost } from "@/lib/jackson-state";
+import { JSU_FOOTBALL_PATH, isJsuFootballPost } from "@/lib/jackson-state-football";
 import ArticleImage from "@/app/components/ArticleImage";
 import Timeline from "@/app/components/Timeline";
 import CategoryTag from "@/app/components/CategoryTag";
@@ -511,6 +512,12 @@ export default async function ArticlePage({
             hubs.push({
               label: "Jackson State University: all of our coverage",
               href: JSU_PATH,
+            });
+          }
+          if (isJsuFootballPost(post)) {
+            hubs.push({
+              label: "Jackson State football schedule 2027",
+              href: JSU_FOOTBALL_PATH,
             });
           }
           if (hubs.length === 0) return null;
