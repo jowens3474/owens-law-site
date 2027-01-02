@@ -210,7 +210,13 @@ export default async function ArticlePage({
   };
 
   const brief = isBrief(post);
-  const typeLabel = brief ? "Morning Brief" : post.tags?.includes("explainer") ? "Explainer" : "News";
+  const typeLabel = brief
+    ? "Morning Brief"
+    : post.tags?.includes("analysis")
+      ? "Analysis"
+      : post.tags?.includes("explainer")
+        ? "Explainer"
+        : "News";
   const summary = brief ? null : summaryFor(post.slug);
   const sources = buildSources(
     post.body.flatMap((para) => linkify(para).flatMap((s) => (s.href ? [s.href] : []))),
