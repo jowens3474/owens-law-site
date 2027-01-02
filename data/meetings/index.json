@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:57:21.423Z",
+ "updated": "2027-01-02T16:47:18.300Z",
  "meetings": [
   {
    "id": "sw413411",
@@ -9953,6 +9953,363 @@
      "start": 10200
     }
    ]
+  },
+  {
+   "id": "sw392729",
+   "source": "swagit",
+   "body": "Jackson City Council public hearing",
+   "title": "Special City Council Public Hearing",
+   "date": "2026-07-06",
+   "duration": 4030,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/392729",
+   "agenda": "https://jacksonms.new.swagit.com/videos/392729/agenda",
+   "captions": "transcribed",
+   "fetched": "2027-01-02T16:46:06.481Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 9154,
+   "indexed": true,
+   "summary": "The Jackson City Council held a public hearing on a proposed 183-day temporary moratorium on data center development and expansion, with most speakers urging passage and one, Bishop Ronnie Crudup, opposing it as harmful to economic development. Speakers raised concerns about water and electricity use, air emissions from gas turbines, tax abatements under Senate Bill 2001, and whether promised jobs and revenue would materialize. The council introduced the moratorium ordinance, which will be taken up for a vote at the July 14 meeting at 10 a.m. No vote was taken at this hearing.",
+   "topics": [
+    {
+     "title": "Opening rules for public hearing",
+     "start": 0,
+     "note": "The chair set a three-minute limit per speaker with yellow and red flags and said comments must address the moratorium, not the zoning ordinance."
+    },
+    {
+     "title": "Timing of moratorium vote",
+     "start": 145,
+     "note": "The chair said the moratorium is a 183-day pause on data center development and will be taken up at the July 14 meeting."
+    },
+    {
+     "title": "Matt Castile on moratorium language",
+     "start": 303,
+     "note": "A farmer asked that the moratorium specify a fixed time frame and raised questions about hardware disposal and EMF effects."
+    },
+    {
+     "title": "Jackie Warren Tatum on water and power",
+     "start": 548,
+     "note": "A speaker urged a moratorium or ban, citing water, electricity, heat, and property value concerns."
+    },
+    {
+     "title": "Sabrina Boswell on utility costs",
+     "start": 796,
+     "note": "A Central Mississippi DSA co-chair cited a Synapse Energy Economics study estimating Mississippi residential ratepayers paid about $38 million as of March 2026."
+    },
+    {
+     "title": "Sabir Abdul-Hawk on SB 2001 transparency",
+     "start": 959,
+     "note": "A speaker said Senate Bill 2001 limits Public Service Commission oversight and cited roughly $10 to $11 per month in temporary rate riders."
+    },
+    {
+     "title": "Estelle Ellis on AI economics",
+     "start": 1199,
+     "note": "A software engineer argued American AI companies are unprofitable and that data centers would not be a sustainable economic investment."
+    },
+    {
+     "title": "Yolanda Daniel on cumulative impact",
+     "start": 1436,
+     "note": "An Environmental Advocates of Mississippi speaker urged a scientific cumulative analysis and cited a $20 million Amazon payment to Oregon over groundwater."
+    },
+    {
+     "title": "Thomas Cheatham on process",
+     "start": 1655,
+     "note": "The Ashley Acres Community vice president questioned why a moratorium was proposed before a regulatory framework existed."
+    },
+    {
+     "title": "Farida Abdul-Tawab on emissions and taxes",
+     "start": 1775,
+     "note": "A Mississippi for a Just World director said gas reciprocating engines would burden the neighborhood and that SB 2001 allows tax agreements limiting city revenue."
+    },
+    {
+     "title": "Bishop Ronnie Crudup opposes moratorium",
+     "start": 1995,
+     "note": "The New Horizon Church pastor and Jackson Downtown Partners chairman said the moratorium would damage economic development and property rights."
+    },
+    {
+     "title": "Brandy Brown on people versus profits",
+     "start": 2133,
+     "note": "A Ward 2 resident urged a moratorium, citing water and electricity use, noise, traffic, lighting, and carcinogens."
+    },
+    {
+     "title": "Shira Miroff on power and jobs",
+     "start": 2285,
+     "note": "A Ward 7 resident asked about backup power, fiber capacity, and cited Food and Water Watch figures on permanent data center employment."
+    },
+    {
+     "title": "Justin Gudger on constituent input",
+     "start": 2517,
+     "note": "A Ward 5 resident questioned why residents must beg for a moratorium and criticized an economic development official's 'gold mine' remark."
+    },
+    {
+     "title": "Natalie Speaks on revenue and lawsuits",
+     "start": 2657,
+     "note": "A speaker said the city has lost hundreds of millions in revenue and warned of litigation costs from health and economic harms."
+    },
+    {
+     "title": "Steve Castile on community impact",
+     "start": 2840,
+     "note": "A retired Methodist clergy and farmer described the farm's neighbors, schools, and churches and called the project conspicuous consumption."
+    },
+    {
+     "title": "Rashad Gray on children's health",
+     "start": 3077,
+     "note": "A Jackson Public Schools educator and union member urged the moratorium, citing pollution effects on children and SB 2001 tax incentives."
+    },
+    {
+     "title": "Emma LaPare on students and AI",
+     "start": 3289,
+     "note": "A college student in Ward 7 said AI use is harming education and asked whether the city wants to invest in it."
+    },
+    {
+     "title": "Barbara Johnson on children",
+     "start": 3383,
+     "note": "A Ward 2 mother asked the council to consider children near a daycare and future generations."
+    },
+    {
+     "title": "Kyle Scott on regulation and XAI lawsuit",
+     "start": 3473,
+     "note": "A Ward 7 resident cited the NAACP lawsuit over XAI gas turbines in Southaven and said there should be no data centers in Jackson at all."
+    },
+    {
+     "title": "Burbette Taylor on asthma",
+     "start": 3670,
+     "note": "An assistant principal described a second grader struggling for breath and urged the council to consider children's health."
+    },
+    {
+     "title": "Council comments and adjournment",
+     "start": 3778,
+     "note": "Councilwoman Clay thanked speakers and said she hopes the city considers a ban rather than a moratorium; the chair then adjourned."
+    },
+    {
+     "title": "Introduction of moratorium ordinance",
+     "start": 3886,
+     "note": "The chair gaveled back in to introduce the 183-day moratorium ordinance, saying it will be on the July 14 agenda at 10 a.m."
+    }
+   ],
+   "people": [
+    "Matt Castile",
+    "Jackie Warren Tatum",
+    "Sabrina Boswell",
+    "Sabir Abdul-Hawk",
+    "Estelle Ellis",
+    "Yolanda Daniel",
+    "Thomas Cheatham Jr.",
+    "Farida Abdul-Tawab",
+    "Ronnie Crudup",
+    "Brandy Brown",
+    "Shira Miroff",
+    "Justin Gudger",
+    "Natalie Speaks",
+    "Steve Castile",
+    "Rashad Gray",
+    "Emma LaPare",
+    "Barbara Johnson",
+    "Kyle Scott",
+    "Burbette Taylor",
+    "Kevin Parkinson",
+    "Ashby Foote",
+    "Clay"
+   ],
+   "money": [
+    "$38 million estimated paid by Mississippi residential ratepayers as of March 2026, per Synapse Energy Economics study",
+    "$10 to $11 per month temporary rate rider on residential electric bills",
+    "$20 million paid by Amazon to Oregon over data center groundwater contamination",
+    "$60 million per year for 10 years and $120 million per year thereafter, Amazon Madison County ad valorem estimate cited by Councilman Foote",
+    "roughly 12,000 tons of nitrous oxides per year estimated from a comparable gas-powered data center",
+    "nearly 500 miles of new pipeline cited for Mississippi Crossing and South System Expansion 4 projects"
+   ],
+   "votes": []
+  },
+  {
+   "id": "sw392694",
+   "source": "swagit",
+   "body": "Jackson City Council Planning & Economic Development Committee",
+   "title": "Planning & Economic Development",
+   "date": "2026-07-06",
+   "duration": 4423,
+   "channel": "City of Jackson video archive",
+   "url": "https://jacksonms.new.swagit.com/videos/392694",
+   "agenda": "https://jacksonms.new.swagit.com/videos/392694/agenda",
+   "captions": "transcribed",
+   "fetched": "2027-01-02T16:45:27.308Z",
+   "engine": "groq-whisper-large-v3-turbo",
+   "words": 13402,
+   "indexed": true,
+   "summary": "The Planning and Economic Development Committee reviewed a draft data center ordinance from City Attorney Drew Martin, which would allow data centers by use permit in C3 and I1 zones and as permitted use in I2, with site plan review requirements for permanent power, water, traffic, and other impacts. Planning Director Angela Brown described the zoning and site plan review process and said the city lacks in-house expertise on noise and environmental issues. Hinds County Economic Development Authority Executive Director Hunter Gardner described the Amazon data center in Clinton, including an estimated $1 billion investment and projected annual tax revenues of $3 million to Clinton, $3 million to the county, and $6 million to schools. Council members debated whether to proceed with the ordinance before a moratorium vote and questioned the timing of the meeting; no votes were taken.",
+   "topics": [
+    {
+     "title": "Meeting called to order and agenda",
+     "start": 0,
+     "note": "Chairman Foote opened the 4:20 p.m. meeting and outlined presentations from Drew Martin, Angela Brown, and Hunter Gardner."
+    },
+    {
+     "title": "Draft data center ordinance overview",
+     "start": 102,
+     "note": "Drew Martin explained the draft would allow data centers by use permit in C3 and I1 zones and as permitted use in I2, with regulations to follow."
+    },
+    {
+     "title": "Councilman Clay questions ordinance timing",
+     "start": 381,
+     "note": "Clay objected that the council was discussing an ordinance before the moratorium public hearing and said the meeting seemed rushed and inappropriate."
+    },
+    {
+     "title": "Martin says draft is not ready for adoption",
+     "start": 553,
+     "note": "Martin said the draft is a work in progress, not an introduction or vote, and that he incorporated input from council members and prior public comments."
+    },
+    {
+     "title": "Meeting posting and transparency dispute",
+     "start": 671,
+     "note": "Clay questioned the late posting of the meeting; Foote said he requested the meeting in June and the clerk posted it."
+    },
+    {
+     "title": "Zoning and definitions in draft",
+     "start": 894,
+     "note": "Martin said the draft adds definitions for data centers and data center-related facilities and addresses which zones allow them."
+    },
+    {
+     "title": "Permanent power and generator requirements",
+     "start": 991,
+     "note": "Martin said the draft requires permanent electrical service before construction and restricts temporary or backup generators to specific circumstances meeting emission standards."
+    },
+    {
+     "title": "Water, traffic, and site plan review",
+     "start": 1104,
+     "note": "Martin said the draft requires applicants to address water systems, traffic impact, setbacks, buffers, and facade, with city council able to reject site plan determinations."
+    },
+    {
+     "title": "Enforcement and expert review discussion",
+     "start": 1380,
+     "note": "Council members said the city needs environmental engineers and scientists to review applications and that the draft should be stamped as a draft."
+    },
+    {
+     "title": "Martin estimates 30-day timeline",
+     "start": 1652,
+     "note": "Martin said a near-final ordinance could be ready in about 30 days with council input and expert review."
+    },
+    {
+     "title": "Planning Director Angela Brown on zoning process",
+     "start": 1723,
+     "note": "Brown described zoning review, planning board recommendations, public notice and hearings, and site plan review involving public works, Jackson Water, and fire."
+    },
+    {
+     "title": "Brown says zoning ordinance is outdated",
+     "start": 1930,
+     "note": "Brown said the city lacks definitions for data centers and needs third-party or staff expertise on noise and environmental concerns."
+    },
+    {
+     "title": "Clay says city has seen little development",
+     "start": 1958,
+     "note": "Clay said she has seen no industry or manufacturing development in 22 months and questioned whether data centers are the answer."
+    },
+    {
+     "title": "Foote cites data center tax value",
+     "start": 2094,
+     "note": "Foote said data centers contain expensive equipment and can generate far more tax value than similar-sized commercial buildings."
+    },
+    {
+     "title": "Hunter Gardner describes Clinton Amazon project",
+     "start": 2246,
+     "note": "Gardner said Amazon is retrofitting a Clinton industrial building and expects to invest about $1 billion."
+    },
+    {
+     "title": "Clinton tax revenue projections",
+     "start": 2437,
+     "note": "Gardner said estimated annual tax revenue is $3 million to Clinton, $3 million to the county, and $6 million to schools, with incentives phasing to full taxes after 10 years."
+    },
+    {
+     "title": "Gardner says power is key site requirement",
+     "start": 2577,
+     "note": "Gardner said data center sites need sufficient power, utilities, zoning, and engineering, and he has not seen a power study confirming capacity in Jackson."
+    },
+    {
+     "title": "Gardner offers to work with Jackson on strategy",
+     "start": 2666,
+     "note": "Gardner said his authority can help identify properties and do due diligence, and council members asked him to return next week."
+    },
+    {
+     "title": "Hartley asks why county has not engaged Jackson",
+     "start": 2849,
+     "note": "Gardner said he has been in his role about a year and was occupied by the Clinton project; he said most metro workers live in Jackson."
+    },
+    {
+     "title": "Discussion of 350-acre site and other options",
+     "start": 2914,
+     "note": "Hartley asked about alternative uses for a large tract; Gardner cited recent advanced manufacturing and food and beverage prospects."
+    },
+    {
+     "title": "Gardner lists Hinds County EDA board members",
+     "start": 3384,
+     "note": "Gardner named board members including Mr. Bocall, Dr. Vanden Brumfield, Leroy Walker, Dr. John Gillian, Philip Gunn, Mr. Byrd, Mark Wise, Willie Jones, and Dr. Yolanda McElroy."
+    },
+    {
+     "title": "Grocery store request for Northwest Jackson",
+     "start": 3576,
+     "note": "Gardner said he is working with a potential grocery store operator and offered to connect the council."
+    },
+    {
+     "title": "Parkinson asks about moratorium signal",
+     "start": 3661,
+     "note": "Gardner said a moratorium could signal extra hurdles to companies, while acknowledging companies are seeking sites; Parkinson pressed whether projects would be killed."
+    },
+    {
+     "title": "Clay opposes data centers in neighborhoods",
+     "start": 4159,
+     "note": "Clay said she is not against data centers but opposes placing them in residential communities and called for greater separation distances."
+    },
+    {
+     "title": "Clinton rezoning and Vicksburg comparison",
+     "start": 4245,
+     "note": "Gardner said the Clinton project was rezoned out of caution for power outages; Clay said the Vicksburg project did not need rezoning."
+    },
+    {
+     "title": "Meeting adjourned",
+     "start": 4399,
+     "note": "Foote thanked the presenters and adjourned; a public hearing was scheduled 26 minutes later."
+    }
+   ],
+   "people": [
+    "Drew Martin",
+    "Angela Brown",
+    "Hunter Gardner",
+    "Councilman Foote",
+    "Councilman Clay",
+    "Councilman Hartley",
+    "Councilman Griselle",
+    "Councilman Parkinson",
+    "Ms. Jordan",
+    "Shanika",
+    "Kevin Parkinson",
+    "Mr. Bocall",
+    "Dr. Vanden Brumfield",
+    "Leroy Walker",
+    "Dr. John Gillian",
+    "Philip Gunn",
+    "Mr. Byrd",
+    "Mark Wise",
+    "Willie Jones",
+    "Dr. Yolanda McElroy"
+   ],
+   "money": [
+    "$1 billion expected Amazon investment in Clinton data center",
+    "$3 million estimated annual tax revenue to City of Clinton from Amazon data center",
+    "$3 million estimated annual tax revenue to Hinds County from Amazon data center",
+    "$6 million estimated annual tax revenue to schools from Amazon data center",
+    "$6 million to $18 million projected annual school revenue after 10 years",
+    "$3 million to $9 million projected annual city revenue after 10 years",
+    "$3 million to $9 million projected annual county revenue after 10 years",
+    "$30,000 per Nvidia GPU chip cited in data center value discussion",
+    "$600 billion capital investment in southeastern United States over five years",
+    "$100 billion planned Micron investment in New Jersey",
+    "$3 billion incentives cited for Birmingham project",
+    "$26 million over 10 years cited for JPS from data center",
+    "$5 million to $60 million front-end economic development work before landing a company",
+    "$2 billion investment and 2,000 jobs cited for Aluminum Dynamics in Golden Triangle",
+    "$47,000 median income cited for Jackson",
+    "$51,000 to $57,000 average wages cited for incentivized companies"
+   ],
+   "votes": []
   }
  ]
 }
