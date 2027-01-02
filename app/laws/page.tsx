@@ -104,6 +104,16 @@ export default async function LawsPage({ searchParams }: PageProps<"/laws">) {
           </p>
         )}
         <p className="mt-2 font-sans text-sm text-muted">
+          Following the 2027 session? See the{" "}
+          <Link
+            href="/mississippi-legislature-session-calendar"
+            className="font-semibold text-crimson hover:text-crimson-bright"
+          >
+            Mississippi Legislature session calendar
+          </Link>
+          .
+        </p>
+        <p className="mt-2 font-sans text-sm text-muted">
           {`${all.length} ${all.length === 1 ? "law" : "laws"} explained so far, with more on the way. Each entry is built from the bill's summary and history, the Legislature's cost estimate when the Wire can find one, and news reports; the reporting note at the end of each entry says what was and was not read.`}
         </p>
 

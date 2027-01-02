@@ -8,6 +8,7 @@ import { JSU_FOOTBALL } from "./jackson-state-football";
 import { COUNCIL } from "./jackson-council";
 import { JPS } from "./jackson-schools";
 import { HOMICIDES } from "./jackson-homicides";
+import { LEGISLATURE } from "./mississippi-legislature";
 import { WATER_SERVICE } from "./water-service";
 
 // Sections of the /guides index, in the order they are shown.
@@ -123,6 +124,22 @@ export const GUIDES: Guide[] = [
       "The district's 2026-27 calendar, school board members and meetings, how to sign up to speak, the superintendent, salary scales, enrollment steps and contacts.",
     checked: JPS.checked,
     updated: JPS.updated,
+    changeFrequency: "weekly",
+    priority: 0.8,
+  },
+  {
+    href: "/mississippi-legislature-session-calendar",
+    group: "Government and schools",
+    footerLabel: "Legislature Calendar",
+    label: "Mississippi Legislature 2027 session calendar",
+    crossLabel: "Mississippi Legislature 2027 session calendar",
+    summary:
+      "When the Senate convenes, the first committee meetings, how to watch, who to call, and bill deadlines once posted.",
+    llmsTitle: "Mississippi Legislature 2027 session calendar",
+    llmsSummary:
+      "When the Mississippi Senate convenes in 2027, the first committee meetings, webcasts, bill status links, Capitol phone numbers, and bill deadlines once the Legislature posts them.",
+    checked: LEGISLATURE.lastChecked,
+    updated: LEGISLATURE.updated,
     changeFrequency: "weekly",
     priority: 0.8,
   },
