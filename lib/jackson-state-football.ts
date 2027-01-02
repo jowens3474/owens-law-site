@@ -1,8 +1,11 @@
 // Facts for /jackson-state-football-schedule. Everything here is from Jackson
 // State's official athletics site. When JSU announces a kickoff time, TV or a
-// result, set it on the game below and move lastChecked forward. The page and
-// its structured data follow from this file. A new season is a new
-// FootballSeason with JSU_FOOTBALL pointed at it.
+// result, set it on the game below and move both lastChecked and updated
+// forward. The game rows and structured data follow from this file. These are
+// edited by hand: the text about JSU's release and the three stadium dates and
+// "All games are on Saturdays" on the page, and the "2027" link labels in the
+// footer, sports pages, article box and lib/guides.ts. A new season is a new
+// FootballSeason with JSU_FOOTBALL pointed at it, plus those edits.
 
 // The .ts ending lets node --test load this file; tsconfig does not allow it.
 // @ts-expect-error TS5097

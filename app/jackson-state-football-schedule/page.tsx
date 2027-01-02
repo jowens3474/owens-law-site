@@ -206,7 +206,7 @@ export default function JacksonStateFootballSchedulePage() {
           </ul>
           <p className="mt-4 font-sans text-base leading-relaxed">
             JSU’s release names Veterans Memorial Stadium for the Aug. 28, Sept. 18 and Oct. 30
-            games. For the other home games, JSU’s schedule page names only the city.
+            games. JSU’s release does not name a stadium for the other home games.
           </p>
         </div>
         <div className="space-y-10">
