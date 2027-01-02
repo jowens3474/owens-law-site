@@ -2285,7 +2285,7 @@
    "engine": "groq-whisper-large-v3-turbo",
    "words": 11624,
    "indexed": true,
-   "summary": "The council voted 5-2 to rescind the July 2026 moratorium on data center development, with Councilman Stokes arguing the city should hear proposals. It adopted a resolution censuring Councilman Kenneth Stokes for his conduct at the November 3 meeting, 5-1-1, after several residents described him mocking Muslim women's head coverings. The council approved a $9.49 million purchase of five pumpers and two aerial towers for the Fire Department and a $4 million MOU for federal highway matching funds, with the mayor pledging $4 million in use tax funds for McDowell Road. It also approved MOUs totaling $1.42 million for the Westside Community Center, Hanging Moss Road paving, northwest Jackson infrastructure, and park tree removal, and discussed a public meeting on city finances and the delayed audit.",
+   "summary": "The council rejected, on a 2-5 vote, an ordinance to repeal the July 2026 moratorium on data center development, which remains in place until April 4, 2027; Councilman Stokes had argued the city should hear proposals. It adopted a resolution censuring Councilman Kenneth Stokes for his conduct at the November 3 meeting, 5-1-1, after several residents described him mocking Muslim women's head coverings. The council approved a $9.49 million purchase of five pumpers and two aerial towers for the Fire Department and a $4 million MOU for federal highway matching funds, with the mayor pledging $4 million in use tax funds for McDowell Road. It also approved MOUs totaling $1.42 million for the Westside Community Center, Hanging Moss Road paving, northwest Jackson infrastructure, and park tree removal, and discussed a public meeting on city finances and the delayed audit. (Corrected Jan. 2, 2027: an earlier version of this entry said the repeal passed 5-2.)",
    "topics": [
     {
      "title": "Invocation and pledge",
@@ -2320,7 +2320,7 @@
     {
      "title": "Ordinance: rescinding data center moratorium",
      "start": 2293,
-     "note": "Ordinance repealing the July 14, 2026 data center moratorium passed 5-2 after Stokes argued the city should hear proposals."
+     "note": "Ordinance repealing the July 14, 2026 data center moratorium was rejected on a 2-5 vote after Stokes argued the city should hear proposals; the moratorium remains until April 4, 2027."
     },
     {
      "title": "Claims",
@@ -2485,7 +2485,7 @@
     },
     {
      "item": "Ordinance rescinding the data center moratorium",
-     "outcome": "passed",
+     "outcome": "failed",
      "start": 2512
     },
     {
