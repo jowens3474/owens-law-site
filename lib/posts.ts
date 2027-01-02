@@ -85,6 +85,25 @@ export interface Post {
 // },
 const POSTS: Post[] = [
   {
+    slug: "morning-brief-2027-01-02",
+    title: "Morning Brief: Jan 2 · Income Tax Drops to 3.75% as Session Opens Tuesday",
+    dek: "Mississippi's individual income tax rate fell to 3.75% on Jan. 1, and the Legislature that set the ladder convenes Tuesday with Jackson's funding requests on the table.",
+    category: "General News",
+    tags: ["morning-brief"],
+    author: "Jackson Wire Staff",
+    date: "2027-01-02",
+    publishedAt: "2027-01-02T13:29:24.112Z",
+    views: 0,
+    body: [
+      "Income tax falls to 3.75% as session opens: Mississippi's individual income tax rate dropped from 4% to 3.75% on Jan. 1, the first step under House Bill 1, the Build Up Mississippi Act Gov. Tate Reeves signed March 27, 2025, Magnolia Tribune reported. The cut applies to taxable income above $10,000; the first $10,000 stays untaxed. The Legislature's own timetable puts the 2027 regular session at noon Tuesday, Jan. 5, with requests for general bill drafts due Jan. 13 and introductions due Jan. 18. Jackson's council voted in November to ask the state for $6 million for blight, up from $3.4 million, and $17 million for water, WJTV reported.",
+      "Convention center hotel RFP due right after New Year: Mayor John Horhn said at his Dec. 15 press conference that the city expects to issue a request for proposals for a convention center hotel and mixed-use development across from the Jackson Convention Complex right after the first of the year, WLBT reported. Horhn said the missing hotel is why Jackson cannot book more conventions. The Clarion-Ledger lists the hotel among seven Jackson stories to watch in 2027, and notes the city drew a $10 million federal loan in 2008 to assemble the property. The RFP itself has not been posted on the city's bid page.",
+      "Data center moratorium clock runs toward April 4: Jackson's 183-day pause on data center development, approved 5-2 on July 14, 2026, now runs to April 4, 2027, after the council voted 5-2 on Nov. 17 to reject Ward 3 Councilman Kenneth Stokes' repeal ordinance, the Jackson Association of Neighborhoods recap shows. No replacement ordinance has been published. Horhn told WAPT he expects an ordinance telling anyone who wants to put a data center here what the rules are. The pause follows opposition to a 230-acre project in northwest Jackson, and Entergy Mississippi credits data center revenue for holding its rates flat last summer.",
+      "Microtransit bids due Feb. 2 with a $1 million cap: The city's Dec. 17 request for proposals for an on-demand pilot microtransit service sets a pilot budget not to exceed $1,000,000, plus up to three one-year options, funded through the Federal Transit Administration's 5307 grant program, the RFP document shows. Proposals are due Tuesday, Feb. 2, 2027 at 3:30 p.m. Central, with questions due Jan. 8; the listed contact is Marilyn Guice at (601) 960-0864. The document requires a demand and fleet simulation of the Northside Zone, and it says the official zone map is posted separately on jacksonmsbids.com, not in the packet.",
+      "County websites return after months offline: The main websites for Hinds and Madison counties are back online after being down for months following a cyberattack on U.S. Next, the counties' web provider, WLBT reported. The company said the upgrades moving clients to a cloud environment include security enhancements. Both counties had run temporary sites, with some normal services unavailable. Hinds County supervisors meet Monday, Jan. 4, at the Hinds County Chancery Court Building, 316 S. President St. in Jackson, per the board's posted agenda; the agenda PDF is a scanned image with no text layer, so the items cannot be read from it.",
+    ],
+    note: "Sources: https://billstatus.ls.state.ms.us/htms/timetable2027.pdf; https://jacksonms.gov/wp-content/uploads/2026/12/combinepdf-2026-12-17T102456.132.pdf; https://jacksonms.gov/bid-opportunity/rfp-20827-020227-on-demand-pilot-microtransit-services/; https://www.co.hinds.ms.us/pgs/BoardAgenda/docs/1-4-2027%20Board%20Meeting%20Agenda.pdf; https://www.wlbt.com/2027/01/02/hinds-madison-county-websites-back-online-after-cyberattack; https://www.wlbt.com/2026/12/16/jackson-mayor-outlines-2026-accomplishments-2027-plans; https://www.wapt.com/article/mayor-john-horhn-announces-the-citys-plans-for-2027/74714653; https://www.wjtv.com/news/local-news/jackson-leaders-share-outline-for-2027-city-development",
+  },
+  {
     slug: "jackson-city-council-48-meetings-analysis-city-hall",
     title: "Where Jackson City Hall Gets Stuck: What 48 City Council Meetings Show",
     seoTitle: "Jackson City Council: What 48 Meetings Show About City Hall",
