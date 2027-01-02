@@ -128,22 +128,6 @@ export const GUIDES: Guide[] = [
     priority: 0.8,
   },
   {
-    href: "/mississippi-legislature-session-calendar",
-    group: "Government and schools",
-    footerLabel: "Legislature Calendar",
-    label: "Mississippi Legislature 2027 session calendar",
-    crossLabel: "Mississippi Legislature 2027 session calendar",
-    summary:
-      "When the Senate convenes, the first committee meetings, how to watch, who to call, and bill deadlines once posted.",
-    llmsTitle: "Mississippi Legislature 2027 session calendar",
-    llmsSummary:
-      "When the Mississippi Senate convenes in 2027, the first committee meetings, webcasts, bill status links, Capitol phone numbers, and bill deadlines once the Legislature posts them.",
-    checked: LEGISLATURE.lastChecked,
-    updated: LEGISLATURE.updated,
-    changeFrequency: "weekly",
-    priority: 0.8,
-  },
-  {
     href: "/jackson-homicides",
     group: "Public safety data",
     footerLabel: "Homicides by Year",
@@ -157,6 +141,22 @@ export const GUIDES: Guide[] = [
     checked: HOMICIDES.checked,
     updated: HOMICIDES.updated,
     changeFrequency: "monthly",
+    priority: 0.8,
+  },
+  {
+    href: "/mississippi-legislature-session-calendar",
+    group: "Government and schools",
+    footerLabel: "Legislature Calendar",
+    label: "Mississippi Legislature 2027 session calendar",
+    crossLabel: "Mississippi Legislature 2027 session calendar",
+    summary:
+      "When the Senate convenes, the first committee meetings, how to watch, who to call, and bill deadlines once posted.",
+    llmsTitle: "Mississippi Legislature 2027 session calendar",
+    llmsSummary:
+      "When the Mississippi Senate convenes in 2027, the first committee meetings, webcasts, bill status links, Capitol phone numbers, and bill deadlines once the Legislature posts them.",
+    checked: LEGISLATURE.lastChecked,
+    updated: LEGISLATURE.updated,
+    changeFrequency: "weekly",
     priority: 0.8,
   },
   {

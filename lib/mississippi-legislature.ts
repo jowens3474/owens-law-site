@@ -59,6 +59,8 @@ export interface LegislativeSession {
     calendars: string;
     contact: string;
     youtube: string;
+    houseWebcast: string;
+    senateWebcast: string;
     billStatus: string;
   };
   phones: { label: string; display: string; tel: string; note?: string }[];
@@ -96,7 +98,7 @@ export const LEGISLATURE: LegislativeSession = {
     Senate: "Dec. 22, 2026, at 2:47 p.m.",
     House: "Dec. 21, 2026, at 2:46 p.m.",
   },
-  houseNote: "The House schedule lists no House committee meetings for the week of Jan. 4.",
+  houseNote: "The House schedule printed Dec. 21, 2026, lists no House committee meetings for the week of Jan. 4.",
   sources: {
     senateSchedule: "https://billstatus.ls.state.ms.us/htms/s_sched.htm",
     houseSchedule: "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
@@ -104,6 +106,8 @@ export const LEGISLATURE: LegislativeSession = {
     calendars: "https://www.legislature.ms.gov/calendars-and-schedules/",
     contact: "https://www.legislature.ms.gov/contact/",
     youtube: "https://www.youtube.com/channel/UCaLmAgbQMuI7kLvDNV6LluA",
+    houseWebcast: "https://www.legislature.ms.gov/webcastmenu/house-webcast/",
+    senateWebcast: "https://www.legislature.ms.gov/webcastmenu/senate-webcast/",
     billStatus: "https://billstatus.lbo.ms.gov",
   },
   phones: [
@@ -156,13 +160,16 @@ export function meetingsByDay(meetings: CommitteeMeeting[]) {
   return days;
 }
 
-export const NO_DEADLINES =
-  "Not posted yet. We found no 2027 timetable for bill filing, committee or floor deadlines on the Legislature’s pages.";
+const CHECKED = formatDay(LEGISLATURE.lastChecked, { weekday: false });
 
-// What the deadlines section shows: the posted list, or the not-posted text.
+export const NOT_FOUND = `Not found as of ${CHECKED}`;
+
+export const NO_DEADLINES = `Not found. As of ${CHECKED}, we had found no ${LEGISLATURE.year} timetable for bill filing, committee or floor deadlines on the Legislature pages we read.`;
+
+// What the deadlines section shows: the posted list, or the not-found text.
 export function deadlineView(deadlines: Deadline[]) {
   if (deadlines.length === 0) {
-    return { posted: false as const, summary: "Not posted", text: NO_DEADLINES };
+    return { posted: false as const, summary: NOT_FOUND, text: NO_DEADLINES };
   }
   return {
     posted: true as const,
@@ -194,7 +201,7 @@ export function conveningEvent(s: LegislativeSession, pageUrl: string) {
   return {
     "@context": "https://schema.org",
     "@type": "Event",
-    name: `Mississippi Senate convenes for the ${s.year} Regular Session`,
+    name: `Mississippi Senate convenes, ${s.year} legislative session`,
     // Central Standard Time: the Legislature convenes in January.
     startDate: `${date}T${time}:00-06:00`,
     eventStatus: "https://schema.org/EventScheduled",

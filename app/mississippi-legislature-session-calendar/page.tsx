@@ -5,6 +5,7 @@ import { absoluteUrl } from "@/lib/markdown";
 import {
   LEGISLATURE,
   LEGISLATURE_PATH,
+  NOT_FOUND,
   conveningEvent,
   deadlineView,
   formatConvening,
@@ -35,7 +36,7 @@ const {
 } = LEGISLATURE;
 
 const TITLE = `Mississippi Legislature ${year} Session Calendar`;
-const DEK = `When the ${year} Mississippi legislative session starts, the first committee meetings, how to watch and who to call. Bill deadlines are added when the Legislature posts them.`;
+const DEK = `When the Mississippi Senate convenes in ${year} for the legislative session, the first committee meetings, how to watch and who to call. Bill deadlines are added when the Legislature posts them.`;
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -74,7 +75,7 @@ export default function LegislatureSessionCalendarPage() {
     },
     {
       label: "House convening time",
-      value: houseConvenes ? formatConvening(houseConvenes) : "Not posted",
+      value: houseConvenes ? formatConvening(houseConvenes) : NOT_FOUND,
     },
     { label: "Bill deadlines", value: deadline.summary },
     { label: "Where", value: `State Capitol, ${capitol.street}, ${capitol.city}` },
@@ -107,8 +108,8 @@ export default function LegislatureSessionCalendarPage() {
         </p>
         <h1 className="mt-3 font-serif text-5xl font-black leading-[1.02] sm:text-6xl">{TITLE}</h1>
         <p className="mt-4 max-w-3xl font-sans text-xl leading-relaxed text-muted">
-          This page shows when the {year} Mississippi legislative session starts, the first
-          committee meetings, how to watch and who to call. Last checked {checked}.
+          This page shows when the Mississippi Senate convenes in {year}, the first committee
+          meetings, how to watch and who to call. Last checked {checked}.
         </p>
       </header>
 
@@ -187,7 +188,15 @@ export default function LegislatureSessionCalendarPage() {
           <h2 className={H2}>How to Watch</h2>
           <div className={BODY}>
             <p>
-              The House and Senate webcast pages both point to the Legislature’s{" "}
+              The{" "}
+              <a href={sources.houseWebcast} className={LINK}>
+                House webcast page
+              </a>{" "}
+              and the{" "}
+              <a href={sources.senateWebcast} className={LINK}>
+                Senate webcast page
+              </a>{" "}
+              both point to the Legislature’s{" "}
               <a href={sources.youtube} className={LINK}>
                 YouTube channel
               </a>
@@ -223,7 +232,7 @@ export default function LegislatureSessionCalendarPage() {
                   The {year} bill status menu
                 </a>
               ) : (
-                `No ${year} bill status menu was posted at the matching ${year} address as of ${checked}.`
+                `We did not find a ${year} bill status menu on the pages we read as of ${checked}.`
               )}
             </p>
           </div>
@@ -258,9 +267,9 @@ export default function LegislatureSessionCalendarPage() {
         </div>
         {missing.length > 0 && (
           <div id="not-posted">
-            <h2 className={H2}>What Is Not Posted Yet</h2>
+            <h2 className={H2}>What We Did Not Find</h2>
             <p className="mb-3 font-sans text-base leading-relaxed">
-              As of {checked}, we did not find these on the Legislature’s pages:
+              As of {checked}, we did not find these on the Legislature pages we read:
             </p>
             <ul className="list-disc space-y-2 pl-6 font-sans text-base leading-relaxed">
               {missing.map((m) => (
@@ -297,6 +306,16 @@ export default function LegislatureSessionCalendarPage() {
             </a>
             , with links to the House Calendar, House Schedule, Senate Calendar, Senate Schedule
             and Senate Committee Agenda
+          </li>
+          <li>
+            <a href={sources.houseWebcast} className={LINK}>
+              Mississippi Legislature: House webcast page
+            </a>
+          </li>
+          <li>
+            <a href={sources.senateWebcast} className={LINK}>
+              Mississippi Legislature: Senate webcast page
+            </a>
           </li>
           <li>
             <a href={sources.contact} className={LINK}>
